@@ -1,0 +1,15 @@
+{
+  "source": "https://lens.lightonpluslab.com/",
+  "retrieved": "2026-12-09",
+  "upstream_asset_version": "6a1d9ebccd",
+  "original_sha256": {
+    "data/glass.js": "eee9cdb6b52c75baa777b13a912ddc8b7f3f7a223ea54913aa30d155b84b5224",
+    "data/sample.js": "01cedd422f8bdbd269e796d56969e780955a6be745f0dba1f313b1538389125f",
+    "data/absorb.js": "c2ed183db93c3a478c805f99376ea415e330e82a4f3700144778b6dba4f6c4de",
+    "js/i18n.js": "2a0b5566b9a3d5f3358cb189ecee8a17a9bcf2080a29a20221690f698198fea2",
+    "js/engine.js": "cd554e8a02475fef21957cf9c551a0f70185f43569cad9d7fe2ebf186643be9c",
+    "js/tasks.js": "f4ade2ae652f8eed2403692cd37866aec1359f418b626f0867b28bac323f5f92",
+    "js/app.js": "06361a39adab752b02dd7964bbe13172ea8f8e725fb9b8bdb26ff1fa77b45bdd",
+    "js/worker.js": "364c09aa9ead3ae4942d8a991fb85696c9bb33418e5da960d813dae8c21cef7b"
+  }
+}

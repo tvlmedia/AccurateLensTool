@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+
+<title>AccurateLensTool — Lens analysis</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Free browser tool: open CODE V .seq and Zemax .zmx lens files and see first-order data, ray tracing, spot diagrams, MTF, PSF, encircled energy and relative illumination. Files stay on your PC.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" media="print" data-font-late>
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap"></noscript>
+<style>:root{--bg: #f3f4f6;--panel: #ffffff;--sunk: #f7f8fa;--ink: #14171c;--ink-2: #4a525f;--ink-3: #7a8391;--line: #dadfe6;--line-2: #eceff3;--accent: #b87d00;--accent-strong: #8f6100;--accent-soft: #fdf1d2;--on-accent: #1b1300;--ok: #2c7a4b;--warn: #a8650a;--bad: #b8382a;--plot: #ffffff;--grid: #e8ebef;--axis: #9aa3af;--lens-fill: rgba(120, 150, 190, .16);--lens-edge: #46617f;--f-ui: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;--f-num: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;--r: 6px;color-scheme:light}@media (prefers-color-scheme: dark){:root:not([data-theme=light]){--bg: #0e1115;--panel: #151920;--sunk: #11151a;--ink: #e6e9ee;--ink-2: #aab3bf;--ink-3: #788293;--line: #262c35;--line-2: #1c2128;--accent: #f0b232;--accent-strong: #ffc85a;--accent-soft: #2a2213;--on-accent: #1b1300;--ok: #5cc28a;--warn: #f0a640;--bad: #ef7a6c;--plot: #12161b;--grid: #20262e;--axis: #5d6775;--lens-fill: rgba(140, 175, 220, .14);--lens-edge: #93b2d6;color-scheme:dark}}:root[data-theme=dark]{--bg: #0e1115;--panel: #151920;--sunk: #11151a;--ink: #e6e9ee;--ink-2: #aab3bf;--ink-3: #788293;--line: #262c35;--line-2: #1c2128;--accent: #f0b232;--accent-strong: #ffc85a;--accent-soft: #2a2213;--on-accent: #1b1300;--ok: #5cc28a;--warn: #f0a640;--bad: #ef7a6c;--plot: #12161b;--grid: #20262e;--axis: #5d6775;--lens-fill: rgba(140, 175, 220, .14);--lens-edge: #93b2d6;color-scheme:dark}:root[lang=ja]{--f-ui: "IBM Plex Sans JP", "Hiragino Sans", "Yu Gothic UI", Meiryo, system-ui, sans-serif}:root[lang=zh-Hans]{--f-ui: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif}*{box-sizing:border-box}[hidden]{display:none!important}html,body{height:100%}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 var(--f-ui);-webkit-font-smoothing:antialiased}button,input,select{font:inherit;color:inherit}.num,td.n,.mono{font-family:var(--f-num);font-variant-numeric:tabular-nums}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--panel);border-bottom:1px solid var(--line);padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}.bar-in{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:10px;min-width:0}.brand svg{flex:none}.brand h1{margin:0;font-size:inherit;font-weight:inherit;line-height:inherit;display:inline}.brand b{font-weight:700;letter-spacing:-.01em;font-size:16px}.brand small{color:var(--ink-3);font-size:12px}.brand .parent{color:var(--ink-3);font-size:11.5px;font-weight:600;letter-spacing:.02em;text-decoration:none}.brand .parent:hover{color:var(--accent-strong);text-decoration:underline}.file{min-width:0;flex:1 1 260px;display:flex;flex-direction:column}.file .t{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.file .s{color:var(--ink-3);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.btn{border:1px solid var(--line);background:var(--panel);border-radius:var(--r);padding:6px 12px;cursor:pointer;line-height:1.3}.btn:hover{border-color:var(--ink-3)}.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}.btn.primary:hover{background:var(--accent-strong)}.btn.ghost{border-color:transparent;background:transparent;color:var(--ink-2)}select.btn{padding-right:8px}.split{display:inline-flex;gap:1px}.split>.btn:first-child{border-radius:var(--r) 0 0 var(--r)}.split>.more{border-radius:0 var(--r) var(--r) 0;padding-inline:7px}.busy{display:inline-flex;align-items:center;gap:6px;color:var(--ink-3);font-size:12px;min-width:64px}.busy i{width:8px;height:8px;border-radius:50%;background:var(--accent);opacity:0}.busy.on i{opacity:1;animation:pulse .9s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}@media (prefers-reduced-motion: reduce){.busy.on i{animation:none}}.ws{display:grid;grid-template-columns:minmax(420px,620px) minmax(0,1fr);gap:16px;align-items:start;padding-block:16px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}.ws>.ana{position:sticky;top:calc(var(--bar-h, 58px) + 16px);max-height:calc(100vh - var(--bar-h, 58px) - 32px);display:flex;flex-direction:column}.ws>.ana>.tabs{flex:none}.ws>.ana>.pane{overflow-y:auto;min-height:0}@media (max-width: 1080px){.ws{grid-template-columns:minmax(0,1fr)}.ws>.ana{position:static;max-height:none}.bar{position:static}}.view-switch{display:none}@media (max-width: 1080px){.view-switch{display:flex;gap:4px;position:sticky;top:0;z-index:15;background:var(--bg);padding-block:8px 0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}.view-switch button{flex:1;border:1px solid var(--line);background:var(--panel);color:var(--ink-2);border-radius:var(--r);padding:8px 10px;font-weight:600;cursor:pointer;position:relative}.view-switch button[aria-pressed=true]{background:var(--accent-soft);border-color:var(--accent);color:var(--ink);box-shadow:inset 0 0 0 1px var(--accent)}.view-switch button i{position:absolute;top:6px;right:8px;width:8px;height:8px;border-radius:50%;background:var(--warn)}.view-switch button i.bad{background:var(--bad)}body:not([data-view=lens]) .ws>.card:not(.ana),body[data-view=lens] .ws>.ana{display:none}.ws{padding-top:10px}}.btn .sm{display:none}@media (max-width: 640px){.bar{padding-block:8px}.bar-in{gap:6px 12px}.brand small{display:none}.file{flex:1 1 120px}.actions{flex:1 1 100%;flex-wrap:nowrap;gap:6px}.actions .btn{padding:5px 8px;font-size:13px;white-space:nowrap}.btn .lg{display:none}.btn .sm{display:inline}.busy{min-width:0;order:9}#busyText{display:none}#langSel{min-width:0;max-width:96px}}@media (max-width: 640px){table.rx{min-width:600px}}.pair{display:flex;flex-wrap:wrap;gap:12px 28px}.pair>*{flex:1 1 auto;min-width:0}.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;min-width:0}.card>h2{margin:0;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--ink-2);padding:12px 14px 0}.sec{padding:12px 14px;border-top:1px solid var(--line-2)}.sec:first-of-type{border-top:0}.sec.notes-sec{padding-block:10px}#tblDlg,#saveDlg{max-width:min(560px,calc(100vw - 32px));width:100%;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);padding:16px}#tblDlg::backdrop,#saveDlg::backdrop{background:#00000059}#tblDlg h3,#saveDlg h3{margin:0 0 8px;font-size:15px}#tblDlg textarea{width:100%;box-sizing:border-box;min-height:200px;margin:10px 0;border:1px solid var(--line);border-radius:4px;background:var(--bg, var(--panel));color:var(--ink);padding:8px;font-family:var(--f-mono, monospace);font-size:13px}#saveDlg ul{margin:0 0 12px;padding-left:18px;font-size:13px;line-height:1.5}#saveDlg li{margin-bottom:4px}#tblDlg .row,#saveDlg .row{display:flex;gap:8px;justify-content:flex-end}.lbl{font-size:11.5px;letter-spacing:.04em;font-weight:600;color:var(--ink-3);margin-bottom:6px}.notes{display:flex;flex-direction:column;gap:6px}.note{border-radius:var(--r);padding:8px 10px;font-size:13px;border:1px solid var(--line);background:var(--sunk)}.note.warn{border-color:color-mix(in srgb,var(--warn) 45%,var(--line));background:color-mix(in srgb,var(--warn) 9%,var(--panel))}.note.bad{border-color:color-mix(in srgb,var(--bad) 50%,var(--line));background:color-mix(in srgb,var(--bad) 9%,var(--panel))}.note.ok{border-color:color-mix(in srgb,var(--ok) 40%,var(--line));background:color-mix(in srgb,var(--ok) 8%,var(--panel))}.note.ok.slim{padding:4px 10px;font-size:12px;color:var(--ink-2)}.sys{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;min-width:200px;font-size:13px}.kv{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dotted var(--line);padding-bottom:3px;min-width:0}.kv span:first-child{color:var(--ink-2)}.kv .num{white-space:nowrap}.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{display:inline-flex;align-items:center;gap:6px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);font-size:12px;background:var(--sunk)}.chip i{width:9px;height:9px;border-radius:50%}.chip.ref{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}.tbl-wrap{overflow-x:auto}table.rx{width:100%;border-collapse:collapse;font-size:12.5px}table.rx th{text-align:right;font-weight:500;color:var(--ink-3);font-size:11px;padding:4px 6px;border-bottom:1px solid var(--line);white-space:nowrap;position:sticky;top:0;background:var(--panel)}table.rx th:first-child,table.rx td:first-child,table.rx th.g,table.rx td.g{text-align:left}table.rx td{padding:2px 6px;border-bottom:1px solid var(--line-2);text-align:right;white-space:nowrap}table.rx tr.sto td:first-child{color:var(--accent-strong);font-weight:600}table.rx tr.glass td{background:color-mix(in srgb,var(--lens-fill) 70%,transparent)}table.rx input{width:100%;min-width:0;border:1px solid var(--line-2);background:var(--sunk);border-radius:4px;padding:2px 3px;text-align:right;font-family:var(--f-num);font-size:12px;color:var(--ink)}table.rx input::placeholder{color:var(--ink-3)}table.rx td.act{white-space:nowrap;text-align:right}table.rx td.semi input{width:62px}.spec{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 10px;align-items:center}.spec .sp-l{color:var(--ink-2);font-size:13px}.sp-c{display:flex;gap:6px;align-items:center;min-width:0;flex-wrap:wrap}.inp{border:1px solid var(--line);background:var(--sunk);border-radius:4px;padding:2px 5px;font:inherit;font-size:12.5px;color:var(--ink);min-width:0}.inp.num{font-family:var(--f-num);text-align:right;width:92px}.inp:focus{outline:none;border-color:var(--accent);background:var(--panel)}.inp:disabled{opacity:.55}.ed-row .dot{width:9px;height:9px;border-radius:50%;flex:none}.ed-row .fl{min-width:22px;font-family:var(--f-num)}.ed-row input[type=radio]{margin:0;accent-color:var(--accent)}.ed-grid{display:grid;gap:4px 6px;align-items:center;justify-content:start;font-size:12.5px}#wlEd{grid-template-columns:13px 9px 92px 56px 24px}#fieldEd{grid-template-columns:9px 24px 108px 24px}#fieldEd.xy{grid-template-columns:9px 24px 108px 108px 24px}.ed-grid>.ed-row{display:contents}.ed-grid .inp.num{width:100%}.ed-h{font-size:11px;color:var(--ink-3);text-align:right;line-height:1.25;align-self:end}.ed-h.c{text-align:center}.ed-h[title]{cursor:help}.ed-grid>.btn.tiny{grid-column:1 / -1;justify-self:start;margin-top:2px}.lbl-row{display:flex;justify-content:space-between;align-items:center;gap:10px}.chk{display:inline-flex;align-items:center;gap:5px;font-weight:400;letter-spacing:0;color:var(--ink-2);cursor:pointer}.chk input{margin:0;accent-color:var(--accent)}.chk:has(input:disabled){cursor:default}.icon-btn{border:1px solid transparent;background:transparent;color:var(--ink-3);border-radius:4px;cursor:pointer;padding:0 5px;line-height:1.5;font:inherit}.icon-btn:hover:not(:disabled){border-color:var(--line);color:var(--ink)}.icon-btn:disabled{opacity:.3;cursor:default}.btn.tiny{padding:2px 9px;font-size:12px;align-self:flex-start}.btn:disabled{opacity:.45;cursor:default}.lens-tools{display:flex;gap:8px;margin-bottom:8px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--ink-2)}.lens-tools select.inp{padding:2px 4px;max-width:220px}.lens-tools .grow{flex:1}table.rx tr.ins-mark td{box-shadow:inset 0 -3px 0 var(--accent)}.rowmenu{position:absolute;z-index:50;background:var(--panel);border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 28px #00000024;padding:4px;min-width:200px}.rowmenu button{display:block;width:100%;text-align:left;border:0;background:transparent;padding:6px 10px;border-radius:4px;cursor:pointer;font:inherit;font-size:13px;color:var(--ink)}.rowmenu button:hover:not(:disabled){background:var(--sunk)}.rowmenu button:disabled{color:var(--ink-3);cursor:default}.rowmenu .sep{height:1px;background:var(--line-2);margin:4px 0}.rowmenu button small{float:right;margin-left:16px;color:var(--ink-3);font-size:11.5px;line-height:1.6}table.rx td{padding:2px 4px}table.rx td:nth-child(2){width:22%}table.rx td:nth-child(3){width:20.5%}table.rx td.g{width:32.5%}table.rx td.g input{text-align:left}table.rx input:hover{border-color:var(--ink-3)}table.rx input:focus{border-color:var(--accent);background:var(--panel);outline:none}table.rx .st{display:inline-block;flex:none;width:7px;height:7px;border-radius:50%}table.rx .gwrap{display:flex;align-items:center;gap:3px}table.rx .dec-tag{font-size:9px;font-weight:600;letter-spacing:.02em;color:var(--accent);border:1px solid currentColor;border-radius:3px;padding:0 2px;vertical-align:1px;cursor:help}.st.ok{background:var(--ok)}.st.approx{background:var(--warn)}.st.missing{background:var(--bad)}.st.sub{background:var(--accent)}table.rx th.act,table.rx td.act{text-align:left}td .shape-btn,td .shape-ph{display:inline-block;width:48px;vertical-align:middle}td .shape-btn{border:1px solid transparent;background:none;color:var(--ink-3);cursor:pointer;padding:0 4px;border-radius:4px;font:inherit;font-size:11.5px;text-align:left}td .shape-btn:hover{border-color:var(--line);color:var(--ink)}td .shape-btn.asp{color:var(--accent-strong);font-weight:600}td .shape-btn[aria-expanded=true]{border-color:var(--accent)}tr.asp-row td{background:var(--sunk);text-align:left}.asp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px 10px;padding:6px 0}.asp-grid label{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink-3)}.asp-grid input{text-align:right}.tabs{display:flex;flex-wrap:wrap;gap:0 2px;border-bottom:1px solid var(--line);padding:0 8px}@media (max-width: 640px){.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}}.tab{border:0;background:none;padding:10px 11px 8px;cursor:pointer;color:var(--ink-2);border-bottom:2px solid transparent;white-space:nowrap;font-weight:500}.tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}.pane{padding:14px}.pane[hidden]{display:none!important}.tools{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:12px;font-size:13px;color:var(--ink-2)}.tools label{display:inline-flex;align-items:center;gap:6px}.tools input[type=number]{width:84px;border:1px solid var(--line);border-radius:4px;padding:3px 6px;background:var(--panel);font-family:var(--f-num)}.tools input[type=range]{width:160px;accent-color:var(--accent)}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(94px,1fr));gap:6px;padding:12px 14px 2px;flex:none}.stat{background:var(--sunk);border:1px solid var(--line-2);border-radius:var(--r);padding:5px 8px;min-width:0}.stat .k{font-size:11px;color:var(--ink-3);letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.stat .v{font-family:var(--f-num);font-size:14px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.stat .v small{font-size:11px;color:var(--ink-3);margin-left:2px}.stat-tog{display:none}.boot #notes{min-height:28px}.boot #specEd{min-height:87px}.boot #wlEd{min-height:128px}.boot #fieldEd{min-height:156px}.boot .tbl-wrap{min-height:316px}.boot #cvLayout{height:auto;aspect-ratio:20 / 9;min-height:260px;max-height:420px}.boot #layoutLegend{min-height:22px}.boot #pane-layout .tbl-wrap{min-height:137px}@media (max-width: 640px){.boot #layoutLegend{min-height:32px}}table.rx input.zv{box-shadow:inset 3px 0 0 var(--accent)}@media (max-width: 640px){.stats{grid-template-columns:repeat(3,minmax(0,1fr)) 34px}.stat{padding:5px 6px}.stat .v{font-size:13px}.stat .v small{font-size:10px;margin-left:1px}.stat .k{white-space:normal;line-height:1.25;overflow-wrap:anywhere}.stats:not(.open) .stat:not(.key){display:none}.stat-tog{display:block;grid-column:4;grid-row:1;min-height:44px;background:var(--sunk);border:1px solid var(--line-2);border-radius:var(--r);color:var(--ink-2);font:600 13px var(--f-num);cursor:pointer;padding:0}.stats.open .stat-tog{grid-row:1 / span 3}.stat{display:flex;flex-direction:column;justify-content:space-between}.stat-tog:focus-visible{outline:2px solid var(--accent);outline-offset:1px}}@media (max-width: 380px){.stat .v{font-size:12px;white-space:normal}.stat .v small{font-size:9.5px}}.plot{width:100%;display:block;background:var(--plot);border:1px solid var(--line-2);border-radius:var(--r)}.grid-plots{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}.cell{min-width:0}.cell .cap{display:flex;justify-content:space-between;gap:6px;font-size:12px;color:var(--ink-2);margin:0 2px 4px}.cell .cap .num{color:var(--ink)}.psf-scale{display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--ink-3);margin-top:8px}.psf-scale canvas{width:140px;height:8px;border-radius:2px;border:1px solid var(--line-2)}details.more{margin-top:10px;font-size:12.5px}details.more summary{cursor:pointer;color:var(--ink-2);margin-bottom:6px}.legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;color:var(--ink-2);margin-top:8px}.legend button{border:0;background:none;display:inline-flex;gap:6px;align-items:center;cursor:pointer;padding:2px 0;color:inherit}.legend button[aria-pressed=false]{opacity:.35}.legend i{width:16px;height:3px;border-radius:2px;display:inline-block}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media (max-width: 700px){.two{grid-template-columns:minmax(0,1fr)}}table.data{border-collapse:collapse;font-size:12.5px;width:100%}table.data th,table.data td{padding:4px 8px;border-bottom:1px solid var(--line-2);text-align:right;white-space:nowrap}table.data th{color:var(--ink-3);font-weight:500;font-size:11px}table.data th:first-child,table.data td:first-child{text-align:left}@media (max-width: 640px){table.cards thead{display:none}table.cards,table.cards tbody{display:block}table.cards tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3px 14px;padding:8px 10px;margin-bottom:6px;border:1px solid var(--line-2);border-radius:var(--r);background:var(--sunk)}table.cards td{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:0;border:0;white-space:nowrap}table.cards td{font-size:12px}table.cards td:before{content:attr(data-label);color:var(--ink-3);font:11px/1.3 var(--f-ui);white-space:normal;text-align:left;min-width:0}table.cards td:first-child{grid-column:1 / -1;justify-content:flex-start;font-weight:600}table.cards td:first-child:before{font-weight:400}table.cards td:empty{display:none}.legend{gap:4px 6px}.legend button{min-height:32px;padding:4px 8px;border-radius:999px}.legend button:not(:disabled):active{background:var(--sunk)}.pane label>input[type=checkbox]{width:18px;height:18px;vertical-align:-4px}.pane input:not([type=checkbox]),.pane select{min-height:32px}}.muted{color:var(--ink-3)}.small{font-size:12px}p{margin:0 0 8px;max-width:72ch}code,pre{font-family:var(--f-num);font-size:12px}pre{background:var(--sunk);border:1px solid var(--line-2);border-radius:var(--r);padding:10px;overflow-x:auto;max-height:260px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row input[type=text]{border:1px solid var(--line);border-radius:4px;padding:4px 8px;background:var(--panel);font-family:var(--f-num);min-width:0}.drop{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:color-mix(in srgb,var(--bg) 82%,transparent);border:3px dashed var(--accent);font-size:18px;font-weight:600}.foot{padding-block:18px 24px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));color:var(--ink-3);font-size:12px}.foot-in{display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--line);padding-top:14px}.foot-guides a{color:var(--ink-2)}.foot-links{margin-top:6px}.foot-links a{color:var(--ink-2)}.ad-slot{border:1px dashed var(--line);border-radius:8px;min-height:90px;display:grid;place-items:center;color:var(--ink-3);background:var(--sunk)}</style>
+
+<header class="bar">
+  <div class="bar-in">
+    <div class="brand">
+      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+        <path d="M14 2c4 4 4 20 0 24c-4-4-4-20 0-24z" fill="none" stroke="var(--lens-edge)" stroke-width="1.6"/>
+        <path d="M1 9 L14 14 L27 19 M1 14 L27 14 M1 19 L14 14 L27 9" stroke="var(--accent)" stroke-width="1.3" fill="none"/>
+      </svg>
+      <div><a class="parent" href="https://lightonpluslab.com/" target="_blank" rel="noopener">LightOn Plus Lab</a><br><h1><b>Lens</b> <small data-i18n="brand_sub">Lens design file analysis</small></h1></div>
+    </div>
+    <div class="file"><span class="t" id="lensTitle" data-i18n="sample_title">Sample lens</span><span class="s" id="lensFile">—</span></div>
+    <div class="actions">
+      <span class="busy" id="busy"><i></i><span id="busyText"></span></span>
+      <span class="split"><label class="btn primary" for="fileIn"><span class="lg" data-i18n="open_seq">Open lens file</span><span class="sm" data-i18n="open_short">Open</span></label><button class="btn primary more" id="openMore" type="button" aria-haspopup="menu" aria-label="More ways to open" data-i18n-aria="open_more">▾</button></span>
+      <input id="fileIn" type="file" accept=".seq,.SEQ,.zmx,.ZMX,.csv,.CSV,.tsv,.TSV,.len,.LEN,.zar,.ZAR,.txt" hidden>
+      <button class="btn" id="sampleBtn" type="button" aria-haspopup="menu"><span data-i18n="sample">Sample</span> ▾</button>
+      <select class="btn" id="zoomSel" aria-label="Zoom position" data-i18n-aria="zoom_pos" hidden></select>
+      <button class="btn" id="saveBtn" type="button" aria-haspopup="menu"><span data-i18n="save">Save</span> ▾</button>
+      <select class="btn" id="langSel" aria-label="Language" data-i18n-aria="lang_label">
+        <option value="ko">한국어</option><option value="en">English</option><option value="ja">日本語</option><option value="zh">中文</option>
+      </select>
+      <button class="btn ghost" id="themeBtn" type="button" aria-label="Toggle theme" data-i18n-aria="theme_toggle">◐</button>
+    </div>
+  </div>
+</header>
+<dialog id="tblDlg" aria-labelledby="tblTitle">
+  <h3 id="tblTitle" data-i18n="tbl_title">Paste a lens table</h3>
+  <p class="muted small" data-i18n="tbl_desc">One surface per line as radius, thickness, nd, Vd, or add a heading (R, d, nd, vd, glass, SD, K, A4…). Copying from Excel works. inf or ∞ is a plane; a blank last thickness runs to the paraxial image. Lines such as # FNO 2.8, # YAN 0 10 20 and # WL 486 588 656 set the aperture, field and wavelengths.</p>
+  <textarea id="tblText" spellcheck="false" aria-labelledby="tblTitle" placeholder="# FNO 4
+# YAN 0 10
+No, R, d, nd, vd
+1, 50, 5, 1.5168, 64.17
+2, -50, 3
+3(STO), inf, 90"></textarea>
+  <p class="muted small" id="tblErr" hidden></p>
+  <div class="row"><button class="btn" id="tblClose" type="button" data-i18n="tbl_close">Close</button><button class="btn primary" id="tblOpen" type="button" data-i18n="tbl_open">Open</button></div>
+</dialog>
+
+<dialog id="saveDlg" aria-labelledby="saveTitle">
+  <h3 id="saveTitle" data-i18n="sv_title">Saved. These items could not go into the file as they are.</h3>
+  <ul id="saveList"></ul>
+  <div class="row"><button class="btn primary" id="saveClose" type="button" data-i18n="tbl_close">Close</button></div>
+</dialog>
+
+<nav class="view-switch" id="viewSwitch" aria-label="View" data-i18n-aria="view_label">
+  <button type="button" data-view="ana" aria-pressed="true"><span data-i18n="view_ana">Analysis</span></button>
+  <button type="button" data-view="lens" aria-pressed="false"><span data-i18n="view_lens">Lens data</span><i hidden></i></button>
+</nav>
+
+<main class="ws boot">
+  <section class="card" aria-label="Lens data" data-i18n-aria="sec_lens">
+    <div class="sec notes-sec">
+      <div class="notes" id="notes"></div>
+    </div>
+    <div class="sec pair">
+      <div>
+        <div class="lbl" data-i18n="lbl_spec">Specification</div>
+        <div class="spec" id="specEd"></div>
+      </div>
+      <div>
+        <div class="lbl" data-i18n="lbl_wl">Wavelengths</div>
+        <div class="ed-grid" id="wlEd"></div>
+      </div>
+    </div>
+    <div class="sec">
+      <div class="lbl lbl-row"><span data-i18n="lbl_fields">Fields</span><span id="xDirBox"></span></div>
+      <div class="ed-grid" id="fieldEd"></div>
+    </div>
+    <div class="sec">
+      <div class="lbl" style="display:flex;justify-content:space-between"><span data-i18n="lbl_lensdata">Lens data</span><span class="muted small" id="unitNote"></span></div>
+      <div class="lens-tools">
+        <label for="addLensAt" data-i18n="add_at">Insert lens</label>
+        <select class="inp" id="addLensAt"></select>
+        <button class="btn tiny" id="addLensBtn" type="button" data-i18n="add_lens">+ Add lens</button>
+        <span class="grow"></span>
+        <button class="btn tiny" id="undoBtn" type="button" data-i18n="undo" disabled>Undo</button>
+      </div>
+      <div class="tbl-wrap">
+        <table class="rx" id="rx"><thead><tr><th data-i18n="th_surf">Surf.</th><th data-i18n="th_radius">Radius R</th><th data-i18n="th_thick">Thickness</th><th class="g" data-i18n="th_glass">Glass</th><th id="thN" data-i18n="th_n">Index</th><th data-i18n="th_semi">Semi-dia.</th><th class="act" data-i18n="th_shape">Shape</th></tr></thead><tbody></tbody></table>
+      </div>
+      <p class="muted small" style="margin-top:8px" data-i18n="table_note">Edits recalculate immediately. Use the ⋮ menu at the end of a row to insert or delete surfaces and lenses, or to set the stop; the Sph./Asph. button edits the aspheric coefficients. Leave a semi-diameter empty for the default aperture (grey number), or type a value for a CIR. Changing the aperture, field type or object distance converts the values so the lens stays the same.</p>
+    </div>
+  </section>
+
+  <section class="card ana" aria-label="Analysis" data-i18n-aria="sec_analysis">
+    <nav class="tabs" role="tablist" id="tabs">
+      <button class="tab" role="tab" data-tab="layout" aria-selected="true" data-i18n="tab_layout">Layout · First order</button>
+      <button class="tab" role="tab" data-tab="spot" aria-selected="false" data-i18n="tab_spot">Spot diagram</button>
+      <button class="tab" role="tab" data-tab="mtf" aria-selected="false" data-i18n="tab_mtf">MTF</button>
+      <button class="tab" role="tab" data-tab="fan" aria-selected="false" data-i18n="tab_fan">Ray aberrations</button>
+      <button class="tab" role="tab" data-tab="curves" aria-selected="false" data-i18n="tab_curves">Curvature · Distortion · Color</button>
+      <button class="tab" role="tab" data-tab="psf" aria-selected="false" data-i18n="tab_psf">PSF · Encircled energy</button>
+      <button class="tab" role="tab" data-tab="ri" aria-selected="false" data-i18n="tab_ri">Relative illumination</button>
+      <button class="tab" role="tab" data-tab="seidel" aria-selected="false" data-i18n="tab_seidel">Seidel · Footprint</button>
+      <button class="tab" role="tab" data-tab="glass" aria-selected="false" data-i18n="tab_glass">Glass</button>
+      <button class="tab" role="tab" data-tab="help" aria-selected="false" data-i18n="tab_help">Help</button>
+    </nav>
+    <div class="stats" id="stats" aria-label="Computed" data-i18n-aria="lbl_computed"><div class="stat key"><div class="k">EFL</div><div class="v">&nbsp;</div></div><div class="stat key"><div class="k">F/#</div><div class="v">&nbsp;</div></div><div class="stat"><div class="k" data-i18n="ap_NA">Image-space NA</div><div class="v">&nbsp;</div></div><div class="stat"><div class="k">EPD</div><div class="v">&nbsp;</div></div><div class="stat"><div class="k" data-i18n="kv_enp">Entrance pupil</div><div class="v">&nbsp;</div></div><div class="stat"><div class="k">BFL</div><div class="v">&nbsp;</div></div><div class="stat"><div class="k" data-i18n="stat_ttl">TTL (S1→image)</div><div class="v">&nbsp;</div></div><div class="stat key"><div class="k" data-i18n="stat_maxh">Max image height</div><div class="v">&nbsp;</div></div><div class="stat"><div class="k" data-i18n="stat_maxcra">Max CRA</div><div class="v">&nbsp;</div></div><button class="stat-tog" type="button" aria-expanded="false">+6</button></div>
+    <script>(function () { var e = document.getElementById('stats'), w = e.clientWidth - 28; if (matchMedia('(max-width: 640px)').matches || w <= 0) return; var r = Math.ceil(9 / Math.max(1, Math.floor((w + 6) / 100))); e.style.gridTemplateColumns = 'repeat(' + Math.ceil(9 / r) + ', minmax(0, 1fr))'; })();</script>
+
+    <div class="pane" id="pane-layout" role="tabpanel">
+      <canvas class="plot" id="cvLayout" height="380"></canvas>
+      <div class="legend" id="layoutLegend"></div>
+      <div style="margin-top:14px" class="tbl-wrap"><table class="data" id="fieldTable"></table></div>
+    </div>
+
+    <div class="pane" id="pane-spot" role="tabpanel" hidden>
+      <div class="tools">
+        <label><span data-i18n="focus_shift">Focus shift</span> <input type="number" id="spotDz" step="0.005" value="0"> mm</label>
+        <label><span data-i18n="scale">Scale</span> <select id="spotScale" class="btn"><option value="auto" data-i18n="auto">Auto</option><option value="5">±5 µm</option><option value="10">±10 µm</option><option value="20">±20 µm</option><option value="50">±50 µm</option><option value="100">±100 µm</option></select></label>
+        <span class="muted small" data-i18n="spot_ref_note">Origin: reference-wavelength chief ray · RMS is the diameter about the centroid</span>
+      </div>
+      <div class="grid-plots" id="spotGrid"></div>
+      <div class="legend" id="spotLegend"></div>
+      <div class="tools" style="margin-top:18px"><span class="lbl" style="margin:0" data-i18n="spot_sweep_title">RMS spot diameter vs image height</span><span class="muted small" data-i18n="spot_sweep_note">about the centroid · all wavelengths · with the focus shift</span></div>
+      <canvas class="plot" id="cvSpotField" height="280"></canvas>
+    </div>
+
+    <div class="pane" id="pane-mtf" role="tabpanel" hidden>
+      <div class="tools">
+        <label><span data-i18n="max_freq">Max frequency</span> <input type="number" id="mtfMax" min="10" step="10" value="100"> lp/mm</label>
+        <label><span data-i18n="focus_shift">Focus shift</span> <input type="number" id="mtfDz" step="0.005" value="0"> mm</label>
+        <label><input type="checkbox" id="mtfDL" checked> <span data-i18n="diff_limit">Diffraction limit</span></label>
+        <span class="muted small" id="mtfNote"></span>
+      </div>
+      <canvas class="plot" id="cvMtf" height="420"></canvas>
+      <div class="legend" id="mtfLegend"></div>
+      <div class="tools" style="margin-top:16px">
+        <label><span data-i18n="tf_freq">Through-focus frequency</span> <input type="number" id="tfFreq" step="5" value="50"> lp/mm</label>
+        <label><span data-i18n="tf_range">Range ±</span> <input type="number" id="tfRange" step="0.01" value="0.05"> mm</label>
+        <button class="btn" id="tfRun" type="button" data-i18n="tf_run">Compute through-focus</button>
+      </div>
+      <canvas class="plot" id="cvFocus" height="300" hidden></canvas>
+      <div style="margin-top:14px" class="tbl-wrap"><table class="data" id="mtfTable"></table></div>
+      <div class="tools" style="margin-top:18px">
+        <span class="lbl" style="margin:0" data-i18n="mtf_sweep_title">MTF vs image height</span>
+        <label><span data-i18n="mtf_sweep_freqs">Frequencies</span> <input type="text" id="mtfFieldFreqs" class="inp" style="width:140px" placeholder="25, 50, 100"> lp/mm</label>
+        <span class="muted small" data-i18n="mtf_sweep_note">solid T · dashed S · with the focus shift</span>
+      </div>
+      <canvas class="plot" id="cvMtfField" height="320"></canvas>
+      <div class="legend" id="mtfFieldLegend"></div>
+    </div>
+
+    <div class="pane" id="pane-fan" role="tabpanel" hidden>
+      <div class="tools"><label><span data-i18n="focus_shift">Focus shift</span> <input type="number" id="fanDz" step="0.005" value="0"> mm</label><span class="muted small" data-i18n="fan_note">Left: tangential (Y) εy vs pupil Py · Right: sagittal (X) εx vs Px · in µm</span></div>
+      <div class="grid-plots" id="fanGrid" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))"></div>
+      <div class="legend" id="fanLegend"></div>
+    </div>
+
+    <div class="pane" id="pane-curves" role="tabpanel" hidden>
+      <div class="two">
+        <div class="cell"><div class="cap"><span data-i18n="ast_title">Astigmatic field curves (reference wavelength)</span><span class="muted" data-i18n="ast_legend">T solid · S dashed · mm</span></div><canvas class="plot" id="cvAst" height="360"></canvas></div>
+        <div class="cell"><div class="cap"><span data-i18n="dist_title">Distortion</span><span class="muted" data-i18n="dist_legend">f·tanθ solid · f·θ dashed · %</span></div><canvas class="plot" id="cvDist" height="360"></canvas></div>
+      </div>
+      <div style="margin-top:14px" class="tbl-wrap"><table class="data" id="curveTable"></table></div>
+      <div class="two" style="margin-top:18px">
+        <div class="cell"><div class="cap"><span data-i18n="lc_title">Lateral color</span><span class="muted" data-i18n="lc_legend">vs the reference-wavelength chief ray · µm</span></div><canvas class="plot" id="cvLat" height="320"></canvas><div class="legend" id="latLegend"></div></div>
+        <div class="cell"><div class="cap"><span data-i18n="fs_title">Chromatic focal shift</span><span class="muted" data-i18n="fs_legend">paraxial focus vs the reference wavelength · µm</span></div><canvas class="plot" id="cvChrom" height="320"></canvas></div>
+      </div>
+      <div style="margin-top:14px" class="tbl-wrap"><table class="data" id="colorTable"></table></div>
+      <div class="tools" style="margin-top:18px">
+        <span class="lbl" style="margin:0" data-i18n="dg_title">Distortion grid</span>
+        <label><span data-i18n="dg_aspect">Aspect</span> <select id="dgAspect" class="btn"><option value="1">1 : 1</option><option value="1.3333333333333333" selected>4 : 3</option><option value="1.7777777777777777">16 : 9</option></select></label>
+        <span class="muted small" id="dgNote"></span>
+      </div>
+      <canvas class="plot" id="cvDistGrid" height="320"></canvas>
+    </div>
+
+    <div class="pane" id="pane-psf" role="tabpanel" hidden>
+      <div class="tools">
+        <label><span data-i18n="focus_shift">Focus shift</span> <input type="number" id="psfDz" step="0.005" value="0"> mm</label>
+        <label><span data-i18n="scale">Scale</span> <select id="psfScale" class="btn"><option value="auto" data-i18n="auto">Auto</option><option value="5">±5 µm</option><option value="10">±10 µm</option><option value="20">±20 µm</option><option value="50">±50 µm</option><option value="100">±100 µm</option></select></label>
+        <label><span data-i18n="psf_level">Intensity</span> <select id="psfLog" class="btn"><option value="lin" data-i18n="psf_lin">Linear</option><option value="log" data-i18n="psf_log">Log (−40 dB)</option></select></label>
+        <span class="muted small" data-i18n="psf_note">Origin: reference-wavelength chief ray · polychromatic diffraction PSF · peak = 1 per field</span>
+      </div>
+      <div class="grid-plots" id="psfGrid"></div>
+      <div class="psf-scale"><span id="psfBar0">0</span><canvas id="psfBar" width="140" height="8"></canvas><span id="psfBar1">1</span></div>
+      <div class="tools" style="margin-top:18px">
+        <label><span data-i18n="ee_center">Circle centre</span> <select id="eeCenter" class="btn"><option value="min" data-i18n="ee_min">Smallest diameter (scan along Y)</option><option value="cen" data-i18n="ee_cen">Centroid</option><option value="chi" data-i18n="ee_chi">Chief ray</option></select></label>
+        <label><input type="checkbox" id="eeDL" checked> <span data-i18n="diff_limit">Diffraction limit</span></label>
+        <span class="muted small" id="eeNote"></span>
+      </div>
+      <canvas class="plot" id="cvEE" height="360"></canvas>
+      <div class="legend" id="eeLegend"></div>
+      <div style="margin-top:14px" class="tbl-wrap"><table class="data" id="eeTable"></table></div>
+      <div class="tools" style="margin-top:18px"><span class="lbl" style="margin:0" data-i18n="wfe_title">RMS wavefront error</span><span class="muted small" data-i18n="wfe_note">tilt removed · in waves of each wavelength · with the focus shift</span></div>
+      <canvas class="plot" id="cvWfe" height="300"></canvas>
+      <div class="legend" id="wfeLegend"></div>
+      <div style="margin-top:14px" class="tbl-wrap"><table class="data" id="wfeTable"></table></div>
+    </div>
+
+    <div class="pane" id="pane-ri" role="tabpanel" hidden>
+      <div class="tools">
+        <label><span data-i18n="ri_loss">Reflection losses</span> <select id="riLoss" class="btn"><option value="" data-i18n="ri_loss_none">Not included</option><option value="mgf2" data-i18n="ri_loss_mgf2">λ/4 MgF₂ single-layer coating</option><option value="bare" data-i18n="ri_loss_bare">Uncoated</option></select></label>
+        <label><input type="checkbox" id="riAbs"> <span data-i18n="ri_abs">Glass absorption</span></label>
+      </div>
+      <canvas class="plot" id="cvRI" height="360"></canvas>
+      <div class="legend" id="riLegend"></div>
+      <p class="muted small" id="riNoteT" style="margin-top:8px" hidden></p>
+      <p class="muted small" style="margin-top:8px" data-i18n="ri_note">Projected solid angle of the exit pupil of the real beam that passes every aperture, seen from the image point, averaged with the wavelength weights; the largest value is 100 %. Dots mark the lens file’s fields. Reflection and absorption losses are included when chosen above.</p>
+      <div style="margin-top:10px" class="tbl-wrap"><table class="data" id="riTable"></table></div>
+      <details class="more" id="riMore"><summary></summary><div class="tbl-wrap"><table class="data" id="riAll"></table></div></details>
+    </div>
+
+    <div class="pane" id="pane-seidel" role="tabpanel" hidden>
+      <div class="lbl" data-i18n="sd_title">Third-order aberrations (Seidel)</div>
+      <p class="muted small" id="sdNote"></p>
+      <div class="tbl-wrap"><table class="data" id="sdRay"></table></div>
+      <details class="more" id="sdMore" open><summary data-i18n="sd_per">By surface</summary><div class="tbl-wrap"><table class="data" id="sdTable"></table></div></details>
+      <div class="lbl" style="margin-top:18px" data-i18n="fp_title">Beam size on each surface (footprint)</div>
+      <div class="tools"><label><span data-i18n="fp_surf">Surface</span> <select id="fpSurf" class="btn"></select></label></div>
+      <canvas class="plot" id="cvFP" height="380"></canvas>
+      <div class="legend" id="fpLegend"></div>
+      <p class="muted small" style="margin-top:8px" data-i18n="fp_note">The rim of each field's real beam at the reference wavelength, in that surface's coordinates. The dashed line is the surface's aperture; fill is the largest beam radius ÷ the semi-diameter.</p>
+      <div style="margin-top:10px" class="tbl-wrap"><table class="data" id="fpTable"></table></div>
+    </div>
+
+    <div class="pane" id="pane-glass" role="tabpanel" hidden>
+      <div id="glassInfo"></div>
+    </div>
+
+    <div class="pane" id="pane-help" role="tabpanel" hidden>
+      <div id="helpBox">
+<p><b>Lens</b> (LightOn Plus Lab) opens lens design files and checks their performance on computers without lens design software. All calculations run in this browser; your files are never uploaded.</p>
+<div class="lbl" style="margin-top:12px">Preparing files</div>
+<p>In CODE V, open the lens and save it with <code>WRL "name.seq"</code> (or File &gt; Save As &gt; .seq). .len files are CODE V binaries and cannot be read. Open a file with <b>Open lens file</b> or by dropping it on the page. .csv and .tsv lens tables open the same way, and ▾ beside the button lets you paste a table.</p>
+<p>Zemax OpticStudio files (.zmx, sequential mode) open too. Glasses are looked up in the public catalogs in GCAT order; glasses that are not there (plastics, for example) become model glasses from the nd/Vd stored in the file. Rays are aimed at the real stop (like OpticStudio with ray aiming on), and only the stop and the surface apertures defined in the file clip rays. Even and odd aspheres, Q-type (Qbfs) aspheres and XY-polynomial and Zernike freeform surfaces are read, and fused silica, CaF₂, sapphire, PMMA, PC and PS are available. Coordinate breaks and surface tilts/decenters are read too. Multi-configuration data is read as zoom positions; other special surfaces are not imported. <b>Save</b> writes the lens as a CODE V (.seq), OpticStudio (.zmx) or table (.csv) file, or copies the .seq text. Anything a format cannot hold is listed after saving. After saving a .zmx file, open it in OpticStudio and check that the EFL and glasses match.</p>
+<div class="lbl" style="margin-top:12px">Calculation rules</div>
+<p>Entrance-pupil and chief-ray aiming (stop centre or CRA), tilts and decenters (XDE…CDE, DAR/BEN/REV/RET, XOD pivots), vignetting factors VUX/VLX/VUY/VLY, default apertures from the reference rays at the reference wavelength, user apertures CIR/REX/REY, wide-angle WID, YAN/YOB/YIM/YRI fields, EPD/FNO/NA/NAO apertures, zoom (ZOO), private glasses (PRV) and THI SI defocus are all supported. Spot and MTF use the real beam that passes every aperture; MTF is the autocorrelation in canonical pupil coordinates (Hopkins).</p>
+<p>The PSF is the sum, with the wavelength weights, of each wavelength’s diffraction PSF (the FFT of its pupil function). The grid step samples the shortest wavelength at Nyquist (λ·F/#/2 or finer), and the FFT size (512–1024) is chosen so the window holds the geometric spot. The pupil is taken in the same canonical coordinates as the MTF (X and Y scales from the reference rays). The Strehl ratio compares the PSF's peak, found between the grid points too, with that of the same pupil without wavefront error. Encircled energy is the fraction of this PSF’s energy inside a circle, centred on the smallest-diameter position (searched along the Y line through the chief ray), the centroid or the chief ray. Relative illumination is the projected solid angle in image space (n′² × area in direction cosines) of the real beam that passes every aperture, at 25 fields from the smallest to the largest Y field.</p>
+<p>MTF vs image height and the RMS wavefront error are computed at 11 fields up to the lens file’s largest field; the vignetting factors in between are interpolated linearly from the lens file’s fields. The wavefront error has the tilt removed and is given in waves of each wavelength. Lateral color is each wavelength’s real chief-ray image height minus the reference wavelength’s; the chromatic focal shift compares the paraxial image distance with the reference wavelength’s at 21 wavelengths from the longest to the shortest weighted wavelength.</p>
+<div class="lbl" style="margin-top:12px">Not supported</div>
+<p>A table of radius, thickness, nd and Vd (or a glass name) opens as a .csv or .tsv file, or through <b>▾ beside Open lens file → Paste a table</b>: handy for lens data from a patent or a spec sheet. The <b>Seidel · Footprint</b> tab shows the paraxial third-order sums by surface and the beam size on each surface.</p>
+<p>Special surfaces traced: Q-type (QBF, QCN), the .seq odd asphere (ODD), XY polynomial, Fringe, standard and extended Fringe Zernike (ZFE), and diffractive surfaces (DOE, HOE). Diffractive surfaces send rays into the set order only, at 100 % efficiency. User-defined surfaces (UDS) and linear gratings are traced as their base conic only. Global coordinates (GLB), GRIN, non-sequential data (NSS, and NSC in .zmx), optimization and tolerancing are not supported. Model glasses (nd:vd) use an approximation built from public glass data, so indices can differ by ~1e-4; the CODE V index table in the Glass tab uses the design file’s own indices.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <aside class="ad-slot" id="adSlot" hidden aria-label="Advertisement" data-i18n-aria="ad"></aside>
+    <nav id="footGuides" class="foot-guides">Guides: <a href="https://lens.lightonpluslab.com/guide/en/open-lens-files">Opening lens files</a> · <a href="https://lens.lightonpluslab.com/guide/en/lens-spec-sheet">Reading a lens spec sheet</a> · <a href="https://lens.lightonpluslab.com/guide/en/mtf-psf-strehl">Reading MTF, PSF and Strehl</a> · <a href="https://lens.lightonpluslab.com/guide/en/relative-illumination">Relative illumination and cos⁴</a> · <a href="https://lens.lightonpluslab.com/guide/en/sensor-cra">Matching the sensor CRA</a> · <a href="https://lens.lightonpluslab.com/guide/en/distortion-field-curvature">Distortion and field curvature</a> · <a href="https://lens.lightonpluslab.com/guide/en/aspheric-surfaces">Reading aspheric coefficients</a> · <a href="https://lens.lightonpluslab.com/guide/en/f-number-depth-of-field">F-number and depth of field</a> · <a href="https://lens.lightonpluslab.com/guide/en/coatings-reflection-loss">Coatings and reflection loss</a> · <a href="https://lens.lightonpluslab.com/guide/en/zoom-lens-files">Reading zoom lens files</a></nav>
+    <div id="footText">Lens is a free <a href="https://lightonpluslab.com/" target="_blank" rel="noopener" style="color:inherit">LightOn Plus Lab</a> tool that opens CODE V .seq and Zemax .zmx lens files and CSV lens tables in the browser and computes first-order data, ray tracing, spot diagrams, MTF, PSF, encircled energy and relative illumination. Lens files are processed only in this browser and never uploaded. Glass dispersion data: the refractiveindex.info database (CC0, manufacturers’ catalog values). CODE V and OpticStudio are trademarks of their respective owners; this tool is not affiliated with them.</div>
+    <nav id="footLinks" class="foot-links"><a href="https://github.com/tvlmedia/AccurateLensTool">AccurateLensTool on GitHub</a></nav>
+  </div>
+</footer>
+<div class="drop" id="drop" hidden data-i18n="drop">Drop a .seq, .zmx or .csv file to open it</div>
+
+<script src="data/glass.js?v=6a1d9ebccd"></script>
+<script src="data/sample.js?v=6a1d9ebccd"></script>
+<script src="js/i18n.js?v=6a1d9ebccd"></script>
+<script src="js/engine.js?v=6a1d9ebccd"></script>
+<script src="js/tasks.js?v=6a1d9ebccd"></script>
+<script src="js/app.js?v=6a1d9ebccd"></script>
+
+</html>
