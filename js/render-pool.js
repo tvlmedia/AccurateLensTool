@@ -6,8 +6,8 @@ function startDiagnostic(options,onProgress=()=>{}){
  if(s.spectral!=='monochromatic')throw Error('Throughput diagnostic supports only monochromatic tracing; colour integration is not implemented');
  if(!Number.isFinite(s.objectZ)||s.objectZ>=0)throw Error('Finite negative objectZ in lens units required');
  if(!s.sensor||![s.sensor.width,s.sensor.height].every(v=>Number.isFinite(v)&&v>0))throw Error('Valid sensor required');
- if(s.width*s.height*4>128*1024*1024)throw Error('Diagnostic accumulation exceeds 128 MiB limit');
- const workers=[],sum=new Float32Array(s.width*s.height),tiles=C.tiles(s.width,s.height,8);
+ if(s.width*s.height*12>128*1024*1024)throw Error('Diagnostic accumulation exceeds 128 MiB limit');
+ const workers=[],sum=new Float32Array(s.width*s.height),squares=new Float32Array(sum.length),acceptance=new Float32Array(sum.length),tiles=C.tiles(s.width,s.height,8);
  const count=Math.max(1,Math.min(4,Math.trunc(s.workers||((navigator.hardwareConcurrency||2)-1))));
  const start=performance.now();let next=0,pass=0,completed=0,attempted=0,accepted=0,settled=false,resolve,reject;
  const promise=new Promise((a,b)=>{resolve=a;reject=b;});
@@ -19,6 +19,7 @@ function startDiagnostic(options,onProgress=()=>{}){
   const tile=tiles[next++],sampleCount=Math.min(4,s.samples-pass);
   worker.postMessage({type:'tile',job:{tile,sampleStart:pass,sampleCount,width:s.width,height:s.height,sensor:s.sensor,sensorOffset:s.sensorOffset||0,objectZ:s.objectZ,seed:s.seed,transmission:s.transmission,absorb:s.absorb}});
  }
+ function snapshot(){return {values:Float32Array.from(sum,v=>v/pass),acceptance:Float32Array.from(acceptance,v=>v/pass),standardError:Float32Array.from(sum,(v,i)=>pass>1?Math.sqrt(Math.max(0,(squares[i]-v*v/pass)/(pass-1))/pass):0),samples:pass,width:s.width,height:s.height};}
  function report(result){
   const elapsed=Math.max(.001,(performance.now()-start)/1000),total=s.width*s.height*s.samples;
   onProgress({progress:attempted/total*100,raysPerSecond:attempted/elapsed,etaSeconds:attempted?elapsed*(total-attempted)/attempted:null,attempted,accepted,samplesCompleted:pass,tile:result?.tile,elapsedSeconds:elapsed});
@@ -31,13 +32,13 @@ function startDiagnostic(options,onProgress=()=>{}){
    if(message.type==='error'){fail(Error(message.error));return;}
    if(message.type==='ready'){dispatch(worker);return;}
    if(message.type!=='tile')throw Error('Unknown worker response');
-   const r=message.result;for(let y=0;y<r.tile.height;y++)for(let x=0;x<r.tile.width;x++)sum[(r.tile.y+y)*s.width+r.tile.x+x]+=r.data[y*r.tile.width+x];
+   const r=message.result;for(let y=0;y<r.tile.height;y++)for(let x=0;x<r.tile.width;x++){const i=(r.tile.y+y)*s.width+r.tile.x+x,j=y*r.tile.width+x;sum[i]+=r.data[j];squares[i]+=r.squares[j];acceptance[i]+=r.acceptance[j];}
    attempted+=r.attempted;accepted+=r.accepted;completed++;
    if(completed===tiles.length){
     pass+=r.sampleCount;report(r);
     // Expose an independent progressive snapshot at a completed pass only.
-    if(options.onPass)options.onPass({samples:pass,values:Float32Array.from(sum,v=>v/pass),width:s.width,height:s.height});
-    if(pass===s.samples){settled=true;close();resolve({values:Float32Array.from(sum,v=>v/pass),attempted,accepted,width:s.width,height:s.height,relativeExposure:true});return;}
+    if(options.onPass)options.onPass(snapshot());
+    if(pass===s.samples){settled=true;close();resolve({...snapshot(),attempted,accepted,relativeExposure:true});return;}
     completed=0;next=0;for(const w of workers)dispatch(w);
    }else{report(r);dispatch(worker);}
   }catch(error){fail(error);}};

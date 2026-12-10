@@ -33,19 +33,19 @@ function tiles(width,height,size=16){if(!Number.isInteger(size)||size<1)throw Er
 // This measures geometric throughput, not the imported chart or a colour image.
 function diagnosticTile(engine,S,job){
  const {tile,width,height,sensor,sensorOffset=0,objectZ,sampleStart,sampleCount,seed}=job;
- const scale=S.unitMM,data=new Float32Array(tile.width*tile.height);let attempted=0,accepted=0;
+ const scale=S.unitMM,data=new Float32Array(tile.width*tile.height),squares=new Float32Array(data.length),acceptance=new Float32Array(data.length);let attempted=0,accepted=0;
  for(let y=0;y<tile.height;y++)for(let x=0;x<tile.width;x++){
-  const px=tile.x+x,py=tile.y+y,pixel=py*width+px;let sum=0;
+  const px=tile.x+x,py=tile.y+y,pixel=py*width+px;let sum=0,sum2=0,passed=0;
   for(let n=sampleStart;n<sampleStart+sampleCount;n++){
    const q=sample(pixel,n,seed),h=hemisphere(q[2],q[3]);
    const origin=[((px+q[0])/width-.5)*sensor.width/scale,(.5-(py+q[1])/height)*sensor.height/scale,S.zpos[S.N]+sensorOffset/scale];
    const result=engine.traceBackward(S,S.ref,origin,h.direction,{objectZ,transmission:job.transmission||'none',absorb:!!job.absorb,record:false});attempted++;
-   if(result.ok){accepted++;sum+=contribution({cosine:h.cosine,pdf:h.pdf,transmission:result.transmission,nSensor:Math.abs(S.n[S.N-1][S.ref]),nObject:Math.abs(S.n[0][S.ref])});}
+   if(result.ok){accepted++;passed++;const value=contribution({cosine:h.cosine,pdf:h.pdf,transmission:result.transmission,nSensor:Math.abs(S.n[S.N-1][S.ref]),nObject:Math.abs(S.n[0][S.ref])});sum+=value;sum2+=value*value;}
    else if(!['clip','miss','tir','object-plane-miss'].includes(result.why))throw Error(result.why);
   }
-  data[y*tile.width+x]=sum;
+  data[y*tile.width+x]=sum;squares[y*tile.width+x]=sum2;acceptance[y*tile.width+x]=passed;
  }
- return {tile,data,attempted,accepted,sampleCount};
+ return {tile,data,squares,acceptance,attempted,accepted,sampleCount};
 }
 const api={resolutions,settings,sample,hemisphere,contribution,mean,exposureGain,tiles,diagnosticTile};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.AccurateLensRenderCore=api;

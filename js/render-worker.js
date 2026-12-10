@@ -16,7 +16,7 @@ self.onmessage=event=>{
   }else if(m.type==='tile'){
    if(!system)throw Error('Worker not initialized');
    const result=self.AccurateLensRenderCore.diagnosticTile(self.LLE,system,m.job);
-   self.postMessage({type:'tile',result},[result.data.buffer]);
+   self.postMessage({type:'tile',result},[result.data.buffer,result.squares.buffer,result.acceptance.buffer]);
   }else throw Error('Unknown render message');
  }catch(error){self.postMessage({type:'error',error:error.message});}
 };

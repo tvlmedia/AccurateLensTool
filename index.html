@@ -257,7 +257,7 @@ No, R, d, nd, vd
       <h3>Source image &amp; physical object plane</h3>
       <label>Source image (JPEG / PNG / WebP) <input id="simFile" type="file" accept="image/jpeg,image/png,image/webp"></label>
       <p id="simSourceInfo"></p>
-      <canvas id="simSource" width="1" height="1" style="max-width:100%;height:auto" aria-label="Source texture preview, not an optical render"></canvas>
+      
       <div class="tools">
         <label>Object distance <input id="simDistance" type="number" min="0.001" value="2" step="0.1"></label>
         <label>Distance unit <select class="btn" id="simDistanceUnit"><option value="m">m</option><option value="mm">mm</option></select></label>
@@ -297,6 +297,26 @@ No, R, d, nd, vd
       </div>
       <p class="muted small">Positive offset moves the sensor in +Z from the prescribed image plane. Best-focus search and focus-sweep rendering are not implemented. Aperture Apply changes the existing lens specification and recalculates analyses; it does not apply image blur. No internal focusing motion is assumed.</p>
       <p id="simMessage" role="status"></p>
+      <section id="diagnosticOutput">
+        <h3>Render output · geometric diagnostics</h3>
+        <label>Rendering approach <select class="btn" id="simApproach"><option>Geometric — throughput diagnostics only</option><option disabled>Geometric chart rendering — not implemented</option><option disabled>Wave optics image rendering — not implemented</option></select></label>
+        <p class="muted small">Geometric tracing has no diffraction. The existing PSF analysis is available in the PSF tab. A field-dependent wave-optics image renderer still needs independent validation; it will not blur an already aberrated geometric image a second time.</p>
+        <div class="tools">
+          <label>Diagnostic view <select class="btn" id="diagView"><option value="irradiance">Relative irradiance · uniform source</option><option value="acceptance">Ray acceptance</option><option value="convergence">Sampling variation indicator</option><option disabled>Pupil visibility — not implemented</option><option disabled>Distortion displacement — not implemented</option><option disabled>Chromatic displacement — not implemented</option><option disabled>Object-plane intersections — not implemented</option></select></label>
+          <label>Transmission <select class="btn" id="diagTransmission"><option value="none">Ignore reflection losses</option><option value="bare">Bare interfaces · scalar Fresnel approximation</option></select></label>
+          <button class="btn primary" id="diagRun" type="button">Render diagnostic</button><button class="btn" id="diagCancel" type="button" disabled>Cancel</button>
+          <label>Zoom <select class="btn" id="diagZoom"><option value="0.25">25%</option><option value="0.5">50%</option><option value="1" selected>100%</option><option value="2">200%</option><option value="4">400%</option></select></label><button class="btn" id="diagOne" type="button">1:1 pixels</button><button class="btn" id="diagExport" type="button" disabled>Export diagnostic PNG</button>
+        </div>
+        <p class="note">Uniform-source diagnostic only: the source chart is not passed through the lens here. Preview noise or black pixels at low sample counts do not prove lens vignetting. Experimental limit: 10 million ray attempts.</p>
+        <progress id="diagProgress" max="100" value="0" style="width:100%" aria-label="Diagnostic render progress"></progress>
+        <p id="diagStats" aria-live="polite"></p><p id="diagStatus" role="status">No diagnostic rendered.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px">
+          <div><h4>Original source · reference only</h4><canvas id="simSource" width="1" height="1" style="max-width:100%;height:auto" aria-label="Source texture preview, not an optical render"></canvas></div>
+          <div><h4>Uniform-source optical diagnostic · not a chart render</h4><div style="overflow:auto;max-height:480px;max-width:100%;border:1px solid var(--line)"><canvas id="diagCanvas" width="1" height="1" style="image-rendering:pixelated" aria-label="Geometric optical diagnostic"></canvas></div></div>
+        </div>
+        <p class="muted small">At 100%, one output sample pixel occupies one CSS pixel. Use preview scrollbars to pan. This comparison is source-versus-diagnostic, not a finished optical before/after image.</p><p id="diagLegend" class="small"></p>
+      </section>
+
     </div>
     <div class="pane" id="pane-help" role="tabpanel" hidden>
       <div id="helpBox">
@@ -333,6 +353,7 @@ No, R, d, nd, vd
 <script src="js/sensor.js?v=1"></script>
 <script src="js/render-core.js?v=1"></script>
 <script src="js/render-pool.js?v=1"></script>
+<script src="js/diagnostic-output.js?v=1"></script>
 <script src="js/image-simulation.js?v=1"></script>
 <script src="js/app.js?v=6a1d9ebccd"></script>
 

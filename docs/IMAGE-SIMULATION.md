@@ -227,3 +227,41 @@ Nog geen render/cancel-knoppen, voortgangsbalk of chartpreview in de hoofdinterf
 `http://localhost:8000/scripts/render-worker-smoke.html`: echte browserworkers, identieke resultaten met 1 en 3 workers, twee progressieve rondes, 100% voortgang, juiste ray counts, onmiddellijke annulering en foutdoorgifte bij niet-ondersteunde coating. Instellingen 960×640, 64 samples en 21 spectrale samples zijn onafhankelijk in de interface gecontroleerd. Alle bestaande tests blijven slagen.
 
 Openstaand: brontextuur en objectplaat koppelen aan de tileintegrator; spectrale kleurintegratie; verdere coating/polarisatieondersteuning; vergelijking van volledige lensverlichting met de bestaande relIllum; apertuur/exposurevalidatie over echte lenzen; zichtbare renderpreview/progress/cancel en langlopende stresstests. §10–§12 zijn daarmee niet als volledig afgerond aangemerkt.
+
+## Specificaties §13–§15 — PSF-adapter en zichtbare geometrische diagnoses
+
+### §13: hergebruik golfoptica
+
+De bestaande `pupilFunction` verzamelt golflengte- en veldafhankelijke OPD, pupilmaskers en richtingen. `psf` vormt complexe pupilamplitudes uit die OPD, voert een FFT uit en combineert intensiteiten van golflengten incoherent. Focusoffset en gemodelleerde openingen beïnvloeden die berekening. De bestaande PSF normaliseert de somenergie per berekening: zij bevat daardoor geen absolute throughput. Dit is essentieel bij hergebruik voor verlichting en spectrale integratie.
+
+Nieuwe interne `wave-kernel.js`-adapter: berekent één bestaande monochrome PSF voor een expliciet veld, golflengte, zoom en focusoffset; geeft kernelintensiteit, fysieke pixelpitch in mm en metadata terug. Deze adapter verandert geen voorschrift en introduceert geen eigen optische formule. Een door FFT-limieten begrensde PSF wordt geweigerd. `absoluteThroughput:null` en `imageRenderingReady:false` voorkomen een onterechte volledigheidsclaim. De kernel is unit-energy en bevat de volledige gemodelleerde aberraties.
+
+Een toekomstige ruimtelijk variërende incoherente image-formation-operator moet deze kernels per objectpunt/veld en golflengte met correcte mapping, fysieke schaal en afzonderlijke throughput toepassen. Eén globale PSF voor het hele beeld volstaat niet. Convolutie van een al geometrisch vervaagd beeld met dezelfde geaberreerde PSF is verboden: beide routes beginnen bij de ideale bron en worden onafhankelijk gevalideerd. FFT-clipping, kerneltruncatie, oriëntatie, off-axis positionering, defocus en energiebehoud moeten apart worden onderzocht.
+
+**Geen wave-optics image renderer geïmplementeerd.** De keuze voor golfoptisch beeldrenderen is zichtbaar maar uitgeschakeld. De bestaande zelfstandige PSF-analysetab blijft beschikbaar. Tests van de adapter bewijzen metadata/normalisatie en aansluiting op de echte engine, niet de nauwkeurigheid van een volledige golfoptische camera.
+
+### §14: outputbediening
+
+De Image Simulation-tab heeft nu een echte **Render diagnostic**- en Cancel-knop voor de bestaande monochrome uniforme-bronintegrator. Voortgang, ray attempts/s, totale attempts en ETA zijn zichtbaar. Na elke voltooide sampleronde verschijnt een nieuwe preview. Zoom 25–400%, 1:1 CSS-pixels, pannen via scrollbars en PNG-export van het getoonde diagnosebeeld zijn aangesloten. PNG is een 8-bit displayexport, geen lineair radiometrisch meetbestand. Exposure wordt als één globale displaygain toegepast; verzadiging in de displayexport wordt benoemd.
+
+De geïmporteerde bronpreview en de optische diagnose staan naast elkaar. Labels vermelden expliciet dat de rechterkant een uniforme-brondiagnose is, niet een render van de linkerafbeelding. Er is dus nog geen volwaardige originele-versus-optisch-gerenderde chartvergelijking. Image Simulation heeft nog steeds geen chart-renderroute. Geometrisch en golfoptisch beeldrenderen blijven daarvan onderscheiden.
+
+Instellingen worden voor elke run gekopieerd. Veranderingen aan bron-/sensor-/lensinstellingen stoppen lopend werk. Custom glascatalogi worden uit dezelfde bestaande lokale opslag aan de workers doorgegeven. Een afgebroken preview blijft als incompleet gemarkeerd; export bestandsnamen bevatten diagnostic en complete/partial. Er worden maximaal tien miljoen ray attempts per diagnose toegestaan.
+
+### §15: beschikbare en ontbrekende kaarten
+
+Beschikbaar uit dezelfde echte ray samples:
+
+- Relatieve irradiantie van een uniforme monochrome objectplaat, met gekozen exposuregain.
+- Straalacceptatie per pixel: doorgelaten samples gedeeld door alle afgevuurde samples.
+- Samplevariatie-indicator: tweede momenten van de nul-inclusieve samplebijdragen. De formule lijkt op een standaardfout, maar de Halton-samples zijn gecorreleerd: deze kaart is **geen** betrouwbaarheidsinterval of bewezen convergentiemaat. Bij minder dan twee samples is de indicator niet bruikbaar. De display wordt naar haar eigen maximum geschaald.
+
+Pupilzichtbaarheid, vervormingsverplaatsing, chromatische verplaatsing en objectvlak-intersectiekaarten zijn nog niet geïmplementeerd en staan uitgeschakeld. Een acceptatiekaart is niet gelijk aan een afzonderlijke pupilzichtbaarheidskaart. Donkere gaten bij lage sampleaantallen kunnen samplingruis zijn; geen bewijs van lensvignettering zonder convergentiecontrole.
+
+### Controles in dit blok
+
+`node scripts/check-wave-kernel.cjs`: metadata, lens/mm-focusconversie, unit-energy, FFT-limietweigering en een echte doublet-PSF, zonder wijziging van het voorschrift. De bestaande radiometrie-, spectrale, setup-, sensor- en backwardtests blijven slagen. De workerdata bevatten nu ook tweede momenten en acceptatiebuffers, met drie begrensde Float32-accumulatievlakken en overdraagbare tegelbuffers.
+
+Browser: een 32×24-diagnose met 64 samples voltooit met 49.152 attempts; straalacceptatie, 1:1 en PNG-export werken. Een actieve 64×48-run met 1024 samples is bij circa 20% geannuleerd. Een volgende run voltooit correct en toont de samplevariatiekaart. Dit zijn UI/engine-consistentiecontroles, geen onafhankelijke validatie van alle gevraagde beeldkenmerken.
+
+Openstaand: volledige geometrische chart-rendering, veldafhankelijke golfoptische beeldvorming, vier diagnostische kaarten, spectrale kleurintegratie en volledige §16-validatie. Onderdelen 13–15 zijn daarmee gedeeltelijk geïmplementeerd, niet volledig afgerond.

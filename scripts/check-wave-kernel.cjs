@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict');const W=require('../js/wave-kernel.js');
+let focus;
+const engine={psf:(system,field,options)=>{focus=options.defocus;return {ok:true,N:2,d:.01,I:new Float64Array([1,2,3,4]),strehl:.8,clipped:false};}};
+const spectral={prepare:()=>({system:{unitMM:10},warnings:[]})};
+const lens={wl:[550],ref:0,fields:[{x:0,y:0}]};
+const p=W.prepare(engine,spectral,lens,{defocusMm:2});
+assert.equal(focus,.2);assert.equal(p.pixelPitchMm,.1);assert(Math.abs(p.intensity.reduce((a,b)=>a+b,0)-1)<1e-14);assert.equal(p.imageRenderingReady,false);assert.equal(p.absoluteThroughput,null);
+assert.throws(()=>W.prepare({...engine,psf:()=>({ok:true,clipped:true})},spectral,lens),/sampling/);
+assert.throws(()=>W.prepare(engine,spectral,lens,{field:1}));
+console.log('Wave adapter: physical scale, focus units, unit energy, limited-FFT rejection. Image rendering remains unavailable.');
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');const c={};c.window=c;c.self=c;vm.createContext(c);
+for(const file of ['data/glass.js','data/sample.js','js/engine.js'])vm.runInContext(fs.readFileSync(path.join(__dirname,'..',file),'utf8'),c);
+const realLens=c.LLE.parseSeq(c.LL_SAMPLES[1].text),before=JSON.stringify(realLens);
+const kernel=W.prepare(c.LLE,require('../js/spectral.js'),realLens,{wavelengthNm:587.5618});
+assert(Math.abs(kernel.intensity.reduce((a,b)=>a+b,0)-1)<1e-10);assert(kernel.pixelPitchMm>0);assert.equal(JSON.stringify(realLens),before);
+console.log('Real doublet PSF adapter passed without changing the lens prescription.');
