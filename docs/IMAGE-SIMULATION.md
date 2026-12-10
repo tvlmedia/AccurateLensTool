@@ -50,3 +50,47 @@ Daarna pas de kleur-, productie- en golfoptica-fasen uit de aangeleverde specifi
 ### Controle bij blok 1
 
 `node scripts/check.cjs` en `node scripts/check-sensor.cjs` slagen. Geen package.json/buildpipeline aanwezig; dit is een statische applicatie. Deze controles valideren de bestaande voorbeelden en sensormodus, niet de toekomstige renderer. Alleen deze documentatie is toegevoegd.
+
+## Verdieping: bestaande architectuur (specificatie §2)
+
+Deze aanvulling is code-inspectie, geen bewijs dat een toekomstige backward renderer correct is. Publieke API-namen hieronder zijn stabieler dan de verkorte interne functienamen uit de opgehaalde build.
+
+### Optische gegevensstroom
+
+`parseLens/parseSeq/parseZmx → lensvoorschrift → buildSystem(voorschrift, zoom) → fieldState → pupilRay/traceEP → traceRay → analyse`.
+
+`buildSystem` selecteert een zoomconfiguratie, sorteert golflengten aflopend en zet de referentiegolflengte opnieuw op de bijbehorende index. Een render-wavelength-index mag daarom niet rechtstreeks uit de oorspronkelijke invoervolgorde worden overgenomen. Het systeem bevat krommingen `c`, conics `kc`, asfeerdata `asp`, diktes `t`, brekingsindices `n[oppervlak][golflengte]`, stopindex, geometrische frames en aperturen. Glas na oppervlak k bepaalt het medium naar het volgende oppervlak. Reflecties gebruiken tevens een tekenwisseling in de opgebouwde indices; algemene omgekeerde tracing vereist daar aparte behandeling voor.
+
+### Snijding, normalen en Snell
+
+De snijder lost voor een conic de kwadratische vergelijking op en selecteert een wortel op basis van de geometrische tak en de aanroepoptie voor de straalrichting. Asferen/freeforms gebruiken sag en afgeleiden in een Newton-iteratie, met maximaal 60 iteraties. Een gemiste snijding wordt `ok:false, why:miss`; geen stilzwijgende vervanging door een vlak. De normaal wordt opgebouwd als `normalize(-sag_x, -sag_y, 1)`.
+
+Voor gewone refractie gebruikt `traceRay` n_in = abs(n[k−1][w]), n_out = abs(n[k][w]). De normaal wordt naar de voortplantingsrichting georiënteerd; met eta = n_in/n_out en c = dot(direction, normal) wordt q = 1 − eta²(1 − c²). Bij q < 0 volgt `why:tir`. Anders wordt direction_out = eta × direction_in + (sqrt(q) − eta × c) × normal. Dit is de bestaande vectorvorm van Snell; de renderer moet dezelfde fysica delen, niet een tweede afwijkend model toevoegen.
+
+Clipping gebeurt op doorlopen optische oppervlakken wanneer `clip` of `flag` is aangevraagd. `clip` stopt bij blokkade, `flag` bewaart de eerste blokkade. De lus stopt op het aangevraagde eindoppervlak vóór diens clipping/refractie. Bij backward tracing moet het sensorbeginpunt daarom apart worden onderscheiden van de eerste werkelijk te doorkruisen lensinterface.
+
+### Pupil en focusconventies
+
+De paraxiale routine berekent EFL/BFL en beide pupillen uit marginale en chief rays. `par.enp` wordt gebruikt ten opzichte van het eerste oppervlak; `par.exp` is een afstand vanaf het laatste optische oppervlak. `par.imgZ` is eveneens beeldvlakafstand ten opzichte van het laatste optische oppervlak. Deze waarden mogen niet allemaal als globale Z-posities worden behandeld. De werkelijke chief ray wordt per veld en golflengte op de stop of expliciet ingestelde chief-ray-conditie gericht; de pupilbundel wordt vervolgens met echte stralen onderzocht.
+
+Voor gecentreerde eindige objecten ligt het object bij z = −t0 ten opzichte van de eerste vertex. Lensoppervlakken hebben lokale vertexcoördinaten; tijdens voorwaarts traceren wordt de relevante tussenafstand van de lokale Z afgetrokken. Bij tilt/decenter worden positie en richting via relatieve rotaties en translaties omgezet. `frames` bewaren oppervlak-naar-wereldframes; `rel` bewaart de voorwaartse frameovergangen. De richtingcosinussen in de trace-uitvoer zijn lokaal bij het eindoppervlak. Canvas- en textuur-Y-conventies moeten later expliciet worden getest; een visueel rechtop getoonde chart is geen bewijs van correcte fysieke beeldoriëntatie.
+
+Paraxiale beste focus en het ingestelde beeldvlak zijn verschillende zaken: de huidige `defocus`-optie verschuift het evaluatievlak. Een renderer mag niet ongemerkt `imgDist` als voorgeschreven sensorpositie gebruiken of lenselementen verplaatsen.
+
+### Dispersie, transmissie en golfoptica
+
+Indices komen uit catalogi, AGF-formules, private glazen, modelglazen of een beschikbare CODE V-indextabel. Ontbrekend glas blokkeert systeemopbouw; extrapolatie buiten het gegevensbereik en modelglazen leveren waarschuwingen op. Die waarschuwingen moeten behouden blijven in de renderinterface.
+
+`traceRay` kan optische padlengte (`opl`), polarisatiegebonden transmissie (`tr`) en absorptietransmissie (`ta`) retourneren. Absorptie gebruikt exp(−alpha × padlengte). De bestaande transmissiecode bevat ook een aangenomen tussenlaag bij glas-naar-glasovergangen en een eenvoudig MgF2-model; dit is niet automatisch een exacte coatingbeschrijving van het ontwerp. Deze aannames moeten eerst expliciet worden gemaakt voordat deze code als fysieke rendertransmissie wordt gebruikt.
+
+`pupilFunction` verzamelt stralen, optisch padverschil, richtingen en doorgangsmaskers. `psf` gebruikt daarvan golflengte-afhankelijke complexe amplitudes en FFT-gebaseerde beeldvorming. Dit is geschikt als latere referentie, maar nog geen implementatie van een ruimtelijk variërende afbeeldingsoperator. `relIllum` onderzoekt echte doorgelaten bundels via geprojecteerde ruimtehoek en normaliseert de grafiek naar het maximum; een render moet de niet-genormaliseerde grootheden en de eigen sampling-PDF gebruiken.
+
+### Sensor, workers en behoud van gedrag
+
+`AccurateLensSensor` biedt `presets`, `metrics`, `fields` en `init`. Presetkeuze wijzigt alleen lokale UI-instellingen; Apply past analysevelden via de bestaande lenshistorie aan. Voor Image Simulation moet een aparte lees-API voor de geselecteerde sensormaat komen. De renderer mag Apply niet automatisch activeren of lensvelden overschrijven voor een crop.
+
+De workerpool gebruikt bericht-ID's, een lensversie, zoompositie en een catalogussynchronisatiebericht. `tasks.js` cachet een opgebouwd systeem op lensversie en zoom. De huidige synchrone taakafhandeling kan niet midden in een lange tile een cancelbericht verwerken; renderwerk moet in begrensde taken worden verdeeld of een apart onderbreekbaar protocol krijgen. Laat bestaande analyses en hun cachegedrag intact.
+
+### Grenzen van deze audit
+
+Alle gevraagde architectuuronderdelen zijn in de bron geïnspecteerd. Geen nieuwe renderer, geen los lensmodel en geen wijziging aan runtimecode toegevoegd. Numerieke validatie van backward tracing, pupil-sampling, radiometrie en algemene tilt/decenter-systemen staat nog open. De bestaande tests controleren geen optische reciprociteit of vergelijking met Zemax/CODE V. Er is geen reden om die nauwkeurigheid nu al te claimen.
