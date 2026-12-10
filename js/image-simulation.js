@@ -24,37 +24,60 @@ function planeUV(origin,direction,plane){
  return {u:U,v:V,inside:U>=0&&U<=1&&V>=0&&V<=1,t};
 }
 function init({engine,getLens,getSensor,setAperture}){
- const el=id=>document.getElementById(id);let image=null,summary=null,sequence=0,lastDistanceUnit='m',diagnostics=null;
+ const el=id=>document.getElementById(id);let image=null,summary=null,sequence=0,lastDistanceUnit='m',diagnostics=null,cachedTexture=null,focusToken=0;
  const number=id=>Number(el(id).value),distance=()=>number('simDistance')*(el('simDistanceUnit').value==='m'?1000:1);
- function configuration(){return {distance:distance(),width:number('simWidth'),height:number('simHeight'),offsetX:number('simX'),offsetY:number('simY'),tiltX:number('simTiltX'),tiltY:number('simTiltY'),overscan:number('simOverscan'),background:el('simBackground').value,sensor:getSensor(),resolution:{width:number('simResX'),height:number('simResY')},sensorOffset:number('simFocusOffset'),render:{resolution:el('simResolution').value,width:number('simResX'),height:number('simResY'),samples:number('simSamples'),spectral:el('simSpectral').value,exposure:el('simExposure').value,seed:number('simSeed')}};}
+ function configuration(){return {sourceVersion:sequence,distance:distance(),width:number('simWidth'),height:number('simHeight'),offsetX:number('simX'),offsetY:number('simY'),tiltX:number('simTiltX'),tiltY:number('simTiltY'),overscan:number('simOverscan'),background:el('simBackground').value,sensor:getSensor(),resolution:{width:number('simResX'),height:number('simResY')},sensorOffset:number('simFocusOffset'),render:{resolution:el('simResolution').value,width:number('simResX'),height:number('simResY'),samples:number('simSamples'),spectral:el('simSpectral').value,exposure:el('simExposure').value,seed:number('simSeed')}};}
  function lensAtDistance(){const lens=getLens();if(!lens)throw Error('Load a lens first');const copy=JSON.parse(JSON.stringify(lens)),scale={M:1,C:10,I:25.4}[copy.dim]||1;if(!positive(distance()))throw Error('Enter a positive finite object distance');copy.surfaces[0].t=distance()/scale;const sys=engine.buildSystem(copy,{zoom:Number(el('zoomSel').value)||0,firstOrderOnly:true});if(sys.errors.length)throw Error(sys.errors.join('; '));return {sys,scale};}
  function refreshParaxial(){if(el('simFocus').value==='paraxial'){try{const {sys,scale}=lensAtDistance();el('simFocusOffset').value=((sys.par.imgDist-sys.par.imgZ)*scale).toFixed(6);}catch(error){el('simMessage').textContent=error.message;}}}
- function update(){if(diagnostics)diagnostics.invalidate();refreshParaxial();
+ function update(){focusToken++;el('simSweep').disabled=false;el('simSweepCancel').disabled=true;if(diagnostics)diagnostics.invalidate();refreshParaxial();
   const sensor=getSensor();el('simSensorSummary').textContent=sensor?`${sensor.name}: ${sensor.width} × ${sensor.height} mm`:'Select a valid sensor in Lens data → Sensor mode.';
   el('simOptics').textContent=summary?`Current prescription: EFL ${summary.efl.toFixed(3)} lens units · f/${summary.fno.toFixed(2)}. Object setup below is independent of the loaded focus.`:'Load a valid lens.';
-  el('simFit').disabled=!image||!sensor;el('simSourceInfo').textContent=image?`${image.width} × ${image.height} px · source preview only`:'Import a source image. No optical image has been rendered.';
+  el('simFit').disabled=!image||!sensor;el('simSourceInfo').textContent=image?`${image.width} × ${image.height} px · original source preview`:'Loading the default TVL chart, or import your own image.';
  }
- el('simFile').addEventListener('change',async()=>{const token=++sequence,file=el('simFile').files[0];if(!file)return;try{
-  if(!['image/jpeg','image/png','image/webp'].includes(file.type))throw Error('Use JPEG, PNG or WebP');
-  const bitmap=await createImageBitmap(file);if(token!==sequence){bitmap.close();return;}
-  if(image)image.close();image=bitmap;const cv=el('simSource'),factor=Math.min(1,800/bitmap.width,500/bitmap.height);cv.width=Math.max(1,Math.round(bitmap.width*factor));cv.height=Math.max(1,Math.round(bitmap.height*factor));cv.getContext('2d').drawImage(bitmap,0,0,cv.width,cv.height);
+ async function installSource(blob,name){
+  const token=++sequence,bitmap=await createImageBitmap(blob);if(token!==sequence){bitmap.close();return false;}
+  if(image)image.close();image=bitmap;cachedTexture=null;
+  const cv=el('simSource'),factor=Math.min(1,800/bitmap.width,500/bitmap.height);cv.width=Math.max(1,Math.round(bitmap.width*factor));cv.height=Math.max(1,Math.round(bitmap.height*factor));cv.getContext('2d').drawImage(bitmap,0,0,cv.width,cv.height);
   if(el('simAspect').checked)el('simHeight').value=(number('simWidth')*image.height/image.width).toFixed(4);
-  el('simMessage').textContent='Source loaded locally. This preview is the texture for a physical object plane, not a sensor simulation.';update();
- }catch(error){el('simMessage').textContent=error.message;}});
+  el('simMessage').textContent=name+' loaded locally.';update();return true;
+ }
+ async function getTexture(){
+  if(cachedTexture)return cachedTexture;if(!image)throw Error('Import a source image first');
+  const bitmap=image,cv=document.createElement('canvas');cv.width=bitmap.width;cv.height=bitmap.height;
+  const context=cv.getContext('2d',{willReadFrequently:true,colorSpace:'srgb'});context.drawImage(bitmap,0,0);
+  const bytes=context.getImageData(0,0,cv.width,cv.height).data,data=new Uint16Array(cv.width*cv.height),lut=Float64Array.from({length:256},(_,i)=>root.AccurateLensSpectral.srgbToLinear(i/255));
+  for(let y=0;y<cv.height;y++){
+   for(let x=0;x<cv.width;x++){const i=y*cv.width+x,j=i*4;data[i]=Math.round(65535*(.2126*lut[bytes[j]]+.7152*lut[bytes[j+1]]+.0722*lut[bytes[j+2]])*bytes[j+3]/255);}
+   if(y%128===0)await new Promise(resolve=>setTimeout(resolve,0));
+  }
+  if(image!==bitmap)throw Error('Source changed during preparation');
+  cachedTexture={width:cv.width,height:cv.height,data};cv.width=cv.height=1;return cachedTexture;
+ }
+ el('simFile').addEventListener('change',async()=>{const file=el('simFile').files[0];if(!file)return;try{if(!['image/jpeg','image/png','image/webp'].includes(file.type))throw Error('Use JPEG, PNG or WebP');await installSource(file,file.name);}catch(error){el('simMessage').textContent=error.message;}});
  for(const id of ['simWidth','simHeight'])el(id).addEventListener('input',()=>{if(!image||!el('simAspect').checked)return;if(id==='simWidth')el('simHeight').value=(number(id)*image.height/image.width).toFixed(4);else el('simWidth').value=(number(id)*image.width/image.height).toFixed(4);});
  el('simAspect').addEventListener('change',()=>{if(image&&el('simAspect').checked)el('simHeight').value=(number('simWidth')*image.height/image.width).toFixed(4);});
  el('simFit').addEventListener('click',()=>{try{const {sys}=lensAtDistance();const size=fitChart(getSensor(),el('simAspect').checked?image.width/image.height:number('simWidth')/number('simHeight'),sys.par.mag,number('simOverscan'));el('simWidth').value=size.width.toFixed(4);el('simHeight').value=size.height.toFixed(4);el('simMessage').textContent='Chart fitted using paraxial magnification at the specified distance. Distortion, tilt and offsets can affect edge framing. Lens prescription unchanged.';}catch(e){el('simMessage').textContent=e.message;}});
- el('simFocus').addEventListener('change',()=>{try{if(el('simFocus').value==='current')el('simFocusOffset').value=0;else if(el('simFocus').value==='paraxial'){const {sys,scale}=lensAtDistance();el('simFocusOffset').value=((sys.par.imgDist-sys.par.imgZ)*scale).toFixed(6);}el('simMessage').textContent='Focus sets a pending sensor-plane offset in mm; no lens elements were moved and no image was rendered.';}catch(e){el('simMessage').textContent=e.message;}});
+ el('simFocus').addEventListener('change',()=>{if(el('simFocus').value==='best'){runSweep(true);return;}try{if(el('simFocus').value==='current')el('simFocusOffset').value=0;else if(el('simFocus').value==='paraxial'){const {sys,scale}=lensAtDistance();el('simFocusOffset').value=((sys.par.imgDist-sys.par.imgZ)*scale).toFixed(6);}el('simMessage').textContent='Focus sets a pending sensor-plane offset in mm; no lens elements were moved and no image was rendered.';}catch(e){el('simMessage').textContent=e.message;}});
  el('simDistanceUnit').addEventListener('change',()=>{const unit=el('simDistanceUnit').value;const mm=number('simDistance')*(lastDistanceUnit==='m'?1000:1);el('simDistance').value=mm/(unit==='m'?1000:1);lastDistanceUnit=unit;refreshParaxial();});
- el('simDistance').addEventListener('input',refreshParaxial);
+ el('simDistance').addEventListener('input',()=>{focusToken++;el('simSweep').disabled=false;el('simSweepCancel').disabled=true;if(el('simFocus').value==='best')el('simFocus').value='manual';refreshParaxial();});
+ async function runSweep(applyBest){
+  const token=++focusToken;el('simSweep').disabled=true;el('simSweepCancel').disabled=false;el('simSweepResults').textContent='Offset mm / on-axis geometric RMS (mm)';
+  try{const result=await root.AccurateLensFocus.scan(engine,getLens(),{distanceMm:distance(),zoom:Number(el('zoomSel').value)||0,centerMm:number('simFocusOffset'),rangeMm:number('simFocusRange'),cancelled:()=>focusToken!==token,onSample:row=>{el('simSweepResults').textContent+='\n'+row.offsetMm.toFixed(5)+' / '+row.rmsMm.toFixed(6);}});
+   if(result.cancelled)return;if(applyBest){el('simFocusOffset').value=result.best.offsetMm.toFixed(6);if(diagnostics)diagnostics.invalidate();}
+   el('simMessage').textContent=`Best sampled on-axis sensor offset: ${result.best.offsetMm.toFixed(5)} mm.${result.boundary?' Minimum is at sweep boundary; enlarge range.':''} Lens elements unchanged.`;
+  }catch(error){el('simMessage').textContent=error.message;}finally{if(token===focusToken){el('simSweep').disabled=false;el('simSweepCancel').disabled=true;}}
+ }
+ el('simSweep').addEventListener('click',()=>runSweep(false));
+ el('simSweepCancel').addEventListener('click',()=>{focusToken++;el('simSweep').disabled=false;el('simSweepCancel').disabled=true;});
  el('simFocusOffset').addEventListener('input',()=>el('simFocus').value='manual');
- el('simApertureApply').addEventListener('click',()=>{const value=number('simAperture');if(!positive(value)){el('simMessage').textContent='Enter a positive f-number';return;}setAperture(value);el('simMessage').textContent='The prescription aperture specification was changed through the existing lens editor. Undo is available in Lens data. Explicit fixed clear apertures still apply.';});
+ el('simApertureApply').addEventListener('click',()=>{const value=number('simAperture');if(!positive(value)){el('simMessage').textContent='Enter a positive f-number';return;}try{setAperture(value);}catch(error){el('simMessage').textContent=error.message;return;}el('simMessage').textContent='The prescription aperture specification was changed through the existing lens editor. Undo is available in Lens data. Explicit fixed clear apertures still apply.';});
  el('simResolution').addEventListener('change',()=>{const size=root.AccurateLensRenderCore.resolutions[el('simResolution').value];if(size){el('simResX').value=size[0];el('simResY').value=size[1];}});
  for(const id of ['simResX','simResY'])el(id).addEventListener('input',()=>el('simResolution').value='custom');
  el('simSamplesPreset').addEventListener('change',()=>{if(el('simSamplesPreset').value!=='custom')el('simSamples').value=el('simSamplesPreset').value;});
  el('simSamples').addEventListener('input',()=>el('simSamplesPreset').value='custom');
- diagnostics=root.AccurateLensDiagnostics.init({getLens,getConfiguration:configuration});
+ diagnostics=root.AccurateLensDiagnostics.init({getLens,getConfiguration:configuration,getTexture});
  document.addEventListener('accuratelens-sensor-change',update);update();
+ fetch('assets/TVL-focus-chart.png').then(response=>{if(!response.ok)throw Error('Default chart could not be loaded');return response.blob();}).then(async blob=>{if(!image&&sequence===0){const installed=await installSource(blob,'TVL focus chart (default)');if(!installed)return;el('simFocus').value='paraxial';refreshParaxial();if(getLens()&&getSensor())el('simFit').click();}}).catch(error=>{el('simMessage').textContent=error.message;});
  return {update(value){summary=value;update();},configuration};
 }
 const api={sensorPixel,fitChart,planeUV,init};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.AccurateLensImageSetup=api;

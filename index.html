@@ -253,7 +253,7 @@ No, R, d, nd, vd
 
     <div class="pane" id="pane-simulation" role="tabpanel" hidden>
       <h2>Image Simulation · Setup</h2>
-      <p class="note">Object-space setup only. Optical image rendering is not available yet. Focus offsets are pending render settings, not changes to lens elements.</p>
+      <p class="note">Geometric monochrome chart rendering uses the loaded optical prescription. Focus offsets move the virtual sensor, not lens elements. Wave-optics image rendering and spectral colour are not validated.</p>
       <h3>Source image &amp; physical object plane</h3>
       <label>Source image (JPEG / PNG / WebP) <input id="simFile" type="file" accept="image/jpeg,image/png,image/webp"></label>
       <p id="simSourceInfo"></p>
@@ -284,37 +284,38 @@ No, R, d, nd, vd
         <label>Ray samples <select class="btn" id="simSamplesPreset"><option>16</option><option>64</option><option>256</option><option>1024</option><option>4096</option><option value="custom">Custom</option></select></label>
         <label>Samples per pixel <input id="simSamples" type="number" min="1" max="65536" step="1" value="16"></label>
         <label>Spectral quality <select class="btn" id="simSpectral"><option value="monochromatic">Monochromatic — 1</option><option value="rgb">RGB Preview — 3</option><option value="spectral">Spectral — 9</option><option value="high">High Quality Spectral — 21</option></select></label>
-        <label>Exposure <select class="btn" id="simExposure"><option value="physical">Physical exposure (relative units)</option><option value="center">Center-normalized exposure</option><option value="auto">Global auto exposure</option></select></label>
+        <label>Exposure <select class="btn" id="simExposure"><option value="physical">Physical exposure (relative units)</option><option value="center" selected>Center-normalized exposure</option><option value="auto">Global auto exposure</option></select></label>
         <label>Sampling seed <input id="simSeed" type="number" min="0" max="4294967295" value="1" step="1"></label>
       </div>
-      <p class="muted small">These are pending image-render settings. Colour integration and chart rendering are not connected yet. Physical exposure is relative: source radiance and camera response are not calibrated. Centre normalization requires a uniform-source centre reference; auto exposure changes overall brightness.</p>
+      <p class="muted small">Geometric rendering currently supports Monochromatic. Colour integration remains unavailable. Physical exposure is relative: source radiance and camera response are not calibrated. Centre normalization requires a uniform-source centre reference; auto exposure changes overall brightness.</p>
       <h3>Focus &amp; aperture</h3>
       <p id="simOptics"></p>
       <div class="tools">
-        <label>Focus position <select class="btn" id="simFocus"><option value="current">Current prescription plane</option><option value="paraxial">Paraxial focus at chart distance</option><option value="manual">Manual sensor offset</option><option disabled>Best on-axis focus — not implemented</option></select></label>
+        <label>Focus position <select class="btn" id="simFocus"><option value="current">Current prescription plane</option><option value="paraxial">Paraxial focus at chart distance</option><option value="manual">Manual sensor offset</option><option value="best">Best on-axis geometric focus (sampled)</option></select></label>
         <label>Sensor offset (mm) <input id="simFocusOffset" type="number" value="0" step="0.01"></label>
         <label>Lens f-number <input id="simAperture" type="number" min="0.01" value="2" step="0.1"></label><button class="btn" id="simApertureApply" type="button">Apply aperture to lens</button>
       </div>
-      <p class="muted small">Positive offset moves the sensor in +Z from the prescribed image plane. Best-focus search and focus-sweep rendering are not implemented. Aperture Apply changes the existing lens specification and recalculates analyses; it does not apply image blur. No internal focusing motion is assumed.</p>
+      <p class="muted small">Positive offset moves the sensor in +Z from the prescribed image plane. Best focus searches the virtual sensor position, minimizing sampled on-axis polychromatic geometric RMS spot size. It is not diffraction-aware or an internal lens-group focus mechanism. Aperture Apply changes the existing lens specification and recalculates analyses; it does not apply image blur. No internal focusing motion is assumed.</p>
+      <div class="tools"><label>Focus sweep range (mm) <input id="simFocusRange" type="number" min="0.001" value="2" step="0.1"></label><button class="btn" id="simSweep" type="button">Measure focus sweep</button><button class="btn" id="simSweepCancel" type="button" disabled>Cancel focus sweep</button></div><pre id="simSweepResults" style="max-height:160px;overflow:auto" aria-label="Focus sweep measurements"></pre>
       <p id="simMessage" role="status"></p>
       <section id="diagnosticOutput">
-        <h3>Render output · geometric diagnostics</h3>
-        <label>Rendering approach <select class="btn" id="simApproach"><option>Geometric — throughput diagnostics only</option><option disabled>Geometric chart rendering — not implemented</option><option disabled>Wave optics image rendering — not implemented</option></select></label>
+        <h3>Render output · geometric image / diagnostics</h3>
+        <label>Rendering approach <select class="btn" id="simApproach"><option value="chart">Geometric chart rendering · monochrome</option><option value="diagnostic">Geometric — uniform-source diagnostics</option><option disabled>Wave optics image rendering — not implemented</option></select></label>
         <p class="muted small">Geometric tracing has no diffraction. The existing PSF analysis is available in the PSF tab. A field-dependent wave-optics image renderer still needs independent validation; it will not blur an already aberrated geometric image a second time.</p>
         <div class="tools">
-          <label>Diagnostic view <select class="btn" id="diagView"><option value="irradiance">Relative irradiance · uniform source</option><option value="acceptance">Ray acceptance</option><option value="convergence">Sampling variation indicator</option><option disabled>Pupil visibility — not implemented</option><option disabled>Distortion displacement — not implemented</option><option disabled>Chromatic displacement — not implemented</option><option disabled>Object-plane intersections — not implemented</option></select></label>
+          <label>Diagnostic view <select class="btn" id="diagView"><option value="image">Rendered chart</option><option value="irradiance">Relative irradiance · uniform source</option><option value="acceptance">Ray acceptance</option><option value="convergence">Sampling variation indicator</option><option disabled>Pupil visibility — not implemented</option><option disabled>Distortion displacement — not implemented</option><option disabled>Chromatic displacement — not implemented</option><option disabled>Object-plane intersections — not implemented</option></select></label>
           <label>Transmission <select class="btn" id="diagTransmission"><option value="none">Ignore reflection losses</option><option value="bare">Bare interfaces · scalar Fresnel approximation</option></select></label>
-          <button class="btn primary" id="diagRun" type="button">Render diagnostic</button><button class="btn" id="diagCancel" type="button" disabled>Cancel</button>
-          <label>Zoom <select class="btn" id="diagZoom"><option value="0.25">25%</option><option value="0.5">50%</option><option value="1" selected>100%</option><option value="2">200%</option><option value="4">400%</option></select></label><button class="btn" id="diagOne" type="button">1:1 pixels</button><button class="btn" id="diagExport" type="button" disabled>Export diagnostic PNG</button>
+          <label><input id="diagAuto" type="checkbox"> Auto-render after edits</label><button class="btn primary" id="diagRun" type="button">Render</button><button class="btn" id="diagCancel" type="button" disabled>Cancel</button>
+          <label>Zoom <select class="btn" id="diagZoom"><option value="0.25">25%</option><option value="0.5">50%</option><option value="1" selected>100%</option><option value="2">200%</option><option value="4">400%</option></select></label><label><input id="diagUpright" type="checkbox" checked> Upright display</label><button class="btn" id="diagOne" type="button">1:1 pixels</button><button class="btn" id="diagExport" type="button" disabled>Export PNG</button>
         </div>
-        <p class="note">Uniform-source diagnostic only: the source chart is not passed through the lens here. Preview noise or black pixels at low sample counts do not prove lens vignetting. Experimental limit: 10 million ray attempts.</p>
+        <p class="note">Chart mode traces the imported planar source through the lens. Uniform-source mode ignores chart texture and measures throughput. Low sample counts can show noise; compare several sample counts before drawing optical conclusions.</p>
         <progress id="diagProgress" max="100" value="0" style="width:100%" aria-label="Diagnostic render progress"></progress>
-        <p id="diagStats" aria-live="polite"></p><p id="diagStatus" role="status">No diagnostic rendered.</p>
+        <p id="diagStats" aria-live="polite"></p><p id="diagAssumptions" class="note" aria-live="polite">Source radiance is approximated from linear luminance. Missing physical data and inferred apertures will be reported here.</p><p id="diagStatus" role="status">No diagnostic rendered.</p>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px">
-          <div><h4>Original source · reference only</h4><canvas id="simSource" width="1" height="1" style="max-width:100%;height:auto" aria-label="Source texture preview, not an optical render"></canvas></div>
-          <div><h4>Uniform-source optical diagnostic · not a chart render</h4><div style="overflow:auto;max-height:480px;max-width:100%;border:1px solid var(--line)"><canvas id="diagCanvas" width="1" height="1" style="image-rendering:pixelated" aria-label="Geometric optical diagnostic"></canvas></div></div>
+          <div><h4>Original source</h4><canvas id="simSource" width="1" height="1" style="max-width:100%;height:auto" aria-label="Source texture preview, not an optical render"></canvas></div>
+          <div><h4>Optical output</h4><div style="overflow:auto;max-height:480px;max-width:100%;border:1px solid var(--line)"><canvas id="diagCanvas" width="1" height="1" style="image-rendering:pixelated" aria-label="Geometric optical image or diagnostic"></canvas></div></div>
         </div>
-        <p class="muted small">At 100%, one output sample pixel occupies one CSS pixel. Use preview scrollbars to pan. This comparison is source-versus-diagnostic, not a finished optical before/after image.</p><p id="diagLegend" class="small"></p>
+        <p class="muted small">At 100%, one output sample pixel occupies one CSS pixel. Use preview scrollbars to pan. The source and output are shown side by side. Upright display rotates the raw sensor image 180° for camera-style viewing; it does not change ray paths.</p><p id="diagLegend" class="small"></p>
       </section>
 
     </div>
@@ -353,7 +354,9 @@ No, R, d, nd, vd
 <script src="js/sensor.js?v=1"></script>
 <script src="js/render-core.js?v=1"></script>
 <script src="js/render-pool.js?v=1"></script>
+<script src="js/spectral.js?v=1"></script>
 <script src="js/diagnostic-output.js?v=1"></script>
+<script src="js/focus-search.js?v=1"></script>
 <script src="js/image-simulation.js?v=1"></script>
 <script src="js/app.js?v=6a1d9ebccd"></script>
 

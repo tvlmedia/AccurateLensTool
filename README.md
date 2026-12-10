@@ -35,3 +35,21 @@ Checks JavaScript syntax, local script dependencies, bundled sample parsing, and
 ## Sensor mode
 
 Choose ALEXA Mini, Mini LF, GFX, VENICE, ALEXA 65, IMAX 15-perf, or a custom gate under **Lens data → Sensor mode**. Shows dimensions, crop factor, a gate preview and approximate FOV. Apply the sensor to set radial analysis fields; Undo restores the previous fields. See [sensor sources and limitations](SENSOR-SOURCES.md). Run `node scripts/check-sensor.cjs` for validation.
+
+## Image Simulation — usable geometric monochrome core
+
+The **Image Simulation** tab now loads the included TVL 6000×4000 focus/distortion chart automatically. You can replace it with a local JPEG, PNG or WebP. The chart is a physical object-space plane; the renderer traces sensor rays backwards through the loaded lens and samples that plane in linear light.
+
+1. Load a supported lens and select a sensor under Lens data.
+2. Open Image Simulation. Set the object distance and use **Fit chart to sensor** if needed.
+3. Choose current, paraxial, sampled best on-axis focus, or a manual sensor offset.
+4. Keep **Monochromatic**, choose output resolution and sample count, then **Render**.
+5. Compare the original with the progressive optical output. Cancel, inspect at 100%, or export PNG. Optional **Auto-render after edits** schedules a new render when settings change.
+
+The initial default is paraxial focus at the chart distance and centre-normalized relative exposure. Use **Physical exposure** to preserve aperture-dependent brightness. Aperture Apply changes both the pupil specification and the actual stop opening; other physical openings can still clip the beam. A focus sweep measures on-axis geometric RMS versus virtual sensor position, not internal focusing movements.
+
+Supported backward geometry is currently centred, purely refracting systems, including engine-supported aspheres. Unsupported reflective, diffractive, tilted/decentred and general freeform systems fail explicitly. Rendering is monochrome: source sRGB is converted to linear luminance and stored at 16-bit precision. That is a documented source-radiance approximation, not spectral reconstruction. Source alpha is composited over black. Upright display is a 180° presentation rotation of the physically inverted sensor image.
+
+No blanket physical-accuracy claim is made. Spectral colour images, full wave-optics images, four diagnostic maps, flare, ghosts, stray light and arbitrary aperture blades remain unavailable. Existing independent PSF/MTF analyses remain available. Full-chart output is computationally and memory intensive; it has not been stress-tested at the maximum resolution.
+
+Run all automated checks with `npm test`; run the actual-browser worker checks at `/scripts/render-worker-smoke.html`. The validation inventory distinguishes passed, partial and pending checks in [docs/OPTICAL-VALIDATION.json](docs/OPTICAL-VALIDATION.json). There is no bundling/build step; this is a static application.

@@ -265,3 +265,45 @@ Pupilzichtbaarheid, vervormingsverplaatsing, chromatische verplaatsing en object
 Browser: een 32×24-diagnose met 64 samples voltooit met 49.152 attempts; straalacceptatie, 1:1 en PNG-export werken. Een actieve 64×48-run met 1024 samples is bij circa 20% geannuleerd. Een volgende run voltooit correct en toont de samplevariatiekaart. Dit zijn UI/engine-consistentiecontroles, geen onafhankelijke validatie van alle gevraagde beeldkenmerken.
 
 Openstaand: volledige geometrische chart-rendering, veldafhankelijke golfoptische beeldvorming, vier diagnostische kaarten, spectrale kleurintegratie en volledige §16-validatie. Onderdelen 13–15 zijn daarmee gedeeltelijk geïmplementeerd, niet volledig afgerond.
+
+## §16–§18: bruikbare Phase 1 en expliciete validatiestatus
+
+### Voltooide kernintegratie
+
+De bronchart is nu daadwerkelijk gekoppeld aan de bestaande achterwaartse tracer. `chart-render.js` berekent per sensorpixel subpixels en richtingen, breekt de straal door het echte voorschrift, test de fysieke openingen en snijdt daarna het afzonderlijke, eventueel gekantelde objectvlak. Bilineaire textuursampling gebeurt in lineair licht. De mono-bronradiantie is de sRGB-luminantiebenadering (0.2126/0.7152/0.0722), 16-bit gekwantiseerd voor overdracht naar workers. Dit is geen unieke spectrale reconstructie. Transparantie wordt over zwart gecompositeerd; de gekozen achtergrondradiantie geldt buiten de chart.
+
+De standaard-TVL-focuschart staat lokaal als `assets/TVL-focus-chart.png` (6000×4000, circa 1.7 MB). Zij wordt automatisch ingeladen en paraxiaal passend gemaakt bij de geselecteerde sensor en objectafstand, zonder wijzigingen aan lensoppervlakken. Paraxiale focus verplaatst alleen de virtuele sensor. Een eigen bestand blijft mogelijk. De geïmporteerde volledige resolutie blijft beschikbaar voor het renderen; de bronpreview is alleen voor het scherm verkleind.
+
+Een 90/10-mengverdeling van een lensgerichte cone en de volledige cosinusgewogen sensorhemisfeer vermindert verspilde stralen. De benaderde cone is uitsluitend een importance proposal; de volledige hemisfeercomponent bewaart ondersteuning buiten de cone. Elke bijdrage gebruikt de volledige meng-PDF. Hierdoor vervangt de cone geen fysieke pupil of stop. Richtingen buiten de sensorhemisfeer dragen nul bij. Hetzelfde pixel/sample/seed levert dezelfde richting onafhankelijk van workers of tegels. De lege-hemisfeerintegraal is tegen pi gecontroleerd.
+
+De workerpool kan nu zowel de uniforme-brondiagnose als echte chartbeelden berekenen. Textuur gaat eenmaal per worker mee, maximaal twee workers voor chartbeelden. Vier Float32-accumulatievlakken bewaren intensiteit, tweede moment, acceptatie en uniforme-bron-throughput. De accumulatielimiet is 512 MiB; snapshots, brondata en workers gebruiken extra geheugen. De eerdere tienmiljoenraylimiet is verwijderd. Maximaal 6000×6000 en 65536 samples per pixel zijn configureerbaar; hoogste standen zijn niet integraal gestresstest en kunnen zeer lang duren.
+
+Centrumexposure gebruikt de tegelijkertijd gemeten uniforme-bron-throughput, niet de helderheid van het chartcentrum. Daardoor wordt een zwart chartdetail niet automatisch wit gemaakt. Fysieke exposure behoudt gain 1 en relatieve apertuurhelderheid. De ruwe sensororiëntatie is fysiek geïnverteerd; Upright display roteert alleen de presentatie 180°. Tekstuur/stralen veranderen daardoor niet.
+
+### Focus en de gecorrigeerde stopbediening
+
+Tijdens de controle bleek dat een expliciete stop-CIR niet meeveranderde wanneer alleen de pupil/f-getalspecificatie werd gewijzigd. `focus-search.js:setAperture` berekent nu de gewenste marginale stophoogte met de bestaande paraxiale engine en verandert de fysieke stop: CIR of proportioneel geschaalde rechthoek/ellips. Andere openingen blijven gelden. Automatisch wijzigen van expliciete stops over zoomconfiguraties is nog niet ondersteund en wordt geweigerd.
+
+Best on-axis focus en Measure focus sweep scannen werkelijk de sensorpositie met de bestaande geometrische spotanalyse. De lenskopie heeft een axiaal objectveld; het criterium is de kleinste bemonsterde polychromatische RMS, niet MTF of diffractie. Standaard 25 meetpunten over het gekozen bereik; een minimum aan de grens wordt gemeld. Geen lensgroepbewegingen of voorschriftoptimalisatie. De scan is annuleerbaar en wordt ongeldig bij relevante veranderingen.
+
+Optioneel Auto-render after edits start na een korte debounce een nieuwe preview. Zonder deze optie wordt oude uitvoer expliciet als verouderd gemarkeerd; lopend werk wordt geannuleerd. Het lensvoorschrift wordt niet aangepast om een mooier renderresultaat te krijgen. Alleen expliciete gebruikersacties zoals Aperture Apply wijzigen het voorschrift en gebruiken de bestaande Undo-historie.
+
+### Validatie en werkelijke grenzen
+
+`npm test` voert negen gerichte suites uit en schrijft `docs/OPTICAL-VALIDATION.json`. Dit rapport houdt alle dertien gevraagde validatiepunten bij, met onderscheid tussen pass, partial en pending. Een groene proces-exit betekent dat de aanwezige assertions slagen, niet dat de dertien eisen volledig gevalideerd zijn.
+
+Nieuwe echte charttests: asymmetrische bron blijft fysiek geïnverteerd, bilineaire lineaire sampling, onveranderd voorschrift, sample-opsplitsing en fysieke sensorcoördinaten. Een bijna ideale doublet geeft circa 0.00145 mm on-axis geometrische RMS en circa 0.0043% gridvervorming. Een afwijkende singlet gaat door fysiek afstoppen van circa 1.40 naar 0.105 mm RMS. Defocus vergroot de spot; glasdispersie geeft circa 0.825 mm chromatische focusrange. De radiometrische integrator wijkt bij drie doublet-veldpunten minder dan 0.07% af van `beamOmega`, de basis van de bestaande relatieve-verlichtingsanalyse. Dit is interne consistentie op representatieve fixtures, geen onafhankelijke laboratoriumvalidatie van alle lenzen.
+
+Nog niet volledig gevalideerd: extractie van vervorming uit gerenderde charts, volledige gerenderde puntbronverdelingen versus spots, statistisch gekwantificeerde beeldconvergentie en golfoptische point-source image formation. De wave-kerneladapter is géén golfoptische image renderer. Daarom geen algemene claim van fysieke nauwkeurigheid of dat de volledige oorspronkelijke featurelijst klaar is.
+
+### Roadmapstatus na dit blok
+
+- Phase 1: bruikbare geïntegreerde geometrische monochrome kern, met default chart, fysiek vlak, sensor, clipping, focus, progressieve workers en PNG-uitvoer; resterende validatie hierboven expliciet open.
+- Phase 2: dispersievoorbereiding en relatieve radiometrie aanwezig; spectrale kleurreconstructie en kleurenbeeldintegratie ontbreken.
+- Phase 3: workers, sampling, annuleren, uitvoer en drie diagnoses aanwezig; maximumresolutiestress en vier kaarten ontbreken.
+- Phase 4: bestaande PSF en adapter aanwezig; ruimtelijk variërende golfoptische beeldrenderer ontbreekt.
+- Phase 5: meerdere objectlagen, puntlichtscènes, fysieke lamellen, ghost/flare/stray light en coatingafhankelijke ghostkleuren ontbreken. Geen optische/mechanische gegevens hiervoor verzonnen.
+
+Conform de slotinstructie eerst Phase 1 afronden en beperkingen rapporteren vóór verdere fasen: kleur- en golfoptische beeldvorming blijven uitgeschakeld. De gebruiker kan nu wel echt een chart door het geladen ondersteunde lensontwerp renderen.
+
+Laatste integratiedetails: renderworkerwaarschuwingen over modelglas, extrapolatie en automatisch uit referentiestralen afgeleide openingen worden nu ook zichtbaar bij het renderbeeld getoond. De standaardbron mag een door de gebruiker gekozen bestand niet overschrijven wanneer beide asynchroon laden. Het model verzint geen lensbehuizing buiten de beschikbare openingen.

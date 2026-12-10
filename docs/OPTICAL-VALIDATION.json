@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-10",
+  "scope": "Phase 1 geometric monochrome renderer; no blanket claim of physical accuracy",
+  "measurements": {
+    "singletOpenRmsMm": 1.4013445120809982,
+    "singletStoppedRmsMm": 0.10472793479979682,
+    "singletDefocusedRmsMm": 1.8402133075151064,
+    "singletChromaticFocusRangeMm": 0.8247622767910414,
+    "doubletRmsMm": 0.001445713224604666,
+    "doubletDistortionPercent": 0.0042741322632075225,
+    "maximumReciprocityErrorMm": 2.842170943040401e-14,
+    "bestSampledFocusOffsetMm": 0,
+    "illuminationChecks": [
+      {
+        "field": 0,
+        "reference": 0.01227160724536658,
+        "estimate": 0.012277517746297612,
+        "relativeError": 0.0004816403273715242
+      },
+      {
+        "field": 1,
+        "reference": 0.012265136179914248,
+        "estimate": 0.012273517305141863,
+        "relativeError": 0.000683329161998314
+      },
+      {
+        "field": 2,
+        "reference": 0.012257052010499212,
+        "estimate": 0.012262529496754486,
+        "relativeError": 0.00044688447520524477
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": 1,
+      "status": "partial",
+      "evidence": "Small doublet spot and low distortion checked; chart renders. No independent full-image sharpness reference."
+    },
+    {
+      "id": 2,
+      "status": "partial",
+      "evidence": "Aberrated singlet geometric spots and wavelength-dependent paraxial focus checked; colour image rendering unavailable."
+    },
+    {
+      "id": 3,
+      "status": "pass",
+      "evidence": "Physical sensor pixel coordinates change with gate size; output resolution independent. check-image-setup.cjs"
+    },
+    {
+      "id": 4,
+      "status": "pass",
+      "evidence": "Reducing actual physical singlet stop reduces geometric RMS spot."
+    },
+    {
+      "id": 5,
+      "status": "pass",
+      "evidence": "Analytic physical aperture throughput checks in check-radiometry.cjs; no successful-ray normalization."
+    },
+    {
+      "id": 6,
+      "status": "partial",
+      "evidence": "Clipping, zero contributions and visible vignetting implemented; full off-axis relIllum comparison pending."
+    },
+    {
+      "id": 7,
+      "status": "pass",
+      "evidence": "Sensor-plane displacement enlarges the aberrated singlet spot; rendered plane uses same actual offset."
+    },
+    {
+      "id": 8,
+      "status": "partial",
+      "evidence": "Low-distortion grid and reciprocal paths checked; automated full rendered-chart grid extraction pending."
+    },
+    {
+      "id": 9,
+      "status": "pass",
+      "evidence": "Same irradiance integrator agrees with the existing beamOmega basis of relIllum within 1% at three doublet field points; this is a representative internal check, not validation of every lens."
+    },
+    {
+      "id": 10,
+      "status": "pending",
+      "evidence": "Backward/forward reciprocity passed; full rendered point-source versus forward spot distribution not completed."
+    },
+    {
+      "id": 11,
+      "status": "pending",
+      "evidence": "Existing PSF adapter checked; no wave-optics image renderer."
+    },
+    {
+      "id": 12,
+      "status": "partial",
+      "evidence": "Deterministic sample splitting and worker counts checked; statistically quantified image convergence still pending."
+    },
+    {
+      "id": 13,
+      "status": "pass",
+      "evidence": "90 reciprocal rays, 1e-6 lens-unit position / 1e-9 direction tolerances. check-backward.cjs"
+    }
+  ],
+  "additionalChecks": [
+    "Raw physical image inversion and upright display are distinct; asymmetric source texture test passes.",
+    "Object-plane UV, tilt and offsets tested.",
+    "Chart fit uses finite-distance paraxial magnification without prescription changes.",
+    "Model glass, missing absorption, unsupported coatings and unsupported backward geometries are explicit."
+  ]
+}

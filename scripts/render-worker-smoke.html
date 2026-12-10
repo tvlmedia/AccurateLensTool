@@ -13,9 +13,12 @@ try{
  if(last!==100||passes!==2||a.attempted!==960)throw Error('Incomplete progress');
  const b=await AccurateLensRenderPool.startDiagnostic({...options,workers:3}).promise;
  if(a.values.some((v,i)=>v!==b.values[i]))throw Error('Different values with different worker counts');
+ const texture={width:2,height:2,data:new Uint16Array([65535,0,0,65535])};
+ const chart=await AccurateLensRenderPool.start({...options,kind:'chart',texture,plane:{distance:1000,width:400,height:266.6667},workers:2}).promise;
+ if(!chart.values.some(v=>v>0)||!chart.throughput.some(v=>v>0))throw Error('Chart not rendered');
  const pending=AccurateLensRenderPool.startDiagnostic({...options,samples:4096,workers:2});pending.cancel();const cancelled=await pending.promise;if(!cancelled.cancelled)throw Error('Cancellation failed');
  let rejected=false;try{await AccurateLensRenderPool.startDiagnostic({...options,transmission:'unsupported'}).promise;}catch{rejected=true;}if(!rejected)throw Error('Unsupported coating accepted');
- out.textContent='PASS: real workers, 1 vs 3 workers identical, progressive passes, progress 100%, ray counts, immediate cancellation, worker error propagation.\nDiagnostic only: uniform monochromatic radiance, not a chart image.';
+ out.textContent='PASS: real workers, 1 vs 3 workers identical, progressive passes, progress 100%, ray counts, immediate cancellation, worker error propagation, real chart texture rendering.\nChecks both uniform-source diagnostics and actual monochrome chart image formation.';
 }catch(e){out.textContent='FAIL: '+e.stack;}
 })();
 </script>

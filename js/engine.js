@@ -58,6 +58,7 @@ function traceBackward(system, wavelengthIndex, origin, direction, options = {})
     const correction = Math.sqrt(discriminant)-eta*cosine;
     ray = ray.map((v,i) => eta*v+correction*normal[i]);
   }
+  if (options.toObject === false) return {ok:true,x:position[0],y:position[1],z:position[2],L:ray[0],M:ray[1],N:ray[2],opl,transmission,path:options.record === false?null:path};
   if (!(ray[2] < 0)) return fail('object-plane-miss');
   const distance = (objectZ-position[2])/ray[2];
   if (!(distance >= 0) || !Number.isFinite(distance)) return fail('object-plane-miss');

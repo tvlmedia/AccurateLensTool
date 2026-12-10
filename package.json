@@ -1,0 +1,10 @@
+{
+  "name": "accurate-lens-tool",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Browser lens analysis and experimental geometric monochrome image simulation",
+  "scripts": {
+    "test": "node scripts/check-all.cjs",
+    "start": "python3 -m http.server 8000"
+  }
+}
