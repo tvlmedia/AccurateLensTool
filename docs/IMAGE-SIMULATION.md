@@ -114,3 +114,47 @@ Stop en alle relevante clear apertures bepalen via het werkelijke achterwaartse 
 `node scripts/check-backward.cjs`: 90 voorwaarts/achterwaarts-paden over vijf voorbeeldlenzen, drie golflengten, axiale en off-axis objectpunten en meerdere pupilposities. Posities komen overeen binnen 1e-6 lenseenheden, richtingcosinussen binnen 1e-9. Ook apertuurblokkade, ongeldige invoer, afwijzing van tilt/decenter en behoud van het voorschrift gecontroleerd. De bestaande voorwaartse tracer is hierbij de referentie, geen onafhankelijke fysische ground truth.
 
 De volledige twaalfstappen-pixelintegratie uit §3 staat nog open. Volgende kleine stap op verzoek: objectvlakcoördinaten naar UV en bilineaire textuursampling, met oriëntatietests; nog geen volledige beeldrender.
+
+## Specificaties §4 en §5 — effectregels en validatiematrix
+
+Status: ontwerpregels en acceptatiecriteria vastgelegd. De achterwaartse tracer is een losse bouwsteen; onderstaande kenmerken zijn nog niet als beeldrenderer geïmplementeerd of gevalideerd.
+
+### §4: geen kunstmatige lenseffecten
+
+Het lensvoorschrift blijft de enige bron van optisch gedrag. Verboden als vervanging van optica: ingestelde radiale vervormingscoëfficiënten, Gaussian blur voor aberraties, verschoven RGB-kanalen, radiale vignettegradients, bloom/glow, kunstmatige hoekonscherpte en bokeh-overlays. Geen automatische cosmetische correctie om een simulatie overtuigender te laten lijken.
+
+Toegestane afbeeldingsbewerkingen hebben een duidelijk afgebakende functie: brondecodering, lineair maken van kleur, geïnterpoleerde textuursampling, sample-accumulatie en gedocumenteerde uitvoerkleur/exposure. Zij mogen geen lenskarakter toevoegen. Een geometrisch berekende coördinatenmapping of later een uit de complexe pupil berekende PSF is iets anders dan een vrij ingestelde vervormings- of blurfilter; de optische herkomst moet aantoonbaar zijn.
+
+Elke benadering krijgt een zichtbare vermelding in de toekomstige renderinterface én in opgeslagen renderinstellingen: methode, geldigheidsbereik en ontbrekende gegevens. Hieronder vallen modelglas, extrapolatie, RGB-naar-spectrum, vereenvoudigde transmissie, automatische in plaats van gemeten clear apertures en beperkte spectrale/pupil-sampling. Ontbrekende fysieke gegevens worden niet stilzwijgend aangevuld met een artistiek effect. Bronfoto's kunnen hun eigen lensfouten bevatten; de renderer kan die niet uit een gewone afbeelding afleiden of ongedaan maken.
+
+### §5: optische oorzaak en controle per kenmerk
+
+| Kenmerk | Moet ontstaan uit | Controle voordat het als werkend wordt aangemerkt |
+| --- | --- | --- |
+| Centrum- en hoekscherpte | Spreiding van echte bundels per objectpunt, veld en sensorvlak | Puntbronnen vergelijken met bestaande geometrische spots; samples laten convergeren. |
+| Sferische aberratie | Pupilafhankelijke refractie en longitudinale/transversale straalafwijking | Axiale puntbron en focusvariatie vergelijken met ray fans en spots. |
+| Coma | Asymmetrische off-axis straalbundel | Off-axis puntbron vergelijken met ray fan en spotoriëntatie. |
+| Sagittaal/tangentieel astigmatisme | Verschillende veldafhankelijke bundelfoci | Focusserie van off-axis puntbronnen toetsen aan bestaande veldkromming/ray fans. |
+| Veldkromming | Veldafhankelijke ligging van scherpte op een vlakke sensor | Beste focus over het veld vergelijken met de veldkrommingsanalyse. |
+| Barrel, pincushion en mustache | Werkelijke object-naar-beeldmapping | Chartkruispunten en puntcentra vergelijken met de bestaande distortion-analyse, met dezelfde referentiemapping. Geen polynoom-effect toevoegen. |
+| Laterale chromatische aberratie | Golflengteafhankelijke beeldhoogte/vergroting | Afzonderlijk getraceerde golflengten vergelijken met lateralColor; geen kanaalverschuiving achteraf. |
+| Longitudinale chromatische aberratie | Golflengteafhankelijke focus | Monochrome focusseries vergelijken met focalShift en spots. |
+| Optische vignettering | Veldafhankelijke doorgang van bundels door het optische systeem | Uniform radiantieveld vergelijken met relIllum; nulbijdragen van afgewezen stralen behouden. |
+| Mechanische vignettering | Expliciete fysieke openingen/obscuraties in het model | Bekende opening verkleinen en acceptatiekaart vergelijken. Geen uitspraak over niet-gemodelleerde behuizing/baffles. |
+| Defocus | Sensorvlak buiten de relevante bundelfocus | Sensoroffset vergelijken met dezelfde defocus in de spotanalyse; geen blur-radius. |
+| Focus breathing | Veranderde vergroting bij een werkelijk gedefinieerde focusbeweging of sensorverschuiving | Beeldmapping over expliciete focusstanden vergelijken. Sensorverplaatsing apart benoemen; geen interne focusgroepen verzinnen. |
+| Bokeh-vorm | Defocusbundel en de werkelijk gemodelleerde openingen | Onscherpe puntbronnen en pupilvorm vergelijken. Huidige ronde/rechthoekige/elliptische openingen geven geen ongemodelleerde diafragmalamellen. |
+| Cat-eye-bokeh | Gedeeltelijk afgeknepen off-axis defocusbundels | Geaccepteerde paden en puntbronbeelden over het veld vergelijken. Het effect is niet voor elk voorschrift gegarandeerd. |
+| Pupilaberraties | Niet-paraxiale mapping van de stop door lensgroepen | Werkelijke straalbundel/zichtbaarheid vergelijken met paraxiale pupilreferentie; deze niet als identiek veronderstellen. |
+| Ongelijke beeldverlichting | Werkelijke geprojecteerde ruimtehoek, acceptatie en juiste estimator | Uniforme bron, sensorhoeken en apertuurvariatie vergelijken met niet-genormaliseerde lichtmetingen en relIllum. |
+| Golflengteafhankelijke transmissie | Fresnel, ondersteunde coatingdata en beschikbare glasabsorptie langs het pad | Losse interfaces en bekende absorptiepaden toetsen, daarna spectrale vergelijking. Huidige backward-API retourneert nog geen transmissie. |
+
+### Geometrie versus golfoptica
+
+Geometrische tracing levert geen diffractie, interferentie, Airy-patronen of diffractielimiet door alleen meer stralen te gebruiken. Die blijven een aparte toekomstige golfopticamodus, gebaseerd op de bestaande complexe pupil en optische padverschillen. Volledige aberraties niet dubbel toepassen via geometrische blur én een volledige geaberreerde PSF.
+
+### Acceptatie en huidige grens
+
+Een zichtbaar effect is geen validatie. Vergelijkingen vereisen gelijke golflengten, objectafstand, veld, aperturen, sensorpositie en coördinaatconventies, plus sampleconvergentie en vooraf gekozen foutmaten/toleranties. De bestaande voorwaartse analyses leveren interne consistentiecontroles; onafhankelijke referenties blijven nodig voor een bredere nauwkeurigheidsclaim.
+
+In dit blok zijn uitsluitend deze regels en de matrix toegevoegd. Er is geen renderer, filter of nieuw optisch effect geïmplementeerd en geen effect uit deze matrix als voltooid aangemerkt. De volledige §3-integratie blijft open. Volgende implementatiestap blijft een afzonderlijk klein blok op verzoek.
