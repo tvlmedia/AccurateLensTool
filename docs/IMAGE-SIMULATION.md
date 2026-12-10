@@ -193,3 +193,37 @@ Aperture Apply wijzigt via de bestaande lenshistorie de pupil/f-getalspecificati
 Controle: `node scripts/check-image-setup.cjs` test pixelcoördinaten bij sensorverandering, chart-fit, ongeldige vergroting, vlak/UV, parallelle en achterwaartse missers, tilt en offsets. Browsercontrole: de meegeleverde 6000×4000 TVL-chart laadt, chart-fit levert fysieke maten, paraxiale focus geeft een sensoroffset, de GFX-keuze wordt gedeeld en f/4 Apply verandert daadwerkelijk het lens-f-getal en de pupil. Bestaande tests blijven slagen.
 
 Openstaand voor volledige §7–§9: optische renderkoppeling, fysieke plaatvisualisatie in de lenslayout, bilineaire lineaire-kleurtextuursampling, daadwerkelijke toepassing van achtergrond/tilt/offset in pixels, beste-focuszoeker, focus sweep en validatie van aperture/exposure/DOF in de render. De plaat- en sensorinstellingen staan nu klaar; dit is nog geen complete virtuele camera.
+
+## Specificaties §10–§12 — radiometrische basis, instellingen en workerdiagnose
+
+Dit is een begrensd basisblok; nog geen volledige chart-renderer. Nieuwe modules: `render-core.js`, `render-worker.js`, `render-pool.js`. De bestaande analyseworkers en hun protocol blijven behouden.
+
+### §10: estimator en transmissie
+
+`contribution` berekent per geaccepteerd sample L_object × T × (n_sensor/n_object)^2 × cos(theta_sensor) / pdf_omega. Gemiddelden delen door **alle** afgevuurde samples. Geblokkeerde stralen hebben bijdrage nul. De huidige richtingverdeling bemonstert de lensgerichte sensorhemisfeer met pdf = cos(theta)/pi. Daardoor is de cos/pdf-factor pi; dit verwijdert geen vignettering, want pupilzichtbaarheid blijft in de nulbijdragen. Pupiloppervlak wordt via de werkelijk doorgelaten ruimtehoek meegenomen; er wordt niet nogmaals met een paraxiaal pupiloppervlak vermenigvuldigd. De stop wordt niet gelijkgesteld aan de uittreepupil. Onderbouwing: [PBRT radiometrische integralen](https://pbr-book.org/4ed/Radiometry%2C_Spectra%2C_and_Color/Working_with_Radiometric_Integrals) en [cosinusgewogen hemisfeersampling](https://www.pbr-book.org/3ed-2018/Monte_Carlo_Integration/2D_Sampling_with_Multidimensional_Transformations).
+
+Dit is een referentiebemonstering met veel verworpen stralen, niet een efficiënte pupilgerichte productierenderer. Geen extra cosinus van het objectvlak toepassen op een Lambertian radiantiebron: zijn radiantie is richtingonafhankelijk binnen de emitterende hemisfeer. Uitvoer is relatieve irradiantie, zonder gekalibreerde bronradiantie, shutter, sensorrespons of elektronische gain.
+
+De backward-API retourneert nu `transmission`. `transmission:none` negeert reflectieverliezen expliciet; `bare` gebruikt per interface de gemiddelde s/p Fresneltransmissie van een ongecoate diëlektrische overgang. Dit is een **scalaire ongepolariseerde benadering**: de polarisatietoestand wordt niet door alle interfaces meegenomen. Het is geen volledige polarisatieberekening, geen coatingstack en geen model voor cementlagen. Niet-ondersteunde coatingnamen worden geweigerd. De oudere voorwaartse MgF2- en cementaannames zijn niet stilzwijgend overgenomen. Absorptie gebruikt bestaande materiaaldata en Beer–Lambert per werkelijk afgelegd glassegment; ontbrekende absorptiedata stoppen deze optionele berekening. Er is geen fictieve absorptie toegevoegd. `record:false` voorkomt grote padarrays in de teruggegeven workerresultaten.
+
+Drie afzonderlijke globale exposure-gains zijn geïmplementeerd als hulpfuncties: physical = gain 1; center = 1 gedeeld door een expliciet aangeleverde uniforme-bron-centrumreferentie; auto = gain naar een lineair gemiddelde van 0.18. Bij een zwart centrum wordt normalisatie geweigerd. Er is geen normalisatie per afzonderlijke pixel. De monochrome workerdiagnose retourneert altijd ruwe relatieve waarden: de exposure-keuze wordt nog niet automatisch op een chartbeeld toegepast. Centrum- en autonormalisatie kunnen apertuurhelderheidsverschillen globaal maskeren; physical doet dat niet.
+
+### §11: instellingen
+
+De interface bevat alle gevraagde resolutiepresets en Custom, de samplepresets 16/64/256/1024/4096 en Custom, onafhankelijke spectrale standen 1/3/9/21, exposure en seed. Eigen pixelafmetingen schakelen naar Custom. Deze instellingen zijn beschikbaar via de setupconfiguratie; ze starten geen render. Validatie van de interne workerinstellingen: maximaal 6000 per as, 65536 samples per pixel en 32-bit seed. Spectrale kleurintegratie blijft onvoltooid; de workerdiagnose weigert alle standen behalve monochromatic.
+
+### §12: werkende interne workerpool
+
+`AccurateLensRenderPool.startDiagnostic(options, onProgress)` start 1–4 echte Web Workers voor een **uniforme monochrome radiantieplaat**, niet de geïmporteerde afbeelding. Het expliciete objectZ staat in lenseenheden; sensorafmetingen en sensoroffset staan in mm. De pool berekent tegels van 8×8 pixels, maximaal vier samples per pixel per taak, daarna nieuwe verfijningsrondes. Pixel-ID, sample-ID en seed bepalen een verschoven Halton-sequentie; tegelvolgorde en workeraantal veranderen de samples niet. De lens wordt eenmaal per worker opgebouwd, de tegelberichten bevatten geen volledige lenskopie. Extra glascatalogi kunnen expliciet worden meegegeven.
+
+Callbacks geven voortgang, ray attempts/s, elapsed time en een geschatte resterende tijd; na elke voltooide ronde kan `onPass` een progressief scalarbeeld ontvangen. Tijdschattingen zijn gebaseerd op gemeten doorvoer en omvatten startup. `cancel()` beëindigt ook actieve workers en retourneert een cancelled-resultaat. Fouten sluiten de pool. Resultaten gebruiken overdraagbare tegelbuffers en één Float32-accumulatievlak; geen opslag van alle stralen. De sombuffer is begrensd tot 128 MiB. Progressieve snapshots en het uiteindelijke resultaat gebruiken extra geheugen; dit is geen limiet op het totale browsergeheugen. Float32-accumulatie is een numerieke precisiebeperking die bij hoge sampleaantallen nog moet worden onderzocht.
+
+Nog geen render/cancel-knoppen, voortgangsbalk of chartpreview in de hoofdinterface: de pool wordt voorlopig via een aparte browsertest gecontroleerd. De bestaande setupmelding dat chart-rendering ontbreekt blijft terecht staan. GPU/WASM is niet geïmplementeerd; eerst de estimator, textuurkoppeling en referentievalidatie afmaken voordat een tweede compute-backend wordt overwogen.
+
+### Controle en openstaande punten
+
+`node scripts/check-radiometry.cjs`: bekende cos/pdf, correcte noemer met geblokkeerde samples, exposure-gains, Fresnel T=0.9216 voor twee normale lucht/glas-interfaces, Beer–Lambert, ontbrekende absorptiedata en de analytische geprojecteerde ruimtehoek van twee verschillende echte cirkelopeningen. Ook opsplitsing van een samplebereik in progressieve batches gecontroleerd.
+
+`http://localhost:8000/scripts/render-worker-smoke.html`: echte browserworkers, identieke resultaten met 1 en 3 workers, twee progressieve rondes, 100% voortgang, juiste ray counts, onmiddellijke annulering en foutdoorgifte bij niet-ondersteunde coating. Instellingen 960×640, 64 samples en 21 spectrale samples zijn onafhankelijk in de interface gecontroleerd. Alle bestaande tests blijven slagen.
+
+Openstaand: brontextuur en objectplaat koppelen aan de tileintegrator; spectrale kleurintegratie; verdere coating/polarisatieondersteuning; vergelijking van volledige lensverlichting met de bestaande relIllum; apertuur/exposurevalidatie over echte lenzen; zichtbare renderpreview/progress/cancel en langlopende stresstests. §10–§12 zijn daarmee niet als volledig afgerond aangemerkt.

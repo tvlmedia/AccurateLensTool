@@ -26,6 +26,10 @@ function traceBackward(system, wavelengthIndex, origin, direction, options = {})
   if (!(length > 0) || direction[2] >= 0) return fail('invalid-direction');
   const objectZ = options.objectZ === undefined ? (S.infinite ? NaN : -S.t0) : options.objectZ;
   if (!Number.isFinite(objectZ) || objectZ >= 0) return fail('invalid-object-plane');
+  if (!['none','bare'].includes(options.transmission || 'none')) return fail('unsupported-coating');
+  const alpha = options.absorb ? Xt(S) : null;
+  if (alpha && S.noAbs.length) return fail('missing-absorption-data');
+  let transmission = 1;
   let position = origin.slice(), ray = direction.map(v => v / length), opl = 0;
   const path = [position.slice()];
   for (let k = S.N - 1; k >= 1; k--) {
@@ -35,7 +39,8 @@ function traceBackward(system, wavelengthIndex, origin, direction, options = {})
     const nIn = Math.abs(S.n[k][w]), nOut = Math.abs(S.n[k-1][w]);
     position = position.map((v,i) => v + distance * ray[i]);
     opl += nIn * distance;
-    path.push(position.slice());
+    if (options.record !== false) path.push(position.slice());
+    if (alpha) transmission *= Math.exp(-alpha[k][w] * Math.abs(distance));
     if (!bn(S.ap[k], position[0], position[1])) return fail('clip', k);
     const surface = yn(S, k, position[0], position[1]);
     if (!surface) return fail('miss', k);
@@ -44,6 +49,12 @@ function traceBackward(system, wavelengthIndex, origin, direction, options = {})
     if (cosine < 0) {normal = normal.map(v => -v); cosine = -cosine;}
     const eta = nIn/nOut, discriminant = 1-eta*eta*(1-cosine*cosine);
     if (discriminant < 0) return fail('tir', k);
+    if (options.transmission === 'bare' && nIn !== nOut) {
+      const ct = Math.sqrt(discriminant);
+      const rs = (nIn*cosine-nOut*ct)/(nIn*cosine+nOut*ct);
+      const rp = (nOut*cosine-nIn*ct)/(nOut*cosine+nIn*ct);
+      transmission *= 1-(rs*rs+rp*rp)/2;
+    }
     const correction = Math.sqrt(discriminant)-eta*cosine;
     ray = ray.map((v,i) => eta*v+correction*normal[i]);
   }
@@ -53,6 +64,6 @@ function traceBackward(system, wavelengthIndex, origin, direction, options = {})
   position = position.map((v,i) => v+distance*ray[i]);
   opl += Math.abs(S.n[0][w])*distance;
   path.push(position.slice());
-  return {ok:true, x:position[0], y:position[1], z:position[2], L:ray[0], M:ray[1], N:ray[2], opl, path};
+  return {ok:true, x:position[0], y:position[1], z:position[2], L:ray[0], M:ray[1], N:ray[2], opl, transmission, path:options.record === false ? null : path};
 }
 const vs={traceBackward,version:"1.0.0",parseSeq:bt,parseZmx:Zt,parseLens:en,parseTable:Tt,buildSystem:Pe,writeSeq:ta,seqNotes:sa,writeTable:na,writeZmx:ia,tokenizeSeq:Wt,seidel:Bn,footprint:Un,setCatalog:Xs,setAbsorption:js,hasAbsorption:qs,glassK:mt,zmxGlass:gt,intersect:os,surfNormal:yn,addUserCatalog:Bs,findCatalogGlass:ge,glassIndex:je,glassSource:Vt,parseGlass:Xe,glassLabel:he,parseAGF:Vs,dispersionIndex:Ye,codevFormIndex:Ut,hartmannPrivate:Gt,fictIndex:at,parTrace:ve,traceRay:Ce,fieldState:ue,pupilRay:Pt,tracePupil:we,sag:Dt,summary:wn,spot:ms,rayFan:In,fieldCurves:En,mtf:bs,cutoff:Is,defaultFreqs:Es,layout:Wn,prescription:Hn,fieldLabel:An,pupilFunction:Ke,resamplePupil:Dn,autocorr:Qe,psf:Fn,encircled:xs,psfView:Cn,relIllum:Tn,relIllumJoin:ws,beamOmega:As,interfaceT:Rt,surfaceT:Nt,traceEP:Te,withFields:ke,fieldSweep:Je,mtfSweep:kn,wfeSweep:$n,spotSweep:zn,distortionGrid:Yn,lateralColor:Xn,focalShift:jn,apertureValue:_n,fieldsAs:Zn,zoomEntry:es,setZoomed:fn,insertSurface:Kn,insertLens:Qn,deleteSurface:Jn,deleteLens:Sn,setStop:ea,mediumAfter:kt,newSurface:De};typeof module<"u"&&module.exports?module.exports=vs:dt.LLE=vs})(typeof window<"u"?window:typeof self<"u"?self:this);

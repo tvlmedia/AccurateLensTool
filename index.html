@@ -278,6 +278,16 @@ No, R, d, nd, vd
       <p class="muted small">Select any camera preset or custom dimensions under Lens data → Sensor mode. This panel reads that same configuration.</p>
       <div class="tools"><label>Output width (px) <input id="simResX" type="number" min="1" max="6000" step="1" value="480"></label><label>Output height (px) <input id="simResY" type="number" min="1" max="6000" step="1" value="320"></label></div>
       <p class="muted small">Resolution and sensor dimensions are independent. If their aspect ratios differ, pixels represent rectangular sensor areas; the sensor gate is not resized to match the output.</p>
+      <h3>Render settings · preparation</h3>
+      <div class="tools">
+        <label>Resolution preset <select class="btn" id="simResolution"><option value="draft">480 × 320 — Draft</option><option value="preview">960 × 640 — Preview</option><option value="fullhd">1920 × 1280 — Full HD</option><option value="high">3000 × 2000 — High Resolution</option><option value="chart">6000 × 4000 — Full Chart Resolution</option><option value="custom">Custom</option></select></label>
+        <label>Ray samples <select class="btn" id="simSamplesPreset"><option>16</option><option>64</option><option>256</option><option>1024</option><option>4096</option><option value="custom">Custom</option></select></label>
+        <label>Samples per pixel <input id="simSamples" type="number" min="1" max="65536" step="1" value="16"></label>
+        <label>Spectral quality <select class="btn" id="simSpectral"><option value="monochromatic">Monochromatic — 1</option><option value="rgb">RGB Preview — 3</option><option value="spectral">Spectral — 9</option><option value="high">High Quality Spectral — 21</option></select></label>
+        <label>Exposure <select class="btn" id="simExposure"><option value="physical">Physical exposure (relative units)</option><option value="center">Center-normalized exposure</option><option value="auto">Global auto exposure</option></select></label>
+        <label>Sampling seed <input id="simSeed" type="number" min="0" max="4294967295" value="1" step="1"></label>
+      </div>
+      <p class="muted small">These are pending image-render settings. Colour integration and chart rendering are not connected yet. Physical exposure is relative: source radiance and camera response are not calibrated. Centre normalization requires a uniform-source centre reference; auto exposure changes overall brightness.</p>
       <h3>Focus &amp; aperture</h3>
       <p id="simOptics"></p>
       <div class="tools">
@@ -321,6 +331,8 @@ No, R, d, nd, vd
 <script src="js/engine.js?v=6a1d9ebccd"></script>
 <script src="js/tasks.js?v=6a1d9ebccd"></script>
 <script src="js/sensor.js?v=1"></script>
+<script src="js/render-core.js?v=1"></script>
+<script src="js/render-pool.js?v=1"></script>
 <script src="js/image-simulation.js?v=1"></script>
 <script src="js/app.js?v=6a1d9ebccd"></script>
 

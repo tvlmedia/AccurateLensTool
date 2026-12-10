@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><title>Render worker smoke tests</title>
+<h1>Render worker smoke tests</h1><pre id="result">Running actual browser workers…</pre>
+<script src="../data/glass.js"></script><script src="../data/sample.js"></script><script src="../js/engine.js"></script><script src="../js/render-core.js"></script><script src="../js/render-pool.js"></script>
+<script>
+(async()=>{
+const out=document.getElementById('result');
+try{
+ const lens=LLE.parseSeq(LL_SAMPLES[0].text);lens.surfaces[0].t=1000;
+ const options={lens,resolution:'custom',width:12,height:10,samples:8,spectral:'monochromatic',exposure:'physical',seed:42,sensor:{width:28.25,height:18.17},objectZ:-1000,baseUrl:new URL('../js/',location.href)};
+ let last=0,passes=0;
+ const progress=p=>{if(p.progress<last||p.progress>100||p.raysPerSecond<0)throw Error('Invalid progress');last=p.progress;};
+ const a=await AccurateLensRenderPool.startDiagnostic({...options,workers:1,onPass:p=>{passes++;if(![4,8].includes(p.samples))throw Error('Bad pass count');}},progress).promise;
+ if(last!==100||passes!==2||a.attempted!==960)throw Error('Incomplete progress');
+ const b=await AccurateLensRenderPool.startDiagnostic({...options,workers:3}).promise;
+ if(a.values.some((v,i)=>v!==b.values[i]))throw Error('Different values with different worker counts');
+ const pending=AccurateLensRenderPool.startDiagnostic({...options,samples:4096,workers:2});pending.cancel();const cancelled=await pending.promise;if(!cancelled.cancelled)throw Error('Cancellation failed');
+ let rejected=false;try{await AccurateLensRenderPool.startDiagnostic({...options,transmission:'unsupported'}).promise;}catch{rejected=true;}if(!rejected)throw Error('Unsupported coating accepted');
+ out.textContent='PASS: real workers, 1 vs 3 workers identical, progressive passes, progress 100%, ray counts, immediate cancellation, worker error propagation.\nDiagnostic only: uniform monochromatic radiance, not a chart image.';
+}catch(e){out.textContent='FAIL: '+e.stack;}
+})();
+</script>

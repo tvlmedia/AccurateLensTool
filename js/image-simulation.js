@@ -26,7 +26,7 @@ function planeUV(origin,direction,plane){
 function init({engine,getLens,getSensor,setAperture}){
  const el=id=>document.getElementById(id);let image=null,summary=null,sequence=0,lastDistanceUnit='m';
  const number=id=>Number(el(id).value),distance=()=>number('simDistance')*(el('simDistanceUnit').value==='m'?1000:1);
- function configuration(){return {distance:distance(),width:number('simWidth'),height:number('simHeight'),offsetX:number('simX'),offsetY:number('simY'),tiltX:number('simTiltX'),tiltY:number('simTiltY'),overscan:number('simOverscan'),background:el('simBackground').value,sensor:getSensor(),resolution:{width:number('simResX'),height:number('simResY')},sensorOffset:number('simFocusOffset')};}
+ function configuration(){return {distance:distance(),width:number('simWidth'),height:number('simHeight'),offsetX:number('simX'),offsetY:number('simY'),tiltX:number('simTiltX'),tiltY:number('simTiltY'),overscan:number('simOverscan'),background:el('simBackground').value,sensor:getSensor(),resolution:{width:number('simResX'),height:number('simResY')},sensorOffset:number('simFocusOffset'),render:{resolution:el('simResolution').value,width:number('simResX'),height:number('simResY'),samples:number('simSamples'),spectral:el('simSpectral').value,exposure:el('simExposure').value,seed:number('simSeed')}};}
  function lensAtDistance(){const lens=getLens();if(!lens)throw Error('Load a lens first');const copy=JSON.parse(JSON.stringify(lens)),scale={M:1,C:10,I:25.4}[copy.dim]||1;if(!positive(distance()))throw Error('Enter a positive finite object distance');copy.surfaces[0].t=distance()/scale;const sys=engine.buildSystem(copy,{zoom:Number(el('zoomSel').value)||0,firstOrderOnly:true});if(sys.errors.length)throw Error(sys.errors.join('; '));return {sys,scale};}
  function refreshParaxial(){if(el('simFocus').value==='paraxial'){try{const {sys,scale}=lensAtDistance();el('simFocusOffset').value=((sys.par.imgDist-sys.par.imgZ)*scale).toFixed(6);}catch(error){el('simMessage').textContent=error.message;}}}
  function update(){refreshParaxial();
@@ -49,6 +49,10 @@ function init({engine,getLens,getSensor,setAperture}){
  el('simDistance').addEventListener('input',refreshParaxial);
  el('simFocusOffset').addEventListener('input',()=>el('simFocus').value='manual');
  el('simApertureApply').addEventListener('click',()=>{const value=number('simAperture');if(!positive(value)){el('simMessage').textContent='Enter a positive f-number';return;}setAperture(value);el('simMessage').textContent='The prescription aperture specification was changed through the existing lens editor. Undo is available in Lens data. Explicit fixed clear apertures still apply.';});
+ el('simResolution').addEventListener('change',()=>{const size=root.AccurateLensRenderCore.resolutions[el('simResolution').value];if(size){el('simResX').value=size[0];el('simResY').value=size[1];}});
+ for(const id of ['simResX','simResY'])el(id).addEventListener('input',()=>el('simResolution').value='custom');
+ el('simSamplesPreset').addEventListener('change',()=>{if(el('simSamplesPreset').value!=='custom')el('simSamples').value=el('simSamplesPreset').value;});
+ el('simSamples').addEventListener('input',()=>el('simSamplesPreset').value='custom');
  document.addEventListener('accuratelens-sensor-change',update);update();
  return {update(value){summary=value;update();},configuration};
 }
