@@ -94,3 +94,23 @@ De workerpool gebruikt bericht-ID's, een lensversie, zoompositie en een catalogu
 ### Grenzen van deze audit
 
 Alle gevraagde architectuuronderdelen zijn in de bron geïnspecteerd. Geen nieuwe renderer, geen los lensmodel en geen wijziging aan runtimecode toegevoegd. Numerieke validatie van backward tracing, pupil-sampling, radiometrie en algemene tilt/decenter-systemen staat nog open. De bestaande tests controleren geen optische reciprociteit of vergelijking met Zemax/CODE V. Er is geen reden om die nauwkeurigheid nu al te claimen.
+
+## Specificatie §3 — eerste uitvoerbare bouwsteen
+
+Toegevoegd: experimentele `LLE.traceBackward(system, wavelengthIndex, origin, direction, options)` in de bestaande engine. Geen nieuwe UI, textuurimport of beeldrender. `origin` en `direction` zijn arrays van drie getallen; positie in lenseenheden in het eerste-vertexframe. De richting wordt genormaliseerd en moet naar negatieve Z wijzen. Begin op het ingestelde vlak `system.zpos[system.N]`, eventueel met een expliciet gekozen sensoroffset. Een eindige objectplaat gebruikt standaard z = −t0; bij een oneindig object moet een expliciete negatieve `options.objectZ` worden opgegeven.
+
+De straal doorloopt de optische oppervlakken in omgekeerde volgorde, gebruikt de bestaande snijder, normaal en apertuurtest, verwisselt de media bij refractie en eindigt op de objectplaat. Teruggegeven worden positie, richting, pad en optische padlengte; missers, clipping en totale interne reflectie zijn expliciete afwijzingen. Het voorschrift wordt niet gewijzigd. De API ondersteunt voorlopig alleen gecentreerde brekende systemen, inclusief door de bestaande engine beschreven asferen. Reflecties, diffractieve oppervlakken, algemene freeforms en tilt/decenter worden expliciet geweigerd. Geen transmissie, radiometrie, UV-sampling of fysiek nauwkeurigheidslabel toegevoegd.
+
+### Pupilbemonstering: vastgesteld vervolgwerk
+
+De stop is een echte opening tussen de lenzen; de uittreepupil is haar beeld door de achterste lensgroep. Het simpelweg verbinden van sensorpixels met punten op het stopvlak is dus geen geldige algemene samplingmethode. De aanwezige paraxiale uittreepupil is ook geen exacte veldafhankelijke zichtbare pupil.
+
+Voor een eerste referentieschatter is bemonstering van richtingen in de lensgerichte sensorhemisfeer bruikbaar: dat vereist geen aanname over een fysiek pupilvlak, maar zal veel stralen verspillen. Een efficiëntere voorstelverdeling kan later het laatste oppervlak of een begrensd vlak bemonsteren; dan moeten de omrekening van oppervlak-PDF naar ruimtehoek, eventuele meervoudige snijdingen en volledige ondersteuning van geldige bundels expliciet worden bewezen. Gebruik dit niet zonder referentievergelijking.
+
+Stop en alle relevante clear apertures bepalen via het werkelijke achterwaartse pad of een richting wordt doorgelaten. Niet-doorgelaten samples dragen nul bij. Geen normalisatie door alleen succesvolle stralen, geen per-pixel herstel van verloren pupiloppervlak. Veldafhankelijke pupilzichtbaarheid komt uit de getraceerde paden. Ray aiming kan later de efficiëntie verbeteren, maar mag geen extra belichting creëren of een geldige pupilregio uitsluiten.
+
+### Controle en grens
+
+`node scripts/check-backward.cjs`: 90 voorwaarts/achterwaarts-paden over vijf voorbeeldlenzen, drie golflengten, axiale en off-axis objectpunten en meerdere pupilposities. Posities komen overeen binnen 1e-6 lenseenheden, richtingcosinussen binnen 1e-9. Ook apertuurblokkade, ongeldige invoer, afwijzing van tilt/decenter en behoud van het voorschrift gecontroleerd. De bestaande voorwaartse tracer is hierbij de referentie, geen onafhankelijke fysische ground truth.
+
+De volledige twaalfstappen-pixelintegratie uit §3 staat nog open. Volgende kleine stap op verzoek: objectvlakcoördinaten naar UV en bilineaire textuursampling, met oriëntatietests; nog geen volledige beeldrender.
