@@ -31,3 +31,7 @@ node scripts/check.cjs
 ```
 
 Checks JavaScript syntax, local script dependencies, bundled sample parsing, and finite optical summaries and spot results. It does not establish accuracy against CODE V or OpticStudio.
+
+## Sensor mode
+
+Choose ALEXA Mini, Mini LF, GFX, VENICE, ALEXA 65, IMAX 15-perf, or a custom gate under **Lens data → Sensor mode**. Shows dimensions, crop factor, a gate preview and approximate FOV. Apply the sensor to set radial analysis fields; Undo restores the previous fields. See [sensor sources and limitations](SENSOR-SOURCES.md). Run `node scripts/check-sensor.cjs` for validation.

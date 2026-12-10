@@ -77,6 +77,22 @@ No, R, d, nd, vd
         <div class="ed-grid" id="wlEd"></div>
       </div>
     </div>
+    <div class="sec" id="sensorPanel">
+      <div class="lbl">Sensor mode</div>
+      <label for="sensorPreset">Camera / film format</label>
+      <select class="inp" id="sensorPreset" style="width:100%;margin:6px 0 10px"></select>
+      <div class="tools">
+        <label>Width (mm) <input class="inp num" id="sensorWidth" type="number" min="0.01" max="1000" step="0.01" style="width:90px"></label>
+        <label>Height (mm) <input class="inp num" id="sensorHeight" type="number" min="0.01" max="1000" step="0.01" style="width:90px"></label>
+      </div>
+      <p class="small" id="sensorMetrics"></p>
+      <p class="small" id="sensorFov"></p>
+      <canvas id="sensorPreview" role="img" aria-label="Selected sensor gate compared with a dashed 36 by 24 millimetre reference" style="width:100%;height:180px"></canvas>
+      <p class="muted small">Dashed frame: 36 × 24 mm. Sensor size alone does not establish lens coverage or corner illumination. Presets use the full gate; recording crops can be entered above.</p>
+      <button class="btn" id="sensorApply" type="button" disabled>Use sensor for analysis fields</button>
+      <p class="small" id="sensorStatus" role="status"></p>
+      <p class="small" id="sensorError" role="alert"></p>
+    </div>
     <div class="sec">
       <div class="lbl lbl-row"><span data-i18n="lbl_fields">Fields</span><span id="xDirBox"></span></div>
       <div class="ed-grid" id="fieldEd"></div>
@@ -266,6 +282,7 @@ No, R, d, nd, vd
 <script src="js/i18n.js?v=6a1d9ebccd"></script>
 <script src="js/engine.js?v=6a1d9ebccd"></script>
 <script src="js/tasks.js?v=6a1d9ebccd"></script>
+<script src="js/sensor.js?v=1"></script>
 <script src="js/app.js?v=6a1d9ebccd"></script>
 
 </html>
