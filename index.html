@@ -124,6 +124,7 @@ No, R, d, nd, vd
       <button class="tab" role="tab" data-tab="ri" aria-selected="false" data-i18n="tab_ri">Relative illumination</button>
       <button class="tab" role="tab" data-tab="seidel" aria-selected="false" data-i18n="tab_seidel">Seidel · Footprint</button>
       <button class="tab" role="tab" data-tab="glass" aria-selected="false" data-i18n="tab_glass">Glass</button>
+      <button class="tab" role="tab" data-tab="simulation" aria-selected="false">Image Simulation</button>
       <button class="tab" role="tab" data-tab="help" aria-selected="false" data-i18n="tab_help">Help</button>
     </nav>
     <div class="stats" id="stats" aria-label="Computed" data-i18n-aria="lbl_computed"><div class="stat key"><div class="k">EFL</div><div class="v">&nbsp;</div></div><div class="stat key"><div class="k">F/#</div><div class="v">&nbsp;</div></div><div class="stat"><div class="k" data-i18n="ap_NA">Image-space NA</div><div class="v">&nbsp;</div></div><div class="stat"><div class="k">EPD</div><div class="v">&nbsp;</div></div><div class="stat"><div class="k" data-i18n="kv_enp">Entrance pupil</div><div class="v">&nbsp;</div></div><div class="stat"><div class="k">BFL</div><div class="v">&nbsp;</div></div><div class="stat"><div class="k" data-i18n="stat_ttl">TTL (S1→image)</div><div class="v">&nbsp;</div></div><div class="stat key"><div class="k" data-i18n="stat_maxh">Max image height</div><div class="v">&nbsp;</div></div><div class="stat"><div class="k" data-i18n="stat_maxcra">Max CRA</div><div class="v">&nbsp;</div></div><button class="stat-tog" type="button" aria-expanded="false">+6</button></div>
@@ -250,6 +251,43 @@ No, R, d, nd, vd
       <div id="glassInfo"></div>
     </div>
 
+    <div class="pane" id="pane-simulation" role="tabpanel" hidden>
+      <h2>Image Simulation · Setup</h2>
+      <p class="note">Object-space setup only. Optical image rendering is not available yet. Focus offsets are pending render settings, not changes to lens elements.</p>
+      <h3>Source image &amp; physical object plane</h3>
+      <label>Source image (JPEG / PNG / WebP) <input id="simFile" type="file" accept="image/jpeg,image/png,image/webp"></label>
+      <p id="simSourceInfo"></p>
+      <canvas id="simSource" width="1" height="1" style="max-width:100%;height:auto" aria-label="Source texture preview, not an optical render"></canvas>
+      <div class="tools">
+        <label>Object distance <input id="simDistance" type="number" min="0.001" value="2" step="0.1"></label>
+        <label>Distance unit <select class="btn" id="simDistanceUnit"><option value="m">m</option><option value="mm">mm</option></select></label>
+        <label>Chart width (mm) <input id="simWidth" type="number" min="0.001" value="1000"></label>
+        <label>Chart height (mm) <input id="simHeight" type="number" min="0.001" value="666.6667"></label>
+        <label><input id="simAspect" type="checkbox" checked> Preserve image aspect ratio</label>
+        <label>Horizontal offset (mm) <input id="simX" type="number" value="0"></label>
+        <label>Vertical offset (mm) <input id="simY" type="number" value="0"></label>
+        <label>Plane tilt X (°) <input id="simTiltX" type="number" min="-89" max="89" value="0"></label>
+        <label>Plane tilt Y (°) <input id="simTiltY" type="number" min="-89" max="89" value="0"></label>
+        <label>Overscan (%) <input id="simOverscan" type="number" min="0" value="0"></label>
+        <label>Background <input id="simBackground" type="color" value="#000000"></label>
+        <button id="simFit" class="btn" type="button" disabled>Fit chart to sensor</button>
+      </div>
+      <p class="muted small">Distance is measured from the first lens vertex to the chart centre, towards the object. Offsets and dimensions use mm. Tilt rotates the physical plane about its centre; the source preview stays unwarped.</p>
+      <h3>Sensor &amp; output</h3>
+      <p id="simSensorSummary"></p>
+      <p class="muted small">Select any camera preset or custom dimensions under Lens data → Sensor mode. This panel reads that same configuration.</p>
+      <div class="tools"><label>Output width (px) <input id="simResX" type="number" min="1" max="6000" step="1" value="480"></label><label>Output height (px) <input id="simResY" type="number" min="1" max="6000" step="1" value="320"></label></div>
+      <p class="muted small">Resolution and sensor dimensions are independent. If their aspect ratios differ, pixels represent rectangular sensor areas; the sensor gate is not resized to match the output.</p>
+      <h3>Focus &amp; aperture</h3>
+      <p id="simOptics"></p>
+      <div class="tools">
+        <label>Focus position <select class="btn" id="simFocus"><option value="current">Current prescription plane</option><option value="paraxial">Paraxial focus at chart distance</option><option value="manual">Manual sensor offset</option><option disabled>Best on-axis focus — not implemented</option></select></label>
+        <label>Sensor offset (mm) <input id="simFocusOffset" type="number" value="0" step="0.01"></label>
+        <label>Lens f-number <input id="simAperture" type="number" min="0.01" value="2" step="0.1"></label><button class="btn" id="simApertureApply" type="button">Apply aperture to lens</button>
+      </div>
+      <p class="muted small">Positive offset moves the sensor in +Z from the prescribed image plane. Best-focus search and focus-sweep rendering are not implemented. Aperture Apply changes the existing lens specification and recalculates analyses; it does not apply image blur. No internal focusing motion is assumed.</p>
+      <p id="simMessage" role="status"></p>
+    </div>
     <div class="pane" id="pane-help" role="tabpanel" hidden>
       <div id="helpBox">
 <p><b>Lens</b> (LightOn Plus Lab) opens lens design files and checks their performance on computers without lens design software. All calculations run in this browser; your files are never uploaded.</p>
@@ -283,6 +321,7 @@ No, R, d, nd, vd
 <script src="js/engine.js?v=6a1d9ebccd"></script>
 <script src="js/tasks.js?v=6a1d9ebccd"></script>
 <script src="js/sensor.js?v=1"></script>
+<script src="js/image-simulation.js?v=1"></script>
 <script src="js/app.js?v=6a1d9ebccd"></script>
 
 </html>

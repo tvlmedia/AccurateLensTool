@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict');const setup=require('../js/image-simulation.js');
+assert.deepEqual(setup.sensorPixel(36,24,1,1,0,0),[0,0]);
+assert.deepEqual(setup.sensorPixel(36,24,2,2,0,0),[-9,6]);
+assert.deepEqual(setup.sensorPixel(72,48,2,2,0,0),[-18,12]);
+assert.throws(()=>setup.sensorPixel(36,24,0,2,0,0));
+const fit=setup.fitChart({width:36,height:24},1.5,-.05,10);
+assert(Math.abs(fit.width-792)<1e-10);assert(Math.abs(fit.height-528)<1e-10);
+assert.throws(()=>setup.fitChart({width:36,height:24},1.5,0));
+const plane={distance:1000,width:600,height:400};
+let hit=setup.planeUV([0,0,0],[0,0,-1],plane);assert.equal(hit.u,.5);assert.equal(hit.v,.5);
+hit=setup.planeUV([300,200,0],[0,0,-1],plane);assert.equal(hit.u,1);assert.equal(hit.v,0);
+assert.equal(setup.planeUV([400,0,0],[0,0,-1],plane).inside,false);
+assert.equal(setup.planeUV([0,0,0],[1,0,0],plane),null);
+assert.equal(setup.planeUV([0,0,0],[0,0,1],plane),null);
+hit=setup.planeUV([10,20,0],[0,0,-1],{...plane,offsetX:10,offsetY:20,tiltX:30,tiltY:20});assert(Math.abs(hit.u-.5)<1e-12);assert(Math.abs(hit.v-.5)<1e-12);
+console.log('Sensor pixel coordinates, paraxial chart fit, object plane tilt, offsets and UV orientation OK.');

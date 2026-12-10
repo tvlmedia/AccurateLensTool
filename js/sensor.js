@@ -37,14 +37,14 @@
       const k=Math.min((width-36)/Math.max(m.width,36),140/Math.max(m.height,24));
       ctx.strokeStyle='#8a94a5';ctx.setLineDash([5,4]);ctx.strokeRect((width-36*k)/2,(180-24*k)/2,36*k,24*k);ctx.setLineDash([]);ctx.fillStyle='rgba(240,178,50,.12)';ctx.fillRect((width-m.width*k)/2,(180-m.height*k)/2,m.width*k,m.height*k);ctx.strokeStyle='#dca01e';ctx.lineWidth=2;ctx.strokeRect((width-m.width*k)/2,(180-m.height*k)/2,m.width*k,m.height*k);
     }
-    function choose(){const p=presets.find(p=>p.id===select.value);if(p){w.value=p.width;h.value=p.height;}el('sensorStatus').textContent='';save();render();}
+    function choose(){const p=presets.find(p=>p.id===select.value);if(p){w.value=p.width;h.value=p.height;}el('sensorStatus').textContent='';save();render();document.dispatchEvent(new Event('accuratelens-sensor-change'));}
     select.addEventListener('change',choose);
-    for(const input of [w,h])input.addEventListener('input',()=>{select.value='custom';el('sensorStatus').textContent='';save();render();});
+    for(const input of [w,h])input.addEventListener('input',()=>{select.value='custom';el('sensorStatus').textContent='';save();render();document.dispatchEvent(new Event('accuratelens-sensor-change'));});
     el('sensorApply').addEventListener('click',()=>{const lens=getLens();if(!lens||!metrics(+w.value,+h.value,50)||!summary)return;apply(fields(+w.value,+h.value,lens.dim));el('sensorStatus').textContent='Analysis fields set to centre, 50% and 100% of the sensor half-diagonal. Undo restores the previous fields.';});
     select.value='mini';w.value=28.25;h.value=18.17;
     try{const saved=JSON.parse(localStorage.getItem('accuratelens-sensor'));if(saved&&metrics(saved.width,saved.height,50)&&(saved.id==='custom'||presets.some(p=>p.id===saved.id))){select.value=saved.id;w.value=saved.width;h.value=saved.height;}}catch{}
     window.addEventListener('resize',render);render();
-    return {update(value){summary=value||null;render();}};
+    return {getConfiguration(){const m=metrics(+w.value,+h.value,50);return m?{id:select.value,name:presets.find(p=>p.id===select.value)?.name||"Custom",width:m.width,height:m.height}:null;},update(value){summary=value||null;render();}};
   }
   const api={presets,metrics,fields,init};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.AccurateLensSensor=api;
