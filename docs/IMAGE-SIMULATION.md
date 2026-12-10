@@ -158,3 +158,22 @@ Geometrische tracing levert geen diffractie, interferentie, Airy-patronen of dif
 Een zichtbaar effect is geen validatie. Vergelijkingen vereisen gelijke golflengten, objectafstand, veld, aperturen, sensorpositie en coördinaatconventies, plus sampleconvergentie en vooraf gekozen foutmaten/toleranties. De bestaande voorwaartse analyses leveren interne consistentiecontroles; onafhankelijke referenties blijven nodig voor een bredere nauwkeurigheidsclaim.
 
 In dit blok zijn uitsluitend deze regels en de matrix toegevoegd. Er is geen renderer, filter of nieuw optisch effect geïmplementeerd en geen effect uit deze matrix als voltooid aangemerkt. De volledige §3-integratie blijft open. Volgende implementatiestap blijft een afzonderlijk klein blok op verzoek.
+
+## Specificatie §6 — blok 6a: spectrale voorbereiding
+
+Toegevoegd: losse interne module `js/spectral.js` (nog niet aangesloten op de interface of worker). De API `prepare(engine, lens, mode, options)` bouwt een renderkopie met de bestaande `buildSystem`- en glasdispersielogica. Het originele voorschrift blijft ongewijzigd. De door de engine gesorteerde golflengtelijst is leidend voor tracing; golflengten krijgen elk hun eigen brekingsindices en ray paths.
+
+| Modus-ID | Aantal | Eerste keuze voor de golflengten |
+| --- | --- | --- |
+| monochromatic | 1 | De referentiegolflengte van het voorschrift of expliciete referenceNm. |
+| rgb | 3 | 656.2725, 587.5618, 486.1327 nm; optische previewlijnen, geen gemeten RGB-sensorrespons. |
+| spectral | 9 | Middelpunten van 9 gelijke intervallen over 380–780 nm. |
+| high | 21 | Middelpunten van 21 gelijke intervallen over 380–780 nm. |
+
+De gekozen zichtbare band en discrete middelpuntsampling zijn expliciete benaderingen. `binWidthNm` geeft voor de 9/21-standen alleen de intervalbreedte, geen kleurgewicht. De gelijke `wtw`-waarden zijn engine-instellingen voor systeemopbouw; zij zijn geen vervanging van spectrale radiometrie, CIE-kleurmatching of sensorrespons. Catalogusextrapolatie en modelglaswaarschuwingen blijven beschikbaar. Bij ontbrekende golflengten in een exacte ontwerp-indextabel wordt gestopt in plaats van ongemerkt naar catalogusindices overgeschakeld.
+
+`srgbToLinear` en `linearToSrgb` implementeren de stukgewijze sRGB-transferfunctie, zie [W3C CSS Color 4](https://www.w3.org/TR/css-color-4/#color-conversion-code). Invoer voor de decoder is een genormaliseerde sRGB-component in [0,1]. Dit is geen omzetting van willekeurige ICC-, Display P3- of HDR-afbeeldingen; toekomstige import moet eerst expliciet naar sRGB converteren. De encoder clipt niet automatisch. Alpha en compositing moeten bij textuurimport afzonderlijk correct worden behandeld. Lichtbijdragen worden later uitsluitend in lineaire ruimte opgeteld.
+
+**Nog niet geïmplementeerd:** RGB-naar-spectrum, CIE/sensorintegratie, witpunt/illuminantbeleid, kleurbeeldrendering en importkleurbeheer. Daarom retourneert voorbereiding expliciet `colorIntegrationReady:false`. Een RGB-afbeelding bevat geen uniek fysiek spectrum: de toekomstige reconstructie wordt als benadering beschreven en getest op neutraliteit, kleurherstel, niet-negativiteit en convergentie. De 3-lijnenpreview mag niet als volwaardige spectrale kleurmeting worden gepresenteerd. Er zijn geen RGB-kanalen achteraf verschoven.
+
+`node scripts/check-spectral.cjs` controleert aantallen, sRGB-referentiewaarden en round trips, indices per oppervlak tegen de bestaande glas-API, behoud van het voorschrift, de indextabelbeveiliging en werkelijk verschillende achterwaartse paden bij verschillende golflengten. Alle bestaande tests blijven slagen. Geen claim dat §6 als geheel af is; dit is alleen de kleine voorbereidende bouwsteen 6a.
