@@ -17,3 +17,9 @@ console.log('Real geometric chart image: texture interpolation, physical inversi
 // Mixture PDF integral under an empty aperture must agree with the hemisphere reference.
 let integral=0;for(let i=0;i<32768;i++){const q=C.sample(1,i,42),h=R.lensDirection(E,S,[0,0,S.zpos[S.N]],q[2],q[3]);if(h.cosine>0)integral+=h.cosine/h.pdf;}
 assert(Math.abs(integral/32768-Math.PI)<.04);console.log('Full-support cone/hemisphere mixture integrates the sensor hemisphere cosine to pi.');
+const G=require('../js/image-geometry.js');c.AccurateLensGeometry=G;
+const boxed=G.frame(sensor,12,12,{match:false,mode:'letterbox'});
+const boxedResult=R.tile(E,S,{...job,width:12,height:12,tile:{x:0,y:0,width:12,height:12},geometry:boxed,sampleCount:32},texture);
+for(let y=0;y<2;y++)for(let x=0;x<12;x++){const i=y*12+x;assert.equal(boxedResult.data[i],0);assert.equal(boxedResult.acceptance[i],0);assert.equal(boxedResult.reference[i],0);}
+assert.equal(boxedResult.attempted,12*12*32);
+console.log('Real chart integrator respects letterbox mask, including its registered reference, without tracing outside the sensor.');

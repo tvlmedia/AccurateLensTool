@@ -1,10 +1,10 @@
 /* Relative radiometry and deterministic sampling. No RGB image renderer. */
 (function(root){
 'use strict';
-const resolutions={draft:[480,320],preview:[960,640],fullhd:[1920,1280],high:[3000,2000],chart:[6000,4000]};
+const resolutions={draft:[480,320],preview:[960,640],fullhd:[1920,1280],high:[1920,1280],ultra:[3840,2560],reference:[6000,4000],chart:[6000,4000]};
 function settings(value){
- const r={...value};if(resolutions[r.resolution]) [r.width,r.height]=resolutions[r.resolution];
- for(const [key,max] of [['width',6000],['height',6000],['samples',65536]])if(!Number.isInteger(r[key])||r[key]<1||r[key]>max)throw Error(`Invalid ${key}`);
+ const r={...value};if(!r.geometry&&resolutions[r.resolution]) [r.width,r.height]=resolutions[r.resolution];
+ for(const [key,max] of [['width',6000],['height',12000],['samples',65536]])if(!Number.isInteger(r[key])||r[key]<1||r[key]>max)throw Error(`Invalid ${key}`);
  if(!['monochromatic','rgb','spectral','high'].includes(r.spectral))throw Error('Invalid spectral mode');
  if(!['physical','center','auto'].includes(r.exposure))throw Error('Invalid exposure mode');
  if(!Number.isInteger(r.seed)||r.seed<0||r.seed>4294967295)throw Error('Invalid seed');
@@ -38,7 +38,8 @@ function diagnosticTile(engine,S,job){
   const px=tile.x+x,py=tile.y+y,pixel=py*width+px;let sum=0,sum2=0,passed=0;
   for(let n=sampleStart;n<sampleStart+sampleCount;n++){
    const q=sample(pixel,n,seed),h=hemisphere(q[2],q[3]);
-   const origin=[((px+q[0])/width-.5)*sensor.width/scale,(.5-(py+q[1])/height)*sensor.height/scale,S.zpos[S.N]+sensorOffset/scale];
+   const point=job.geometry?root.AccurateLensGeometry.sensorPoint(job.geometry,px+q[0],py+q[1]):[((px+q[0])/width-.5)*sensor.width,(.5-(py+q[1])/height)*sensor.height];if(!point){attempted++;continue;}
+   const origin=[point[0]/scale,point[1]/scale,S.zpos[S.N]+sensorOffset/scale];
    const result=engine.traceBackward(S,S.ref,origin,h.direction,{objectZ,transmission:job.transmission||'none',absorb:!!job.absorb,record:false});attempted++;
    if(result.ok){accepted++;passed++;const value=contribution({cosine:h.cosine,pdf:h.pdf,transmission:result.transmission,nSensor:Math.abs(S.n[S.N-1][S.ref]),nObject:Math.abs(S.n[0][S.ref])});sum+=value;sum2+=value*value;}
    else if(!['clip','miss','tir','object-plane-miss'].includes(result.why))throw Error(result.why);

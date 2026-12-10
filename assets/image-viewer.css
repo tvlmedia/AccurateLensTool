@@ -1,0 +1,16 @@
+.image-viewer{border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--panel)}
+.viewer-toolbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px}
+.viewer-toolbar label{font-size:12px}.viewer-toolbar .btn{font-size:12px;padding:5px 8px}
+.viewer-stage{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:8px;height:420px;min-height:220px;background:#101216}
+.viewer-viewport{position:relative;min-width:0;min-height:0;overflow:hidden;background:repeating-conic-gradient(#20242a 0 25%,#252a31 0 50%) 0/20px 20px;touch-action:none;cursor:grab}
+.viewer-viewport.dragging{cursor:grabbing}
+.viewer-label{position:absolute;left:8px;top:8px;background:#111b;color:#fff;padding:3px 6px;font-size:11px;z-index:5;pointer-events:none}
+.viewer-viewport canvas{display:block}
+.viewer-stage[data-mode=render],.viewer-stage[data-mode=original],.viewer-stage[data-mode=ab]{grid-template-columns:1fr}
+.viewer-stage[data-mode=split]>.viewer-viewport{position:absolute;inset:0}
+.viewer-pixel-grid{position:absolute;pointer-events:none;z-index:3;background-image:linear-gradient(to right,#ffffff66 1px,transparent 1px),linear-gradient(to bottom,#ffffff66 1px,transparent 1px)}
+#viewerDivider{position:absolute;z-index:7;background:#f0b232;touch-action:none}
+#viewerDivider.vertical{width:3px;height:100%;cursor:ew-resize}
+#viewerDivider.horizontal{height:3px;width:100%;cursor:ns-resize}
+.image-viewer:fullscreen{box-sizing:border-box;display:flex;flex-direction:column;background:#151920;color:#eee;width:100vw;height:100vh;padding:12px}
+.image-viewer:fullscreen .viewer-stage{flex:1;height:auto}.image-viewer:fullscreen .viewer-toolbar{flex:none}

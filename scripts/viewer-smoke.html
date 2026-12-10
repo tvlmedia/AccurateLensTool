@@ -1,0 +1,37 @@
+<!doctype html><meta charset="utf-8"><title>Physical viewer regression tests</title><link rel="stylesheet" href="../assets/image-viewer.css"><style>body{background:#151920;color:#eee;font:14px system-ui;margin:16px}.image-viewer{--line:#555;--panel:#20252c}.btn{padding:5px}#report{white-space:pre-wrap}</style><h1>Physical viewer regression tests</h1><pre id="report">Running…</pre><section id="imageViewer" class="image-viewer">
+          <div class="viewer-toolbar">
+            <label>Compare <select class="btn" id="viewerCompare"><option value="side">Side by side</option><option value="render">Render only</option><option value="original">Original / reference only</option><option value="ab">A/B toggle</option><option value="split">Split comparison</option></select></label>
+            <label>Reference <select class="btn" id="viewerReference"><option value="original">Untouched original</option><option value="registered">Registered paraxial projection</option></select></label>
+            <button class="btn" id="viewerAB" type="button">A / B</button><label>Split <select class="btn" id="viewerSplitDirection"><option value="vertical">Vertical</option><option value="horizontal">Horizontal</option></select></label>
+            <label><input id="viewerLinked" type="checkbox" checked> Linked navigation</label>
+            <button class="btn" id="viewerFit" type="button">Fit viewport</button><button class="btn" id="viewerWidth" type="button">Fit width</button><button class="btn" id="viewerHeight" type="button">Fit height</button>
+            <button class="btn" id="viewerOut" type="button" aria-label="Zoom out">−</button><label>Zoom % <input class="inp" id="diagZoom" type="number" min="1" max="1600" step="10" value="100" style="width:75px"></label><button class="btn" id="viewerIn" type="button" aria-label="Zoom in">+</button>
+            <button class="btn" id="diagOne" type="button">1:1 pixels</button><button class="btn" id="viewerReset" type="button">Reset view</button><button class="btn" id="viewerFullscreen" type="button">Fullscreen</button>
+            <label><input id="viewerNearest" type="checkbox"> Nearest-neighbor inspection</label><label><input id="viewerGrid" type="checkbox"> Pixel grid (800%+)</label><label><input id="diagUpright" type="checkbox" checked> Upright display</label><button class="btn" id="diagExport" type="button" disabled>Export PNG</button>
+          </div>
+          <div id="imageViewerStage" class="viewer-stage" data-mode="side">
+            <div class="viewer-viewport" id="sourceViewport"><span class="viewer-label" id="sourceViewerLabel">Untouched original source</span><canvas id="simSource" width="1" height="1" aria-label="Untouched original source image"></canvas></div>
+            <div class="viewer-viewport" id="renderViewport"><span class="viewer-label">Optical output</span><canvas id="diagCanvas" width="1" height="1" aria-label="Rendered optical image"></canvas></div>
+            <div id="viewerDivider" role="separator" aria-label="Drag comparison divider"></div>
+          </div>
+          <p id="viewerInspect" class="small" aria-live="off">Move over a pixel to inspect it. Drag to pan; wheel or trackpad pinch to zoom at the cursor.</p>
+          <p class="muted small">Registered reference uses a paraxial central projection onto the same physical sensor coordinates, including chart tilt and offsets; it is an ideal geometric approximation, not an independently stretched original. Untouched original remains separately available. Linked navigation uses normalized image coordinates when resolutions differ. Export retains the original render raster, never the zoomed viewport.</p>
+        </section><script src="../js/image-geometry.js"></script><script src="../js/image-viewer.js"></script><script>
+(async()=>{try{
+ const G=AccurateLensGeometry,source=document.getElementById('simSource'),output=document.getElementById('diagCanvas');
+ source.width=200;source.height=300;const sc=source.getContext('2d');sc.fillStyle='white';sc.fillRect(0,0,200,300);sc.strokeStyle='black';sc.beginPath();sc.arc(100,150,60,0,2*Math.PI);sc.stroke();
+ const frame=G.frame({width:28.25,height:18.17},240,160);output.width=frame.width;output.height=frame.height;const oc=output.getContext('2d'),pixels=oc.createImageData(frame.width,frame.height);
+ for(let y=0;y<frame.height;y++)for(let x=0;x<frame.width;x++){const q=G.sensorPoint(frame,x+.5,y+.5),i=(y*frame.width+x)*4,v=Math.abs(Math.hypot(...q)-5)<.1||Math.abs(q[0])<.05||Math.abs(q[1])<.05?0:255;pixels.data[i]=pixels.data[i+1]=pixels.data[i+2]=v;pixels.data[i+3]=255;}oc.putImageData(pixels,0,0);
+ const viewer=AccurateLensImageViewer.init({output,source});viewer.sourceChanged();viewer.begin();viewer.update({frame,referencePixels:pixels});
+ const hash=()=>{const a=oc.getImageData(0,0,output.width,output.height).data;let h=0;for(const b of a)h=(Math.imul(h,31)+b)>>>0;return h;};
+ const initial=hash(),width=output.width,height=output.height;
+ const click=id=>document.getElementById(id).click(),change=(id,value)=>{const e=document.getElementById(id);e.value=value;e.dispatchEvent(new Event('change'));};
+ click('viewerIn');click('viewerIn');const transform=output.style.transform;viewer.update({frame,referencePixels:pixels});if(output.style.transform!==transform)throw Error('Progressive update reset navigation');
+ change('diagZoom','800');document.getElementById('viewerGrid').checked=true;document.getElementById('viewerGrid').dispatchEvent(new Event('change'));if(document.querySelector('#renderViewport .viewer-pixel-grid').style.display!=='block')throw Error('Pixel grid missing');
+ for(const mode of ['render','original','ab','split','side']){change('viewerCompare',mode);await new Promise(r=>requestAnimationFrame(r));}
+ change('viewerCompare','ab');click('viewerAB');click('viewerAB');change('viewerCompare','split');change('viewerSplitDirection','horizontal');click('viewerFit');
+ if(hash()!==initial||output.width!==width||output.height!==height)throw Error('Viewer changed raw rendered pixels');
+ const imageWidth=output.width*frame.pixelAspect,aspect=imageWidth/output.height;if(Math.abs(aspect-28.25/18.17)>1e-12)throw Error('Physical aspect lost');
+ document.getElementById('report').textContent='PASS: identity circles/grid, portrait untouched source, matched physical aspect, progressive navigation preserved, pixel grid, all comparison modes, raw pixels unchanged by navigation. No optical engine loaded in this test.';
+}catch(e){document.getElementById('report').textContent='FAIL: '+e.stack;}})();
+</script>

@@ -1,5 +1,5 @@
 /* Dedicated experimental throughput worker; existing analysis workers untouched. */
-importScripts('../data/glass.js','../data/absorb.js','engine.js','render-core.js','image-simulation.js','chart-render.js');
+importScripts('../data/glass.js','../data/absorb.js','engine.js','image-geometry.js','render-core.js','image-simulation.js','chart-render.js');
 let system=null,texture=null,kind="diagnostic";
 self.onmessage=event=>{
  const m=event.data;
@@ -18,8 +18,8 @@ self.onmessage=event=>{
   }else if(m.type==='tile'){
    if(!system)throw Error('Worker not initialized');
    const result=kind==='chart'?self.AccurateLensChartRender.tile(self.LLE,system,m.job,texture):self.AccurateLensRenderCore.diagnosticTile(self.LLE,system,m.job);
-   if(!result.throughput)result.throughput=result.data.slice();
-   self.postMessage({type:'tile',result},[result.data.buffer,result.squares.buffer,result.acceptance.buffer,result.throughput.buffer]);
+   if(!result.throughput)result.throughput=result.data.slice();if(!result.reference)result.reference=new Float32Array(result.data.length);
+   self.postMessage({type:'tile',result},[result.data.buffer,result.squares.buffer,result.acceptance.buffer,result.throughput.buffer,result.reference.buffer]);
   }else throw Error('Unknown render message');
  }catch(error){self.postMessage({type:'error',error:error.message});}
 };

@@ -6,8 +6,8 @@ function startDiagnostic(options,onProgress=()=>{}){
  if(s.spectral!=='monochromatic')throw Error('Geometric rendering supports only monochromatic tracing; colour integration is not implemented');
  if(!Number.isFinite(s.objectZ)||s.objectZ>=0)throw Error('Finite negative objectZ in lens units required');
  if(!s.sensor||![s.sensor.width,s.sensor.height].every(v=>Number.isFinite(v)&&v>0))throw Error('Valid sensor required');
- if(s.width*s.height*16>512*1024*1024)throw Error('Diagnostic accumulation exceeds 512 MiB limit');
- const warnings=new Set(),workers=[],sum=new Float32Array(s.width*s.height),squares=new Float32Array(sum.length),acceptance=new Float32Array(sum.length),throughput=new Float32Array(sum.length),tiles=C.tiles(s.width,s.height,8);
+ if(s.width*s.height*20>512*1024*1024)throw Error('Diagnostic accumulation exceeds 512 MiB limit');
+ const warnings=new Set(),workers=[],sum=new Float32Array(s.width*s.height),squares=new Float32Array(sum.length),acceptance=new Float32Array(sum.length),throughput=new Float32Array(sum.length),reference=new Float32Array(sum.length),tiles=C.tiles(s.width,s.height,8);
  const count=Math.max(1,Math.min(s.kind==='chart'?2:4,Math.trunc(s.workers||((navigator.hardwareConcurrency||2)-1))));
  const start=performance.now();let next=0,pass=0,completed=0,attempted=0,accepted=0,settled=false,resolve,reject;
  const promise=new Promise((a,b)=>{resolve=a;reject=b;});
@@ -17,9 +17,9 @@ function startDiagnostic(options,onProgress=()=>{}){
   if(settled)return;
   if(next>=tiles.length)return;
   const tile=tiles[next++],sampleCount=Math.min(4,s.samples-pass);
-  worker.postMessage({type:'tile',job:{tile,sampleStart:pass,sampleCount,width:s.width,height:s.height,sensor:s.sensor,sensorOffset:s.sensorOffset||0,objectZ:s.objectZ,seed:s.seed,plane:s.plane,backgroundRadiance:s.backgroundRadiance,transmission:s.transmission,absorb:s.absorb}});
+  worker.postMessage({type:'tile',job:{tile,sampleStart:pass,sampleCount,width:s.width,height:s.height,sensor:s.sensor,sensorOffset:s.sensorOffset||0,objectZ:s.objectZ,seed:s.seed,plane:s.plane,geometry:s.geometry,backgroundRadiance:s.backgroundRadiance,transmission:s.transmission,absorb:s.absorb}});
  }
- function snapshot(){return {warnings:[...warnings],throughput:Float32Array.from(throughput,v=>v/pass),values:Float32Array.from(sum,v=>v/pass),acceptance:Float32Array.from(acceptance,v=>v/pass),standardError:Float32Array.from(sum,(v,i)=>pass>1?Math.sqrt(Math.max(0,(squares[i]-v*v/pass)/(pass-1))/pass):0),samples:pass,width:s.width,height:s.height};}
+ function snapshot(){return {reference:Float32Array.from(reference,v=>v/pass),warnings:[...warnings],throughput:Float32Array.from(throughput,v=>v/pass),values:Float32Array.from(sum,v=>v/pass),acceptance:Float32Array.from(acceptance,v=>v/pass),standardError:Float32Array.from(sum,(v,i)=>pass>1?Math.sqrt(Math.max(0,(squares[i]-v*v/pass)/(pass-1))/pass):0),samples:pass,width:s.width,height:s.height};}
  function report(result){
   const elapsed=Math.max(.001,(performance.now()-start)/1000),total=s.width*s.height*s.samples;
   onProgress({progress:attempted/total*100,raysPerSecond:attempted/elapsed,etaSeconds:attempted?elapsed*(total-attempted)/attempted:null,attempted,accepted,samplesCompleted:pass,tile:result?.tile,elapsedSeconds:elapsed});
@@ -32,7 +32,7 @@ function startDiagnostic(options,onProgress=()=>{}){
    if(message.type==='error'){fail(Error(message.error));return;}
    if(message.type==='ready'){for(const warning of message.warnings||[])warnings.add(warning);dispatch(worker);return;}
    if(message.type!=='tile')throw Error('Unknown worker response');
-   const r=message.result;for(let y=0;y<r.tile.height;y++)for(let x=0;x<r.tile.width;x++){const i=(r.tile.y+y)*s.width+r.tile.x+x,j=y*r.tile.width+x;sum[i]+=r.data[j];squares[i]+=r.squares[j];acceptance[i]+=r.acceptance[j];throughput[i]+=r.throughput[j];}
+   const r=message.result;for(let y=0;y<r.tile.height;y++)for(let x=0;x<r.tile.width;x++){const i=(r.tile.y+y)*s.width+r.tile.x+x,j=y*r.tile.width+x;sum[i]+=r.data[j];squares[i]+=r.squares[j];acceptance[i]+=r.acceptance[j];throughput[i]+=r.throughput[j];reference[i]+=r.reference[j];}
    attempted+=r.attempted;accepted+=r.accepted;completed++;
    if(completed===tiles.length){
     pass+=r.sampleCount;report(r);

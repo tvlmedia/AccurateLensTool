@@ -2,7 +2,8 @@
 (function(root){
 'use strict';
 function init({getLens,getConfiguration,getTexture}){
- const el=id=>document.getElementById(id);let active=null,last=null,zoom=1,sequence=0,preparing=false,autoTimer=null,lastFingerprint=null;
+ const el=id=>document.getElementById(id);let active=null,last=null,sequence=0,preparing=false,autoTimer=null,lastFingerprint=null;
+ const viewer=root.AccurateLensImageViewer.init({output:el('diagCanvas'),source:el('simSource'),inspect:(x,y)=>{if(!last)return 'No render buffer';const rawX=el('diagUpright').checked?last.width-1-x:x,rawY=el('diagUpright').checked?last.height-1-y:y;const point=last.geometry?root.AccurateLensGeometry.sensorPoint(last.geometry,rawX+.5,rawY+.5):null;const value=last.values[rawY*last.width+rawX];return `Pixel ${x}, ${y} · raw sensor pixel ${rawX}, ${rawY} · ${point?`sensor ${point[0].toFixed(4)}, ${point[1].toFixed(4)} mm`:'letterbox / no sensor coordinate'} · linear relative luminance ${value.toPrecision(6)}`;}});
  function message(text){el('diagStatus').textContent=text;}
  function cancel(){if(active||preparing){if(active)active.cancel();active=null;preparing=false;sequence++;el('diagCancel').disabled=true;el('diagRun').disabled=false;message('Cancelled. Any preview is incomplete.');}}
  function draw(){
@@ -22,14 +23,15 @@ function init({getLens,getConfiguration,getTexture}){
    const sourceIndex=el('diagUpright').checked?values.length-1-i:i;const linear=Math.max(0,values[sourceIndex]*gain),encoded=linear<=.0031308?12.92*linear:1.055*Math.pow(linear,1/2.4)-.055;
    const byte=Math.round(Math.min(1,encoded)*255);image.data[4*i]=image.data[4*i+1]=image.data[4*i+2]=byte;image.data[4*i+3]=255;
   }
-  context.putImageData(image,0,0);cv.style.width=last.width*zoom+'px';cv.style.height=last.height*zoom+'px';
+  context.putImageData(image,0,0);
+  const referenceImage=context.createImageData(cv.width,cv.height);
+  for(let i=0;i<values.length;i++){const j=el('diagUpright').checked?values.length-1-i:i,v=Math.max(0,last.reference?.[j]||0),e=v<=.0031308?12.92*v:1.055*Math.pow(v,1/2.4)-.055,b=Math.round(Math.min(1,e)*255);referenceImage.data[i*4]=referenceImage.data[i*4+1]=referenceImage.data[i*4+2]=b;referenceImage.data[i*4+3]=255;}
+  viewer.update({frame:last.geometry,referencePixels:referenceImage,referenceAvailable:last.kind==='chart'});
   el('diagLegend').textContent=view==='image'?`Geometric monochrome image · ${last.exposure} relative exposure · linear-light luminance source approximation`:view==='irradiance'?`Relative irradiance · ${last.exposure} exposure · display gain ${gain.toPrecision(4)} · display clips above white`:view==='acceptance'?'Ray acceptance: black = 0%, white = 100%':(last.samples<2?'Insufficient samples for a variation indicator.':'Sampling variation indicator, normalized to this preview maximum. QMC samples are correlated: this is not a statistical confidence interval.');
   el('diagExport').disabled=false;
  }
  el('diagView').addEventListener('change',draw);el('diagUpright').addEventListener('change',draw);el('simApproach').addEventListener('change',()=>{cancel();el('diagView').value=el('simApproach').value==='chart'?'image':'irradiance';});
- el('diagZoom').addEventListener('change',()=>{zoom=Number(el('diagZoom').value);draw();});
- el('diagOne').addEventListener('click',()=>{zoom=1;el('diagZoom').value='1';draw();});
- el('diagExport').addEventListener('click',()=>{if(!last)return;el('diagCanvas').toBlob(blob=>{if(!blob)return;const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`AccurateLens-${last.kind==='chart'?'geometric-chart':'diagnostic'}-${el('diagView').value}-${last.complete?'complete':'partial'}.png`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);},'image/png');});
+ el('diagExport').addEventListener('click',()=>{if(!last)return;const snapshot=last,view=el('diagView').value;el('diagCanvas').toBlob(async blob=>{if(!blob)return;const raw=new Uint8Array(await blob.arrayBuffer()),frame=snapshot.geometry,bytes=frame?root.AccurateLensGeometry.pngPhysical(raw,frame.pitchX,frame.pitchY):raw;const url=URL.createObjectURL(new Blob([bytes],{type:'image/png'})),a=document.createElement('a');a.href=url;a.download=`AccurateLens-${snapshot.kind==='chart'?'geometric-chart':'diagnostic'}-${view}-${snapshot.complete?'complete':'partial'}.png`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);},'image/png');});
  el('diagCancel').addEventListener('click',cancel);
  el('diagTransmission').addEventListener('change',()=>invalidate());
  el('diagRun').addEventListener('click',async()=>{
@@ -42,14 +44,15 @@ function init({getLens,getConfiguration,getTexture}){
    if(!Number.isFinite(configuration.distance)||configuration.distance<=0||!Number.isFinite(configuration.sensorOffset))throw Error('Invalid object distance or sensor offset');
    const copy=JSON.parse(JSON.stringify(lens)),scale={M:1,C:10,I:25.4}[copy.dim]||1;copy.surfaces[0].t=configuration.distance/scale;
    el('diagRun').disabled=true;el('diagCancel').disabled=false;el('diagProgress').value=0;last=null;el('diagExport').disabled=true;el('diagCanvas').getContext('2d').clearRect(0,0,el('diagCanvas').width,el('diagCanvas').height);
+   viewer.begin();
    message(kind==='chart'?'Preparing the source in linear light…':'Tracing a uniform monochromatic source…');
    preparing=kind==='chart';const texture=kind==='chart'?await getTexture():null;preparing=false;if(token!==sequence)return;
    active=root.AccurateLensRenderPool.startDiagnostic({...settings,kind,texture,plane:configuration,backgroundRadiance:background(configuration.background),lens:copy,zoom:Number(el('zoomSel').value)||0,catalogs:readCatalogs(),sensor:configuration.sensor,sensorOffset:configuration.sensorOffset,objectZ:-configuration.distance/scale,transmission:el('diagTransmission').value,
-    onPass:pass=>{if(token!==sequence)return;last={...pass,kind,exposure:settings.exposure,complete:false};draw();}},p=>{
+    onPass:pass=>{if(token!==sequence)return;last={...pass,kind,geometry:settings.geometry,exposure:settings.exposure,complete:false};draw();}},p=>{
      if(token!==sequence)return;el('diagProgress').value=p.progress;el('diagStats').textContent=`${p.progress.toFixed(1)}% · ${Math.round(p.raysPerSecond).toLocaleString()} ray attempts/s · ${p.attempted.toLocaleString()} attempts · ETA ${p.etaSeconds===null?'—':p.etaSeconds.toFixed(1)+' s'}`;
     });
    const result=await active.promise;if(token!==sequence)return;active=null;
-   if(!result.cancelled){last={...result,kind,exposure:settings.exposure,complete:true};draw();message(kind==='chart'?'Geometric chart render complete. Monochrome; no diffraction. Accuracy is limited to the supported lens model.':'Uniform-source diagnostic complete.');}
+   if(!result.cancelled){last={...result,kind,geometry:settings.geometry,exposure:settings.exposure,complete:true};draw();message(kind==='chart'?'Geometric chart render complete. Monochrome; no diffraction. Accuracy is limited to the supported lens model.':'Uniform-source diagnostic complete.');}
   }catch(error){if(token===sequence)message(error.message);}
   finally{if(token===sequence){active=null;preparing=false;el('diagRun').disabled=false;el('diagCancel').disabled=true;}}
  });
@@ -59,12 +62,12 @@ function init({getLens,getConfiguration,getTexture}){
  document.addEventListener('input',event=>{if(event.target.closest('#pane-simulation')&&!event.target.closest('#diagnosticOutput'))invalidate();});
  document.addEventListener('change',event=>{if(event.target.closest('#pane-simulation')&&!event.target.closest('#diagnosticOutput'))invalidate();});
  function invalidate(){
-  const fingerprint=JSON.stringify({lens:getLens(),configuration:getConfiguration(),transmission:el('diagTransmission').value});
+  let fingerprint;try{fingerprint=JSON.stringify({lens:getLens(),configuration:getConfiguration(),transmission:el('diagTransmission').value});}catch(error){cancel();message(error.message);return;}
   if(fingerprint===lastFingerprint)return;
   cancel();if(last){last.complete=false;el('diagExport').disabled=true;message('Settings changed; the shown image is stale. Render again.');}
   if(el('diagAuto').checked){clearTimeout(autoTimer);autoTimer=setTimeout(()=>{if(!active&&!preparing)el('diagRun').click();},750);}
  }
- return {invalidate};
+ return {invalidate,sourceChanged:()=>viewer.sourceChanged()};
 }
 root.AccurateLensDiagnostics={init};
 })(typeof window!=='undefined'?window:globalThis);
