@@ -57,3 +57,7 @@ Run all automated checks with `npm test`; run the actual-browser worker checks a
 ## Physical image geometry and viewer
 
 Output defaults to the sensor aspect ratio (ALEXA Mini: 960×617 for a 960 px width). Disable matching to choose letterbox, a centred sensor crop, or explicit non-square pixel sampling. The viewer supports Fit, cursor zoom, drag-pan, fullscreen, A/B, registered split comparisons, linked navigation and pixel inspection. PNG exports the full original raster with physical pixel metadata, independently of zoom or pan. See [viewer decisions, tests and limitations](docs/IMAGE-VIEWER.md).
+
+## Physical Bokeh Test Bench
+
+Build `20261211-bokeh1` adds a separate **Bokeh Simulator** workspace: direct monochrome 3D point/disk-emitter tracing, six physical scenes, independent source/focus distances, physical stop controls, progressive workers, A/B configuration capture, linear diagnostics, directional pupil visibility and metadata-bearing PNG export. Sensor changes retain physical lens/source geometry. See [the implementation and validation report](docs/BOKEH-TEST-BENCH.md) and [browser benchmark](docs/BOKEH-BROWSER-BENCHMARK.json). Independent LensSim comparison remains pending; this is an experimental test bench with explicitly bounded support, not a certification of physical accuracy.

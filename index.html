@@ -101,7 +101,7 @@ No, R, d, nd, vd
     </div>
     <div class="sec">
       <div class="lbl" style="display:flex;justify-content:space-between"><span data-i18n="lbl_lensdata">Lens data</span><span class="muted small" id="unitNote"></span></div>
-      <section id="apertureManagement" class="note"><p class="small">Build 20261211-apertures3 · Sensor field changes preserve current physical openings.</p>
+      <section id="apertureManagement" class="note"><p class="small">Build 20261211-bokeh1 · Sensor field changes preserve current physical openings.</p>
         <div class="tools"><label>Aperture management <select class="btn" id="apertureMode"><option value="auto">Auto Aperture Mode</option><option value="fixed">Fixed Aperture Mode</option></select></label><button class="btn primary" id="apertureLock" type="button">Lock Current Apertures</button><button class="btn" id="apertureUnlock" type="button">Unlock inferred apertures</button><button class="btn" id="apertureUndo" type="button" disabled>Undo aperture / lens change</button></div>
         <p id="apertureBanner"></p><p class="muted small">First-order and Seidel values are paraxial and do not establish coverage. Selected-field image heights are not an image-circle measurement. PSF/MTF and spot statistics normalize transmitted samples/energy; use relative illumination or physical-exposure rendering to measure light loss. Chief-ray aiming is an unclipped mathematical reference; final physical rays are clipped.</p><p class="muted small">Unlock releases only locks created from Auto, except STOP. Imported and manually entered physical apertures are retained. Individual Auto controls intentionally clear that surface's explicit opening.</p>
         <div class="tools"><button class="btn" id="apertureCalculate" type="button">Calculate Required Apertures</button><label>Safety margin <select class="btn" id="apertureMarginPreset"><option value="0">0%</option><option value="2">2%</option><option value="5">5%</option><option value="10">10%</option><option value="custom">Custom</option></select></label><label>Margin % <input id="apertureMargin" type="number" min="0" max="100" value="0" step="0.1" style="width:75px"></label><button class="btn" id="apertureApply" type="button" disabled>Apply Required Apertures…</button></div>
@@ -135,6 +135,7 @@ No, R, d, nd, vd
       <button class="tab" role="tab" data-tab="ri" aria-selected="false" data-i18n="tab_ri">Relative illumination</button>
       <button class="tab" role="tab" data-tab="seidel" aria-selected="false" data-i18n="tab_seidel">Seidel · Footprint</button>
       <button class="tab" role="tab" data-tab="glass" aria-selected="false" data-i18n="tab_glass">Glass</button>
+      <button class="tab" role="tab" data-tab="bokeh" aria-selected="false">Bokeh Simulator</button>
       <button class="tab" role="tab" data-tab="simulation" aria-selected="false">Image Simulation</button>
       <button class="tab" role="tab" data-tab="help" aria-selected="false" data-i18n="tab_help">Help</button>
     </nav>
@@ -348,6 +349,41 @@ No, R, d, nd, vd
       </section>
 
     </div>
+
+    <div class="pane" id="pane-bokeh" role="tabpanel" hidden>
+      <h3>Physical Bokeh Test Bench · monochrome</h3>
+      <p class="note">Direct 3D source-to-sensor tracing of the loaded prescription. No artificial bokeh masks, swirl or blur. Experimental: independent LensSim comparison remains pending. Mechanical effects require defined apertures.</p>
+      <p id="bkLens" class="small"></p>
+      <fieldset><legend>Physical scene · millimeters</legend><div class="tools">
+        <label>Scene <select id="bkScene" class="btn"><option value="point">Single Point Source</option><option value="grid">Bokeh Grid</option><option value="frame">Bokeh Frame</option><option value="corridor">Depth Corridor</option><option value="foreground">Foreground and Background</option><option value="random">Random Practicals</option></select></label>
+        <button id="bkFit" class="btn">Fit scene to sensor explicitly</button>
+      </div><div class="tools">
+        <label>Columns <input id="bkCols" type="number" value="1" min="1" max="100"></label><label>Rows <input id="bkRows" type="number" value="1" min="1" max="100"></label><label>Border rows/columns <input id="bkBorder" type="number" value="6" min="1" max="100"></label>
+        <label>Horizontal spacing mm <input id="bkSpacingX" type="number" value="400" min="0"></label><label>Vertical spacing mm <input id="bkSpacingY" type="number" value="400" min="0"></label>
+        <label>Source distance mm <input id="bkDistance" type="number" value="10000" min="1"></label><label>Source diameter mm <input id="bkDiameter" type="number" value="5" min="0" step="0.1"></label><label>Relative source intensity <input id="bkIntensity" type="number" value="1" min="0" step="0.1"></label>
+      </div><details><summary>Single source position</summary><div class="tools"><label>Position preset <select id="bkPosition" class="btn"><option value="center">Optical center</option><option value="mid">Mid-field</option><option value="horizontal">Horizontal edge</option><option value="vertical">Vertical edge</option><option value="corner">Sensor corner</option></select></label><button class="btn" id="bkPlace">Place source explicitly</button><label>X mm <input id="bkPointX" type="number" value="0"></label><label>Y mm <input id="bkPointY" type="number" value="0"></label></div></details>
+      <details><summary>Depth / foreground-background / random controls</summary><div class="tools">
+        <label>Near / foreground distance mm <input id="bkNear" type="number" value="1000" min="1"></label><label>Far / background distance mm <input id="bkFar" type="number" value="10000" min="1"></label><label>Corridor depth step mm <input id="bkDepthStep" type="number" value="1000" min="0"></label>
+        <label>Foreground X offset mm <input id="bkFrontX" type="number" value="-800"></label><label>Foreground Y offset mm <input id="bkFrontY" type="number" value="0"></label><label>Background Y offset mm <input id="bkBackY" type="number" value="0"></label><label>Background X offset mm <input id="bkBackX" type="number" value="800"></label><label>Foreground intensity <input id="bkFrontIntensity" type="number" value="1" min="0" step="0.1"></label><label>Background intensity <input id="bkBackIntensity" type="number" value="1" min="0" step="0.1"></label>
+      </div></details><p class="small">Black background. Emitters are uniform planar disks with isotropic relative radiant intensity; diameter 0 is a point. Intensity is total per emitter, held constant as diameter changes. Random scene spans the configured spacing/depth range, sizes 0.5–1.5× and intensities 0.25–1.75×. Sensor changes never refit this scene.</p></fieldset>
+      <fieldset><legend>Physical camera</legend><div class="tools">
+        <label>Focus mode <select id="bkFocusMode" class="btn"><option value="paraxial">Paraxial focus at distance</option><option value="current">Current prescribed sensor plane</option><option value="manual">Current plane + manual offset</option><option value="best">Best sampled on-axis focus</option></select></label>
+        <label>Focus distance mm <input id="bkFocusDistance" type="number" value="2000" min="1"></label><label>Sensor offset mm <input id="bkSensorOffset" type="number" value="0" step="0.01"></label>
+        <label>F-number override (0 = loaded stop) <input id="bkFNumber" type="number" value="0" min="0" step="0.1"></label><label>Wavelength nm <input id="bkWavelength" type="number" value="587.5618" min="380" max="780" step="0.1"></label>
+        <label>Transmission <select id="bkTransmission" class="btn"><option value="none">Ignore Fresnel losses explicitly</option><option value="bare">Bare interfaces · scalar Fresnel</option></select></label><label><input id="bkAbsorb" type="checkbox"> Known glass absorption (missing data stops render)</label>
+      </div><p class="small">Uses shared sensor presets/custom dimensions and physical aperture definitions from Lens data. Focus changes the sensor plane in an immutable render copy; no internal lens group movement is invented. Auto openings are frozen from loaded fields before changing conjugates and reported as estimates.</p></fieldset>
+      <fieldset><legend>Render and comparison</legend><div class="tools">
+        <label>Width px <input id="bkWidth" type="number" value="480" min="16" max="6000"></label><label>Height px (0 = sensor aspect) <input id="bkHeight" type="number" value="0" min="0" max="6000"></label><label>Attempts per source <input id="bkSamples" type="number" value="4096" min="16" max="1048576"></label><label>Workers <input id="bkWorkers" type="number" value="2" min="1" max="8"></label><label>Seed <input id="bkSeed" type="number" value="42" min="0" max="4294967295"></label>
+        <label>Exposure <select id="bkExposure" class="btn"><option value="auto">Global auto · mean 0.18</option><option value="physical">Relative physical · fixed gain</option></select></label><label>Global gain <input id="bkGain" type="number" value="1" min="0.000000001" step="0.1"></label>
+        <button id="bkRun" class="btn primary">Render bokeh</button><button id="bkCancel" class="btn" disabled>Cancel</button><button id="bkCapture" class="btn" disabled>Store current as A</button><button id="bkConfigExport" class="btn" disabled>Export configuration JSON</button>
+      </div><div class="tools"><label><input id="bkLockExposure" type="checkbox" checked> Lock exposure to A</label><label><input id="bkLockScene" type="checkbox" checked> Lock scene to A</label><label><input id="bkLockSeed" type="checkbox" checked> Lock seed to A</label><label><input id="bkLockCamera" type="checkbox"> Lock focus/camera position to A</label></div>
+      <p class="small">A stores the complete prescription, source geometry, camera, sensor, sampling, wavelength, transmission, raw image and display gain. Locks apply when starting B and are reported. Exposure is global; sources are never normalized individually.</p></fieldset>
+      <progress id="bkProgress" max="100" value="0" style="width:100%" aria-label="Bokeh render progress"></progress><p id="bkStats" class="small"></p><p id="bkStatus" role="status">No bokeh render yet.</p><p id="bkWarnings" class="note"></p>
+      <div id="bkViewerMount"></div>
+      <fieldset><legend>Source diagnostics</legend><div class="tools"><label>Source index (zero-based) <input id="bkSelected" type="number" value="0" min="0"></label><label><input id="bkOverlay" type="checkbox"> Selected-source centroid / covariance ellipse overlay</label></div><p class="small">Selected-source isolation and pupil samples are accumulated during rendering. Change the source index and render again. Overlay is separate from the linear buffer and PNG.</p><pre id="bkMetrics" style="white-space:pre-wrap"></pre><canvas id="bkPupil" width="420" height="300" aria-label="Selected source pupil visibility"></canvas><p class="small">Object-side directional pupil visibility: ray intersections with the first-surface vertex plane, in mm. Green = transmitted, red = rejected. This is a sampled visibility map, not a physical stop silhouette or exact pupil conjugate; out-of-plot samples are counted.</p><canvas id="bkProfile" width="420" height="180" aria-label="Selected source radial intensity profile"></canvas></fieldset>
+      <p class="small">Metric definitions, validation and unsupported phenomena: docs/BOKEH-TEST-BENCH.md. No diffraction, scattering, ghost paths, unknown housing or measured coating stacks are simulated.</p>
+    </div>
+
     <div class="pane" id="pane-help" role="tabpanel" hidden>
       <div id="helpBox">
 <p><b>Lens</b> (LightOn Plus Lab) opens lens design files and checks their performance on computers without lens design software. All calculations run in this browser; your files are never uploaded.</p>
@@ -377,20 +413,26 @@ No, R, d, nd, vd
 
 <script src="data/glass.js?v=6a1d9ebccd"></script>
 <script src="data/sample.js?v=6a1d9ebccd"></script>
-<script src="js/i18n.js?v=20261211-apertures3"></script>
-<script src="js/engine.js?v=20261211-apertures3"></script>
-<script src="js/tasks.js?v=20261211-apertures3"></script>
-<script src="js/sensor.js?v=20261211-apertures3"></script>
-<script src="js/image-geometry.js?v=20261211-apertures3"></script>
-<script src="js/render-core.js?v=20261211-apertures3"></script>
-<script src="js/render-pool.js?v=20261211-apertures3"></script>
-<script src="js/spectral.js?v=20261211-apertures3"></script>
-<script src="js/image-viewer.js?v=20261211-apertures3"></script>
-<script src="js/diagnostic-output.js?v=20261211-apertures3"></script>
-<script src="js/focus-search.js?v=20261211-apertures3"></script>
-<script src="js/image-simulation.js?v=20261211-apertures3"></script>
-<script src="js/apertures.js?v=20261211-apertures3"></script>
-<script src="js/aperture-ui.js?v=20261211-apertures3"></script>
-<script src="js/app.js?v=20261211-apertures3"></script>
+<script src="js/i18n.js?v=20261211-bokeh1"></script>
+<script src="js/engine.js?v=20261211-bokeh1"></script>
+<script src="js/tasks.js?v=20261211-bokeh1"></script>
+<script src="js/sensor.js?v=20261211-bokeh1"></script>
+<script src="js/image-geometry.js?v=20261211-bokeh1"></script>
+<script src="js/render-core.js?v=20261211-bokeh1"></script>
+<script src="js/render-pool.js?v=20261211-bokeh1"></script>
+<script src="js/spectral.js?v=20261211-bokeh1"></script>
+<script src="js/image-viewer.js?v=20261211-bokeh1"></script>
+<script src="js/diagnostic-output.js?v=20261211-bokeh1"></script>
+<script src="js/focus-search.js?v=20261211-bokeh1"></script>
+<script src="js/image-simulation.js?v=20261211-bokeh1"></script>
+<script src="js/apertures.js?v=20261211-bokeh1"></script>
+<script src="js/aperture-ui.js?v=20261211-bokeh1"></script>
+<script src="js/bokeh-core.js?v=20261211-bokeh1"></script>
+<script src="js/bokeh-scenes.js?v=20261211-bokeh1"></script>
+<script src="js/bokeh-pool.js?v=20261211-bokeh1"></script>
+<script src="js/bokeh-metrics.js?v=20261211-bokeh1"></script>
+<script src="js/bokeh-export.js?v=20261211-bokeh1"></script>
+<script src="js/bokeh-ui.js?v=20261211-bokeh1"></script>
+<script src="js/app.js?v=20261211-bokeh1"></script>
 
 </html>

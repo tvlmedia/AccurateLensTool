@@ -1,10 +1,10 @@
 /* CSS-only navigation over existing canvases. No optical-engine calls. */
 (function(root){
 'use strict';
-function init({output,source,inspect=()=>null}){
- const el=id=>document.getElementById(id),stage=el('imageViewerStage'),reference=document.createElement('canvas');reference.id='simRegisteredReference';
+function init({output,source,inspect=()=>null,scope=null}){
+ const el=id=>scope?scope.querySelector('[data-viewer-id="'+id+'"]'):document.getElementById(id),stage=el('imageViewerStage'),reference=document.createElement('canvas');reference.id=scope?'bokehRegisteredReference':'simRegisteredReference';
  const sourceHost=el('sourceViewport'),renderHost=el('renderViewport');let syncing=false,mode='side',ab=false,linked=true,drag=null,orientation='vertical',divider=50;
- const panes=[];let outputFrame=null,hasReference=false;
+ const panes=[];let outputFrame=null,comparisonFrame=null,hasReference=false;
  function pane(host,canvas){
   const grid=document.createElement('div');grid.className='viewer-pixel-grid';host.append(grid);
   const p={host,canvas,grid,state:{x:0,y:0,scale:1},par:1,fitPending:true,manual:false};panes.push(p);
@@ -44,7 +44,7 @@ function init({output,source,inspect=()=>null}){
  function chooseSource(){
   if(el('viewerReference').value==='registered'&&!hasReference)el('viewerReference').value='original';const registered=el('viewerReference').value==='registered';const canvas=registered?reference:source;
   if(sourcePane.canvas!==canvas){sourcePane.canvas.style.display='none';sourcePane.canvas=canvas;sourceHost.append(canvas);canvas.style.display='block';}
-  sourcePane.par=registered?(outputFrame?.pixelAspect||1):1;
+  sourcePane.par=registered?(comparisonFrame?.pixelAspect||outputFrame?.pixelAspect||1):1;
   el('sourceViewerLabel').textContent=registered?'Registered paraxial reference · same sensor grid':'Untouched original source';fit(sourcePane);
  }
  el('viewerReference').addEventListener('change',chooseSource);
@@ -66,7 +66,7 @@ function init({output,source,inspect=()=>null}){
  return {
   begin(){renderPane.fitPending=true;},
   sourceChanged(){chooseSource();if(sourcePane.canvas===source)fit(sourcePane);},
-  update({frame,referencePixels,referenceAvailable=true}){outputFrame=frame;hasReference=referenceAvailable&&!!referencePixels;el('viewerReference').querySelector('option[value=registered]').disabled=!hasReference;el('viewerAB').disabled=!hasReference;if(!hasReference&&sourcePane.canvas===reference){el('viewerReference').value='original';chooseSource();}if(!hasReference&&(mode==='ab'||mode==='split')){el('viewerCompare').value='render';el('viewerCompare').dispatchEvent(new Event('change'));}for(const value of ['ab','split'])el('viewerCompare').querySelector(`option[value=${value}]`).disabled=!hasReference;renderPane.par=frame?.pixelAspect||1;if(referencePixels){reference.width=output.width;reference.height=output.height;reference.getContext('2d').putImageData(referencePixels,0,0);}sourcePane.par=sourcePane.canvas===reference?renderPane.par:1;
+  update({frame,referenceFrame=frame,referencePixels,referenceAvailable=true}){outputFrame=frame;comparisonFrame=referenceFrame;hasReference=referenceAvailable&&!!referencePixels;el('viewerReference').querySelector('option[value=registered]').disabled=!hasReference;el('viewerAB').disabled=!hasReference;if(!hasReference&&sourcePane.canvas===reference){el('viewerReference').value='original';chooseSource();}if(!hasReference&&(mode==='ab'||mode==='split')){el('viewerCompare').value='render';el('viewerCompare').dispatchEvent(new Event('change'));}for(const value of ['ab','split'])el('viewerCompare').querySelector(`option[value=${value}]`).disabled=!hasReference;renderPane.par=frame?.pixelAspect||1;if(referencePixels){reference.width=output.width;reference.height=output.height;reference.getContext('2d').putImageData(referencePixels,0,0);}sourcePane.par=sourcePane.canvas===reference?(comparisonFrame?.pixelAspect||renderPane.par):1;
    if(renderPane.fitPending){fit(renderPane);renderPane.fitPending=false;if(linked)link(renderPane);}else paint(renderPane);
    paint(sourcePane);
   },

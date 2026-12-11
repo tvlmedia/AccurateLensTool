@@ -1,0 +1,135 @@
+{
+  "status": "complete",
+  "date": "2026-12-11T16:37:49.114Z",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+  "hardwareConcurrency": 14,
+  "scope": "Browser workers, cold worker startup + tracing/accumulation; no viewer/diagnostic drawing. Buffer estimate excludes engine/worker heaps. Heap is optional main-page JS heap only.",
+  "rows": [
+    {
+      "sources": 1,
+      "workers": 1,
+      "attempted": 4096,
+      "accepted": 501,
+      "ms": 32.80000001192093,
+      "attemptsPerSecond": 124878.04873510175,
+      "acceptedPerSecond": 15274.390238351069,
+      "workerTraceMs": 5.999999940395355,
+      "estimatedBufferBytes": 1384448,
+      "heap": 17553294
+    },
+    {
+      "sources": 1,
+      "workers": 2,
+      "attempted": 4096,
+      "accepted": 501,
+      "ms": 28.099999964237213,
+      "attemptsPerSecond": 145765.124740675,
+      "acceptedPerSecond": 17829.181517353067,
+      "workerTraceMs": 5,
+      "estimatedBufferBytes": 1384448,
+      "heap": 17553294
+    },
+    {
+      "sources": 1,
+      "workers": 4,
+      "attempted": 4096,
+      "accepted": 501,
+      "ms": 28.900000035762787,
+      "attemptsPerSecond": 141730.1036308421,
+      "acceptedPerSecond": 17335.640116956027,
+      "workerTraceMs": 5.300000011920929,
+      "estimatedBufferBytes": 1384448,
+      "heap": 21164962
+    },
+    {
+      "sources": 21,
+      "workers": 1,
+      "attempted": 86016,
+      "accepted": 10512,
+      "ms": 89.19999998807907,
+      "attemptsPerSecond": 964304.9328642982,
+      "acceptedPerSecond": 117847.53364803646,
+      "workerTraceMs": 63.39999985694885,
+      "estimatedBufferBytes": 1384448,
+      "heap": 13636987
+    },
+    {
+      "sources": 21,
+      "workers": 2,
+      "attempted": 86016,
+      "accepted": 10512,
+      "ms": 61.30000001192093,
+      "attemptsPerSecond": 1403197.3896129297,
+      "acceptedPerSecond": 171484.5024136337,
+      "workerTraceMs": 67.99999970197678,
+      "estimatedBufferBytes": 1417216,
+      "heap": 15478458
+    },
+    {
+      "sources": 21,
+      "workers": 4,
+      "attempted": 86016,
+      "accepted": 10512,
+      "ms": 55.80000001192093,
+      "attemptsPerSecond": 1541505.376014764,
+      "acceptedPerSecond": 188387.09673394714,
+      "workerTraceMs": 82.00000017881393,
+      "estimatedBufferBytes": 1482752,
+      "heap": 17422111
+    },
+    {
+      "sources": 117,
+      "workers": 1,
+      "attempted": 479232,
+      "accepted": 58696,
+      "ms": 311.7999999523163,
+      "attemptsPerSecond": 1536985.247188227,
+      "acceptedPerSecond": 188248.87751435666,
+      "workerTraceMs": 275.20000010728836,
+      "estimatedBufferBytes": 1384448,
+      "heap": 25504267
+    },
+    {
+      "sources": 117,
+      "workers": 2,
+      "attempted": 479232,
+      "accepted": 58696,
+      "ms": 181.19999998807907,
+      "attemptsPerSecond": 2644768.212094526,
+      "acceptedPerSecond": 323929.35984471045,
+      "workerTraceMs": 299.9000001549721,
+      "estimatedBufferBytes": 1417216,
+      "heap": 23439367
+    },
+    {
+      "sources": 117,
+      "workers": 4,
+      "attempted": 479232,
+      "accepted": 58696,
+      "ms": 119.39999997615814,
+      "attemptsPerSecond": 4013668.3425099943,
+      "acceptedPerSecond": 491591.28988040576,
+      "workerTraceMs": 349.6000003814697,
+      "estimatedBufferBytes": 1482752,
+      "heap": 30590451
+    }
+  ],
+  "convergence": [
+    {
+      "samples": 65536,
+      "relativeEnergy": 1,
+      "l1Relative": 0
+    },
+    {
+      "samples": 4096,
+      "relativeEnergy": 0.9978962999628781,
+      "l1Relative": 0.0884791486202207
+    },
+    {
+      "samples": 16384,
+      "relativeEnergy": 1.0003712411830237,
+      "l1Relative": 0.024625665140453012
+    }
+  ],
+  "serialParallelMaxDelta": 0
+}

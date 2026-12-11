@@ -25,7 +25,7 @@ function startDiagnostic(options,onProgress=()=>{}){
   onProgress({progress:attempted/total*100,raysPerSecond:attempted/elapsed,etaSeconds:attempted?elapsed*(total-attempted)/attempted:null,attempted,accepted,samplesCompleted:pass,tile:result?.tile,elapsedSeconds:elapsed});
  }
  for(let i=0;i<count;i++){
-  const worker=new Worker(new URL('render-worker.js?v=20261211-apertures3',s.baseUrl||new URL('js/',document.baseURI)));workers.push(worker);
+  const worker=new Worker(new URL('render-worker.js?v=20261211-bokeh1',s.baseUrl||new URL('js/',document.baseURI)));workers.push(worker);
   worker.onerror=e=>fail(Error(e.message||'Render worker failed'));
   worker.onmessage=e=>{try{
    const message=e.data;if(settled)return;
