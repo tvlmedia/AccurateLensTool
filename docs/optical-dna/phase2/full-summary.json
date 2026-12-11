@@ -1,0 +1,347 @@
+{
+  "name": "full",
+  "workers": 2,
+  "planningMs": 143.34450000000652,
+  "totalMs": 51519.23391600003,
+  "serializationMs": 27951.519082999963,
+  "contextConstructionMs": 1620.405081999983,
+  "opticalAndContractMs": 80811.736293,
+  "workerStartupMs": 2.5745420000166632,
+  "quality": {
+    "by": {
+      "aperture": {
+        "2": {
+          "calculation_failed": 120,
+          "cancelled": 0,
+          "insufficient_sampling": 302,
+          "invalid_geometry": 0,
+          "not_evaluated": 54,
+          "unconverged": 831,
+          "unsupported": 0,
+          "valid": 2357
+        },
+        "4": {
+          "calculation_failed": 50,
+          "cancelled": 0,
+          "insufficient_sampling": 461,
+          "invalid_geometry": 0,
+          "not_evaluated": 50,
+          "unconverged": 128,
+          "unsupported": 0,
+          "valid": 544
+        },
+        "2.8": {
+          "calculation_failed": 40,
+          "cancelled": 0,
+          "insufficient_sampling": 111,
+          "invalid_geometry": 0,
+          "not_evaluated": 41,
+          "unconverged": 267,
+          "unsupported": 0,
+          "valid": 774
+        }
+      },
+      "category": {
+        "aberrations": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 0,
+          "unsupported": 0,
+          "valid": 1365
+        },
+        "bokeh": {
+          "calculation_failed": 210,
+          "cancelled": 0,
+          "insufficient_sampling": 874,
+          "invalid_geometry": 0,
+          "not_evaluated": 145,
+          "unconverged": 487,
+          "unsupported": 0,
+          "valid": 2184
+        },
+        "firstOrder": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 0,
+          "unsupported": 0,
+          "valid": 84
+        },
+        "illumination": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 390,
+          "unsupported": 0,
+          "valid": 0
+        },
+        "mtf": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 348,
+          "unsupported": 0,
+          "valid": 42
+        },
+        "psf": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 1,
+          "unsupported": 0,
+          "valid": 0
+        }
+      },
+      "field": {
+        "center": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 36,
+          "invalid_geometry": 0,
+          "not_evaluated": 30,
+          "unconverged": 86,
+          "unsupported": 0,
+          "valid": 397
+        },
+        "diagonal-0.25": {
+          "calculation_failed": 50,
+          "cancelled": 0,
+          "insufficient_sampling": 30,
+          "invalid_geometry": 0,
+          "not_evaluated": 19,
+          "unconverged": 81,
+          "unsupported": 0,
+          "valid": 285
+        },
+        "diagonal-0.5": {
+          "calculation_failed": 70,
+          "cancelled": 0,
+          "insufficient_sampling": 32,
+          "invalid_geometry": 0,
+          "not_evaluated": 6,
+          "unconverged": 87,
+          "unsupported": 0,
+          "valid": 270
+        },
+        "diagonal-0.75": {
+          "calculation_failed": 60,
+          "cancelled": 0,
+          "insufficient_sampling": 32,
+          "invalid_geometry": 0,
+          "not_evaluated": 3,
+          "unconverged": 84,
+          "unsupported": 0,
+          "valid": 286
+        },
+        "diagonal-1": {
+          "calculation_failed": 30,
+          "cancelled": 0,
+          "insufficient_sampling": 175,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 61,
+          "unsupported": 0,
+          "valid": 200
+        },
+        "horizontal-0.25": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 36,
+          "invalid_geometry": 0,
+          "not_evaluated": 21,
+          "unconverged": 110,
+          "unsupported": 0,
+          "valid": 298
+        },
+        "horizontal-0.5": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 36,
+          "invalid_geometry": 0,
+          "not_evaluated": 9,
+          "unconverged": 126,
+          "unsupported": 0,
+          "valid": 294
+        },
+        "horizontal-0.75": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 39,
+          "invalid_geometry": 0,
+          "not_evaluated": 6,
+          "unconverged": 120,
+          "unsupported": 0,
+          "valid": 300
+        },
+        "horizontal-1": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 178,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 60,
+          "unsupported": 0,
+          "valid": 227
+        },
+        "vertical-0.25": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 36,
+          "invalid_geometry": 0,
+          "not_evaluated": 21,
+          "unconverged": 114,
+          "unsupported": 0,
+          "valid": 294
+        },
+        "vertical-0.5": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 36,
+          "invalid_geometry": 0,
+          "not_evaluated": 21,
+          "unconverged": 115,
+          "unsupported": 0,
+          "valid": 293
+        },
+        "vertical-0.75": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 36,
+          "invalid_geometry": 0,
+          "not_evaluated": 9,
+          "unconverged": 124,
+          "unsupported": 0,
+          "valid": 296
+        },
+        "vertical-1": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 172,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 58,
+          "unsupported": 0,
+          "valid": 235
+        }
+      },
+      "focus": {
+        "800": {
+          "calculation_failed": 40,
+          "cancelled": 0,
+          "insufficient_sampling": 93,
+          "invalid_geometry": 0,
+          "not_evaluated": 18,
+          "unconverged": 282,
+          "unsupported": 0,
+          "valid": 782
+        },
+        "1500": {
+          "calculation_failed": 140,
+          "cancelled": 0,
+          "insufficient_sampling": 675,
+          "invalid_geometry": 0,
+          "not_evaluated": 109,
+          "unconverged": 676,
+          "unsupported": 0,
+          "valid": 2100
+        },
+        "3000": {
+          "calculation_failed": 30,
+          "cancelled": 0,
+          "insufficient_sampling": 106,
+          "invalid_geometry": 0,
+          "not_evaluated": 18,
+          "unconverged": 268,
+          "unsupported": 0,
+          "valid": 793
+        }
+      },
+      "wavelength": {
+        "486.1": {
+          "calculation_failed": 60,
+          "cancelled": 0,
+          "insufficient_sampling": 291,
+          "invalid_geometry": 0,
+          "not_evaluated": 49,
+          "unconverged": 419,
+          "unsupported": 0,
+          "valid": 1224
+        },
+        "587.5618": {
+          "calculation_failed": 130,
+          "cancelled": 0,
+          "insufficient_sampling": 286,
+          "invalid_geometry": 0,
+          "not_evaluated": 47,
+          "unconverged": 402,
+          "unsupported": 0,
+          "valid": 1179
+        },
+        "656.3": {
+          "calculation_failed": 20,
+          "cancelled": 0,
+          "insufficient_sampling": 297,
+          "invalid_geometry": 0,
+          "not_evaluated": 49,
+          "unconverged": 405,
+          "unsupported": 0,
+          "valid": 1272
+        }
+      }
+    },
+    "calculation_failed": 210,
+    "cancelled": 0,
+    "completedMeasurements": 6130,
+    "insufficient_sampling": 874,
+    "invalid_geometry": 0,
+    "meaning": "Numerical result counts, not optical quality or match percentage",
+    "not_evaluated": 145,
+    "opticalResponseDescriptors": {
+      "calculation_failed": 210,
+      "cancelled": 0,
+      "insufficient_sampling": 518,
+      "invalid_geometry": 0,
+      "not_evaluated": 154,
+      "unconverged": 645,
+      "unsupported": 0,
+      "valid": 2373
+    },
+    "plannedMeasurements": 6130,
+    "unconverged": 1226,
+    "unsupported": 0,
+    "valid": 3675
+  },
+  "sampling": {
+    "acceptedRays": 4959237,
+    "executedRayAttempts": 21159936,
+    "method": {
+      "batchSize": 1024,
+      "minAccepted": 4096,
+      "psfMaxN": 512,
+      "pupilGrid": 96,
+      "rays": 32768,
+      "seed": 42
+    },
+    "rejectedRays": 16200699,
+    "requestedRayAttempts": 22364160,
+    "scope": "Primary bokeh Monte Carlo attempts only; aiming/bounds/MTF/PSF/illumination internal ray counts not exposed"
+  },
+  "measurements": 6130,
+  "opticalDescriptors": 3900,
+  "jsonBytes": 72955281,
+  "observedMainProcessPeakRssBytes": 789250048,
+  "memoryNote": "Observed process RSS includes worker threads and profile retention; interval50ms, may miss brief peaks; serialization/import peak also observed at end",
+  "profileId": "3b21981522cbdeda9fbac71f97baa5e2b4d2ff234e6f9f67bad1db23165a0e22",
+  "recipeHash": "77a1fb67eb63ca0d0b0f164257bcb82243b34628860e60ba5720cd14215eb162"
+}

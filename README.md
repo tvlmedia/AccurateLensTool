@@ -65,3 +65,7 @@ Build `20261211-bokeh1` adds a separate **Bokeh Simulator** workspace: direct mo
 ## Timo’s Lens Lab branding
 
 Release `20261211-timos1` introduces the Timo’s Lens Lab identity, original blue lens icon, light/dark blue workbench theme, revised header, analysis navigation, form cards and workspace proportions. Original software and glass-data attribution is retained separately under Credits. The optical calculations and numerical inputs are unchanged; sample/export titles are renamed. Existing lens analysis, Image Simulation and Bokeh Simulator remain available.
+
+## Optical DNA Profile Maker
+
+Build `20261211-dna2` adds the **Optical DNA** tab: editable versioned Quick/Full/Reference recipes, inspectable workload plans, headless worker scheduling, paired sensor/unclipped bokeh moments, convergence and quality reports, cancellation, targeted reruns and strict local JSON import/export. Original prescriptions remain unchanged; only declared iris/sensor-plane settings change in isolated evaluation copies. Unsupported/failed/unconverged optical nodes remain visible. This is a development characterization tool, without independent physical lens validation or artistic matching/optimization. See [Phase2 implementation](docs/optical-dna/PHASE_02_IMPLEMENTATION.md), [recipes](docs/optical-dna/DNA_RECIPES.md) and [scheduler](docs/optical-dna/ANALYSIS_SCHEDULER.md).

@@ -19,3 +19,9 @@ table.rx input{border-color:transparent;background:transparent;padding:5px 4px}t
 @media(max-width:1080px){.ws{grid-template-columns:minmax(0,1fr);padding:12px;gap:14px}.ws>.ana{position:static;max-height:none}.bar-in{gap:12px}.brand{min-width:215px}.card{overflow:visible}.file{flex-basis:160px}.tabs{gap:4px}.pane{padding:12px}}
 @media(max-width:640px){.bar{padding:12px}.brand{min-width:0}.brand img{width:36px;height:36px}.brand h1{font-size:18px}.brand .lab-eyebrow{font-size:8px}.brand small{display:none}.file{border:0;padding-left:0;flex-basis:110px}.file .t{font-size:11px}.actions{overflow-x:auto;padding-bottom:3px}.actions>.btn,.actions .split>.btn{font-size:11px;padding:7px 9px}.tabs .tab{font-size:10px;padding:7px 8px}.stat .v{font-size:16px}.pane fieldset{padding:10px}.viewer-stage{height:340px}.sec{padding:14px}}
 @media(prefers-reduced-motion:reduce){.btn{transition:none}}
+
+/* Operational DNA results: keep quality and values visible beside metric names. */
+#dnaResults{table-layout:fixed;width:100%}
+#dnaResults th:nth-child(1){width:29%}#dnaResults th:nth-child(2){width:23%}#dnaResults th:nth-child(3){width:20%}#dnaResults th:nth-child(4){width:28%}
+#dnaResults td,#dnaResults th{white-space:normal;overflow-wrap:anywhere;vertical-align:top}
+#pane-dna code{overflow-wrap:anywhere}

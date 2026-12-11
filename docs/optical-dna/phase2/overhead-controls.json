@@ -1,0 +1,49 @@
+{
+  "method": "Node, same machine; explicit instrumentation-only controls are not lens measurements, not fake successful profiles, and not used as speedup claims",
+  "rows": [
+    {
+      "name": "quick",
+      "kind": "instrumentation-only no-optical-task scheduling/profile-seal control",
+      "samplesMs": [
+        25.562416000000006,
+        18.43525000000001,
+        22.875208
+      ],
+      "medianMs": 22.875208,
+      "notAnOpticalProfile": true
+    },
+    {
+      "name": "full",
+      "kind": "instrumentation-only no-optical-task scheduling/profile-seal control",
+      "samplesMs": [
+        136.31525,
+        124.09420800000004,
+        117.69695900000005
+      ],
+      "medianMs": 124.09420800000004,
+      "notAnOpticalProfile": true
+    },
+    {
+      "kind": "actual single-source Phase2 convergence control",
+      "levels": [],
+      "elapsedMs": 125.28716699999995,
+      "attempted": 32768,
+      "status": "unconverged",
+      "contextMs": 27.057999999999993,
+      "evaluationAndContractMs": 41.95449999999994
+    },
+    {
+      "kind": "actual single-source Phase2 convergence control",
+      "levels": [
+        8192,
+        16384,
+        32768
+      ],
+      "elapsedMs": 143.51350000000002,
+      "attempted": 57344,
+      "status": "unconverged",
+      "contextMs": 26.279833000000053,
+      "evaluationAndContractMs": 70.26300100000003
+    }
+  ]
+}

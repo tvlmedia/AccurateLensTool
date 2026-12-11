@@ -103,3 +103,85 @@ Phase0 reported direct first-order .01371ms, three-wavelength edgeMTF48 6.33192m
 No manufacturing constraints/collision solver; no invented focus groups or missing mechanical apertures; no coating substitutes; model glass dispersion is approximate. Finite-gate captured moments differ from intrinsic untruncated source shape. No complete real-ray F-number, transmission-weighted beamOmega, stable contours/circularity/cat-eye/swirl scores. No certified edge PSF or silently relaxed MTF tolerance. Deterministic sampling does not supply statistical confidence intervals. Existing bokeh power is relative isotropic-source transport, not absolute photometric calibration. Synchronous legacy calls cannot be interrupted mid-call. Cross-runtime parity evidence is bounded.
 
 Recommended Phase2: versioned approved explicit Profile Maker recipes, persistent worker execution, cache/memory limits, cancellation/progress and auditable export. Acceptance: immutable source/design, exact documented budgets, no promotion of limited nodes, unchanged units/normalization, deterministic order-independent results, convergence and held-out verification, tests/build checks still passing. No Comparator/Target Editor/Optimizer/weights until separately approved. Phase1 stops at a local commit; no push or Phase2 work.
+
+## Phase 2 validation and measured development profiles — 2026-12-11
+
+Build `20261211-dna2`. The complete existing+new `npm test` run exited0. There are no separate package build/lint commands; syntax/dependency/sample checks are in the suite. Existing optical report partial/pending checks remain partial/pending and are not converted into physical validation. All original Image Simulation/Bokeh/optical regressions remain in the test runner. The original external Helios ZMX SHA-256 was rechecked unchanged:6677b2666cab9821cfab491a58147aa960966f733ad186056187cc77d7764eb5.
+
+New tests cover recipe validation/editing/hash, presets, deterministic plan/task IDs, category matrices, shared-center dependency and duplicate elimination, exact primary budgets, actual Node worker1/2 reproducibility, progressive callbacks, cancellation/incomplete profiles, isolated task failures, preserved source snapshots, strict profile export/import, Phase1 read-only compatibility, optical versus detector moments, unchanged physical apertures, raw bounds not affecting ray intersections/physical clipping, shared color focus plane, defocus protocol metadata, per-condition summaries, targeted partial reruns and structural35/85 compatibility using the same recipe identity. No physical target matching, factory lens validation or artistic scoring is claimed.
+
+### Actual Helios profile results
+
+These are actual generated profiles, not Phase0/1 extrapolations. Complete means every planned task reached a terminal state; limited/failed optical nodes remain present. No profile is designated final OMIT Master DNA.
+
+| Quantity | Quick (2 workers) | Full (2 workers) |
+|---|---:|---:|
+| Core measurements | 101 | 6,130 |
+| Optical-window descriptors | 60 | 3,900 |
+| Valid core measurements | 61 | 3,675 |
+| Unconverged | 18 | 1,226 |
+| Insufficient sampling | 14 | 874 |
+| Calculation failed | 0 | 210 |
+| Not evaluated | 2 | 145 |
+| Unsupported | 6 | 0 |
+| Requested primary attempts | 36,864 | 22,364,160 |
+| Executed primary attempts | 36,864 | 21,159,936 |
+| Accepted primary rays | 10,814 | 4,959,237 |
+| Rejected primary rays | 26,050 | 16,200,699 |
+| Execution wall seconds | 0.441 | 51.519 |
+| Export JSON bytes | 1,102,804 | 72,955,281 |
+| Observed process RSS MiB | 225.7 | 752.7 |
+
+Artifacts: phase2/helios-quick.json and phase2/helios-full.json.gz (ordinary JSON after gzip decompression). Full is ~73MB uncompressed; compression is for repository storage, not a change of measurement content. Full failures are21 impossible source-aiming task conditions ×10 requested metrics =210 calculation_failed results. Their missing21×(8192+16384+32768)=1,204,224 primary attempts are explicitly not executed. No successful measurement silently reduces its budget; source aiming failure is not inferred zero energy. The paired optical descriptors independently retain the same failures.
+
+Full core status counts and optical-window status counts are separate. The Full unclipped descriptors contain2373 valid,645 unconverged,518 insufficient,154 not-evaluated and210 calculation-failed results. Quick optical descriptors contain37 valid,7 unconverged,14 insufficient and2 not-evaluated results. The aggregate summaries are not optical quality scores.
+
+Reference planning produces16048 core measurements,2608 tasks,81 contexts and444,530,688 requested primary attempts. phase2/reference-plan.json is the actual generated execution plan. The complete Reference run was not executed: this workload plus quadratures, convergence/FFT and large JSON retention/export merits review first. It is not labelled completed or a master reference. No Reference runtime is falsely claimed as measured.
+
+### Sensor clipping investigation
+
+At Mini LF corner,800mm sensor focus,10000mm point source, same original fixed19.15mm stop, N8192: 1429 of8192 rays transmit, only293 land inside the detector; 1136 are detector losses. Captured moment diameter0.490193635mm versus all-transmitted optical diameter1.219855651mm. The image plane stays at82.352477575mm from S1. These raw sensitivity values are not a physical contour or independently converged result. Continuous unbounded moments avoid numerical crop losses without enlarging lens apertures or recentering the source. Tests change numerical window dimensions and find identical raw trace outcomes/weights and physical clip decisions.
+
+### MTF and PSF findings
+
+The existing engine is unchanged. MTF refinements expose pupil-grid/raster discretization, not stochastic bokeh-ray convergence. Many Full nodes remain unconverged; their settings and every comparison remain in JSON. The Phase1≈.011/.021/.015 monochrome48→96 changes are not excused by the earlier≈.024 observation. Physical vignetting and clipped chiefs are separately visible. No arbitrary field remapping for asymmetric pupils is invented. A common focus plane at the recipe reference wavelength prevents wavelength-by-wavelength refocusing from hiding chromatic aberration.
+
+The diagnostic PSF retains explicit256/512 FFT caps (Reference512/1024 plan). An unusable clipped/capped PSF remains null/unconverged rather than an accepted kernel. Geometric detector membership is not the reason for every FFT clipping flag; pupil sampling, FFT support and truncation remain separate unresolved limits. No optical-engine correction was necessary or silently made. Independent field/MTF/PSF physical reference testing remains pending.
+
+### Actual performance
+
+Node single process, Apple M4 Max / Nodev24.16.0. One cold run per recipe/worker cell, not a claimed statistical median. Context/evaluation columns sum measured worker-local time and can overlap with multiple workers. Serialization includes strict validation/checksums. Planning and complete raw measurements/runtime conditions are in phase2/node-benchmark.json.
+
+| Recipe / workers | Plan ms | Execute wall ms | Context sum ms | Evaluation+contracts sum ms | Strict JSON serialize ms | Observed process RSS MiB |
+|---|---:|---:|---:|---:|---:|---:|
+| quick / 1 | 7778.70 | 9266.17 | 69.59 | 352.03 | 434.81 | 151.5 |
+| quick / 2 | 10.54 | 440.89 | 106.81 | 373.02 | 434.78 | 225.7 |
+| full / 1 | 267.75 | 77237.19 | 1561.69 | 70533.93 | 29986.50 | 399.2 |
+| full / 2 | 143.34 | 51519.23 | 1620.41 | 80811.74 | 27951.52 | 752.7 |
+
+Quick1's cold9.27s includes unusually slow workspace/worker-source loading; intermittent filesystem read timeouts were observed during development and unsuccessful setup runs were discarded as failures, not benchmarked as successful measurements. Do not interpret9.27s versus .44s as a23× parallel optical speedup. Worker constructor/factory-return timing is recorded separately but does not measure full module-ready/IPC latency. Total execution does include those costs. Full2 execution wall51.52s versus Full1 77.24s is an actual pair of complete runs; no GPU or optical-accuracy tradeoff is involved.
+
+Whole-process memory is sampled every50ms and at the end of validation/import; short peaks can be missed. The benchmark process runs cells sequentially, so prior retained data/GC can contribute. This is not a clean per-profile minimum memory requirement. The Full plan's154MiB allowance is not a hard limit and underestimated observed whole-process RSS(~753MiB in the two-worker cell), including snapshots/JSON/validation copies. Browser RSS was not measured. Large-profile export/validation cost and memory need future streaming/hash-cache work; no claim of production-scale Reference memory optimization is made.
+
+Control measurements (phase2/overhead-controls.json):
+
+- quick instrumentation-only scheduling/profile-seal control: median22.875ms over3 repetitions. All control task values are absent/unsupported; these are not fabricated lens measurements.
+- full instrumentation-only scheduling/profile-seal control: median124.094ms over3 repetitions. All control task values are absent/unsupported; these are not fabricated lens measurements.
+- Actual single-source control with levelsfinal-only: 32,768 attempts, wall125.287ms, evaluation/contracts41.954ms, stateunconverged.
+- Actual single-source control with levels[8192, 16384, 32768]: 57,344 attempts, wall143.514ms, evaluation/contracts70.263ms, stateunconverged.
+
+Control overhead cannot simply be subtracted from the real Full wall time: data size, convergence, IPC and validation differ. Cache effectiveness is evidenced by actual primary-attempt totals equalling unique successful field/refinement passes despite10 core bokeh metrics plus optical-window descriptors; no cache-disabled speedup benchmark is claimed. Phase0/1 timings remain historical different-workload baselines, not fabricated Phase2 measured estimates.
+
+### Actual browser verification
+
+Chromium157/macOS. Quick and Full generation, progressive task/category indicators, input responsiveness while working, cancellation to a clearly incomplete export, preset/JSON/numeric recipe edits, exact updated work estimate, naming/export/import, visible quality summaries and existing Layout/Image Simulation/Bokeh tab navigation were exercised. New Update measurement plan button was verified: Quick4096→8192 doubles exact planned primary attempts36,864→73,728. Advanced Full32768→65536 similarly changes22,364,160→44,728,320. No developer-side synthetic click results are claimed as physical lens validation.
+
+Final observed Quick browser execution: 1.461s with2 workers. Full browser execution: 95.997s with2 workers,6130 measurements and the same aggregate statuses as Node. Browser timings are separate from Node, not assumed equal. The final browser-exported Quick JSON imports strictly in Node; re-execution of its exact source snapshot/recipe has matching source/recipe/cache identities and quality. 95 numeric core values compare at abs/rel1e-10, maximum absolute difference4.9737991503207e-14. Original fileName and sensor display-name metadata are hashed too; tests use exact browser-exported data rather than silently normalizing those names.
+
+Browser artifacts: phase2/browser-checks.json, browser-quick-validation.json, browser-full-validation.json, compressed actual browser Quick export, and screenshots browser-quick.jpg/browser-full.jpg/browser-workspace.jpg. Core same-source one/two browser worker parity was rerun after the additive core change. This is bounded tested-browser evidence, not all browsers/platforms or absolute radiometry certification.
+
+### Remaining limitations and Phase3 gate
+
+B/C protocols remain deferred; no contour/circularity/swirl, complete real-ray F/# or transmission-weighted beamOmega is fabricated. Physical clear apertures must exist or be explicitly frozen from estimates. A circular imported iris is required for aperture sweeps; opening beyond it is rejected. Sensor-plane focusing is supported, not invented internal element motion. Extreme real-image source aiming can fail and must remain visible. Legacy synchronous calls cannot stop mid-call. Raw rays/full image response rasters are not retained, only configurable linear moment/power summaries. No worker-process crash/restart recovery guarantee or cross-browser RSS guarantee is claimed; individual task failures and cooperative cancellation are tested. Strict JSON validation/export can take tens of seconds for73MB Full data, in a worker. Reference full execution and independent physical validation remain pending.
+
+Phase3 recommendation: operational read-only chart/dashboard views, linked condition/response-mode filters, explicit quality masks and provenance, and large-profile streaming/export ergonomics. Acceptance must preserve identical raw values under display/exposure changes, responsive bounded-memory navigation, no mixing of defocus protocols or detector/optical windows, no missing-value zero fill, and existing tests. No comparator, match percentage, artistic weights, targets or optimizer until separately approved.

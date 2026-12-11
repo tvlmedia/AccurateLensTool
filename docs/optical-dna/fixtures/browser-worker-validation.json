@@ -5,8 +5,8 @@
     "engineVersion": "LLE/1.0.0",
     "engineHash": "e3b16e432e11afb51f05d03ff76e66401482e47fa23db6263db9cd2171c67fce",
     "coreVersion": "optical-dna-core/1.0.0",
-    "coreHash": "92e774326ba1cc92e4d05ccdca51696386f31d7826cbbbc2d376939c77bee3b8",
-    "applicationBuild": "20261211-timos1",
+    "coreHash": "80c97182fde0971ad642067d43f27746c2c2986225e71bd9b3d46261adc92f3c",
+    "applicationBuild": "20261211-dna2",
     "definitionHash": "44bd1276751de6e3b865a8611e74bc8f848f47eaa1df9ed7d924c9c7ba526936",
     "materialHash": "7e985adad84211b5566f55c00c022714f9fe49a7f510009c5763580568da3cd1"
   },
@@ -37,8 +37,8 @@
           "convergence_not_checked"
         ]
       },
-      "cacheIdentity": "2ceab86e29e9b4d21c63975c7f2581eb5cf33992832d26eb85f31eaeed309de1",
-      "measurementHash": "be0cc987c30e8f6f9435873529f2ec592bdd859b4ce11e2a08b7e7212e41fc04"
+      "cacheIdentity": "bce0a66f08d9182590a20f0baf8637a2890a9d799e778332a1cf5f237b29757e",
+      "measurementHash": "5cf1cb7f27fe1e2a5a6ae21f05e89bb60acd7bc21c1a8ade153a15e1a9c023cb"
     },
     {
       "metricId": "bokeh.relative_energy",
@@ -50,8 +50,8 @@
           "convergence_not_checked"
         ]
       },
-      "cacheIdentity": "6706dec3daf231c06292cff85c8aaf7a18b7e4a1cbf2e119901353ebe79086aa",
-      "measurementHash": "e016d42b7c890c0dcb9b7697acbe73a18b569558e306ee0fd52b1438409d2892"
+      "cacheIdentity": "6af6a986cb4ab62bbecea9f11700dce97bde2f2b9bb55cb093831710d70ea191",
+      "measurementHash": "70854d6492f35505ad049fa848cba7637fe2a43fe8657927af587c961cbaa9f6"
     },
     {
       "metricId": "sharpness.mtf.curves",
@@ -87,8 +87,8 @@
           "convergence_not_checked"
         ]
       },
-      "cacheIdentity": "e289b37492165f0f82204211d7ac0aa6aeafd87faaa34b243105ea8e44f99834",
-      "measurementHash": "b2cbec3b0da64740d189df29bd5c98918f974306b4ced6c526627c8cd88dd9f4"
+      "cacheIdentity": "ba547db4e4222c6a2aeaa055153e9e52d1eb17b84ac18b04a1d9f0d4f6f25f02",
+      "measurementHash": "58f8a817b613c76160768df3c89bbab0b27907bb8adb35142fa9021cf896c158"
     },
     {
       "metricId": "bokeh.second_moments",
@@ -115,8 +115,8 @@
           "convergence_not_checked"
         ]
       },
-      "cacheIdentity": "10063bfa9e86b5aa20b34d93999d2fdbcd53afa75647fa5b1322f87454795669",
-      "measurementHash": "2536a5e2fb7b71017a02872ca9cff16dda183269848214fb96b590c55edad9ce"
+      "cacheIdentity": "d86b24612154b25600dff688d284fa0156ff998e35821466a2151ae19653b843",
+      "measurementHash": "d066926583b12e93d5333c4c3464319d837e458a4eddfe9a98e293899c4b6327"
     },
     {
       "metricId": "bokeh.relative_energy",
@@ -128,8 +128,8 @@
           "convergence_not_checked"
         ]
       },
-      "cacheIdentity": "f104bbabbe81e943770127b7c5d6aad14a54bd6a23c7ccb9342543d9663b2246",
-      "measurementHash": "88e6e7818c6fd95f3c0ea7f7be59cc34696beac2c4d55cd7e6e7f4f37ba39777"
+      "cacheIdentity": "2a49fa5184c579f73253dba2ada5998d49b2db89e6a8dd7ee4ec41a94ab7a51c",
+      "measurementHash": "d19c95557c73c5ed6de94754f63cbcefc462a35eaae3583dcdded1900a2afe6e"
     },
     {
       "metricId": "sharpness.mtf.curves",
@@ -165,8 +165,8 @@
           "convergence_not_checked"
         ]
       },
-      "cacheIdentity": "9f8bb958737d5650aef8580a8aaafe79a48527f7002eb303996b5b511fdf7609",
-      "measurementHash": "c56d1e248d85a1de8df1f9586db3dddc28f9b320706aed6da55958d017de7324"
+      "cacheIdentity": "fdf790c95e8b73934d536e5632bbce160d529ee1f63ac54b1c3a4cc1046de104",
+      "measurementHash": "be0c0f274334d394e1b73e0e2fb609a5f70e9943202d73cbc9584b7a0ada0648"
     }
   ]
 }

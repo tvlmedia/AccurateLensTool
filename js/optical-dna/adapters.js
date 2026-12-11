@@ -31,17 +31,17 @@ function sourceState(r,index,distance){
 }
 async function rays(r,index,n,{signal,onProgress},family){
  const distance=family==='bokeh'?r.config.bokeh.sourceDistanceMm:r.config.objectDistanceMm,key=family+':'+index+':'+n;if(r.cache.has(key))return r.cache.get(key);
- const src=sourceState(r,index,distance),stats={attempted:0,accepted:0,inside:0,rejected:0,clip:{},miss:0,tir:0,other:0},a=M.accumulator();let allPower=0;
+ const src=sourceState(r,index,distance),stats={attempted:0,accepted:0,inside:0,rejected:0,clip:{},miss:0,tir:0,other:0},a=M.accumulator(),all=M.accumulator();let allPower=0;
  const cancellation=()=>{if(signal?.aborted)throw Object.assign(new Stopped(),{sampling:{method:r.config.sampling.method,seed:r.config.sampling.seed,requested:n,attempted:stats.attempted,accepted:stats.accepted,inSensor:stats.inside}});};
  for(let start=0;start<n;start+=r.config.sampling.batchSize){cancellation();const end=Math.min(n,start+r.config.sampling.batchSize);
   for(let i=start;i<end;i++){const hit=r.bokeh.trace(r.engine,src.P,src.c,src.source,i),v=hit.r;stats.attempted++;r.telemetry[family==='bokeh'?'bokehAttempts':'pupilAttempts']++;
-   if(!v.ok){stats.rejected++;if(v.why==='clip')stats.clip[v.k]=(stats.clip[v.k]||0)+1;else if(v.why==='miss'||v.why==='tir')stats[v.why]++;else stats.other++;continue;}
-   stats.accepted++;const x=v.x*r.unit,y=v.y*r.unit,w=hit.weight;if(![x,y,w].every(Number.isFinite)||w<0)throw Error('Invalid ray position/weight');allPower+=w;
+   if(!v.ok){stats.rejected++;r.telemetry.rejectedRays=(r.telemetry.rejectedRays||0)+1;if(v.why==='clip')stats.clip[v.k]=(stats.clip[v.k]||0)+1;else if(v.why==='miss'||v.why==='tir')stats[v.why]++;else stats.other++;continue;}
+   stats.accepted++;r.telemetry.acceptedRays=(r.telemetry.acceptedRays||0)+1;const x=v.x*r.unit,y=v.y*r.unit,w=hit.weight;if(![x,y,w].every(Number.isFinite)||w<0)throw Error('Invalid ray position/weight');allPower+=w;M.add(all,x,y,w);
    if(Math.abs(x)>r.config.sensor.width/2||Math.abs(y)>r.config.sensor.height/2)continue;stats.inside++;M.add(a,x,y,w);
   }
   onProgress?.({stage:family,attempted:stats.attempted,accepted:stats.accepted,total:n,field:r.config.fields[index].id});await tick();
  }
- cancellation();const data={stats,moments:M.finish(a,{orientationGap:r.config.orientationGap}),energy:a.weight/n,transmittedEnergy:allPower/n,source:src.source,sourceFieldAngleDeg:src.sourceFieldAngleDeg,chiefSensorMm:src.chiefSensorMm,chiefClipped:src.chiefClipped};r.cache.set(key,data);return data;
+ cancellation();const data={stats,opticalMoments:M.finish(all,{orientationGap:r.config.orientationGap}),moments:M.finish(a,{orientationGap:r.config.orientationGap}),energy:a.weight/n,transmittedEnergy:allPower/n,source:src.source,sourceFieldAngleDeg:src.sourceFieldAngleDeg,chiefSensorMm:src.chiefSensorMm,chiefClipped:src.chiefClipped};r.cache.set(key,data);return data;
 }
 function sampledStatus(def,r,stats){
  const flags=[];let status=def.samplingRequirements.convergenceRequired?'unconverged':'valid';if(status==='unconverged')flags.push('convergence_not_checked');
@@ -87,4 +87,4 @@ async function evaluate(context,def,opts,hooks={}){
  else throw Error('No adapter for '+def.id);
  stop(hooks.signal);return out;
 }
-module.exports={evaluate,request,stop,Stopped};
+module.exports={evaluate,request,stop,Stopped,rays};

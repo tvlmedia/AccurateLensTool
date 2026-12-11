@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:timos-lens-lab:dna-recipe:1.0.0",
+  "type": "object",
+  "properties": {
+    "recipeId": {
+      "type": "string"
+    },
+    "recipeVersion": {
+      "const": "1.0.0"
+    },
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "sensor": {
+      "type": "object"
+    },
+    "fields": {
+      "type": "object"
+    },
+    "apertures": {
+      "type": "array"
+    },
+    "focusDistancesMm": {
+      "type": "array"
+    },
+    "wavelengthsNm": {
+      "type": "array"
+    },
+    "referenceWavelengthNm": {
+      "type": "number"
+    },
+    "metrics": {
+      "type": "object"
+    },
+    "matrix": {
+      "type": "object"
+    },
+    "sampling": {
+      "type": "object"
+    },
+    "convergence": {
+      "type": "object"
+    },
+    "defocus": {
+      "type": "object"
+    },
+    "responseModes": {
+      "type": "array"
+    },
+    "transmission": {
+      "type": "object"
+    },
+    "physicalApertures": {
+      "type": "object"
+    },
+    "quality": {
+      "type": "object"
+    },
+    "execution": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "recipeId",
+    "recipeVersion",
+    "name",
+    "description",
+    "sensor",
+    "fields",
+    "apertures",
+    "focusDistancesMm",
+    "wavelengthsNm",
+    "referenceWavelengthNm",
+    "metrics",
+    "matrix",
+    "sampling",
+    "convergence",
+    "defocus",
+    "responseModes",
+    "transmission",
+    "physicalApertures",
+    "quality",
+    "execution"
+  ],
+  "additionalProperties": false
+}

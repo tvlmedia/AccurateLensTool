@@ -1,0 +1,227 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:timos-lens-lab:dna-profile:2.0.0",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": "2.0.0"
+    },
+    "profileId": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "lensName": {
+      "type": "string"
+    },
+    "prescriptionSnapshot": {
+      "type": "object"
+    },
+    "prescriptionHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "recipeSnapshot": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$id": "urn:timos-lens-lab:dna-recipe:1.0.0",
+      "type": "object",
+      "properties": {
+        "recipeId": {
+          "type": "string"
+        },
+        "recipeVersion": {
+          "const": "1.0.0"
+        },
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "sensor": {
+          "type": "object"
+        },
+        "fields": {
+          "type": "object"
+        },
+        "apertures": {
+          "type": "array"
+        },
+        "focusDistancesMm": {
+          "type": "array"
+        },
+        "wavelengthsNm": {
+          "type": "array"
+        },
+        "referenceWavelengthNm": {
+          "type": "number"
+        },
+        "metrics": {
+          "type": "object"
+        },
+        "matrix": {
+          "type": "object"
+        },
+        "sampling": {
+          "type": "object"
+        },
+        "convergence": {
+          "type": "object"
+        },
+        "defocus": {
+          "type": "object"
+        },
+        "responseModes": {
+          "type": "array"
+        },
+        "transmission": {
+          "type": "object"
+        },
+        "physicalApertures": {
+          "type": "object"
+        },
+        "quality": {
+          "type": "object"
+        },
+        "execution": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "recipeId",
+        "recipeVersion",
+        "name",
+        "description",
+        "sensor",
+        "fields",
+        "apertures",
+        "focusDistancesMm",
+        "wavelengthsNm",
+        "referenceWavelengthNm",
+        "metrics",
+        "matrix",
+        "sampling",
+        "convergence",
+        "defocus",
+        "responseModes",
+        "transmission",
+        "physicalApertures",
+        "quality",
+        "execution"
+      ],
+      "additionalProperties": false
+    },
+    "recipeHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "executionPlan": {
+      "type": "object"
+    },
+    "executionPlanIdentity": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "engineIdentity": {
+      "type": "object"
+    },
+    "metricDefinitions": {
+      "type": "object"
+    },
+    "responseDefinitionVersion": {
+      "const": "local-response/1.0.0"
+    },
+    "measurements": {
+      "type": "array"
+    },
+    "taskResults": {
+      "type": "array"
+    },
+    "contexts": {
+      "type": "array"
+    },
+    "qualitySummary": {
+      "type": "object"
+    },
+    "samplingStatistics": {
+      "type": "object"
+    },
+    "runtimeStatistics": {
+      "type": "object"
+    },
+    "responseModes": {
+      "type": "array"
+    },
+    "completionStatus": {
+      "enum": [
+        "complete",
+        "partial",
+        "cancelled"
+      ]
+    },
+    "masterReference": {
+      "type": "object"
+    },
+    "unsupportedMetrics": {
+      "type": "array"
+    },
+    "knownLimitations": {
+      "type": "array"
+    },
+    "creation": {
+      "type": "object",
+      "properties": {
+        "createdAt": {
+          "type": "string"
+        },
+        "creator": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "createdAt",
+        "creator"
+      ],
+      "additionalProperties": false
+    },
+    "extensions": {
+      "type": "object"
+    },
+    "profileHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "profileId",
+    "name",
+    "lensName",
+    "prescriptionSnapshot",
+    "prescriptionHash",
+    "recipeSnapshot",
+    "recipeHash",
+    "executionPlan",
+    "executionPlanIdentity",
+    "engineIdentity",
+    "metricDefinitions",
+    "responseDefinitionVersion",
+    "measurements",
+    "taskResults",
+    "contexts",
+    "qualitySummary",
+    "samplingStatistics",
+    "runtimeStatistics",
+    "responseModes",
+    "completionStatus",
+    "masterReference",
+    "unsupportedMetrics",
+    "knownLimitations",
+    "creation",
+    "extensions",
+    "profileHash"
+  ],
+  "additionalProperties": false
+}

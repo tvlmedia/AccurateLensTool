@@ -1,0 +1,177 @@
+{
+  "name": "quick",
+  "workers": 2,
+  "planningMs": 10.54187500000262,
+  "totalMs": 440.88979200000176,
+  "serializationMs": 434.7820419999989,
+  "contextConstructionMs": 106.80716599999869,
+  "opticalAndContractMs": 373.02012500000274,
+  "workerStartupMs": 0.6298739999983809,
+  "quality": {
+    "by": {
+      "aperture": {
+        "2": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 14,
+          "invalid_geometry": 0,
+          "not_evaluated": 2,
+          "unconverged": 18,
+          "unsupported": 6,
+          "valid": 61
+        }
+      },
+      "category": {
+        "aberrations": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 0,
+          "unsupported": 6,
+          "valid": 15
+        },
+        "bokeh": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 14,
+          "invalid_geometry": 0,
+          "not_evaluated": 2,
+          "unconverged": 7,
+          "unsupported": 0,
+          "valid": 37
+        },
+        "firstOrder": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 0,
+          "unsupported": 0,
+          "valid": 8
+        },
+        "illumination": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 6,
+          "unsupported": 0,
+          "valid": 0
+        },
+        "mtf": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 5,
+          "unsupported": 0,
+          "valid": 1
+        }
+      },
+      "field": {
+        "center": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 2,
+          "unconverged": 7,
+          "unsupported": 2,
+          "valid": 28
+        },
+        "diagonal-0.5": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 7,
+          "unsupported": 2,
+          "valid": 22
+        },
+        "diagonal-1": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 14,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 4,
+          "unsupported": 2,
+          "valid": 11
+        }
+      },
+      "focus": {
+        "1500": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 14,
+          "invalid_geometry": 0,
+          "not_evaluated": 2,
+          "unconverged": 18,
+          "unsupported": 6,
+          "valid": 61
+        }
+      },
+      "wavelength": {
+        "587.5618": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 14,
+          "invalid_geometry": 0,
+          "not_evaluated": 2,
+          "unconverged": 18,
+          "unsupported": 6,
+          "valid": 61
+        }
+      }
+    },
+    "calculation_failed": 0,
+    "cancelled": 0,
+    "completedMeasurements": 101,
+    "insufficient_sampling": 14,
+    "invalid_geometry": 0,
+    "meaning": "Numerical result counts, not optical quality or match percentage",
+    "not_evaluated": 2,
+    "opticalResponseDescriptors": {
+      "calculation_failed": 0,
+      "cancelled": 0,
+      "insufficient_sampling": 14,
+      "invalid_geometry": 0,
+      "not_evaluated": 2,
+      "unconverged": 7,
+      "unsupported": 0,
+      "valid": 37
+    },
+    "plannedMeasurements": 101,
+    "unconverged": 18,
+    "unsupported": 6,
+    "valid": 61
+  },
+  "sampling": {
+    "acceptedRays": 10814,
+    "executedRayAttempts": 36864,
+    "method": {
+      "batchSize": 1024,
+      "minAccepted": 1000,
+      "psfMaxN": 512,
+      "pupilGrid": 48,
+      "rays": 4096,
+      "seed": 42
+    },
+    "rejectedRays": 26050,
+    "requestedRayAttempts": 36864,
+    "scope": "Primary bokeh Monte Carlo attempts only; aiming/bounds/MTF/PSF/illumination internal ray counts not exposed"
+  },
+  "measurements": 101,
+  "opticalDescriptors": 60,
+  "jsonBytes": 1102804,
+  "observedMainProcessPeakRssBytes": 236666880,
+  "memoryNote": "Observed process RSS includes worker threads and profile retention; interval50ms, may miss brief peaks; serialization/import peak also observed at end",
+  "profileId": "02da63f8480cd0a59db1368d99cd2c6aa28a9311b4f3427c258e88ab63dc5dc5",
+  "recipeHash": "33f15b5c4aeffca9359a5e5ed09ab7bbb9e74883639888d23f8689c0bb295782"
+}

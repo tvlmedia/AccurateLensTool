@@ -1,0 +1,95 @@
+{
+  "purpose": "Same-ray detector crop investigation; no optical prescription or pupil changes",
+  "conditions": {
+    "sensor": {
+      "height": 25.54,
+      "name": "ARRI ALEXA Mini LF Open Gate",
+      "width": 36.7
+    },
+    "focus": {
+      "model": "sensor-plane",
+      "criterion": "paraxial",
+      "distanceMm": 800,
+      "sensorOffsetMm": 0
+    },
+    "source": {
+      "id": 1,
+      "x": -2906.322433548419,
+      "y": -2022.5470014394245,
+      "distance": 10000,
+      "diameter": 0,
+      "intensity": 1
+    },
+    "sensorPlanePositionMm": 82.35247757477671,
+    "physicalStopDiameterMm": 19.15
+  },
+  "attempted": 8192,
+  "transmitted": 1429,
+  "inSensor": 293,
+  "sensorLost": 1136,
+  "sensorMoments": {
+    "centroidMm": [
+      18.148097623107564,
+      12.529154630986966
+    ],
+    "covarianceMm2": [
+      [
+        0.015606808251278447,
+        -0.01030768027956768
+      ],
+      [
+        -0.01030768027956768,
+        0.0212594381876081
+      ]
+    ],
+    "eigenvaluesMm2": [
+      0.02912126286322886,
+      0.007744983575657694
+    ],
+    "majorMm": 0.6825981290713166,
+    "minorMm": 0.3520223532824629,
+    "equivalentMomentDiameterMm": 0.49019363494632523,
+    "aspectRatio": 1.9390760919196501,
+    "orientation": {
+      "defined": true,
+      "angleDeg": -52.6666825577987,
+      "eigenGap": 0.5798333530647548,
+      "threshold": 0.05,
+      "confidenceKind": "deterministic eigengap identifiability, not a statistical confidence interval"
+    }
+  },
+  "opticalMoments": {
+    "centroidMm": [
+      18.30841901421388,
+      12.74094484217915
+    ],
+    "covarianceMm2": [
+      [
+        0.09001980666789357,
+        -0.057357138054665135
+      ],
+      [
+        -0.057357138054665135,
+        0.1326307790351837
+      ]
+    ],
+    "eigenvaluesMm2": [
+      0.17251160690413872,
+      0.05013897879893856
+    ],
+    "majorMm": 1.661380663925706,
+    "minorMm": 0.8956693925679369,
+    "equivalentMomentDiameterMm": 1.2198556513302927,
+    "aspectRatio": 1.8549039162345715,
+    "orientation": {
+      "defined": true,
+      "angleDeg": -55.18883486063953,
+      "eigenGap": 0.5496173644402357,
+      "threshold": 0.05,
+      "confidenceKind": "deterministic eigengap identifiability, not a statistical confidence interval"
+    }
+  },
+  "capturedPower": 4.7541210850724517e-7,
+  "transmittedPower": 0.0000023186481332998265,
+  "interpretation": "Optical moments include all transmitted intersections on the same image plane, not inferred missing contours. Raw N8192 sensitivity case, not independently converged physical validation."
+}

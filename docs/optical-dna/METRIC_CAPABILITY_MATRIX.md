@@ -157,3 +157,12 @@ The Phase 0 rows above remain historical audit classifications. Headless adapter
 | Full scheduler/comparator/targets/optimization/UI | Not implemented | Outside approved Phase1 scope |
 
 JSON-safe contracts, immutable snapshots, provenance/configuration identities, explicit convergence, strict serialization and Node/browser headless worker parity are implemented and tested. This does not upgrade the underlying optical engine to independent physical validation. Runtime optical/UI files and the original reference prescription remain unchanged.
+
+## Phase 2 addendum — Profile Maker
+
+- Versioned editable recipes, category-specific planning, shared-context worker execution, explicit budgets, quality breakdowns, cancellation/partial profiles, targeted reruns, local JSON persistence and the Optical DNA tab are implemented.
+- The45 core metrics and nine reserved IDs remain. No contour/circularity/swirl, real-ray F-number or transmission-weighted beamOmega value is fabricated.
+- Paired unclipped geometric bokeh descriptors are added as separate local_response.* definitions, using the same physical rays and continuous moments. Physical vignetting remains; detector truncation is separated. No new optical tracer or synthesized response is introduced.
+- MTF pupil-grid refinement and PSF FFT-cap refinement are recipe-controlled. Failed refinement, bounded PSF, invalid source aiming, missing geometry and uncertain samples remain visible. Geometric detector uncropping does not establish a valid wave PSF.
+- ProtocolA (identical physical distances) is supported for separate foreground/background sources. ProtocolB andC are reserved unsupported; no framing/defocus solver is claimed.
+- Full and Quick execution/benchmark artifacts and a Reference plan are development data. Complete execution is distinct from valid optical nodes or independent physical validation. Comparator, targets, scoring, dashboard and optimization remain outside Phase2.
