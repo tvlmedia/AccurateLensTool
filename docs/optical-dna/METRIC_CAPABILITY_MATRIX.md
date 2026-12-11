@@ -135,3 +135,25 @@ All BM rows require **V**, not an sRGB PNG. BC single-source evaluation needs **
 | F-number constraint | Nominal/working values + explicit stop edits | PARTIAL; reconcile real physical pupil first. |
 | Sensor coverage constraint | Physical sensor mapping and sampled rays/illumination | PARTIAL; no guaranteed continuous/quality-defined image circle. |
 | Optimizer/cache | Tasks version cache, per-system caches, workers | No optimizer; add content hashes, feasibility/status rules and fidelity policy before one. |
+
+
+## Phase 1 implementation addendum — 2026-12-11
+
+The Phase 0 rows above remain historical audit classifications. Headless adapters now exist in `js/optical-dna/`, with 54 stable IDs:45 implemented and nine reserved unsupported. See [METRIC_DEFINITIONS.md](METRIC_DEFINITIONS.md) for all IDs/units/conditions and [VALIDATION_RESULTS.md](VALIDATION_RESULTS.md) for bounded evidence.
+
+| Family | Actual Phase1 status | Qualification |
+|---|---|---|
+| First order/pupils | Implemented | Paraxial; physical-stop F-number is explicitly a proxy; full real-ray F-number reserved |
+| Sagittal/tangential MTF | Implemented | Existing complex-pupil OTF, five frequencies; Helios24/48/96 refinement fails.01; not certified converged |
+| Geometric illumination | Implemented/raw | Existing beamOmega; boundary refinement not exposed; unconverged |
+| Acceptance/counts/clipping | Implemented | Same physical bokeh trace; proposal dependence explicit; acceptance needs refinement |
+| Seidel/field curvature/distortion/chromatic | Implemented | Existing audited order/axis/material restrictions retained |
+| Continuous bokeh moments | Implemented; mathematics independently tested | Raw weighted intercepts; finite sensor clipping flagged; moment axes are not contours |
+| Bokeh orientation | Implemented with eigengap gate | Near-circle undefined; half-field example still unconverged; no swirl claim |
+| Relative captured power | Implemented | Existing PDF/transport weights, all attempts denominator; not calibrated absolute photometry |
+| PSF diagnostic | Implemented; gated | Clipped FFT returns null/unconverged; edge reference unresolved |
+| Contours/circularity/cat-eye/radial intensity/edge-center/swirl/elongation progression | Reserved unsupported | Seven stable IDs, no placeholders |
+| Transmission-weighted illumination and full real-ray F-number | Reserved unsupported | Two stable IDs; no geometric/paraxial substitutions |
+| Full scheduler/comparator/targets/optimization/UI | Not implemented | Outside approved Phase1 scope |
+
+JSON-safe contracts, immutable snapshots, provenance/configuration identities, explicit convergence, strict serialization and Node/browser headless worker parity are implemented and tested. This does not upgrade the underlying optical engine to independent physical validation. Runtime optical/UI files and the original reference prescription remain unchanged.

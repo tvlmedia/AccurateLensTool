@@ -1,0 +1,767 @@
+{
+  "schemaVersion": "1.0.0",
+  "profileId": "ad422b94749d48b259e656d232ba624fc7f9fe7fa8975f16d821bc2d6837203b",
+  "sourceSha256": "6677b2666cab9821cfab491a58147aa960966f733ad186056187cc77d7764eb5",
+  "metricResults": 94,
+  "serializedBytes": 658916,
+  "elapsedMs": 494.877916,
+  "qualityCounts": {
+    "valid": 65,
+    "unconverged": 18,
+    "not_evaluated": 1,
+    "insufficient_sampling": 8,
+    "unsupported": 2
+  },
+  "firstOrder": {
+    "first_order.efl": 58.59894854594303,
+    "first_order.f_number.nominal": 2,
+    "first_order.f_number.actual": 2.0262992687342765,
+    "first_order.f_number.working": 2.1852570936993243,
+    "first_order.entrance_pupil.diameter": 29.299474272971516,
+    "first_order.entrance_pupil.position": 25.67617245424479,
+    "first_order.exit_pupil.diameter": 28.653329582143286,
+    "first_order.exit_pupil.position": -19.22842683157025,
+    "first_order.bfl": 38.07823233271631,
+    "first_order.track_length": 82.35247757477671,
+    "first_order.magnification": -0.07652432941769606,
+    "first_order.numerical_aperture": 0.24999999999999986,
+    "first_order.field_of_view": {
+      "horizontal": 34.77543014373901,
+      "vertical": 24.587609895371276,
+      "diagonal": 41.76473934760035,
+      "model": "rectilinear infinity approximation"
+    },
+    "first_order.chief_ray_angle": 19.327823654765442,
+    "first_order.f_number.real_ray": null
+  },
+  "nodes": [
+    {
+      "metricId": "sharpness.mtf.curves",
+      "field": "center",
+      "status": "unconverged",
+      "flags": [
+        "refinement_tolerance_not_met"
+      ],
+      "value": {
+        "fieldFrame": "axisymmetric radial equivalent mapped to +Y",
+        "frequenciesLpMm": [
+          5,
+          10,
+          20,
+          40,
+          80
+        ],
+        "method": "complex-pupil autocorrelation; wavelength OTF sum; unit-amplitude physical pupil",
+        "sagittal": [
+          0.73375935501096,
+          0.24827044054673994,
+          0.12107644996761975,
+          0.056406187741803754,
+          0.02453878702559342
+        ],
+        "tangential": [
+          0.7337593550109568,
+          0.2482704405467398,
+          0.12107644996761945,
+          0.05640618774180359,
+          0.024538787025593426
+        ]
+      },
+      "samples": {
+        "frequenciesLpMm": [
+          5,
+          10,
+          20,
+          40,
+          80
+        ],
+        "method": "physical-pupil grid",
+        "pupilGrid": 96
+      },
+      "convergence": {
+        "passed": false,
+        "comparisons": [
+          {
+            "from": 24,
+            "to": 48,
+            "passed": false,
+            "maxAbsoluteDifference": 0.03563907629570266,
+            "maxRelativeDifference": 0.2460031740208825,
+            "reason": null
+          },
+          {
+            "from": 48,
+            "to": 96,
+            "passed": false,
+            "maxAbsoluteDifference": 0.011038214351416609,
+            "maxRelativeDifference": 0.058164490803939574,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "metricId": "bokeh.moment_axes",
+      "field": "center",
+      "status": "valid",
+      "flags": [],
+      "value": {
+        "definition": "continuous weighted moments; not physical contour diameter",
+        "equivalentMomentDiameterMm": 2.134287118902656,
+        "majorMm": 2.135248655723351,
+        "minorMm": 2.1333260150774604
+      },
+      "samples": {
+        "accepted": 7253,
+        "attempted": 16384,
+        "chiefClipped": false,
+        "chiefSensorMm": [
+          0,
+          0
+        ],
+        "inSensor": 7253,
+        "method": "shifted-Halton",
+        "minimumAccepted": 4096,
+        "requested": 16384,
+        "seed": 42,
+        "source": {
+          "diameter": 0,
+          "distance": 10000,
+          "id": 0,
+          "intensity": 1,
+          "x": 0,
+          "y": 0
+        },
+        "sourceFieldAngleDeg": 0,
+        "transmittedRelativePower": 0.000006621970647692396,
+        "window": "finite physical sensor; continuous intercepts, no rasterization"
+      },
+      "convergence": {
+        "passed": true,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 8192,
+            "passed": true,
+            "maxAbsoluteDifference": 0.0005659203470975704,
+            "maxRelativeDifference": 0.00026502444472264634,
+            "reason": null
+          },
+          {
+            "from": 8192,
+            "to": 16384,
+            "passed": true,
+            "maxAbsoluteDifference": 0.0004630703260710689,
+            "maxRelativeDifference": 0.0002168695083028614,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "metricId": "bokeh.moment_orientation",
+      "field": "center",
+      "status": "not_evaluated",
+      "flags": [
+        "convergence_not_checked",
+        "isotropic_or_degenerate_orientation_undefined"
+      ],
+      "value": {
+        "angleDeg": null,
+        "confidenceKind": "deterministic eigengap identifiability, not a statistical confidence interval",
+        "defined": false,
+        "eigenGap": 0.0009008347769971404,
+        "threshold": 0.05
+      },
+      "samples": {
+        "accepted": 7253,
+        "attempted": 16384,
+        "chiefClipped": false,
+        "chiefSensorMm": [
+          0,
+          0
+        ],
+        "inSensor": 7253,
+        "method": "shifted-Halton",
+        "minimumAccepted": 4096,
+        "requested": 16384,
+        "seed": 42,
+        "source": {
+          "diameter": 0,
+          "distance": 10000,
+          "id": 0,
+          "intensity": 1,
+          "x": 0,
+          "y": 0
+        },
+        "sourceFieldAngleDeg": 0,
+        "transmittedRelativePower": 0.000006621970647692396,
+        "window": "finite physical sensor; continuous intercepts, no rasterization"
+      },
+      "convergence": {
+        "passed": false,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 8192,
+            "passed": false,
+            "maxAbsoluteDifference": null,
+            "maxRelativeDifference": null,
+            "reason": "No numeric convergence values"
+          },
+          {
+            "from": 8192,
+            "to": 16384,
+            "passed": false,
+            "maxAbsoluteDifference": null,
+            "maxRelativeDifference": null,
+            "reason": "No numeric convergence values"
+          }
+        ]
+      }
+    },
+    {
+      "metricId": "bokeh.relative_energy",
+      "field": "center",
+      "status": "valid",
+      "flags": [],
+      "value": 0.000006621970647692396,
+      "samples": {
+        "accepted": 7253,
+        "attempted": 16384,
+        "chiefClipped": false,
+        "chiefSensorMm": [
+          0,
+          0
+        ],
+        "inSensor": 7253,
+        "method": "shifted-Halton",
+        "minimumAccepted": 4096,
+        "requested": 16384,
+        "seed": 42,
+        "source": {
+          "diameter": 0,
+          "distance": 10000,
+          "id": 0,
+          "intensity": 1,
+          "x": 0,
+          "y": 0
+        },
+        "sourceFieldAngleDeg": 0,
+        "transmittedRelativePower": 0.000006621970647692396,
+        "window": "finite physical sensor; continuous intercepts, no rasterization"
+      },
+      "convergence": {
+        "passed": true,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 8192,
+            "passed": true,
+            "maxAbsoluteDifference": 1.8259949389154656e-9,
+            "maxRelativeDifference": 0.0002757859900002406,
+            "reason": null
+          },
+          {
+            "from": 8192,
+            "to": 16384,
+            "passed": true,
+            "maxAbsoluteDifference": 2.738992408135182e-9,
+            "maxRelativeDifference": 0.0004136219493950276,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "metricId": "sharpness.mtf.curves",
+      "field": "diagonal-0.5",
+      "status": "unconverged",
+      "flags": [
+        "refinement_tolerance_not_met"
+      ],
+      "value": {
+        "fieldFrame": "axisymmetric radial equivalent mapped to +Y",
+        "frequenciesLpMm": [
+          5,
+          10,
+          20,
+          40,
+          80
+        ],
+        "method": "complex-pupil autocorrelation; wavelength OTF sum; unit-amplitude physical pupil",
+        "sagittal": [
+          0.8316760993557362,
+          0.4754202989067407,
+          0.12014494173374018,
+          0.10216092667936108,
+          0.0793765108612903
+        ],
+        "tangential": [
+          0.7479135589283977,
+          0.542604303263149,
+          0.3131197851548943,
+          0.03315063605112753,
+          0.05099989901500045
+        ]
+      },
+      "samples": {
+        "frequenciesLpMm": [
+          5,
+          10,
+          20,
+          40,
+          80
+        ],
+        "method": "physical-pupil grid",
+        "pupilGrid": 96
+      },
+      "convergence": {
+        "passed": false,
+        "comparisons": [
+          {
+            "from": 24,
+            "to": 48,
+            "passed": false,
+            "maxAbsoluteDifference": 0.039294320907316854,
+            "maxRelativeDifference": 0.46664391203402844,
+            "reason": null
+          },
+          {
+            "from": 48,
+            "to": 96,
+            "passed": false,
+            "maxAbsoluteDifference": 0.020822016095307982,
+            "maxRelativeDifference": 0.11937274231291303,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "metricId": "bokeh.moment_axes",
+      "field": "diagonal-0.5",
+      "status": "valid",
+      "flags": [],
+      "value": {
+        "definition": "continuous weighted moments; not physical contour diameter",
+        "equivalentMomentDiameterMm": 1.7663714763440461,
+        "majorMm": 2.009623305866313,
+        "minorMm": 1.5525636985468971
+      },
+      "samples": {
+        "accepted": 5367,
+        "attempted": 16384,
+        "chiefClipped": false,
+        "chiefSensorMm": [
+          9.175000000000956,
+          6.385000000000661
+        ],
+        "inSensor": 5367,
+        "method": "shifted-Halton",
+        "minimumAccepted": 4096,
+        "requested": 16384,
+        "seed": 42,
+        "source": {
+          "diameter": 0,
+          "distance": 10000,
+          "id": 1,
+          "intensity": 1,
+          "x": -1454.6040498919263,
+          "y": -1012.2775867640289
+        },
+        "sourceFieldAngleDeg": 10.023838944528016,
+        "transmittedRelativePower": 0.000004750852984558443,
+        "window": "finite physical sensor; continuous intercepts, no rasterization"
+      },
+      "convergence": {
+        "passed": true,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 8192,
+            "passed": true,
+            "maxAbsoluteDifference": 0.005772155502067999,
+            "maxRelativeDifference": 0.0028722202091916787,
+            "reason": null
+          },
+          {
+            "from": 8192,
+            "to": 16384,
+            "passed": true,
+            "maxAbsoluteDifference": 0.005746102452254931,
+            "maxRelativeDifference": 0.002859293299137914,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "metricId": "bokeh.moment_orientation",
+      "field": "diagonal-0.5",
+      "status": "unconverged",
+      "flags": [
+        "refinement_tolerance_not_met"
+      ],
+      "value": {
+        "angleDeg": -55.02731573988432,
+        "confidenceKind": "deterministic eigengap identifiability, not a statistical confidence interval",
+        "defined": true,
+        "eigenGap": 0.2524611145805997,
+        "threshold": 0.05
+      },
+      "samples": {
+        "accepted": 5367,
+        "attempted": 16384,
+        "chiefClipped": false,
+        "chiefSensorMm": [
+          9.175000000000956,
+          6.385000000000661
+        ],
+        "inSensor": 5367,
+        "method": "shifted-Halton",
+        "minimumAccepted": 4096,
+        "requested": 16384,
+        "seed": 42,
+        "source": {
+          "diameter": 0,
+          "distance": 10000,
+          "id": 1,
+          "intensity": 1,
+          "x": -1454.6040498919263,
+          "y": -1012.2775867640289
+        },
+        "sourceFieldAngleDeg": 10.023838944528016,
+        "transmittedRelativePower": 0.000004750852984558443,
+        "window": "finite physical sensor; continuous intercepts, no rasterization"
+      },
+      "convergence": {
+        "passed": false,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 8192,
+            "passed": false,
+            "maxAbsoluteDifference": 0.48421010139718135,
+            "maxRelativeDifference": 0.008740249178914338,
+            "reason": null
+          },
+          {
+            "from": 8192,
+            "to": 16384,
+            "passed": false,
+            "maxAbsoluteDifference": 0.11149187367703917,
+            "maxRelativeDifference": 0.002026118704464241,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "metricId": "bokeh.relative_energy",
+      "field": "diagonal-0.5",
+      "status": "valid",
+      "flags": [],
+      "value": 0.000004750852984558443,
+      "samples": {
+        "accepted": 5367,
+        "attempted": 16384,
+        "chiefClipped": false,
+        "chiefSensorMm": [
+          9.175000000000956,
+          6.385000000000661
+        ],
+        "inSensor": 5367,
+        "method": "shifted-Halton",
+        "minimumAccepted": 4096,
+        "requested": 16384,
+        "seed": 42,
+        "source": {
+          "diameter": 0,
+          "distance": 10000,
+          "id": 1,
+          "intensity": 1,
+          "x": -1454.6040498919263,
+          "y": -1012.2775867640289
+        },
+        "sourceFieldAngleDeg": 10.023838944528016,
+        "transmittedRelativePower": 0.000004750852984558443,
+        "window": "finite physical sensor; continuous intercepts, no rasterization"
+      },
+      "convergence": {
+        "passed": true,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 8192,
+            "passed": true,
+            "maxAbsoluteDifference": 7.0815770220557695e-9,
+            "maxRelativeDifference": 0.0014914243102516116,
+            "reason": null
+          },
+          {
+            "from": 8192,
+            "to": 16384,
+            "passed": true,
+            "maxAbsoluteDifference": 9.737168404664303e-9,
+            "maxRelativeDifference": 0.002049562138906999,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "metricId": "sharpness.mtf.curves",
+      "field": "diagonal-1",
+      "status": "unconverged",
+      "flags": [
+        "refinement_tolerance_not_met"
+      ],
+      "value": {
+        "fieldFrame": "axisymmetric radial equivalent mapped to +Y",
+        "frequenciesLpMm": [
+          5,
+          10,
+          20,
+          40,
+          80
+        ],
+        "method": "complex-pupil autocorrelation; wavelength OTF sum; unit-amplitude physical pupil",
+        "sagittal": [
+          0.7062194753876806,
+          0.46210016884227223,
+          0.07275369060515958,
+          0.060554086732144866,
+          0.01742218667965912
+        ],
+        "tangential": [
+          0.5063153860394612,
+          0.3953246200645252,
+          0.15376114666768614,
+          0.012873223854840589,
+          0.04158376142758994
+        ]
+      },
+      "samples": {
+        "frequenciesLpMm": [
+          5,
+          10,
+          20,
+          40,
+          80
+        ],
+        "method": "physical-pupil grid",
+        "pupilGrid": 96
+      },
+      "convergence": {
+        "passed": false,
+        "comparisons": [
+          {
+            "from": 24,
+            "to": 48,
+            "passed": false,
+            "maxAbsoluteDifference": 0.06728671448161183,
+            "maxRelativeDifference": 0.8267623444433342,
+            "reason": null
+          },
+          {
+            "from": 48,
+            "to": 96,
+            "passed": false,
+            "maxAbsoluteDifference": 0.014735295724973767,
+            "maxRelativeDifference": 0.8457776280274639,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "metricId": "bokeh.moment_axes",
+      "field": "diagonal-1",
+      "status": "insufficient_sampling",
+      "flags": [
+        "convergence_not_checked",
+        "low_in_sensor_accepted_count",
+        "sensor_window_clipped"
+      ],
+      "value": {
+        "definition": "continuous weighted moments; not physical contour diameter",
+        "equivalentMomentDiameterMm": 0.49843179412353716,
+        "majorMm": 0.6869670305549215,
+        "minorMm": 0.36163926701478927
+      },
+      "samples": {
+        "accepted": 2852,
+        "attempted": 16384,
+        "chiefClipped": false,
+        "chiefSensorMm": [
+          18.34999999999925,
+          12.769999999999488
+        ],
+        "inSensor": 590,
+        "method": "shifted-Halton",
+        "minimumAccepted": 4096,
+        "requested": 16384,
+        "seed": 42,
+        "source": {
+          "diameter": 0,
+          "distance": 10000,
+          "id": 2,
+          "intensity": 1,
+          "x": -2906.322433548419,
+          "y": -2022.5470014394245
+        },
+        "sourceFieldAngleDeg": 19.448903120554863,
+        "transmittedRelativePower": 0.000002313780432530126,
+        "window": "finite physical sensor; continuous intercepts, no rasterization"
+      },
+      "convergence": {
+        "passed": false,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 8192,
+            "passed": false,
+            "maxAbsoluteDifference": 0.010448389703560323,
+            "maxRelativeDifference": 0.014943598122174355,
+            "reason": null
+          },
+          {
+            "from": 8192,
+            "to": 16384,
+            "passed": true,
+            "maxAbsoluteDifference": 0.0034376312003285836,
+            "maxRelativeDifference": 0.009505691206336842,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "metricId": "bokeh.moment_orientation",
+      "field": "diagonal-1",
+      "status": "insufficient_sampling",
+      "flags": [
+        "convergence_not_checked",
+        "low_in_sensor_accepted_count",
+        "sensor_window_clipped"
+      ],
+      "value": {
+        "angleDeg": -52.64829191365641,
+        "confidenceKind": "deterministic eigengap identifiability, not a statistical confidence interval",
+        "defined": true,
+        "eigenGap": 0.566014553962519,
+        "threshold": 0.05
+      },
+      "samples": {
+        "accepted": 2852,
+        "attempted": 16384,
+        "chiefClipped": false,
+        "chiefSensorMm": [
+          18.34999999999925,
+          12.769999999999488
+        ],
+        "inSensor": 590,
+        "method": "shifted-Halton",
+        "minimumAccepted": 4096,
+        "requested": 16384,
+        "seed": 42,
+        "source": {
+          "diameter": 0,
+          "distance": 10000,
+          "id": 2,
+          "intensity": 1,
+          "x": -2906.322433548419,
+          "y": -2022.5470014394245
+        },
+        "sourceFieldAngleDeg": 19.448903120554863,
+        "transmittedRelativePower": 0.000002313780432530126,
+        "window": "finite physical sensor; continuous intercepts, no rasterization"
+      },
+      "convergence": {
+        "passed": false,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 8192,
+            "passed": false,
+            "maxAbsoluteDifference": 0.6551211430330852,
+            "maxRelativeDifference": 0.01249997041343667,
+            "reason": null
+          },
+          {
+            "from": 8192,
+            "to": 16384,
+            "passed": false,
+            "maxAbsoluteDifference": 0.23847642090357368,
+            "maxRelativeDifference": 0.004529613634848341,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "metricId": "bokeh.relative_energy",
+      "field": "diagonal-1",
+      "status": "insufficient_sampling",
+      "flags": [
+        "convergence_not_checked",
+        "low_in_sensor_accepted_count"
+      ],
+      "value": 4.786572423537092e-7,
+      "samples": {
+        "accepted": 2852,
+        "attempted": 16384,
+        "chiefClipped": false,
+        "chiefSensorMm": [
+          18.34999999999925,
+          12.769999999999488
+        ],
+        "inSensor": 590,
+        "method": "shifted-Halton",
+        "minimumAccepted": 4096,
+        "requested": 16384,
+        "seed": 42,
+        "source": {
+          "diameter": 0,
+          "distance": 10000,
+          "id": 2,
+          "intensity": 1,
+          "x": -2906.322433548419,
+          "y": -2022.5470014394245
+        },
+        "sourceFieldAngleDeg": 19.448903120554863,
+        "transmittedRelativePower": 0.000002313780432530126,
+        "window": "finite physical sensor; continuous intercepts, no rasterization"
+      },
+      "convergence": {
+        "passed": false,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 8192,
+            "passed": false,
+            "maxAbsoluteDifference": 4.867700769695118e-9,
+            "maxRelativeDifference": 0.0102389078498217,
+            "reason": null
+          },
+          {
+            "from": 8192,
+            "to": 16384,
+            "passed": true,
+            "maxAbsoluteDifference": 3.245133846464012e-9,
+            "maxRelativeDifference": 0.0067796610169453654,
+            "reason": null
+          }
+        ]
+      }
+    }
+  ],
+  "telemetry": {
+    "bokehAttempts": 86016,
+    "builds": 24,
+    "mtfCalls": 18,
+    "psfCalls": 1,
+    "pupilAttempts": 49152
+  }
+}

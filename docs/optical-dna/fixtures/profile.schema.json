@@ -1,0 +1,2396 @@
+{
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "engineIdentity": {
+      "type": "object",
+      "properties": {
+        "engineVersion": {
+          "const": "LLE/1.0.0"
+        },
+        "engineHash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "coreVersion": {
+          "const": "optical-dna-core/1.0.0"
+        },
+        "coreHash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "applicationBuild": {
+          "type": "string"
+        },
+        "definitionHash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "materialHash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "engineVersion",
+        "engineHash",
+        "coreVersion",
+        "coreHash",
+        "applicationBuild",
+        "definitionHash",
+        "materialHash"
+      ],
+      "additionalProperties": false
+    },
+    "applicationBuild": {
+      "type": "string"
+    },
+    "profileId": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "lensName": {
+      "type": "string"
+    },
+    "prescriptionSnapshot": {
+      "type": "object",
+      "properties": {
+        "encoding": {
+          "const": "dna-tree/1"
+        },
+        "tree": {
+          "type": "array"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "encoding",
+        "tree",
+        "hash"
+      ],
+      "additionalProperties": false
+    },
+    "prescriptionHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "measurementConfiguration": {
+      "type": "object",
+      "properties": {
+        "context": {
+          "type": "object"
+        },
+        "requests": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "metricId": {
+                "type": "string"
+              },
+              "options": {
+                "type": "object"
+              }
+            },
+            "required": [
+              "metricId",
+              "options"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "context",
+        "requests"
+      ],
+      "additionalProperties": false
+    },
+    "configurationHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "metricDefinitions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "measurements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "metricId": {
+            "type": "string"
+          },
+          "definitionVersion": {
+            "type": "string"
+          },
+          "value": {},
+          "units": {
+            "type": "string"
+          },
+          "conditions": {
+            "type": "object",
+            "properties": {
+              "sensor": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "width": {
+                    "type": "number"
+                  },
+                  "height": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "width",
+                  "height"
+                ],
+                "additionalProperties": false
+              },
+              "field": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "normalizedSensor": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 2,
+                    "maxItems": 2
+                  },
+                  "sensorMm": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 2,
+                    "maxItems": 2
+                  },
+                  "imageHeightMm": {
+                    "type": "number"
+                  },
+                  "normalizedHalfDiagonal": {
+                    "type": "number"
+                  },
+                  "azimuthDeg": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "normalization": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "id",
+                  "normalizedSensor",
+                  "sensorMm",
+                  "imageHeightMm",
+                  "normalizedHalfDiagonal",
+                  "azimuthDeg",
+                  "normalization"
+                ],
+                "additionalProperties": false
+              },
+              "fieldAngleDeg": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "fieldAngleDefinition": {
+                "type": "string"
+              },
+              "chiefSensorMm": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "fieldStatus": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "focus": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "criterion": {
+                    "type": "string"
+                  },
+                  "distanceMm": {
+                    "type": "number"
+                  },
+                  "sensorOffsetMm": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "model",
+                  "criterion",
+                  "distanceMm",
+                  "sensorOffsetMm"
+                ],
+                "additionalProperties": false
+              },
+              "objectDistanceMm": {
+                "type": "number"
+              },
+              "sensorPlanePositionMm": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "sensorPlaneFrame": {
+                "type": "string"
+              },
+              "nominalFNumber": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "actualCalculatedFNumber": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "actualFNumberDefinition": {
+                "type": "string"
+              },
+              "physicalStopDiameterMm": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "wavelengthsNm": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "wavelengthWeights": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "referenceWavelengthNm": {
+                "type": "number"
+              },
+              "transmission": {
+                "type": "string"
+              },
+              "absorption": {
+                "type": "boolean"
+              },
+              "aperturePolicy": {
+                "type": "string"
+              },
+              "apertureLocks": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                }
+              },
+              "raySampling": {
+                "type": "object"
+              },
+              "source": {
+                "type": "object"
+              }
+            },
+            "required": [
+              "sensor",
+              "field",
+              "fieldAngleDeg",
+              "fieldAngleDefinition",
+              "chiefSensorMm",
+              "fieldStatus",
+              "focus",
+              "objectDistanceMm",
+              "sensorPlanePositionMm",
+              "sensorPlaneFrame",
+              "nominalFNumber",
+              "actualCalculatedFNumber",
+              "actualFNumberDefinition",
+              "physicalStopDiameterMm",
+              "wavelengthsNm",
+              "wavelengthWeights",
+              "referenceWavelengthNm",
+              "transmission",
+              "absorption",
+              "aperturePolicy",
+              "apertureLocks",
+              "raySampling"
+            ],
+            "additionalProperties": false
+          },
+          "method": {
+            "type": "string"
+          },
+          "quality": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "enum": [
+                  "valid",
+                  "insufficient_sampling",
+                  "unconverged",
+                  "invalid_geometry",
+                  "unsupported",
+                  "not_evaluated",
+                  "calculation_failed",
+                  "cancelled"
+                ]
+              },
+              "flags": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "status",
+              "flags"
+            ],
+            "additionalProperties": false
+          },
+          "validation": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "type": "string"
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "scope": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "status",
+              "evidence",
+              "scope"
+            ],
+            "additionalProperties": false
+          },
+          "sampling": {
+            "type": "object"
+          },
+          "convergence": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "warnings": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "request": {
+            "type": "object"
+          },
+          "prescriptionHash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "contextConfigurationHash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "configurationHash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "cacheIdentity": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "measurementHash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "required": [
+          "metricId",
+          "definitionVersion",
+          "value",
+          "units",
+          "conditions",
+          "method",
+          "quality",
+          "validation",
+          "sampling",
+          "convergence",
+          "warnings",
+          "limitations",
+          "request",
+          "prescriptionHash",
+          "contextConfigurationHash",
+          "configurationHash",
+          "cacheIdentity",
+          "measurementHash"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "first_order.efl"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "first_order.f_number.nominal"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "first_order.f_number.actual"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "first_order.f_number.working"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "first_order.entrance_pupil.diameter"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "first_order.entrance_pupil.position"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "first_order.exit_pupil.diameter"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "first_order.exit_pupil.position"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "first_order.bfl"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "first_order.track_length"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "first_order.magnification"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "first_order.numerical_aperture"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "first_order.chief_ray_angle"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "first_order.field_of_view"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "horizontal": {
+                          "type": "number"
+                        },
+                        "vertical": {
+                          "type": "number"
+                        },
+                        "diagonal": {
+                          "type": "number"
+                        },
+                        "model": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "horizontal",
+                        "vertical",
+                        "diagonal",
+                        "model"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "sharpness.mtf.curves"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "frequenciesLpMm": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 5,
+                          "maxItems": 5
+                        },
+                        "sagittal": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 5,
+                          "maxItems": 5
+                        },
+                        "tangential": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 5,
+                          "maxItems": 5
+                        },
+                        "method": {
+                          "type": "string"
+                        },
+                        "fieldFrame": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "frequenciesLpMm",
+                        "sagittal",
+                        "tangential",
+                        "method",
+                        "fieldFrame"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "sharpness.mtf.sagittal"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "frequenciesLpMm": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 5,
+                          "maxItems": 5
+                        },
+                        "values": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 5,
+                          "maxItems": 5
+                        }
+                      },
+                      "required": [
+                        "frequenciesLpMm",
+                        "values"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "sharpness.mtf.tangential"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "frequenciesLpMm": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 5,
+                          "maxItems": 5
+                        },
+                        "values": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 5,
+                          "maxItems": 5
+                        }
+                      },
+                      "required": [
+                        "frequenciesLpMm",
+                        "values"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "sharpness.mtf.center"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "frequenciesLpMm": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 5,
+                          "maxItems": 5
+                        },
+                        "sagittal": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 5,
+                          "maxItems": 5
+                        },
+                        "tangential": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 5,
+                          "maxItems": 5
+                        },
+                        "method": {
+                          "type": "string"
+                        },
+                        "fieldFrame": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "frequenciesLpMm",
+                        "sagittal",
+                        "tangential",
+                        "method",
+                        "fieldFrame"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "sharpness.mtf.field_absolute"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "frequenciesLpMm": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 5,
+                          "maxItems": 5
+                        },
+                        "sagittal": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 5,
+                          "maxItems": 5
+                        },
+                        "tangential": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 5,
+                          "maxItems": 5
+                        },
+                        "method": {
+                          "type": "string"
+                        },
+                        "fieldFrame": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "frequenciesLpMm",
+                        "sagittal",
+                        "tangential",
+                        "method",
+                        "fieldFrame"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "sharpness.mtf.center_normalized"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "frequenciesLpMm": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 5,
+                          "maxItems": 5
+                        },
+                        "sagittal": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 5,
+                          "maxItems": 5
+                        },
+                        "tangential": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 5,
+                          "maxItems": 5
+                        },
+                        "method": {
+                          "type": "string"
+                        },
+                        "fieldFrame": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "frequenciesLpMm",
+                        "sagittal",
+                        "tangential",
+                        "method",
+                        "fieldFrame"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "illumination.geometric"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "illumination.relative"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "illumination.center_normalized"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "illumination.acceptance"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "illumination.accepted_count"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "illumination.rejected_count"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "illumination.clipping"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "attempted": {
+                          "type": "number"
+                        },
+                        "accepted": {
+                          "type": "number"
+                        },
+                        "inside": {
+                          "type": "number"
+                        },
+                        "rejected": {
+                          "type": "number"
+                        },
+                        "clip": {
+                          "type": "object",
+                          "additionalProperties": {
+                            "type": "number"
+                          }
+                        },
+                        "miss": {
+                          "type": "number"
+                        },
+                        "tir": {
+                          "type": "number"
+                        },
+                        "other": {
+                          "type": "number"
+                        },
+                        "proposalDependent": {
+                          "const": true
+                        }
+                      },
+                      "required": [
+                        "attempted",
+                        "accepted",
+                        "inside",
+                        "rejected",
+                        "clip",
+                        "miss",
+                        "tir",
+                        "other",
+                        "proposalDependent"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "aberration.spherical"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "waveCoefficientWaves": {
+                          "type": "number"
+                        },
+                        "transverseTermsMm": {
+                          "type": "object",
+                          "additionalProperties": {
+                            "type": "number"
+                          }
+                        },
+                        "order": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "waveCoefficientWaves",
+                        "transverseTermsMm",
+                        "order"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "aberration.coma"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "waveCoefficientWaves": {
+                          "type": "number"
+                        },
+                        "transverseTermsMm": {
+                          "type": "object",
+                          "additionalProperties": {
+                            "type": "number"
+                          }
+                        },
+                        "order": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "waveCoefficientWaves",
+                        "transverseTermsMm",
+                        "order"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "aberration.astigmatism"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "waveCoefficientWaves": {
+                          "type": "number"
+                        },
+                        "transverseTermsMm": {
+                          "type": "object",
+                          "additionalProperties": {
+                            "type": "number"
+                          }
+                        },
+                        "order": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "waveCoefficientWaves",
+                        "transverseTermsMm",
+                        "order"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "aberration.field_curvature"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "sagittalMm": {
+                          "type": "number"
+                        },
+                        "tangentialMm": {
+                          "type": "number"
+                        },
+                        "definition": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "sagittalMm",
+                        "tangentialMm",
+                        "definition"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "aberration.distortion"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "percent": {
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "onAxis": {
+                          "type": "boolean"
+                        },
+                        "reason": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "realRadialHeightMm": {
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "percent",
+                        "onAxis",
+                        "reason",
+                        "realRadialHeightMm"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "aberration.longitudinal_chromatic"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "referenceNm": {
+                          "type": "number"
+                        },
+                        "points": {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            },
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        },
+                        "method": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "referenceNm",
+                        "points",
+                        "method"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "aberration.lateral_chromatic"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "axis": {
+                          "type": "string"
+                        },
+                        "wavelengthsNm": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "rows": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "f": {
+                                "type": "number"
+                              },
+                              "ok": {
+                                "type": "boolean"
+                              },
+                              "h": {
+                                "type": [
+                                  "number",
+                                  "null"
+                                ]
+                              },
+                              "d": {
+                                "type": [
+                                  "array",
+                                  "null"
+                                ],
+                                "items": {
+                                  "type": [
+                                    "number",
+                                    "null"
+                                  ]
+                                }
+                              }
+                            },
+                            "required": [
+                              "f",
+                              "ok",
+                              "h",
+                              "d"
+                            ],
+                            "additionalProperties": false
+                          }
+                        }
+                      },
+                      "required": [
+                        "axis",
+                        "wavelengthsNm",
+                        "rows"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.centroid"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 2,
+                      "maxItems": 2
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.second_moments"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "covarianceMm2": {
+                          "type": "array",
+                          "minItems": 2,
+                          "maxItems": 2,
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            },
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        },
+                        "eigenvaluesMm2": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      },
+                      "required": [
+                        "covarianceMm2",
+                        "eigenvaluesMm2"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.moment_axes"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "majorMm": {
+                          "type": "number"
+                        },
+                        "minorMm": {
+                          "type": "number"
+                        },
+                        "equivalentMomentDiameterMm": {
+                          "type": "number"
+                        },
+                        "definition": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "majorMm",
+                        "minorMm",
+                        "equivalentMomentDiameterMm",
+                        "definition"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.moment_aspect"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.moment_orientation"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "defined": {
+                          "type": "boolean"
+                        },
+                        "angleDeg": {
+                          "type": [
+                            "number",
+                            "null"
+                          ]
+                        },
+                        "eigenGap": {
+                          "type": "number"
+                        },
+                        "threshold": {
+                          "type": "number"
+                        },
+                        "confidenceKind": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "defined",
+                        "angleDeg",
+                        "eigenGap",
+                        "threshold",
+                        "confidenceKind"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.relative_energy"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.accepted_count"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.attempted_count"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.pupil_acceptance"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.clipping"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "attempted": {
+                          "type": "number"
+                        },
+                        "accepted": {
+                          "type": "number"
+                        },
+                        "inside": {
+                          "type": "number"
+                        },
+                        "rejected": {
+                          "type": "number"
+                        },
+                        "clip": {
+                          "type": "object",
+                          "additionalProperties": {
+                            "type": "number"
+                          }
+                        },
+                        "miss": {
+                          "type": "number"
+                        },
+                        "tir": {
+                          "type": "number"
+                        },
+                        "other": {
+                          "type": "number"
+                        },
+                        "proposalDependent": {
+                          "const": true
+                        }
+                      },
+                      "required": [
+                        "attempted",
+                        "accepted",
+                        "inside",
+                        "rejected",
+                        "clip",
+                        "miss",
+                        "tir",
+                        "other",
+                        "proposalDependent"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "sharpness.psf"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "intensity": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "size": {
+                          "type": "number"
+                        },
+                        "pitchMm": {
+                          "type": "number"
+                        },
+                        "strehl": {
+                          "type": "number"
+                        },
+                        "normalization": {
+                          "const": "unit-energy"
+                        }
+                      },
+                      "required": [
+                        "intensity",
+                        "size",
+                        "pitchMm",
+                        "strehl",
+                        "normalization"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.contour.circularity"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.contour.normalized"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.cat_eye_asymmetry"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.radial_intensity"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.edge_center_ratio"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.swirl_progression"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "bokeh.tangential_elongation_progression"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "first_order.f_number.real_ray"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "metricId": {
+                  "const": "illumination.transmission_weighted"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "qualityFlags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "validationStatus": {
+      "const": "development; bounded numerical evidence, not physical lens certification"
+    },
+    "knownLimitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "unsupportedMetrics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "creation": {
+      "type": "object",
+      "properties": {
+        "createdAt": {
+          "type": "string"
+        },
+        "creator": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "createdAt",
+        "creator"
+      ],
+      "additionalProperties": false
+    },
+    "extensions": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "engineIdentity",
+    "applicationBuild",
+    "profileId",
+    "lensName",
+    "prescriptionSnapshot",
+    "prescriptionHash",
+    "measurementConfiguration",
+    "configurationHash",
+    "metricDefinitions",
+    "measurements",
+    "qualityFlags",
+    "validationStatus",
+    "knownLimitations",
+    "unsupportedMetrics",
+    "creation",
+    "extensions"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:timos-lens-lab:optical-dna:profile:1.0.0",
+  "title": "Optical DNA Phase 1 headless development profile"
+}

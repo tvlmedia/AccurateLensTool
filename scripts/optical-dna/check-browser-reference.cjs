@@ -1,0 +1,6 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),DNA=require('../../js/optical-dna'),Ref=require('./reference.cjs');
+(async()=>{const file=path.join(__dirname,'../../docs/optical-dna/fixtures/browser-worker-validation.json'),b=JSON.parse(fs.readFileSync(file,'utf8')),ctx=DNA.createContext(Ref.load().lens,{fields:DNA.fieldCoordinates.line(undefined,'diagonal',[0,.5]),sampling:{rays:4096,minAccepted:50}});assert.deepEqual(ctx.identity,b.identity,'Refresh browser fixture after a core change');let maxAbsoluteDifference=0,maxRelativeDifference=0;
+ for(const row of b.rows){const n=await DNA.evaluateMetric(ctx,row.metricId,{field:row.field});assert.equal(n.cacheIdentity,row.cacheIdentity);assert.deepEqual(n.quality,row.quality);const comparison=DNA.compareConvergence(n.value,row.value,{absoluteTolerance:1e-10,relativeTolerance:1e-10,nearZeroFloor:1e-10});assert(comparison.passed);maxAbsoluteDifference=Math.max(maxAbsoluteDifference,comparison.maxAbsoluteDifference);maxRelativeDifference=Math.max(maxRelativeDifference,comparison.maxRelativeDifference);}
+ console.log('Node/browser same-source identities and numerical results agree within abs/rel 1e-10:',JSON.stringify({maxAbsoluteDifference,maxRelativeDifference}));
+})().catch(error=>{console.error(error);process.exitCode=1;});

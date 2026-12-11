@@ -1,0 +1,70 @@
+{
+  "purpose": "Temporary geometrically scaled validation fixtures, not completed OMIT designs",
+  "wavelengthNm": 587.5618,
+  "raysPerSource": 8192,
+  "checks": "EFL/pupils/BFL relative 1e-10; fully scaled moment size/energy 1e-7; covariance/k² absolute 1e-8 mm²; fixed gate invariance explicitly NOT asserted",
+  "rows": [
+    {
+      "targetMm": 35,
+      "scale": 0.5972803415160108,
+      "fullScale": {
+        "efl": 35.000000000000014,
+        "entrancePupilMm": 17.500000000000007,
+        "bfl": 22.743379612010816,
+        "nominalFNumber": 2,
+        "actualStopEquivalent": 2.026299268734277,
+        "diameterRatio": 0.5972803414785911,
+        "energyRatio": 1,
+        "acceptanceDelta": 0
+      },
+      "fixedMiniLF": {
+        "efl": 35.000000000000014,
+        "fieldOfView": {
+          "horizontal": 55.334761256156675,
+          "vertical": 40.089717932554656,
+          "diagonal": 65.13647260444957,
+          "model": "rectilinear infinity approximation"
+        },
+        "momentDiameterMm": 0.4688310370060236,
+        "momentAspect": 1.7637368175803811,
+        "quality": {
+          "status": "unconverged",
+          "flags": [
+            "convergence_not_checked"
+          ]
+        }
+      }
+    },
+    {
+      "targetMm": 85,
+      "scale": 1.450537972253169,
+      "fullScale": {
+        "efl": 84.99999999999997,
+        "entrancePupilMm": 42.499999999999986,
+        "bfl": 55.233921914883375,
+        "nominalFNumber": 2,
+        "actualStopEquivalent": 2.026299268734276,
+        "diameterRatio": 1.4505379722813803,
+        "energyRatio": 1,
+        "acceptanceDelta": 0
+      },
+      "fixedMiniLF": {
+        "efl": 84.99999999999997,
+        "fieldOfView": {
+          "horizontal": 24.36438567977622,
+          "vertical": 17.087899717345778,
+          "diagonal": 29.471595907779513,
+          "model": "rectilinear infinity approximation"
+        },
+        "momentDiameterMm": 4.108428710246437,
+        "momentAspect": 1.1563193112861276,
+        "quality": {
+          "status": "unconverged",
+          "flags": [
+            "convergence_not_checked"
+          ]
+        }
+      }
+    }
+  ]
+}
