@@ -1,6 +1,6 @@
 /* Headless worker bridge. Same CommonJS core sources; no DOM, canvas, UI or scheduler. */
 'use strict';
-const modules=['data','fields','backend','registry','context','moments','adapters','quality','convergence','schema','index','sha256','browser-worker'],engineFiles=['data/glass.js','data/absorb.js','js/engine.js','js/render-core.js','js/apertures.js','js/focus-search.js','js/bokeh-core.js'];
+const modules=['data','fields','backend','registry','context','moments','adapters','quality','convergence','schema','index','sha256','browser-worker','aiming','sampling','reliability'],engineFiles=['data/glass.js','data/absorb.js','js/engine.js','js/render-core.js','js/apertures.js','js/focus-search.js','js/bokeh-core.js'];
 const normalize=(...parts)=>{const a=[];for(const p of parts.join('/').split('/')){if(!p||p==='.')continue;if(p==='..')a.pop();else a.push(p);}return '/'+a.join('/');};
 const texts=new Map(),loaded=new Map(),contexts=new Map(),jobs=new Map();let DNA;
 self.setImmediate=fn=>setTimeout(fn,0);

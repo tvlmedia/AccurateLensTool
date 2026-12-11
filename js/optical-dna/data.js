@@ -31,17 +31,17 @@ function decode(node,depth=0){
  throw Error('Unsupported snapshot node');
 }
 function clone(v){return decode(encode(v));}
-function freeze(v){if(v&&typeof v==='object'&&!ArrayBuffer.isView(v)){for(const x of Object.values(v))freeze(x);Object.freeze(v);}return v;}
-function jsonSafe(value,path='$',seen=new Set()){
+function freeze(v,seen=new WeakSet()){if(v&&typeof v==='object'&&!ArrayBuffer.isView(v)&&!seen.has(v)){seen.add(v);for(const x of Object.values(v))freeze(x,seen);Object.freeze(v);}return v;}
+function jsonSafe(value,path='$',seen=new Set(),done=new WeakSet()){
  if(value===null||typeof value==='string'||typeof value==='boolean')return;
  if(typeof value==='number'){if(!Number.isFinite(value))throw Error('Nonfinite JSON number at '+path);return;}
  if(!value||typeof value!=='object'||ArrayBuffer.isView(value)||value instanceof Date)throw Error('Non-JSON value at '+path);
- if(seen.has(value))throw Error('Cyclic JSON');seen.add(value);
- if(Array.isArray(value)){for(let i=0;i<value.length;i++){if(!Object.hasOwn(value,i))throw Error('Sparse JSON array at '+path);jsonSafe(value[i],path+'['+i+']',seen);}}
- else{if(![Object.prototype,null].includes(Object.getPrototypeOf(value)))throw Error('Non-plain JSON object');for(const k of Object.keys(value))jsonSafe(value[k],path+'.'+k,seen);}
- seen.delete(value);
+ if(seen.has(value))throw Error('Cyclic JSON');if(done.has(value))return;seen.add(value);
+ if(Array.isArray(value)){for(let i=0;i<value.length;i++){if(!Object.hasOwn(value,i))throw Error('Sparse JSON array at '+path);jsonSafe(value[i],path+'['+i+']',seen,done);}}
+ else{if(![Object.prototype,null].includes(Object.getPrototypeOf(value)))throw Error('Non-plain JSON object');for(const k of Object.keys(value))jsonSafe(value[k],path+'.'+k,seen,done);}
+ seen.delete(value);done.add(value);
 }
-function canonical(value){jsonSafe(value);if(value===null||typeof value!=='object')return JSON.stringify(value);if(Array.isArray(value))return '['+value.map(canonical).join(',')+']';return '{'+Object.keys(value).sort().map(k=>JSON.stringify(k)+':'+canonical(value[k])).join(',')+'}';}
+function canonical(value){jsonSafe(value);const memo=new WeakMap();function write(v){if(v===null||typeof v!=='object')return JSON.stringify(v);if(memo.has(v))return memo.get(v);const text=Array.isArray(v)?'['+v.map(write).join(',')+']':'{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+write(v[k])).join(',')+'}';memo.set(v,text);return text;}return write(value);}
 const sha=text=>crypto.createHash('sha256').update(text).digest('hex');
 const hash=value=>sha(canonical(value));
 function snapshot(value){const data={encoding:'dna-tree/1',tree:encode(value)};return freeze({...data,hash:hash(data)});}

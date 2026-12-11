@@ -1,0 +1,14 @@
+{
+  "sameSourceAndRecipe": true,
+  "engineIdentitiesEqual": true,
+  "qualitySummariesEqual": true,
+  "measurements": 6130,
+  "maxAbsoluteDifference": 1.4921397450962104e-13,
+  "maxRelativeDifference": 6.680951376055323e-12,
+  "overTightToleranceCount": 0,
+  "tolerance": "abs/rel 1e-10",
+  "nodeRunMs": 25962.718917,
+  "browserRunMs": 119957.69999998808,
+  "strictCompactValidation": true,
+  "scope": "Every current Full measurement compared; timings are different hosts/runtimes and not controlled speedup measurements"
+}

@@ -1,0 +1,18 @@
+{
+  "build": "20261211-dna3a",
+  "observed": [
+    "Quick 101 completed with unchanged status counts",
+    "Full 6130 completed:3830valid1241unconverged912insufficient147not_evaluated",
+    "Quick gzip download and reimport",
+    "Full gzip download and reimport",
+    "Historic Phase2 Quick JSON import accepted",
+    "Full rerun cancelled cooperatively:303completed,5827not_evaluated,incomplete status",
+    "Profile name field remained editable during Full calculation",
+    "Image Simulation, Bokeh Simulator and Layout tabs still navigable"
+  ],
+  "limitations": [
+    "Chromium157 only",
+    "Browser RSS not measured",
+    "Navigation is not a new independent physical validation"
+  ]
+}

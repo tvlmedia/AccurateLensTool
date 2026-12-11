@@ -48,3 +48,24 @@ A2.0.0 profile keeps original lens name/snapshot/hash, engine identity/build, me
 Complete means execution reached every planned task, including explicitly unsupported/failed optical nodes. It does not mean all values are valid or that the profile qualifies as a master reference. Partial reruns and cancelled runs are labelled separately. The quality summary includes unexecuted nodes and per-category/aperture/field/focus/wavelength breakdowns; it is not a score. A cancelled profile cannot be labelled complete. Initial masterReference.designated is false; no automatic OMIT Master DNA designation exists.
 
 Reruns retain original task/profile/recipe links and revised budgets in extensions and remain separate partial profiles. `execution.retention:none` omits extra linear response summaries; requested measurement values remain. Point-by-point ray arrays and radiometric image rasters are not retained. The strict Maker import text limit is256MiB; local Full artifacts may be gzip-compressed for repository storage but the UI exports ordinary JSON. Uncompress before importing a .json.gz development artifact.
+
+
+## Phase 3A reliability update — 20261211-dna3a
+
+See [Phase 3A implementation](PHASE_03A_IMPLEMENTATION.md), [reliability contract](MEASUREMENT_RELIABILITY.md), [MTF/PSF study](MTF_PSF_CONVERGENCE.md), [source aiming](SOURCE_AIMING_VALIDATION.md) and [lossless storage benchmarks](PROFILE_STORAGE_BENCHMARKS.md). Original Phase 0–2 findings above are historical; Phase3A values supersede current failure counts. Scientific schema2 remains compatible; default storage envelope3 is lossless, gzip optional. Numerical controls require recipe1.1.0; originalrecipes1.0.0 unchanged. No independently validated real-lens accuracy or match/optimizer feature.
+
+Roadmap: **3A Measurement Reliability (this delivery)** →3B Advanced Bokeh Character DNA →3C Optical DNA Dashboard →4 Comparator →5 Lens Scaling →6 Target Editor →7 Character Merit Function →8 Manual Optimization →9 Automatic Optimizer. Stop after3A; later phases need userapproval.
+
+Compact envelope structural schema: [compact-storage.schema.json](phase3a/compact-storage.schema.json). Mandatory runtime checks also enforce reference topology, expanded-size/depth limits, content checksums and scientific provenance. Controls example (new recipe identity, original defaults untouched):
+
+```json
+{
+  "recipeVersion": "1.1.0",
+  "metricOptions": {
+    "sharpness.psf": {"psfPupilGrid": 256, "psfPitchScale": 1, "psfPaddingFactor": 2, "psfMinN": 512},
+    "sharpness.mtf.curves": {"mtfOwnReference": false}
+  }
+}
+```
+
+This fragment extends a complete recipe; it is not a standalone recipe. `psfMaxN` stays the explicit cap in sampling/refinement levels. Larger support is not proof of convergence.

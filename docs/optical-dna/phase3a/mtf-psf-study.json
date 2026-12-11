@@ -1,0 +1,4739 @@
+{
+  "frequenciesLpMm": [
+    5,
+    10,
+    20,
+    40,
+    80
+  ],
+  "identity": {
+    "engineVersion": "LLE/1.0.0",
+    "engineHash": "3e9c87cf5f3917055e7a242cc4ddb3e7b678ab8e15c5a5ca4136b14a3dcbf115",
+    "coreVersion": "optical-dna-core/1.0.0",
+    "coreHash": "280d14282f403545f4dc52bcf405c3e8843e979d53bbdf9be6228024161ac5ab",
+    "applicationBuild": "20261211-dna3a",
+    "definitionHash": "44bd1276751de6e3b865a8611e74bc8f848f47eaa1df9ed7d924c9c7ba526936",
+    "materialHash": "82d622582857487c0d729edf76a991a3af0e7f3b5204a38c4c2c3794da54dcee"
+  },
+  "rows": [
+    {
+      "case": "pupil-grid-only",
+      "field": 0,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 24,
+      "elapsedMs": 7.838249999999988,
+      "ok": true,
+      "sagittal": [
+        0.8350388034121834,
+        0.4704141540578919,
+        0.03643456099459494,
+        0.11074422012145922,
+        0.03581938610285694
+      ],
+      "tangential": [
+        0.8350388034121842,
+        0.47041415405789255,
+        0.03643456099459505,
+        0.11074422012145924,
+        0.03581938610285697
+      ],
+      "idealPupilSagittal": [
+        0.9922214204891984,
+        0.9844428409783971,
+        0.9688856819567954,
+        0.9377713639135905,
+        0.8755427278271803
+      ],
+      "idealPupilTangential": [
+        0.9922214204891988,
+        0.9844428409783976,
+        0.9688856819567951,
+        0.9377713639135902,
+        0.8755427278271805
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              27,
+              27
+            ],
+            "validSamples": 725,
+            "acceptedSamples": 421,
+            "blockedSamples": 304,
+            "maxAdjacentPhaseStepWaves": 1.3246846339468217,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 48,
+      "elapsedMs": 6.296458000000001,
+      "ok": true,
+      "sagittal": [
+        0.8300677168973296,
+        0.45488823858056815,
+        0.013750268462072264,
+        0.09922113130405534,
+        0.03488954612496104
+      ],
+      "tangential": [
+        0.8300677168973287,
+        0.4548882385805679,
+        0.013750268462072647,
+        0.0992211313040554,
+        0.03488954612496109
+      ],
+      "idealPupilSagittal": [
+        0.9919808918237838,
+        0.9839617836475649,
+        0.9679235672951306,
+        0.9358471345902636,
+        0.8735591204671345
+      ],
+      "idealPupilTangential": [
+        0.9919808918237828,
+        0.9839617836475656,
+        0.9679235672951315,
+        0.935847134590263,
+        0.873559120467134
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              51,
+              51
+            ],
+            "validSamples": 2601,
+            "acceptedSamples": 1669,
+            "blockedSamples": 932,
+            "maxAdjacentPhaseStepWaves": 0.6659110352529991,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 24,
+      "maxAbsoluteChange": 0.022684292532522674,
+      "passedOriginalTolerance": false
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 64,
+      "elapsedMs": 7.149708000000004,
+      "ok": true,
+      "sagittal": [
+        0.8293253846256938,
+        0.45213010513484025,
+        0.01575385440626305,
+        0.10403189324351435,
+        0.03282065527950187
+      ],
+      "tangential": [
+        0.8293253846256926,
+        0.452130105134839,
+        0.015753854406262854,
+        0.10403189324351435,
+        0.0328206552795018
+      ],
+      "idealPupilSagittal": [
+        0.992188608141677,
+        0.9843772162833521,
+        0.9687544325667069,
+        0.9375088651334137,
+        0.875017730266827
+      ],
+      "idealPupilTangential": [
+        0.9921886081416766,
+        0.9843772162833533,
+        0.9687544325667066,
+        0.9375088651334131,
+        0.875017730266826
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              67,
+              67
+            ],
+            "validSamples": 4489,
+            "acceptedSamples": 2965,
+            "blockedSamples": 1524,
+            "maxAdjacentPhaseStepWaves": 0.49989004232757495,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 48,
+      "maxAbsoluteChange": 0.004810761939459007,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 96,
+      "elapsedMs": 13.696458999999976,
+      "ok": true,
+      "sagittal": [
+        0.8293116536626849,
+        0.4534361232602606,
+        0.013472999708968831,
+        0.10241730570336735,
+        0.03253519293860462
+      ],
+      "tangential": [
+        0.8293116536626904,
+        0.45343612326026095,
+        0.013472999708969391,
+        0.10241730570336716,
+        0.03253519293860448
+      ],
+      "idealPupilSagittal": [
+        0.992100516199165,
+        0.9842010323983337,
+        0.9684020647966628,
+        0.9368041295933272,
+        0.874238367105331
+      ],
+      "idealPupilTangential": [
+        0.9921005161991661,
+        0.9842010323983319,
+        0.9684020647966644,
+        0.9368041295933289,
+        0.8742383671053298
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              99
+            ],
+            "validSamples": 9801,
+            "acceptedSamples": 6705,
+            "blockedSamples": 3096,
+            "maxAdjacentPhaseStepWaves": 0.3342641832853488,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 64,
+      "maxAbsoluteChange": 0.0022808546972942177,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 128,
+      "elapsedMs": 23.140416000000016,
+      "ok": true,
+      "sagittal": [
+        0.8288672347896684,
+        0.45264936169547326,
+        0.01183851174465051,
+        0.10572313060860633,
+        0.033128622497045866
+      ],
+      "tangential": [
+        0.8288672347896607,
+        0.4526493616954768,
+        0.011838511744650804,
+        0.10572313060860648,
+        0.03312862249704565
+      ],
+      "idealPupilSagittal": [
+        0.9921490731131535,
+        0.9842981462263048,
+        0.9685962924526064,
+        0.9371925849052186,
+        0.8743851698104367
+      ],
+      "idealPupilTangential": [
+        0.9921490731131521,
+        0.9842981462263044,
+        0.968596292452609,
+        0.9371925849052178,
+        0.8743851698104355
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              131
+            ],
+            "validSamples": 17161,
+            "acceptedSamples": 11897,
+            "blockedSamples": 5264,
+            "maxAdjacentPhaseStepWaves": 0.2507124962943976,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 96,
+      "maxAbsoluteChange": 0.003305824905239327,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 192,
+      "elapsedMs": 49.948541999999975,
+      "ok": true,
+      "sagittal": [
+        0.8288341999464421,
+        0.45216459630653294,
+        0.012155842984935779,
+        0.1047539249349703,
+        0.03293756572440015
+      ],
+      "tangential": [
+        0.8288341999464295,
+        0.45216459630652983,
+        0.012155842984935434,
+        0.10475392493496964,
+        0.032937565724399764
+      ],
+      "idealPupilSagittal": [
+        0.9921291935554941,
+        0.9842583871109907,
+        0.9685167742219883,
+        0.9370335484439676,
+        0.8743080017992074
+      ],
+      "idealPupilTangential": [
+        0.9921291935554963,
+        0.9842583871109927,
+        0.9685167742219851,
+        0.9370335484439707,
+        0.8743080017992105
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              195
+            ],
+            "validSamples": 38025,
+            "acceptedSamples": 26773,
+            "blockedSamples": 11252,
+            "maxAdjacentPhaseStepWaves": 0.16721374561509617,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 128,
+      "maxAbsoluteChange": 0.0009692056736368415,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 256,
+      "elapsedMs": 102.541,
+      "ok": true,
+      "sagittal": [
+        0.8288537497929653,
+        0.45193566353395515,
+        0.011811321461865016,
+        0.10459266117537573,
+        0.03314911400162795
+      ],
+      "tangential": [
+        0.828853749792981,
+        0.4519356635339522,
+        0.011811321461865342,
+        0.10459266117537559,
+        0.03314911400162772
+      ],
+      "idealPupilSagittal": [
+        0.9921206358428498,
+        0.9842412716857115,
+        0.9684825433714195,
+        0.9370974111239279,
+        0.8745729020226997
+      ],
+      "idealPupilTangential": [
+        0.9921206358428547,
+        0.9842412716857089,
+        0.9684825433714184,
+        0.9370974111239332,
+        0.8745729020226988
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              259
+            ],
+            "validSamples": 67081,
+            "acceptedSamples": 47609,
+            "blockedSamples": 19472,
+            "maxAdjacentPhaseStepWaves": 0.1254241566498644,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 192,
+      "maxAbsoluteChange": 0.00034452152307076246,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 384,
+      "elapsedMs": 240.78262499999994,
+      "ok": true,
+      "sagittal": [
+        0.8287597406247705,
+        0.451852209433001,
+        0.011777271652312507,
+        0.104816344564727,
+        0.03312520281270798
+      ],
+      "tangential": [
+        0.8287597406247544,
+        0.4518522094330008,
+        0.011777271652314627,
+        0.1048163445647261,
+        0.033125202812709496
+      ],
+      "idealPupilSagittal": [
+        0.992148486484325,
+        0.9842969729686512,
+        0.968593945937307,
+        0.9371878918746276,
+        0.8744775863399895
+      ],
+      "idealPupilTangential": [
+        0.9921484864843272,
+        0.9842969729686556,
+        0.968593945937311,
+        0.9371878918746214,
+        0.8744775863399957
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              387,
+              387
+            ],
+            "validSamples": 149769,
+            "acceptedSamples": 107065,
+            "blockedSamples": 42704,
+            "maxAdjacentPhaseStepWaves": 0.08361957382283158,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 256,
+      "maxAbsoluteChange": 0.00022368338935126186,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 512,
+      "elapsedMs": 415.04116699999986,
+      "ok": true,
+      "sagittal": [
+        0.8287537450608977,
+        0.45185163000151984,
+        0.011774717634082348,
+        0.1046999650042687,
+        0.03307718758379583
+      ],
+      "tangential": [
+        0.8287537450608723,
+        0.4518516300015005,
+        0.011774717634086681,
+        0.1046999650042715,
+        0.03307718758379619
+      ],
+      "idealPupilSagittal": [
+        0.9921348100313716,
+        0.9842696200627273,
+        0.968539240125478,
+        0.9371551619720151,
+        0.8745057057376693
+      ],
+      "idealPupilTangential": [
+        0.9921348100313683,
+        0.9842696200627368,
+        0.9685392401254725,
+        0.9371551619720134,
+        0.8745057057376775
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              515,
+              515
+            ],
+            "validSamples": 265225,
+            "acceptedSamples": 190393,
+            "blockedSamples": 74832,
+            "maxAdjacentPhaseStepWaves": 0.06271441277161927,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 384,
+      "maxAbsoluteChange": 0.00011637956045829068,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0.5,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 24,
+      "elapsedMs": 7.112042000000201,
+      "ok": true,
+      "sagittal": [
+        0.8721395884051822,
+        0.5785243126342986,
+        0.11958250628965576,
+        0.17719574424419662,
+        0.039962805787386695
+      ],
+      "tangential": [
+        0.8275932579270302,
+        0.5958426072588583,
+        0.40446661671615997,
+        0.19676989779468176,
+        0.06392994437978644
+      ],
+      "idealPupilSagittal": [
+        0.9912510925290201,
+        0.9825021850580398,
+        0.96500437011608,
+        0.9300087402321591,
+        0.8600174804643181
+      ],
+      "idealPupilTangential": [
+        0.9886883962291263,
+        0.9773767924582524,
+        0.9547535849165047,
+        0.9095071698330094,
+        0.8190143396660191
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              27,
+              23
+            ],
+            "validSamples": 619,
+            "acceptedSamples": 321,
+            "blockedSamples": 298,
+            "maxAdjacentPhaseStepWaves": 2.993466313601747,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0.5,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 48,
+      "elapsedMs": 4.827374999999847,
+      "ok": true,
+      "sagittal": [
+        0.8676633473936599,
+        0.5632110258249932,
+        0.0951599676287753,
+        0.16944163875484336,
+        0.03818516615340018
+      ],
+      "tangential": [
+        0.7838586592073019,
+        0.543984513866208,
+        0.39085434875448843,
+        0.1843977893216936,
+        0.0435146779589798
+      ],
+      "idealPupilSagittal": [
+        0.9912646989170003,
+        0.9825293978339996,
+        0.9650587956679986,
+        0.9301175913359978,
+        0.8615803892506103
+      ],
+      "idealPupilTangential": [
+        0.988460466151114,
+        0.9769209323022283,
+        0.9542508306253912,
+        0.9100568712041263,
+        0.8216689523615958
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              51,
+              43
+            ],
+            "validSamples": 2193,
+            "acceptedSamples": 1286,
+            "blockedSamples": 907,
+            "maxAdjacentPhaseStepWaves": 1.6280773404164233,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 24,
+      "maxAbsoluteChange": 0.05185809339265024,
+      "passedOriginalTolerance": false
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0.5,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 64,
+      "elapsedMs": 8.6522080000002,
+      "ok": true,
+      "sagittal": [
+        0.8667212083661185,
+        0.5596044994423166,
+        0.09550798846976444,
+        0.16934856101339413,
+        0.04165629233030159
+      ],
+      "tangential": [
+        0.7737223250621043,
+        0.5311473100649298,
+        0.39152529771085487,
+        0.1814414622212635,
+        0.022882848590378785
+      ],
+      "idealPupilSagittal": [
+        0.9915696621800925,
+        0.9831393243601846,
+        0.9662786487203672,
+        0.9325572974407332,
+        0.8651145948814667
+      ],
+      "idealPupilTangential": [
+        0.9887907937961407,
+        0.9775815875922818,
+        0.9551631751845637,
+        0.9103263503691275,
+        0.8206527007382548
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              67,
+              56
+            ],
+            "validSamples": 3752,
+            "acceptedSamples": 2291,
+            "blockedSamples": 1461,
+            "maxAdjacentPhaseStepWaves": 1.194565640123793,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 48,
+      "maxAbsoluteChange": 0.020631829368601015,
+      "passedOriginalTolerance": false
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0.5,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 96,
+      "elapsedMs": 16.800250000000005,
+      "ok": true,
+      "sagittal": [
+        0.8654542928082468,
+        0.5593169886330119,
+        0.0939093299417112,
+        0.16813322892627583,
+        0.04022483528508118
+      ],
+      "tangential": [
+        0.760516145502818,
+        0.522014414511737,
+        0.4001776290244457,
+        0.1779335224841843,
+        0.028996247117420014
+      ],
+      "idealPupilSagittal": [
+        0.991404701141028,
+        0.9828094022820556,
+        0.9656188045641092,
+        0.931237609128217,
+        0.8630411695338913
+      ],
+      "idealPupilTangential": [
+        0.9886164218757629,
+        0.9772328437515261,
+        0.9546695759709424,
+        0.9101144960008101,
+        0.8210445458731805
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              82
+            ],
+            "validSamples": 8118,
+            "acceptedSamples": 5159,
+            "blockedSamples": 2959,
+            "maxAdjacentPhaseStepWaves": 0.8495454754457699,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 64,
+      "maxAbsoluteChange": 0.013206179559286269,
+      "passedOriginalTolerance": false
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0.5,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 128,
+      "elapsedMs": 19.650958000000173,
+      "ok": true,
+      "sagittal": [
+        0.8645106715185515,
+        0.558619174317621,
+        0.09228813236845525,
+        0.16824033271640576,
+        0.04082154370070493
+      ],
+      "tangential": [
+        0.7541520923741754,
+        0.5239396330628753,
+        0.40105195505502145,
+        0.1768010334566986,
+        0.027911514323335402
+      ],
+      "idealPupilSagittal": [
+        0.9914901386553651,
+        0.9829802773107297,
+        0.9659605546214586,
+        0.9319211092429129,
+        0.863842218485824
+      ],
+      "idealPupilTangential": [
+        0.9887075408985058,
+        0.9774150817970108,
+        0.9548301635940221,
+        0.9100388713252437,
+        0.8212709883777256
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              108
+            ],
+            "validSamples": 14148,
+            "acceptedSamples": 9171,
+            "blockedSamples": 4977,
+            "maxAdjacentPhaseStepWaves": 0.6388600556441046,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 96,
+      "maxAbsoluteChange": 0.006364053128642633,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0.5,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 192,
+      "elapsedMs": 55.71270800000002,
+      "ok": true,
+      "sagittal": [
+        0.864401868522795,
+        0.5579141058946033,
+        0.09233047716595451,
+        0.16797174023554212,
+        0.0407311504850753
+      ],
+      "tangential": [
+        0.7537449243276594,
+        0.5238357187679948,
+        0.40024634860261116,
+        0.17739434513468014,
+        0.028264278238345816
+      ],
+      "idealPupilSagittal": [
+        0.9914607617244842,
+        0.982921523448968,
+        0.965843046897935,
+        0.9316860937958663,
+        0.8635621620326949
+      ],
+      "idealPupilTangential": [
+        0.9886759776561677,
+        0.9773519553123351,
+        0.9548058696811189,
+        0.9099994677584959,
+        0.8212023363648323
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              160
+            ],
+            "validSamples": 31200,
+            "acceptedSamples": 20633,
+            "blockedSamples": 10567,
+            "maxAdjacentPhaseStepWaves": 0.4348564932795398,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 128,
+      "maxAbsoluteChange": 0.0008056064524102902,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0.5,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 256,
+      "elapsedMs": 81.20283299999983,
+      "ok": true,
+      "sagittal": [
+        0.8643482662614427,
+        0.5574515481761223,
+        0.09217671443421205,
+        0.16783801082311464,
+        0.040790178489458886
+      ],
+      "tangential": [
+        0.7528703244766233,
+        0.5243410362244229,
+        0.4003267539742985,
+        0.17726245695742385,
+        0.02853252553886539
+      ],
+      "idealPupilSagittal": [
+        0.9914473927003783,
+        0.9828947854007566,
+        0.9657895708015125,
+        0.9316776331325384,
+        0.8637703221058881
+      ],
+      "idealPupilTangential": [
+        0.9886619456667718,
+        0.9773984671585698,
+        0.9549059707080336,
+        0.9100557265207297,
+        0.821304666241897
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              212
+            ],
+            "validSamples": 54908,
+            "acceptedSamples": 36685,
+            "blockedSamples": 18223,
+            "maxAdjacentPhaseStepWaves": 0.3301342295812617,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 192,
+      "maxAbsoluteChange": 0.0008745998510361064,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0.5,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 384,
+      "elapsedMs": 197.04870899999992,
+      "ok": true,
+      "sagittal": [
+        0.8641945551815708,
+        0.5573889794696223,
+        0.09219759752016311,
+        0.16808776662781313,
+        0.04081626046196095
+      ],
+      "tangential": [
+        0.7527130795557216,
+        0.5253609284111156,
+        0.40017630321729386,
+        0.17769722889617812,
+        0.028123814120502414
+      ],
+      "idealPupilSagittal": [
+        0.9914591059509011,
+        0.9829182119018158,
+        0.9658904723677909,
+        0.9318415390445621,
+        0.8638265591749741
+      ],
+      "idealPupilTangential": [
+        0.9887043933082273,
+        0.9774087866164561,
+        0.9548685626461574,
+        0.9100087681839586,
+        0.8212111146930959
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              387,
+              316
+            ],
+            "validSamples": 122292,
+            "acceptedSamples": 82516,
+            "blockedSamples": 39776,
+            "maxAdjacentPhaseStepWaves": 0.22255193724511813,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 256,
+      "maxAbsoluteChange": 0.001019892186692739,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 0.5,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 512,
+      "elapsedMs": 304.7509580000001,
+      "ok": true,
+      "sagittal": [
+        0.8641299474348895,
+        0.5574213165299374,
+        0.09228003663927008,
+        0.16821511140439285,
+        0.04087820949399492
+      ],
+      "tangential": [
+        0.7520975382510106,
+        0.525245733868805,
+        0.40012997832229136,
+        0.17779824523367302,
+        0.028151229785860977
+      ],
+      "idealPupilSagittal": [
+        0.9914671953384109,
+        0.9829343906768214,
+        0.965868781353643,
+        0.9317936343278211,
+        0.8638047390162934
+      ],
+      "idealPupilTangential": [
+        0.9886826605654155,
+        0.9774026164139533,
+        0.9548597617998295,
+        0.9100042536216592,
+        0.8212292207892167
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              515,
+              420
+            ],
+            "validSamples": 216300,
+            "acceptedSamples": 146711,
+            "blockedSamples": 69589,
+            "maxAdjacentPhaseStepWaves": 0.16640894487807145,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 384,
+      "maxAbsoluteChange": 0.0006155413047110869,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 1,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 24,
+      "elapsedMs": 2.6627920000000813,
+      "ok": true,
+      "sagittal": [
+        0.7715553300324258,
+        0.5710391325359937,
+        0.20880060227144298,
+        0.015086361315016755,
+        0.018912107529980002
+      ],
+      "tangential": [
+        0.6364932364173184,
+        0.47920057647554426,
+        0.248760839024292,
+        0.05620915454436001,
+        0.07795941824067948
+      ],
+      "idealPupilSagittal": [
+        0.9897026252925405,
+        0.9794052505850809,
+        0.9588105011701618,
+        0.9176210023403235,
+        0.8352420046806468
+      ],
+      "idealPupilTangential": [
+        0.9754475643881879,
+        0.9508951287763759,
+        0.9017902575527521,
+        0.803580515105504,
+        0.6220901713966728
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              27,
+              17
+            ],
+            "validSamples": 459,
+            "acceptedSamples": 208,
+            "blockedSamples": 251,
+            "maxAdjacentPhaseStepWaves": 3.179965764778187,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 1,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 48,
+      "elapsedMs": 2.049541999999974,
+      "ok": true,
+      "sagittal": [
+        0.7459460717629627,
+        0.5483154101312062,
+        0.21062180075721282,
+        0.020020276563927433,
+        0.015859800215108678
+      ],
+      "tangential": [
+        0.5816286828045938,
+        0.47188555892381023,
+        0.2590221483392712,
+        0.06287982009672756,
+        0.0305611311578015
+      ],
+      "idealPupilSagittal": [
+        0.9893630614861363,
+        0.9787261229722727,
+        0.9574522459445454,
+        0.9149044918890906,
+        0.8306571488609038
+      ],
+      "idealPupilTangential": [
+        0.975123116490535,
+        0.9502462329810696,
+        0.9023430388862268,
+        0.8070698679989137,
+        0.6241767389376044
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              51,
+              30
+            ],
+            "validSamples": 1530,
+            "acceptedSamples": 839,
+            "blockedSamples": 691,
+            "maxAdjacentPhaseStepWaves": 2.228811732101861,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 24,
+      "maxAbsoluteChange": 0.054864553612724576,
+      "passedOriginalTolerance": false
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 1,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 64,
+      "elapsedMs": 3.4600829999999405,
+      "ok": true,
+      "sagittal": [
+        0.7399656720481028,
+        0.5459064954222128,
+        0.2106071387815043,
+        0.041813528800247274,
+        0.023014501470078472
+      ],
+      "tangential": [
+        0.5653055938598371,
+        0.47601539392712067,
+        0.2602865220978263,
+        0.056190069438766144,
+        0.031103895019854416
+      ],
+      "idealPupilSagittal": [
+        0.9894513573625845,
+        0.9789027147251691,
+        0.9578054294503381,
+        0.9156108589006762,
+        0.8312217178013522
+      ],
+      "idealPupilTangential": [
+        0.9757431753210367,
+        0.9514863506420733,
+        0.9029727012841471,
+        0.8082782983521473,
+        0.6245449964951815
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              67,
+              39
+            ],
+            "validSamples": 2613,
+            "acceptedSamples": 1489,
+            "blockedSamples": 1124,
+            "maxAdjacentPhaseStepWaves": 1.5270409283030255,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 48,
+      "maxAbsoluteChange": 0.02179325223631984,
+      "passedOriginalTolerance": false
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 1,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 96,
+      "elapsedMs": 7.738250000000107,
+      "ok": true,
+      "sagittal": [
+        0.7312275799125214,
+        0.5416999550357708,
+        0.2116620876591148,
+        0.03776796663028805,
+        0.022373293996513718
+      ],
+      "tangential": [
+        0.5542838859989386,
+        0.4713978271186947,
+        0.2549019738507005,
+        0.06055516872343606,
+        0.03699425046214727
+      ],
+      "idealPupilSagittal": [
+        0.9893883574160147,
+        0.9787767148320294,
+        0.9575534296640589,
+        0.9151068593281177,
+        0.8309340578384022
+      ],
+      "idealPupilTangential": [
+        0.9754462950692816,
+        0.9508925901385628,
+        0.9027082662957393,
+        0.8072627046287075,
+        0.6250079111597397
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              57
+            ],
+            "validSamples": 5643,
+            "acceptedSamples": 3364,
+            "blockedSamples": 2279,
+            "maxAdjacentPhaseStepWaves": 1.1835475006584604,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 64,
+      "maxAbsoluteChange": 0.01102170786089851,
+      "passedOriginalTolerance": false
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 1,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 128,
+      "elapsedMs": 12.954083000000082,
+      "ok": true,
+      "sagittal": [
+        0.726411302145584,
+        0.5401474109292104,
+        0.2097925672836683,
+        0.036834782772525096,
+        0.024484420760760874
+      ],
+      "tangential": [
+        0.554497443791729,
+        0.4703992190870306,
+        0.2521399740729642,
+        0.060856184544814916,
+        0.03765118814359197
+      ],
+      "idealPupilSagittal": [
+        0.9893220072605869,
+        0.978644014521174,
+        0.9574232609754251,
+        0.9153487821216185,
+        0.8311998244140055
+      ],
+      "idealPupilTangential": [
+        0.97561395311976,
+        0.9512279062395195,
+        0.9027025363735905,
+        0.8075727211055136,
+        0.624785306459231
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              75
+            ],
+            "validSamples": 9825,
+            "acceptedSamples": 5973,
+            "blockedSamples": 3852,
+            "maxAdjacentPhaseStepWaves": 0.8797854903342444,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 96,
+      "maxAbsoluteChange": 0.004816277766937382,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 1,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 192,
+      "elapsedMs": 28.136457999999948,
+      "ok": true,
+      "sagittal": [
+        0.7263799058322838,
+        0.5413231473553508,
+        0.21118561480986212,
+        0.037027411884381536,
+        0.024207904933434533
+      ],
+      "tangential": [
+        0.552783693192052,
+        0.46989809567654256,
+        0.2519688996119498,
+        0.06076876014375494,
+        0.036191164163014884
+      ],
+      "idealPupilSagittal": [
+        0.9893773052663215,
+        0.9787546105326431,
+        0.9575092210652861,
+        0.9150184421305724,
+        0.8304718226644787
+      ],
+      "idealPupilTangential": [
+        0.9755528687541966,
+        0.9511057375083929,
+        0.902689160291779,
+        0.8075239901961851,
+        0.6247348167757019
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              111
+            ],
+            "validSamples": 21645,
+            "acceptedSamples": 13442,
+            "blockedSamples": 8203,
+            "maxAdjacentPhaseStepWaves": 0.6118090578472293,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 128,
+      "maxAbsoluteChange": 0.0017137505996770441,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 1,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 256,
+      "elapsedMs": 49.68487500000015,
+      "ok": true,
+      "sagittal": [
+        0.7272139401379002,
+        0.5413404208460737,
+        0.21016749548246894,
+        0.03747407754097854,
+        0.02422757053103697
+      ],
+      "tangential": [
+        0.553008287976778,
+        0.4697977391473175,
+        0.2529578602802162,
+        0.060960452244667444,
+        0.03643251875003197
+      ],
+      "idealPupilSagittal": [
+        0.9893139564995369,
+        0.9786279129990738,
+        0.9573653795154694,
+        0.9152011854925739,
+        0.8309887829814618
+      ],
+      "idealPupilTangential": [
+        0.9754963620458142,
+        0.9510544515701469,
+        0.9025674506666528,
+        0.8072160013528205,
+        0.6241717271774869
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              146
+            ],
+            "validSamples": 37814,
+            "acceptedSamples": 23874,
+            "blockedSamples": 13940,
+            "maxAdjacentPhaseStepWaves": 0.4686363803100324,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 192,
+      "maxAbsoluteChange": 0.00101811932739318,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 1,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 384,
+      "elapsedMs": 110.50720799999999,
+      "ok": true,
+      "sagittal": [
+        0.726347182340722,
+        0.5408069272956344,
+        0.2105259881686247,
+        0.037297192834036666,
+        0.024407893565417057
+      ],
+      "tangential": [
+        0.5520881502333256,
+        0.4689907708541762,
+        0.25200860085623356,
+        0.060710434992553616,
+        0.03636604660182852
+      ],
+      "idealPupilSagittal": [
+        0.9893745386307863,
+        0.9787490772615833,
+        0.9575432343499481,
+        0.9152538981004991,
+        0.8309113547089276
+      ],
+      "idealPupilTangential": [
+        0.9754432045334737,
+        0.951039151611376,
+        0.9025776538000654,
+        0.8073172016854939,
+        0.6244353822499339
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              387,
+              218
+            ],
+            "validSamples": 84366,
+            "acceptedSamples": 53754,
+            "blockedSamples": 30612,
+            "maxAdjacentPhaseStepWaves": 0.3283179600161059,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 256,
+      "maxAbsoluteChange": 0.0009492594239826624,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "pupil-grid-only",
+      "field": 1,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "pupilGrid": 512,
+      "elapsedMs": 194.594875,
+      "ok": true,
+      "sagittal": [
+        0.7266892806722839,
+        0.5411158378105752,
+        0.21053202530878676,
+        0.03734812721854626,
+        0.024469037967737313
+      ],
+      "tangential": [
+        0.5519521224780201,
+        0.4692497072678327,
+        0.25228301730165664,
+        0.06079945328329377,
+        0.036374653295837146
+      ],
+      "idealPupilSagittal": [
+        0.9893581758540435,
+        0.978716351708087,
+        0.9574769904454835,
+        0.9151890981013103,
+        0.83085810085286
+      ],
+      "idealPupilTangential": [
+        0.9754358481081908,
+        0.9510171374398977,
+        0.9025345046864337,
+        0.8072539335102347,
+        0.6243482891501967
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              515,
+              289
+            ],
+            "validSamples": 148835,
+            "acceptedSamples": 95535,
+            "blockedSamples": 53300,
+            "maxAdjacentPhaseStepWaves": 0.24707164719174646,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      },
+      "previousGrid": 384,
+      "maxAbsoluteChange": 0.00034209833156184644,
+      "passedOriginalTolerance": true
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 486.1,
+      "field": 0,
+      "pupilGrid": 96,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 486.1,
+      "sagittal": [
+        0.7836417614310628,
+        0.335373785706348,
+        0.00747225425976855,
+        0.0015359016507284081,
+        0.048487908495416815
+      ],
+      "tangential": [
+        0.783641761431059,
+        0.3353737857063479,
+        0.007472254259768648,
+        0.001535901650728367,
+        0.04848790849541666
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              99
+            ],
+            "validSamples": 9801,
+            "acceptedSamples": 6705,
+            "blockedSamples": 3096,
+            "maxAdjacentPhaseStepWaves": 0.4531262439366728,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 486.1,
+      "field": 0,
+      "pupilGrid": 192,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 486.1,
+      "sagittal": [
+        0.7828298771637648,
+        0.33446763567336846,
+        0.008325304565827224,
+        0.003527922554692031,
+        0.0481191154727696
+      ],
+      "tangential": [
+        0.7828298771637553,
+        0.3344676356733752,
+        0.008325304565827299,
+        0.003527922554692175,
+        0.04811911547276945
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              195
+            ],
+            "validSamples": 38025,
+            "acceptedSamples": 26773,
+            "blockedSamples": 11252,
+            "maxAdjacentPhaseStepWaves": 0.22667884422376794,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 486.1,
+      "field": 0,
+      "pupilGrid": 256,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 486.1,
+      "sagittal": [
+        0.7829538814055443,
+        0.33470846788963,
+        0.00867589475768565,
+        0.0036822253599049603,
+        0.048298284055588586
+      ],
+      "tangential": [
+        0.7829538814055472,
+        0.33470846788962516,
+        0.008675894757684646,
+        0.0036822253599046763,
+        0.048298284055588725
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              259
+            ],
+            "validSamples": 67081,
+            "acceptedSamples": 47609,
+            "blockedSamples": 19472,
+            "maxAdjacentPhaseStepWaves": 0.17002376616765957,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 486.1,
+      "field": 0.5,
+      "pupilGrid": 96,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 486.1,
+      "sagittal": [
+        0.8395642260841326,
+        0.4826700948447684,
+        0.0516477379160284,
+        0.09795134889039181,
+        0.054127666501323515
+      ],
+      "tangential": [
+        0.7798004207377202,
+        0.5411766929242398,
+        0.39090333367554125,
+        0.11717492292159892,
+        0.013917069742429691
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              82
+            ],
+            "validSamples": 8118,
+            "acceptedSamples": 5155,
+            "blockedSamples": 2963,
+            "maxAdjacentPhaseStepWaves": 1.0092000880256098,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 486.1,
+      "field": 0.5,
+      "pupilGrid": 192,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 486.1,
+      "sagittal": [
+        0.8379042800956129,
+        0.48215069884740086,
+        0.05063456361654532,
+        0.09713389421781851,
+        0.054389719188949866
+      ],
+      "tangential": [
+        0.7698582823379989,
+        0.5407907360024106,
+        0.39126124722054334,
+        0.11681919344023026,
+        0.015077974369744134
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              160
+            ],
+            "validSamples": 31200,
+            "acceptedSamples": 20613,
+            "blockedSamples": 10587,
+            "maxAdjacentPhaseStepWaves": 0.51605833223765,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 486.1,
+      "field": 0.5,
+      "pupilGrid": 256,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 486.1,
+      "sagittal": [
+        0.8382220731159086,
+        0.48251750707538216,
+        0.0506312859069344,
+        0.09694433745997819,
+        0.054400141212475356
+      ],
+      "tangential": [
+        0.7716316875519575,
+        0.5412583894670283,
+        0.3914025640421412,
+        0.11784761320445243,
+        0.015022682279076837
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              212
+            ],
+            "validSamples": 54908,
+            "acceptedSamples": 36629,
+            "blockedSamples": 18279,
+            "maxAdjacentPhaseStepWaves": 0.3914981298657114,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 486.1,
+      "field": 1,
+      "pupilGrid": 96,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 486.1,
+      "sagittal": [
+        0.7254503685607784,
+        0.5427073379011986,
+        0.2313890734710665,
+        0.041171757801203586,
+        0.030694800396419322
+      ],
+      "tangential": [
+        0.5574597032320289,
+        0.47597137837421066,
+        0.25350326112406746,
+        0.06365617630947201,
+        0.042528877905630126
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              57
+            ],
+            "validSamples": 5643,
+            "acceptedSamples": 3344,
+            "blockedSamples": 2299,
+            "maxAdjacentPhaseStepWaves": 1.4927459590511054,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 486.1,
+      "field": 1,
+      "pupilGrid": 192,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 486.1,
+      "sagittal": [
+        0.7178874937917037,
+        0.5420902985553328,
+        0.23046008402154264,
+        0.043175768788840614,
+        0.03274589726337274
+      ],
+      "tangential": [
+        0.5542532735002837,
+        0.4723550332287607,
+        0.25311847276065197,
+        0.06276851899644886,
+        0.041669034807927656
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              110
+            ],
+            "validSamples": 21450,
+            "acceptedSamples": 13354,
+            "blockedSamples": 8096,
+            "maxAdjacentPhaseStepWaves": 0.7708997725164801,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 486.1,
+      "field": 1,
+      "pupilGrid": 256,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 486.1,
+      "sagittal": [
+        0.7190320893598978,
+        0.542103619784897,
+        0.23114121588368633,
+        0.0426353295302071,
+        0.03290543499945599
+      ],
+      "tangential": [
+        0.5519018335478275,
+        0.47248529488350827,
+        0.25392084190942393,
+        0.06343684077949668,
+        0.04124802684420159
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              146
+            ],
+            "validSamples": 37814,
+            "acceptedSamples": 23731,
+            "blockedSamples": 14083,
+            "maxAdjacentPhaseStepWaves": 0.5903323194953671,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 656.3,
+      "field": 0,
+      "pupilGrid": 96,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 656.3,
+      "sagittal": [
+        0.9177124050782002,
+        0.7171782429659966,
+        0.2554401882313834,
+        0.2046115763309654,
+        0.131837814775519
+      ],
+      "tangential": [
+        0.9177124050781981,
+        0.717178242965997,
+        0.2554401882313834,
+        0.204611576330965,
+        0.13183781477551915
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              99
+            ],
+            "validSamples": 9801,
+            "acceptedSamples": 6705,
+            "blockedSamples": 3096,
+            "maxAdjacentPhaseStepWaves": 0.21062206697203267,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 656.3,
+      "field": 0,
+      "pupilGrid": 192,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 656.3,
+      "sagittal": [
+        0.9175906746375343,
+        0.716458377196806,
+        0.253605501409483,
+        0.20501658370843426,
+        0.1324463324177609
+      ],
+      "tangential": [
+        0.9175906746375425,
+        0.7164583771967998,
+        0.25360550140948407,
+        0.2050165837084355,
+        0.13244633241776124
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              195
+            ],
+            "validSamples": 38025,
+            "acceptedSamples": 26773,
+            "blockedSamples": 11252,
+            "maxAdjacentPhaseStepWaves": 0.10550234194796948,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 656.3,
+      "field": 0,
+      "pupilGrid": 256,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 656.3,
+      "sagittal": [
+        0.9175802788581691,
+        0.716464542560077,
+        0.2537484548864166,
+        0.20517961962979545,
+        0.13268403813404261
+      ],
+      "tangential": [
+        0.9175802788581722,
+        0.7164645425600851,
+        0.2537484548864206,
+        0.2051796196298006,
+        0.13268403813404236
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              259
+            ],
+            "validSamples": 67081,
+            "acceptedSamples": 47609,
+            "blockedSamples": 19472,
+            "maxAdjacentPhaseStepWaves": 0.07914028186876765,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 656.3,
+      "field": 0.5,
+      "pupilGrid": 96,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 656.3,
+      "sagittal": [
+        0.9150730922284975,
+        0.7201173185599543,
+        0.28935423507325936,
+        0.17779378105766339,
+        0.08677219705470973
+      ],
+      "tangential": [
+        0.693325511919383,
+        0.46206289403228296,
+        0.3758513783674607,
+        0.23416467515529815,
+        0.07780884965426249
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              82
+            ],
+            "validSamples": 8118,
+            "acceptedSamples": 5163,
+            "blockedSamples": 2955,
+            "maxAdjacentPhaseStepWaves": 0.8354556122323444,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 656.3,
+      "field": 0.5,
+      "pupilGrid": 192,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 656.3,
+      "sagittal": [
+        0.9136988925933545,
+        0.7175170586783088,
+        0.28877675511426404,
+        0.17897103829448474,
+        0.08722947778539922
+      ],
+      "tangential": [
+        0.6878699553588673,
+        0.46676738279935875,
+        0.3756814112530787,
+        0.23794539619052094,
+        0.0771678714767147
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              160
+            ],
+            "validSamples": 31200,
+            "acceptedSamples": 20653,
+            "blockedSamples": 10547,
+            "maxAdjacentPhaseStepWaves": 0.4261865485635745,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 656.3,
+      "field": 0.5,
+      "pupilGrid": 256,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 656.3,
+      "sagittal": [
+        0.9132196763603808,
+        0.7170504223967998,
+        0.2887181286049769,
+        0.17934382216980174,
+        0.08779348359369787
+      ],
+      "tangential": [
+        0.6863345475903988,
+        0.46660281510338175,
+        0.37518065432190206,
+        0.2389873512899078,
+        0.07678220175771135
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              212
+            ],
+            "validSamples": 54908,
+            "acceptedSamples": 36715,
+            "blockedSamples": 18193,
+            "maxAdjacentPhaseStepWaves": 0.3230524415047853,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 656.3,
+      "field": 1,
+      "pupilGrid": 96,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 656.3,
+      "sagittal": [
+        0.709594258665955,
+        0.546587832708996,
+        0.2880833590124161,
+        0.02926290709585024,
+        0.07718953209199371
+      ],
+      "tangential": [
+        0.5314956063927907,
+        0.46338321626826395,
+        0.27175689150885546,
+        0.07803795271173694,
+        0.011825220120006058
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              57
+            ],
+            "validSamples": 5643,
+            "acceptedSamples": 3368,
+            "blockedSamples": 2275,
+            "maxAdjacentPhaseStepWaves": 1.1074342957633236,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 656.3,
+      "field": 1,
+      "pupilGrid": 192,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 656.3,
+      "sagittal": [
+        0.7066782434898271,
+        0.5447218374191994,
+        0.287186157241182,
+        0.028599597222521592,
+        0.07871004164975563
+      ],
+      "tangential": [
+        0.529704325638312,
+        0.46170676221754814,
+        0.269671419617753,
+        0.07955263709930073,
+        0.011022503408937156
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              111
+            ],
+            "validSamples": 21645,
+            "acceptedSamples": 13478,
+            "blockedSamples": 8167,
+            "maxAdjacentPhaseStepWaves": 0.6026460107770513,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "wavelength",
+      "value": 656.3,
+      "field": 1,
+      "pupilGrid": 256,
+      "aperture": 2,
+      "focusMm": 1500,
+      "wavelengthNm": 656.3,
+      "sagittal": [
+        0.7069496140012307,
+        0.5447049608851428,
+        0.2870316932067986,
+        0.02853267956196502,
+        0.0787751589264228
+      ],
+      "tangential": [
+        0.5302047390834316,
+        0.4622205609381257,
+        0.2704388705569615,
+        0.07902288662884703,
+        0.01052313775826647
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              147
+            ],
+            "validSamples": 38073,
+            "acceptedSamples": 23948,
+            "blockedSamples": 14125,
+            "maxAdjacentPhaseStepWaves": 0.4552223089612637,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 2.8,
+      "field": 0,
+      "pupilGrid": 96,
+      "aperture": 2.8,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.9035926521261723,
+        0.6899264986663711,
+        0.2791751534940075,
+        0.20202154828367244,
+        0.09779236419267812
+      ],
+      "tangential": [
+        0.9035926521261686,
+        0.6899264986663705,
+        0.2791751534940058,
+        0.20202154828367314,
+        0.09779236419267778
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              99
+            ],
+            "validSamples": 9801,
+            "acceptedSamples": 6705,
+            "blockedSamples": 3096,
+            "maxAdjacentPhaseStepWaves": 0.2090184975516527,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 2.8,
+      "field": 0,
+      "pupilGrid": 192,
+      "aperture": 2.8,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.9035452579710849,
+        0.6883515380346786,
+        0.2813929680798083,
+        0.2021099109022546,
+        0.09850155195036828
+      ],
+      "tangential": [
+        0.9035452579710782,
+        0.6883515380346799,
+        0.2813929680798106,
+        0.2021099109022547,
+        0.09850155195036868
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              195
+            ],
+            "validSamples": 38025,
+            "acceptedSamples": 26773,
+            "blockedSamples": 11252,
+            "maxAdjacentPhaseStepWaves": 0.10543620773156892,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 2.8,
+      "field": 0,
+      "pupilGrid": 256,
+      "aperture": 2.8,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.9030826794830783,
+        0.688013956656946,
+        0.28103183118176434,
+        0.20206152358789634,
+        0.09841576182214617
+      ],
+      "tangential": [
+        0.9030826794830888,
+        0.6880139566569466,
+        0.2810318311817684,
+        0.20206152358789586,
+        0.09841576182214745
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              259
+            ],
+            "validSamples": 67081,
+            "acceptedSamples": 47609,
+            "blockedSamples": 19472,
+            "maxAdjacentPhaseStepWaves": 0.0794699515588948,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 2.8,
+      "field": 0.5,
+      "pupilGrid": 96,
+      "aperture": 2.8,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.864961346654326,
+        0.5662534209900121,
+        0.110130049430407,
+        0.14818009081797784,
+        0.04173684335145869
+      ],
+      "tangential": [
+        0.9139457677589181,
+        0.7609279881592225,
+        0.5617167840840678,
+        0.2707456311160534,
+        0.039843149056841325
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              99
+            ],
+            "validSamples": 9801,
+            "acceptedSamples": 6659,
+            "blockedSamples": 3142,
+            "maxAdjacentPhaseStepWaves": 0.39475606852996403,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 2.8,
+      "field": 0.5,
+      "pupilGrid": 192,
+      "aperture": 2.8,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.8648163229542707,
+        0.5646793763611968,
+        0.11063572861319923,
+        0.14717694552206853,
+        0.04176715470101528
+      ],
+      "tangential": [
+        0.9136650100085547,
+        0.7599347643255594,
+        0.5620537924733374,
+        0.2703919655830115,
+        0.040222236241786134
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              194,
+              195
+            ],
+            "validSamples": 37830,
+            "acceptedSamples": 26622,
+            "blockedSamples": 11208,
+            "maxAdjacentPhaseStepWaves": 0.20067060443186158,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 2.8,
+      "field": 0.5,
+      "pupilGrid": 256,
+      "aperture": 2.8,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.864593915912557,
+        0.5646558800856147,
+        0.11063907284897372,
+        0.14730785862640022,
+        0.04193447412480528
+      ],
+      "tangential": [
+        0.9134366671868555,
+        0.7598406416557488,
+        0.5622213610905483,
+        0.27050519411025215,
+        0.040266022339439364
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              258,
+              259
+            ],
+            "validSamples": 66822,
+            "acceptedSamples": 47322,
+            "blockedSamples": 19500,
+            "maxAdjacentPhaseStepWaves": 0.15196242946289917,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 2.8,
+      "field": 1,
+      "pupilGrid": 96,
+      "aperture": 2.8,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.8502619265307866,
+        0.5934349882242916,
+        0.23931558464864874,
+        0.04090753910135395,
+        0.03922843663887291
+      ],
+      "tangential": [
+        0.622015250247119,
+        0.5184512667144657,
+        0.3054516289480304,
+        0.07416195979572718,
+        0.03109432062205799
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              68
+            ],
+            "validSamples": 6732,
+            "acceptedSamples": 4595,
+            "blockedSamples": 2137,
+            "maxAdjacentPhaseStepWaves": 0.6949235971062784,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 2.8,
+      "field": 1,
+      "pupilGrid": 192,
+      "aperture": 2.8,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.8502432112149325,
+        0.5931704343634064,
+        0.2403699393043056,
+        0.0414204195663788,
+        0.038439189555733125
+      ],
+      "tangential": [
+        0.6222011087508865,
+        0.5183428845549338,
+        0.3060750250455559,
+        0.07534151042542583,
+        0.03084009440411038
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              132
+            ],
+            "validSamples": 25740,
+            "acceptedSamples": 18360,
+            "blockedSamples": 7380,
+            "maxAdjacentPhaseStepWaves": 0.35831227153686473,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 2.8,
+      "field": 1,
+      "pupilGrid": 256,
+      "aperture": 2.8,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.8498837832731854,
+        0.5932271247361427,
+        0.24024679743225777,
+        0.04141246310613751,
+        0.0383397434594075
+      ],
+      "tangential": [
+        0.6228530347543881,
+        0.5182988845095845,
+        0.3060675375403083,
+        0.07565401203766015,
+        0.030944001776401355
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              175
+            ],
+            "validSamples": 45325,
+            "acceptedSamples": 32614,
+            "blockedSamples": 12711,
+            "maxAdjacentPhaseStepWaves": 0.26971031320792793,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 4,
+      "field": 0,
+      "pupilGrid": 96,
+      "aperture": 4,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.969044730934233,
+        0.9134545386881888,
+        0.7621809557866984,
+        0.46549670908147095,
+        0.18332097854077134
+      ],
+      "tangential": [
+        0.9690447309342322,
+        0.9134545386881913,
+        0.7621809557867024,
+        0.46549670908146973,
+        0.18332097854077106
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              99
+            ],
+            "validSamples": 9801,
+            "acceptedSamples": 6705,
+            "blockedSamples": 3096,
+            "maxAdjacentPhaseStepWaves": 0.0666651746189374,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 4,
+      "field": 0,
+      "pupilGrid": 192,
+      "aperture": 4,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.9690636196247376,
+        0.9134481737273499,
+        0.7624520477285495,
+        0.4673058740124572,
+        0.18507168817849384
+      ],
+      "tangential": [
+        0.9690636196247316,
+        0.9134481737273479,
+        0.7624520477285547,
+        0.4673058740124566,
+        0.18507168817849434
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              195
+            ],
+            "validSamples": 38025,
+            "acceptedSamples": 26773,
+            "blockedSamples": 11252,
+            "maxAdjacentPhaseStepWaves": 0.0338406426259793,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 4,
+      "field": 0,
+      "pupilGrid": 256,
+      "aperture": 4,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.9689617225758883,
+        0.9132283870601782,
+        0.762356052817835,
+        0.46724201210755006,
+        0.1849816461390209
+      ],
+      "tangential": [
+        0.9689617225759024,
+        0.91322838706018,
+        0.762356052817831,
+        0.4672420121075502,
+        0.18498164613902113
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              259
+            ],
+            "validSamples": 67081,
+            "acceptedSamples": 47609,
+            "blockedSamples": 19472,
+            "maxAdjacentPhaseStepWaves": 0.02555181052363331,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 4,
+      "field": 0.5,
+      "pupilGrid": 96,
+      "aperture": 4,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.9122946693674594,
+        0.7169563092117194,
+        0.2740441244788594,
+        0.050629401416407475,
+        0.0068826753417961396
+      ],
+      "tangential": [
+        0.9685373476217157,
+        0.910565170463739,
+        0.7395515154901342,
+        0.36943309140125574,
+        0.16387913938340176
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              99
+            ],
+            "validSamples": 9801,
+            "acceptedSamples": 6657,
+            "blockedSamples": 3144,
+            "maxAdjacentPhaseStepWaves": 0.12291265113109029,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 4,
+      "field": 0.5,
+      "pupilGrid": 192,
+      "aperture": 4,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.912081782830449,
+        0.7162493882571899,
+        0.2739366364452016,
+        0.05101955420563974,
+        0.007029709271273255
+      ],
+      "tangential": [
+        0.9684104238942371,
+        0.9100654103820922,
+        0.7390679878362966,
+        0.3685864863961534,
+        0.1638415253684394
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              194,
+              195
+            ],
+            "validSamples": 37830,
+            "acceptedSamples": 26627,
+            "blockedSamples": 11203,
+            "maxAdjacentPhaseStepWaves": 0.06180728529359536,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 4,
+      "field": 0.5,
+      "pupilGrid": 256,
+      "aperture": 4,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.9118902098611673,
+        0.7159828957868918,
+        0.2740576599462922,
+        0.05099847428295616,
+        0.007171910543722719
+      ],
+      "tangential": [
+        0.9683866754915664,
+        0.9100922207802954,
+        0.7390506968521307,
+        0.3687365929032234,
+        0.16385605829781313
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              258,
+              259
+            ],
+            "validSamples": 66822,
+            "acceptedSamples": 47337,
+            "blockedSamples": 19485,
+            "maxAdjacentPhaseStepWaves": 0.046442490072334586,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 4,
+      "field": 1,
+      "pupilGrid": 96,
+      "aperture": 4,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.9313519230932279,
+        0.7724191988471595,
+        0.33539273162113825,
+        0.030614952260931888,
+        0.03215426453736498
+      ],
+      "tangential": [
+        0.8070577617009574,
+        0.6280757983809026,
+        0.39557991470186277,
+        0.09327576903039046,
+        0.04544130434861551
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              93
+            ],
+            "validSamples": 9207,
+            "acceptedSamples": 6430,
+            "blockedSamples": 2777,
+            "maxAdjacentPhaseStepWaves": 0.41986359389365013,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 4,
+      "field": 1,
+      "pupilGrid": 192,
+      "aperture": 4,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.9313099732714145,
+        0.7721148459655539,
+        0.3355576203194871,
+        0.029007540932849258,
+        0.032423080241940926
+      ],
+      "tangential": [
+        0.8071328410485832,
+        0.6280968705164071,
+        0.39460368343521085,
+        0.09324997386084337,
+        0.044666515606263286
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              182
+            ],
+            "validSamples": 35490,
+            "acceptedSamples": 25683,
+            "blockedSamples": 9807,
+            "maxAdjacentPhaseStepWaves": 0.21322680701198138,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "aperture",
+      "value": 4,
+      "field": 1,
+      "pupilGrid": 256,
+      "aperture": 4,
+      "focusMm": 1500,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.9312319025104674,
+        0.7720041163094773,
+        0.33517844009292125,
+        0.028849896800453835,
+        0.032346420219794184
+      ],
+      "tangential": [
+        0.8068499155254282,
+        0.6277804749895115,
+        0.3946465683017106,
+        0.09295709774773524,
+        0.04476922272660704
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              241
+            ],
+            "validSamples": 62419,
+            "acceptedSamples": 45636,
+            "blockedSamples": 16783,
+            "maxAdjacentPhaseStepWaves": 0.1604829512872339,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 800,
+      "field": 0,
+      "pupilGrid": 96,
+      "aperture": 2,
+      "focusMm": 800,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.73375935501096,
+        0.24827044054673994,
+        0.12107644996761975,
+        0.056406187741803754,
+        0.02453878702559342
+      ],
+      "tangential": [
+        0.7337593550109568,
+        0.2482704405467398,
+        0.12107644996761945,
+        0.05640618774180359,
+        0.024538787025593426
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              99
+            ],
+            "validSamples": 9801,
+            "acceptedSamples": 6705,
+            "blockedSamples": 3096,
+            "maxAdjacentPhaseStepWaves": 0.40279180443086027,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 800,
+      "field": 0,
+      "pupilGrid": 192,
+      "aperture": 2,
+      "focusMm": 800,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.732296617557764,
+        0.24682524741432765,
+        0.12516533681067174,
+        0.05625347550137841,
+        0.02309545054052819
+      ],
+      "tangential": [
+        0.7322966175577688,
+        0.24682524741432815,
+        0.12516533681067207,
+        0.056253475501378096,
+        0.02309545054052841
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              195
+            ],
+            "validSamples": 38025,
+            "acceptedSamples": 26773,
+            "blockedSamples": 11252,
+            "maxAdjacentPhaseStepWaves": 0.20158225510592231,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 800,
+      "field": 0,
+      "pupilGrid": 256,
+      "aperture": 2,
+      "focusMm": 800,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.732169827359329,
+        0.24599202889461216,
+        0.12488792313855349,
+        0.05609463457404425,
+        0.023345363397425014
+      ],
+      "tangential": [
+        0.732169827359327,
+        0.24599202889461388,
+        0.12488792313855111,
+        0.05609463457404392,
+        0.02334536339742545
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              259
+            ],
+            "validSamples": 67081,
+            "acceptedSamples": 47609,
+            "blockedSamples": 19472,
+            "maxAdjacentPhaseStepWaves": 0.15119096942308818,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 800,
+      "field": 0.5,
+      "pupilGrid": 96,
+      "aperture": 2,
+      "focusMm": 800,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.8316760993557362,
+        0.4754202989067407,
+        0.12014494173374018,
+        0.10216092667936108,
+        0.0793765108612903
+      ],
+      "tangential": [
+        0.7479135589283977,
+        0.542604303263149,
+        0.3131197851548943,
+        0.03315063605112753,
+        0.05099989901500045
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              83
+            ],
+            "validSamples": 8217,
+            "acceptedSamples": 5296,
+            "blockedSamples": 2921,
+            "maxAdjacentPhaseStepWaves": 0.9826487916652109,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 800,
+      "field": 0.5,
+      "pupilGrid": 192,
+      "aperture": 2,
+      "focusMm": 800,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.8314358256485521,
+        0.4747805485712189,
+        0.11921286298952961,
+        0.1018760004135025,
+        0.07929376848772347
+      ],
+      "tangential": [
+        0.7431655603146723,
+        0.5416835040123354,
+        0.3164974098227826,
+        0.031384885928445,
+        0.05067584015619728
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              162
+            ],
+            "validSamples": 31590,
+            "acceptedSamples": 21181,
+            "blockedSamples": 10409,
+            "maxAdjacentPhaseStepWaves": 0.502898476568852,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 800,
+      "field": 0.5,
+      "pupilGrid": 256,
+      "aperture": 2,
+      "focusMm": 800,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.8313266769719139,
+        0.47449557882218774,
+        0.11922535314095904,
+        0.10238176982663891,
+        0.0795949691288375
+      ],
+      "tangential": [
+        0.7421737867099458,
+        0.5415952548081794,
+        0.31708586529843774,
+        0.030455971551143542,
+        0.050843399115007945
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              215
+            ],
+            "validSamples": 55685,
+            "acceptedSamples": 37658,
+            "blockedSamples": 18027,
+            "maxAdjacentPhaseStepWaves": 0.3832810059668663,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 800,
+      "field": 1,
+      "pupilGrid": 96,
+      "aperture": 2,
+      "focusMm": 800,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.7062194753876806,
+        0.46210016884227223,
+        0.07275369060515958,
+        0.060554086732144866,
+        0.01742218667965912
+      ],
+      "tangential": [
+        0.5063153860394612,
+        0.3953246200645252,
+        0.15376114666768614,
+        0.012873223854840589,
+        0.04158376142758994
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              60
+            ],
+            "validSamples": 5940,
+            "acceptedSamples": 3587,
+            "blockedSamples": 2353,
+            "maxAdjacentPhaseStepWaves": 1.011896438975195,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 800,
+      "field": 1,
+      "pupilGrid": 192,
+      "aperture": 2,
+      "focusMm": 800,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.7018337710334107,
+        0.4604849188982661,
+        0.07240720968012146,
+        0.06223441748298736,
+        0.01370244460558506
+      ],
+      "tangential": [
+        0.5057147190991835,
+        0.39502151388302853,
+        0.15260814318412816,
+        0.015179172552881674,
+        0.04231045318240899
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              116
+            ],
+            "validSamples": 22620,
+            "acceptedSamples": 14335,
+            "blockedSamples": 8285,
+            "maxAdjacentPhaseStepWaves": 0.5849934887568242,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 800,
+      "field": 1,
+      "pupilGrid": 256,
+      "aperture": 2,
+      "focusMm": 800,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.701458655387503,
+        0.4600885947851003,
+        0.07177139174530546,
+        0.06208631949994735,
+        0.014182205019556152
+      ],
+      "tangential": [
+        0.5058077541121059,
+        0.39456922564373614,
+        0.15222467376939663,
+        0.015482108517757545,
+        0.04253012672806857
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              153
+            ],
+            "validSamples": 39627,
+            "acceptedSamples": 25474,
+            "blockedSamples": 14153,
+            "maxAdjacentPhaseStepWaves": 0.4353067446776633,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 3000,
+      "field": 0,
+      "pupilGrid": 96,
+      "aperture": 2,
+      "focusMm": 3000,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.8791634443821855,
+        0.5942623864304718,
+        0.09549030112647278,
+        0.1766383644180329,
+        0.06611928371819953
+      ],
+      "tangential": [
+        0.8791634443821821,
+        0.594262386430473,
+        0.09549030112647142,
+        0.17663836441803282,
+        0.06611928371819957
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              99
+            ],
+            "validSamples": 9801,
+            "acceptedSamples": 6705,
+            "blockedSamples": 3096,
+            "maxAdjacentPhaseStepWaves": 0.2923359999714181,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 3000,
+      "field": 0,
+      "pupilGrid": 192,
+      "aperture": 2,
+      "focusMm": 3000,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.8789153217780626,
+        0.5934667038685434,
+        0.09380096874286249,
+        0.1757879234394586,
+        0.06642324090225725
+      ],
+      "tangential": [
+        0.8789153217780549,
+        0.5934667038685449,
+        0.09380096874286177,
+        0.1757879234394592,
+        0.0664232409022569
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              195
+            ],
+            "validSamples": 38025,
+            "acceptedSamples": 26773,
+            "blockedSamples": 11252,
+            "maxAdjacentPhaseStepWaves": 0.14627763442521147,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 3000,
+      "field": 0,
+      "pupilGrid": 256,
+      "aperture": 2,
+      "focusMm": 3000,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.8789363595435182,
+        0.5934436704909545,
+        0.09390322803481413,
+        0.17592713841878868,
+        0.06658908663559618
+      ],
+      "tangential": [
+        0.8789363595435117,
+        0.5934436704909574,
+        0.09390322803481303,
+        0.17592713841878968,
+        0.06658908663559547
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              259
+            ],
+            "validSamples": 67081,
+            "acceptedSamples": 47609,
+            "blockedSamples": 19472,
+            "maxAdjacentPhaseStepWaves": 0.10970837480556028,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 3000,
+      "field": 0.5,
+      "pupilGrid": 96,
+      "aperture": 2,
+      "focusMm": 3000,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.8730705579388651,
+        0.5800717410860473,
+        0.07859255275256252,
+        0.16241838649519885,
+        0.05013128349432923
+      ],
+      "tangential": [
+        0.7680718146549746,
+        0.5177565183318167,
+        0.4308148586519271,
+        0.24811180251147485,
+        0.028865111176082803
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              82
+            ],
+            "validSamples": 8118,
+            "acceptedSamples": 5167,
+            "blockedSamples": 2951,
+            "maxAdjacentPhaseStepWaves": 0.7585432825688558,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 3000,
+      "field": 0.5,
+      "pupilGrid": 192,
+      "aperture": 2,
+      "focusMm": 3000,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.8715472519720765,
+        0.5790563024187457,
+        0.07858567893346338,
+        0.16274877451815978,
+        0.04930458058553057
+      ],
+      "tangential": [
+        0.7607558350368834,
+        0.5203540440337613,
+        0.4247324013302784,
+        0.246938426876948,
+        0.02793089562563455
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              160
+            ],
+            "validSamples": 31200,
+            "acceptedSamples": 20679,
+            "blockedSamples": 10521,
+            "maxAdjacentPhaseStepWaves": 0.38779171653578626,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 3000,
+      "field": 0.5,
+      "pupilGrid": 256,
+      "aperture": 2,
+      "focusMm": 3000,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.871554476344726,
+        0.5785545979107927,
+        0.07848143208640083,
+        0.16261397522719342,
+        0.049624937083847485
+      ],
+      "tangential": [
+        0.7607013725450387,
+        0.5218353757529665,
+        0.4260382959743539,
+        0.24619246728576258,
+        0.02800724332314801
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              212
+            ],
+            "validSamples": 54908,
+            "acceptedSamples": 36751,
+            "blockedSamples": 18157,
+            "maxAdjacentPhaseStepWaves": 0.2942450003762893,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 3000,
+      "field": 1,
+      "pupilGrid": 96,
+      "aperture": 2,
+      "focusMm": 3000,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.7404858484223168,
+        0.5769613113883766,
+        0.2811717467511959,
+        0.04397574183272544,
+        0.07345145856360388
+      ],
+      "tangential": [
+        0.6043620530757612,
+        0.47989323938469597,
+        0.27333202199300044,
+        0.08600272312730627,
+        0.020778612077482828
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              99,
+              56
+            ],
+            "validSamples": 5544,
+            "acceptedSamples": 3235,
+            "blockedSamples": 2309,
+            "maxAdjacentPhaseStepWaves": 1.2881212556236044,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 3000,
+      "field": 1,
+      "pupilGrid": 192,
+      "aperture": 2,
+      "focusMm": 3000,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.7372722399092508,
+        0.5757105141817728,
+        0.28108361323114867,
+        0.04331385584086052,
+        0.0706125724896454
+      ],
+      "tangential": [
+        0.6031220696160708,
+        0.4793050601798715,
+        0.2729763090817591,
+        0.08629790191322786,
+        0.01842394942650376
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              108
+            ],
+            "validSamples": 21060,
+            "acceptedSamples": 12915,
+            "blockedSamples": 8145,
+            "maxAdjacentPhaseStepWaves": 0.6632234418305218,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "one-physical-factor",
+      "factor": "focus",
+      "value": 3000,
+      "field": 1,
+      "pupilGrid": 256,
+      "aperture": 2,
+      "focusMm": 3000,
+      "wavelengthNm": 587.5618,
+      "sagittal": [
+        0.7369451746051614,
+        0.5749449932424459,
+        0.2806625807670836,
+        0.04348626550810513,
+        0.06994062952755487
+      ],
+      "tangential": [
+        0.6021494056735569,
+        0.4783394174268902,
+        0.27239593561760406,
+        0.08632830743656646,
+        0.018221736875943622
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              143
+            ],
+            "validSamples": 37037,
+            "acceptedSamples": 22970,
+            "blockedSamples": 14067,
+            "maxAdjacentPhaseStepWaves": 0.5081180456955314,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "wavefront-reference-only",
+      "field": 1,
+      "pupilGrid": 192,
+      "ownRef": false,
+      "wavelengthsNm": [
+        486.1,
+        587.5618,
+        656.3
+      ],
+      "sagittal": [
+        0.7168250111504711,
+        0.5426908415950763,
+        0.24311240293555372,
+        0.03631857519796891,
+        0.04518020190751504
+      ],
+      "tangential": [
+        0.5430111385124571,
+        0.459477759899787,
+        0.24025359967023488,
+        0.04596654412094178,
+        0.0028122550727097077
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              111
+            ],
+            "validSamples": 21645,
+            "acceptedSamples": 13478,
+            "blockedSamples": 8167,
+            "maxAdjacentPhaseStepWaves": 0.6025742635213103,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          },
+          {
+            "grid": [
+              195,
+              111
+            ],
+            "validSamples": 21645,
+            "acceptedSamples": 13442,
+            "blockedSamples": 8203,
+            "maxAdjacentPhaseStepWaves": 0.6118090578472293,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          },
+          {
+            "grid": [
+              195,
+              110
+            ],
+            "validSamples": 21450,
+            "acceptedSamples": 13366,
+            "blockedSamples": 8084,
+            "maxAdjacentPhaseStepWaves": 0.7713792353531446,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": false
+      }
+    },
+    {
+      "case": "wavefront-reference-only",
+      "field": 1,
+      "pupilGrid": 192,
+      "ownRef": true,
+      "wavelengthsNm": [
+        486.1,
+        587.5618,
+        656.3
+      ],
+      "sagittal": [
+        0.7169034545692682,
+        0.5427016146247549,
+        0.24294711059712182,
+        0.03627282881440131,
+        0.04500891062060892
+      ],
+      "tangential": [
+        0.5452559104631735,
+        0.46783521958714225,
+        0.25796986041392295,
+        0.0674079510914829,
+        0.028537538228288268
+      ],
+      "diagnostics": {
+        "method": "direct complex-pupil autocorrelation; no PSF raster or FFT padding involved",
+        "pupilRows": [
+          {
+            "grid": [
+              195,
+              111
+            ],
+            "validSamples": 21645,
+            "acceptedSamples": 13478,
+            "blockedSamples": 8167,
+            "maxAdjacentPhaseStepWaves": 0.6026855044377326,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          },
+          {
+            "grid": [
+              195,
+              111
+            ],
+            "validSamples": 21645,
+            "acceptedSamples": 13442,
+            "blockedSamples": 8203,
+            "maxAdjacentPhaseStepWaves": 0.6118090578472293,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          },
+          {
+            "grid": [
+              195,
+              110
+            ],
+            "validSamples": 21450,
+            "acceptedSamples": 13366,
+            "blockedSamples": 8084,
+            "maxAdjacentPhaseStepWaves": 0.7705537992164126,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "ownReference": true
+      }
+    }
+  ],
+  "psfs": [
+    {
+      "case": "support-only-fixed-pupil-and-pitch",
+      "field": 0,
+      "settings": {
+        "maxN": 256,
+        "minN": 256,
+        "pupilGrid": 128,
+        "pitchScale": 1,
+        "paddingFactor": 1
+      },
+      "ok": true,
+      "clipped": false,
+      "elapsedMs": 46.0209590000004,
+      "unitEnergy": 0.999999999999982,
+      "diagnostics": {
+        "requiredN": 256,
+        "requestedN": 256,
+        "actualN": 256,
+        "maximumN": 256,
+        "spatialPitchLensUnits": 0.0006224342074691968,
+        "halfWidthLensUnits": 0.0796715785560572,
+        "geometricExtentLensUnits": 0.03804724281804068,
+        "airyScaleLensUnits": 0.0012448684149383936,
+        "paddingFactor": 1,
+        "pitchScale": 1,
+        "pupilGridRequested": 128,
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              131
+            ],
+            "validSamples": 17161,
+            "acceptedSamples": 11897,
+            "blockedSamples": 5264,
+            "maxAdjacentPhaseStepWaves": 0.2507124962943976,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "outerFivePercentEnergy": 0.0002978650609070653,
+        "interpretation": "FFT support clipping and pupil phase sampling are numerical diagnostics, independent of detector membership; unit-energy normalization does not establish throughput"
+      },
+      "validity": "Raw diagnostic, never accepted solely because normalized energy is1"
+    },
+    {
+      "case": "support-only-fixed-pupil-and-pitch",
+      "field": 0,
+      "settings": {
+        "maxN": 512,
+        "minN": 256,
+        "pupilGrid": 128,
+        "pitchScale": 1,
+        "paddingFactor": 1
+      },
+      "ok": true,
+      "clipped": false,
+      "elapsedMs": 30.543542000000343,
+      "unitEnergy": 0.999999999999982,
+      "diagnostics": {
+        "requiredN": 256,
+        "requestedN": 256,
+        "actualN": 256,
+        "maximumN": 512,
+        "spatialPitchLensUnits": 0.0006224342074691968,
+        "halfWidthLensUnits": 0.0796715785560572,
+        "geometricExtentLensUnits": 0.03804724281804068,
+        "airyScaleLensUnits": 0.0012448684149383936,
+        "paddingFactor": 1,
+        "pitchScale": 1,
+        "pupilGridRequested": 128,
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              131
+            ],
+            "validSamples": 17161,
+            "acceptedSamples": 11897,
+            "blockedSamples": 5264,
+            "maxAdjacentPhaseStepWaves": 0.2507124962943976,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "outerFivePercentEnergy": 0.0002978650609070653,
+        "interpretation": "FFT support clipping and pupil phase sampling are numerical diagnostics, independent of detector membership; unit-energy normalization does not establish throughput"
+      },
+      "validity": "Raw diagnostic, never accepted solely because normalized energy is1"
+    },
+    {
+      "case": "support-only-fixed-pupil-and-pitch",
+      "field": 0,
+      "settings": {
+        "maxN": 1024,
+        "minN": 256,
+        "pupilGrid": 128,
+        "pitchScale": 1,
+        "paddingFactor": 1
+      },
+      "ok": true,
+      "clipped": false,
+      "elapsedMs": 30.7329579999996,
+      "unitEnergy": 0.999999999999982,
+      "diagnostics": {
+        "requiredN": 256,
+        "requestedN": 256,
+        "actualN": 256,
+        "maximumN": 1024,
+        "spatialPitchLensUnits": 0.0006224342074691968,
+        "halfWidthLensUnits": 0.0796715785560572,
+        "geometricExtentLensUnits": 0.03804724281804068,
+        "airyScaleLensUnits": 0.0012448684149383936,
+        "paddingFactor": 1,
+        "pitchScale": 1,
+        "pupilGridRequested": 128,
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              131
+            ],
+            "validSamples": 17161,
+            "acceptedSamples": 11897,
+            "blockedSamples": 5264,
+            "maxAdjacentPhaseStepWaves": 0.2507124962943976,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "outerFivePercentEnergy": 0.0002978650609070653,
+        "interpretation": "FFT support clipping and pupil phase sampling are numerical diagnostics, independent of detector membership; unit-energy normalization does not establish throughput"
+      },
+      "validity": "Raw diagnostic, never accepted solely because normalized energy is1"
+    },
+    {
+      "case": "support-only-fixed-pupil-and-pitch",
+      "field": 0,
+      "settings": {
+        "maxN": 2048,
+        "minN": 256,
+        "pupilGrid": 128,
+        "pitchScale": 1,
+        "paddingFactor": 1
+      },
+      "ok": true,
+      "clipped": false,
+      "elapsedMs": 33.76158300000043,
+      "unitEnergy": 0.999999999999982,
+      "diagnostics": {
+        "requiredN": 256,
+        "requestedN": 256,
+        "actualN": 256,
+        "maximumN": 2048,
+        "spatialPitchLensUnits": 0.0006224342074691968,
+        "halfWidthLensUnits": 0.0796715785560572,
+        "geometricExtentLensUnits": 0.03804724281804068,
+        "airyScaleLensUnits": 0.0012448684149383936,
+        "paddingFactor": 1,
+        "pitchScale": 1,
+        "pupilGridRequested": 128,
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              131
+            ],
+            "validSamples": 17161,
+            "acceptedSamples": 11897,
+            "blockedSamples": 5264,
+            "maxAdjacentPhaseStepWaves": 0.2507124962943976,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "outerFivePercentEnergy": 0.0002978650609070653,
+        "interpretation": "FFT support clipping and pupil phase sampling are numerical diagnostics, independent of detector membership; unit-energy normalization does not establish throughput"
+      },
+      "validity": "Raw diagnostic, never accepted solely because normalized energy is1"
+    },
+    {
+      "case": "support-only-fixed-pupil-and-pitch",
+      "field": 0.5,
+      "settings": {
+        "maxN": 256,
+        "minN": 256,
+        "pupilGrid": 128,
+        "pitchScale": 1,
+        "paddingFactor": 1
+      },
+      "ok": true,
+      "clipped": true,
+      "elapsedMs": 31.1929999999993,
+      "unitEnergy": 1.000000000000001,
+      "diagnostics": {
+        "requiredN": 512,
+        "requestedN": 512,
+        "actualN": 256,
+        "maximumN": 256,
+        "spatialPitchLensUnits": 0.0006461660737842078,
+        "halfWidthLensUnits": 0.0827092574443786,
+        "geometricExtentLensUnits": 0.11110373938161944,
+        "airyScaleLensUnits": 0.0012923321475684156,
+        "paddingFactor": 1,
+        "pitchScale": 1,
+        "pupilGridRequested": 128,
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              108
+            ],
+            "validSamples": 14148,
+            "acceptedSamples": 9171,
+            "blockedSamples": 4977,
+            "maxAdjacentPhaseStepWaves": 0.6388600556441046,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "outerFivePercentEnergy": 0.02365724263582356,
+        "interpretation": "FFT support clipping and pupil phase sampling are numerical diagnostics, independent of detector membership; unit-energy normalization does not establish throughput"
+      },
+      "validity": "Raw diagnostic, never accepted solely because normalized energy is1"
+    },
+    {
+      "case": "support-only-fixed-pupil-and-pitch",
+      "field": 0.5,
+      "settings": {
+        "maxN": 512,
+        "minN": 256,
+        "pupilGrid": 128,
+        "pitchScale": 1,
+        "paddingFactor": 1
+      },
+      "ok": true,
+      "clipped": false,
+      "elapsedMs": 44.950041999999485,
+      "unitEnergy": 0.9999999999999628,
+      "diagnostics": {
+        "requiredN": 512,
+        "requestedN": 512,
+        "actualN": 512,
+        "maximumN": 512,
+        "spatialPitchLensUnits": 0.0006461660737842078,
+        "halfWidthLensUnits": 0.1654185148887572,
+        "geometricExtentLensUnits": 0.11110373938161944,
+        "airyScaleLensUnits": 0.0012923321475684156,
+        "paddingFactor": 1,
+        "pitchScale": 1,
+        "pupilGridRequested": 128,
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              108
+            ],
+            "validSamples": 14148,
+            "acceptedSamples": 9171,
+            "blockedSamples": 4977,
+            "maxAdjacentPhaseStepWaves": 0.6388600556441046,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "outerFivePercentEnergy": 0.00025513325365725075,
+        "interpretation": "FFT support clipping and pupil phase sampling are numerical diagnostics, independent of detector membership; unit-energy normalization does not establish throughput"
+      },
+      "validity": "Raw diagnostic, never accepted solely because normalized energy is1"
+    },
+    {
+      "case": "support-only-fixed-pupil-and-pitch",
+      "field": 0.5,
+      "settings": {
+        "maxN": 1024,
+        "minN": 256,
+        "pupilGrid": 128,
+        "pitchScale": 1,
+        "paddingFactor": 1
+      },
+      "ok": true,
+      "clipped": false,
+      "elapsedMs": 40.196249999999964,
+      "unitEnergy": 0.9999999999999628,
+      "diagnostics": {
+        "requiredN": 512,
+        "requestedN": 512,
+        "actualN": 512,
+        "maximumN": 1024,
+        "spatialPitchLensUnits": 0.0006461660737842078,
+        "halfWidthLensUnits": 0.1654185148887572,
+        "geometricExtentLensUnits": 0.11110373938161944,
+        "airyScaleLensUnits": 0.0012923321475684156,
+        "paddingFactor": 1,
+        "pitchScale": 1,
+        "pupilGridRequested": 128,
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              108
+            ],
+            "validSamples": 14148,
+            "acceptedSamples": 9171,
+            "blockedSamples": 4977,
+            "maxAdjacentPhaseStepWaves": 0.6388600556441046,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "outerFivePercentEnergy": 0.00025513325365725075,
+        "interpretation": "FFT support clipping and pupil phase sampling are numerical diagnostics, independent of detector membership; unit-energy normalization does not establish throughput"
+      },
+      "validity": "Raw diagnostic, never accepted solely because normalized energy is1"
+    },
+    {
+      "case": "support-only-fixed-pupil-and-pitch",
+      "field": 0.5,
+      "settings": {
+        "maxN": 2048,
+        "minN": 256,
+        "pupilGrid": 128,
+        "pitchScale": 1,
+        "paddingFactor": 1
+      },
+      "ok": true,
+      "clipped": false,
+      "elapsedMs": 152.88445800000045,
+      "unitEnergy": 0.9999999999999628,
+      "diagnostics": {
+        "requiredN": 512,
+        "requestedN": 512,
+        "actualN": 512,
+        "maximumN": 2048,
+        "spatialPitchLensUnits": 0.0006461660737842078,
+        "halfWidthLensUnits": 0.1654185148887572,
+        "geometricExtentLensUnits": 0.11110373938161944,
+        "airyScaleLensUnits": 0.0012923321475684156,
+        "paddingFactor": 1,
+        "pitchScale": 1,
+        "pupilGridRequested": 128,
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              108
+            ],
+            "validSamples": 14148,
+            "acceptedSamples": 9171,
+            "blockedSamples": 4977,
+            "maxAdjacentPhaseStepWaves": 0.6388600556441046,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "outerFivePercentEnergy": 0.00025513325365725075,
+        "interpretation": "FFT support clipping and pupil phase sampling are numerical diagnostics, independent of detector membership; unit-energy normalization does not establish throughput"
+      },
+      "validity": "Raw diagnostic, never accepted solely because normalized energy is1"
+    },
+    {
+      "case": "support-only-fixed-pupil-and-pitch",
+      "field": 1,
+      "settings": {
+        "maxN": 256,
+        "minN": 256,
+        "pupilGrid": 128,
+        "pitchScale": 1,
+        "paddingFactor": 1
+      },
+      "ok": true,
+      "clipped": true,
+      "elapsedMs": 23.995707999999468,
+      "unitEnergy": 0.9999999999999917,
+      "diagnostics": {
+        "requiredN": 1024,
+        "requestedN": 1024,
+        "actualN": 256,
+        "maximumN": 256,
+        "spatialPitchLensUnits": 0.0007802746590716191,
+        "halfWidthLensUnits": 0.09987515636116724,
+        "geometricExtentLensUnits": 0.1799154304804515,
+        "airyScaleLensUnits": 0.0015605493181432382,
+        "paddingFactor": 1,
+        "pitchScale": 1,
+        "pupilGridRequested": 128,
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              75
+            ],
+            "validSamples": 9825,
+            "acceptedSamples": 5973,
+            "blockedSamples": 3852,
+            "maxAdjacentPhaseStepWaves": 0.8797854903342444,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "outerFivePercentEnergy": 0.0637811805238021,
+        "interpretation": "FFT support clipping and pupil phase sampling are numerical diagnostics, independent of detector membership; unit-energy normalization does not establish throughput"
+      },
+      "validity": "Raw diagnostic, never accepted solely because normalized energy is1"
+    },
+    {
+      "case": "support-only-fixed-pupil-and-pitch",
+      "field": 1,
+      "settings": {
+        "maxN": 512,
+        "minN": 256,
+        "pupilGrid": 128,
+        "pitchScale": 1,
+        "paddingFactor": 1
+      },
+      "ok": true,
+      "clipped": true,
+      "elapsedMs": 38.43224999999984,
+      "unitEnergy": 1.0000000000000224,
+      "diagnostics": {
+        "requiredN": 1024,
+        "requestedN": 1024,
+        "actualN": 512,
+        "maximumN": 512,
+        "spatialPitchLensUnits": 0.0007802746590716191,
+        "halfWidthLensUnits": 0.19975031272233448,
+        "geometricExtentLensUnits": 0.1799154304804515,
+        "airyScaleLensUnits": 0.0015605493181432382,
+        "paddingFactor": 1,
+        "pitchScale": 1,
+        "pupilGridRequested": 128,
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              75
+            ],
+            "validSamples": 9825,
+            "acceptedSamples": 5973,
+            "blockedSamples": 3852,
+            "maxAdjacentPhaseStepWaves": 0.8797854903342444,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "outerFivePercentEnergy": 0.0024400074809622124,
+        "interpretation": "FFT support clipping and pupil phase sampling are numerical diagnostics, independent of detector membership; unit-energy normalization does not establish throughput"
+      },
+      "validity": "Raw diagnostic, never accepted solely because normalized energy is1"
+    },
+    {
+      "case": "support-only-fixed-pupil-and-pitch",
+      "field": 1,
+      "settings": {
+        "maxN": 1024,
+        "minN": 256,
+        "pupilGrid": 128,
+        "pitchScale": 1,
+        "paddingFactor": 1
+      },
+      "ok": true,
+      "clipped": false,
+      "elapsedMs": 130.04012499999953,
+      "unitEnergy": 0.9999999999999608,
+      "diagnostics": {
+        "requiredN": 1024,
+        "requestedN": 1024,
+        "actualN": 1024,
+        "maximumN": 1024,
+        "spatialPitchLensUnits": 0.0007802746590716191,
+        "halfWidthLensUnits": 0.39950062544466897,
+        "geometricExtentLensUnits": 0.1799154304804515,
+        "airyScaleLensUnits": 0.0015605493181432382,
+        "paddingFactor": 1,
+        "pitchScale": 1,
+        "pupilGridRequested": 128,
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              75
+            ],
+            "validSamples": 9825,
+            "acceptedSamples": 5973,
+            "blockedSamples": 3852,
+            "maxAdjacentPhaseStepWaves": 0.8797854903342444,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "outerFivePercentEnergy": 0.000009734847580555222,
+        "interpretation": "FFT support clipping and pupil phase sampling are numerical diagnostics, independent of detector membership; unit-energy normalization does not establish throughput"
+      },
+      "validity": "Raw diagnostic, never accepted solely because normalized energy is1"
+    },
+    {
+      "case": "support-only-fixed-pupil-and-pitch",
+      "field": 1,
+      "settings": {
+        "maxN": 2048,
+        "minN": 256,
+        "pupilGrid": 128,
+        "pitchScale": 1,
+        "paddingFactor": 1
+      },
+      "ok": true,
+      "clipped": false,
+      "elapsedMs": 122.95066600000064,
+      "unitEnergy": 0.9999999999999608,
+      "diagnostics": {
+        "requiredN": 1024,
+        "requestedN": 1024,
+        "actualN": 1024,
+        "maximumN": 2048,
+        "spatialPitchLensUnits": 0.0007802746590716191,
+        "halfWidthLensUnits": 0.39950062544466897,
+        "geometricExtentLensUnits": 0.1799154304804515,
+        "airyScaleLensUnits": 0.0015605493181432382,
+        "paddingFactor": 1,
+        "pitchScale": 1,
+        "pupilGridRequested": 128,
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              75
+            ],
+            "validSamples": 9825,
+            "acceptedSamples": 5973,
+            "blockedSamples": 3852,
+            "maxAdjacentPhaseStepWaves": 0.8797854903342444,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "outerFivePercentEnergy": 0.000009734847580555222,
+        "interpretation": "FFT support clipping and pupil phase sampling are numerical diagnostics, independent of detector membership; unit-energy normalization does not establish throughput"
+      },
+      "validity": "Raw diagnostic, never accepted solely because normalized energy is1"
+    },
+    {
+      "case": "one-numerical-factor",
+      "field": 1,
+      "settings": {
+        "maxN": 1024,
+        "minN": 256,
+        "pupilGrid": 64
+      },
+      "ok": true,
+      "clipped": false,
+      "elapsedMs": 144.71612499999992,
+      "diagnostics": {
+        "requiredN": 1024,
+        "requestedN": 1024,
+        "actualN": 1024,
+        "maximumN": 1024,
+        "spatialPitchLensUnits": 0.0007932792367228127,
+        "halfWidthLensUnits": 0.4061589692020801,
+        "geometricExtentLensUnits": 0.16936797524727526,
+        "airyScaleLensUnits": 0.0015865584734456254,
+        "paddingFactor": 1,
+        "pitchScale": 1,
+        "pupilGridRequested": 64,
+        "pupilRows": [
+          {
+            "grid": [
+              67,
+              39
+            ],
+            "validSamples": 2613,
+            "acceptedSamples": 1489,
+            "blockedSamples": 1124,
+            "maxAdjacentPhaseStepWaves": 1.5270409283030255,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "outerFivePercentEnergy": 0.000006118257395962929,
+        "interpretation": "FFT support clipping and pupil phase sampling are numerical diagnostics, independent of detector membership; unit-energy normalization does not establish throughput"
+      },
+      "unitEnergy": 0.9999999999999233
+    },
+    {
+      "case": "one-numerical-factor",
+      "field": 1,
+      "settings": {
+        "maxN": 1024,
+        "minN": 256,
+        "pupilGrid": 256
+      },
+      "ok": true,
+      "clipped": false,
+      "elapsedMs": 162.70408300000054,
+      "diagnostics": {
+        "requiredN": 1024,
+        "requestedN": 1024,
+        "actualN": 1024,
+        "maximumN": 1024,
+        "spatialPitchLensUnits": 0.0007739309626564027,
+        "halfWidthLensUnits": 0.39625265288007816,
+        "geometricExtentLensUnits": 0.1859590407878391,
+        "airyScaleLensUnits": 0.0015478619253128053,
+        "paddingFactor": 1,
+        "pitchScale": 1,
+        "pupilGridRequested": 256,
+        "pupilRows": [
+          {
+            "grid": [
+              259,
+              146
+            ],
+            "validSamples": 37814,
+            "acceptedSamples": 23874,
+            "blockedSamples": 13940,
+            "maxAdjacentPhaseStepWaves": 0.4686363803100324,
+            "phaseSamplingWarning": false,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "outerFivePercentEnergy": 0.00006336607078436223,
+        "interpretation": "FFT support clipping and pupil phase sampling are numerical diagnostics, independent of detector membership; unit-energy normalization does not establish throughput"
+      },
+      "unitEnergy": 0.9999999999998936
+    },
+    {
+      "case": "one-numerical-factor",
+      "field": 1,
+      "settings": {
+        "maxN": 1024,
+        "minN": 256,
+        "pupilGrid": 128,
+        "pitchScale": 0.5
+      },
+      "ok": true,
+      "clipped": true,
+      "elapsedMs": 138.6160829999999,
+      "diagnostics": {
+        "requiredN": 2048,
+        "requestedN": 2048,
+        "actualN": 1024,
+        "maximumN": 1024,
+        "spatialPitchLensUnits": 0.00039013732953580954,
+        "halfWidthLensUnits": 0.19975031272233448,
+        "geometricExtentLensUnits": 0.1799154304804515,
+        "airyScaleLensUnits": 0.0015605493181432382,
+        "paddingFactor": 1,
+        "pitchScale": 0.5,
+        "pupilGridRequested": 128,
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              75
+            ],
+            "validSamples": 9825,
+            "acceptedSamples": 5973,
+            "blockedSamples": 3852,
+            "maxAdjacentPhaseStepWaves": 0.8797854903342444,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "outerFivePercentEnergy": 0.0024882317236747374,
+        "interpretation": "FFT support clipping and pupil phase sampling are numerical diagnostics, independent of detector membership; unit-energy normalization does not establish throughput"
+      },
+      "unitEnergy": 1.000000000000005
+    },
+    {
+      "case": "one-numerical-factor",
+      "field": 1,
+      "settings": {
+        "maxN": 1024,
+        "minN": 256,
+        "pupilGrid": 128,
+        "pitchScale": 2
+      },
+      "ok": false,
+      "clipped": null,
+      "elapsedMs": 13.984457999999904,
+      "diagnostics": null,
+      "unitEnergy": null
+    },
+    {
+      "case": "one-numerical-factor",
+      "field": 1,
+      "settings": {
+        "maxN": 2048,
+        "minN": 256,
+        "pupilGrid": 128,
+        "paddingFactor": 2
+      },
+      "ok": true,
+      "clipped": false,
+      "elapsedMs": 514.3981250000006,
+      "diagnostics": {
+        "requiredN": 1024,
+        "requestedN": 2048,
+        "actualN": 2048,
+        "maximumN": 2048,
+        "spatialPitchLensUnits": 0.0007802746590716191,
+        "halfWidthLensUnits": 0.7990012508893379,
+        "geometricExtentLensUnits": 0.1799154304804515,
+        "airyScaleLensUnits": 0.0015605493181432382,
+        "paddingFactor": 2,
+        "pitchScale": 1,
+        "pupilGridRequested": 128,
+        "pupilRows": [
+          {
+            "grid": [
+              131,
+              75
+            ],
+            "validSamples": 9825,
+            "acceptedSamples": 5973,
+            "blockedSamples": 3852,
+            "maxAdjacentPhaseStepWaves": 0.8797854903342444,
+            "phaseSamplingWarning": true,
+            "phaseDiagnostic": "Local neighboring phase step; not a sufficient standalone convergence proof"
+          }
+        ],
+        "outerFivePercentEnergy": 9.181375242897064e-7,
+        "interpretation": "FFT support clipping and pupil phase sampling are numerical diagnostics, independent of detector membership; unit-energy normalization does not establish throughput"
+      },
+      "unitEnergy": 1.000000000002178
+    }
+  ],
+  "factorsNotApplicableToMTF": [
+    "FFT padding",
+    "PSF spatial support",
+    "Monte Carlo ray sampling method: implementation uses deterministic rectangular pupil autocorrelation"
+  ],
+  "scope": "One-factor numerical/physical sensitivity study using existing LLE. Original .01 MTF tolerance unchanged; no independent optical validation."
+}

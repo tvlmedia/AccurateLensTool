@@ -1,0 +1,17 @@
+{
+  "source": "Preserved Phase2 Full, identical scientific values and hash across both representations",
+  "originalJsonBytes": 72955281,
+  "canonicalLegacyJsonBytes": 72955281,
+  "compactJsonBytes": 19203675,
+  "legacyGzipBytes": 4398464,
+  "compactGzipBytes": 3315007,
+  "legacyImportMs": 2245.043125,
+  "validationMs": 1874.7377920000004,
+  "legacyExportMs": 2794.2065000000002,
+  "compactExportMs": 3189.461958,
+  "compactImportMs": 1487.029790999999,
+  "peakMainProcessRssBytes": 2849554432,
+  "memoryScope": "Main Node process cumulative OS high-water mark including both DTOs and strings, not browser or worker-tree memory",
+  "losslessCanonicalEquality": true,
+  "profileHashPreserved": true
+}

@@ -3,14 +3,15 @@
   "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
   "identity": {
     "engineVersion": "LLE/1.0.0",
-    "engineHash": "e3b16e432e11afb51f05d03ff76e66401482e47fa23db6263db9cd2171c67fce",
+    "engineHash": "3e9c87cf5f3917055e7a242cc4ddb3e7b678ab8e15c5a5ca4136b14a3dcbf115",
     "coreVersion": "optical-dna-core/1.0.0",
-    "coreHash": "80c97182fde0971ad642067d43f27746c2c2986225e71bd9b3d46261adc92f3c",
-    "applicationBuild": "20261211-dna2",
+    "coreHash": "369d9d5419efe6a4b3719530d80acb28225e2dfb0799f7b92e10e735eba4b394",
+    "applicationBuild": "20261211-dna3a",
     "definitionHash": "44bd1276751de6e3b865a8611e74bc8f848f47eaa1df9ed7d924c9c7ba526936",
-    "materialHash": "7e985adad84211b5566f55c00c022714f9fe49a7f510009c5763580568da3cd1"
+    "materialHash": "82d622582857487c0d729edf76a991a3af0e7f3b5204a38c4c2c3794da54dcee"
   },
   "oneVsTwoWorkersExact": true,
+  "accountingNote": "Scientific values, quality and cache identities equal; measurement hashes may differ because newly executed/cached attempts depend on request order",
   "rows": [
     {
       "metricId": "bokeh.second_moments",
@@ -37,8 +38,8 @@
           "convergence_not_checked"
         ]
       },
-      "cacheIdentity": "bce0a66f08d9182590a20f0baf8637a2890a9d799e778332a1cf5f237b29757e",
-      "measurementHash": "5cf1cb7f27fe1e2a5a6ae21f05e89bb60acd7bc21c1a8ade153a15e1a9c023cb"
+      "cacheIdentity": "33a7ed4dbd9a11c219d456db18618d774d26966a5b58b43e865548d610e33919",
+      "measurementHash": "636dc824bb1d25ce778329b1916262f84d1617e8ae4114dd30536d573cccad77"
     },
     {
       "metricId": "bokeh.relative_energy",
@@ -50,8 +51,8 @@
           "convergence_not_checked"
         ]
       },
-      "cacheIdentity": "6af6a986cb4ab62bbecea9f11700dce97bde2f2b9bb55cb093831710d70ea191",
-      "measurementHash": "70854d6492f35505ad049fa848cba7637fe2a43fe8657927af587c961cbaa9f6"
+      "cacheIdentity": "7b48a6c0cd6947cf05b424657a091dfbec941e509008ff2f5122da21f860ba04",
+      "measurementHash": "262526ae8d16dc0627a2a134ae7609f10f5c1a4f11addfb8c4915b9a55d4e8bc"
     },
     {
       "metricId": "sharpness.mtf.curves",
@@ -87,8 +88,8 @@
           "convergence_not_checked"
         ]
       },
-      "cacheIdentity": "ba547db4e4222c6a2aeaa055153e9e52d1eb17b84ac18b04a1d9f0d4f6f25f02",
-      "measurementHash": "58f8a817b613c76160768df3c89bbab0b27907bb8adb35142fa9021cf896c158"
+      "cacheIdentity": "c2f704502c31aa027469f2abfed40316c6c45825048d95eb2a7b566db138690a",
+      "measurementHash": "a4b1b2a28fdbc4c3a2b8c911def4b727bd720e02dc4ae9506569756ebd8884e7"
     },
     {
       "metricId": "bokeh.second_moments",
@@ -115,8 +116,8 @@
           "convergence_not_checked"
         ]
       },
-      "cacheIdentity": "d86b24612154b25600dff688d284fa0156ff998e35821466a2151ae19653b843",
-      "measurementHash": "d066926583b12e93d5333c4c3464319d837e458a4eddfe9a98e293899c4b6327"
+      "cacheIdentity": "f66a501be72de076a124606efd0484de1a7274a38ce6faaa879ee130359f8846",
+      "measurementHash": "9cf00eb3e5009304e64e108f58379376c62849c987c7a8e541737ae113805601"
     },
     {
       "metricId": "bokeh.relative_energy",
@@ -128,8 +129,8 @@
           "convergence_not_checked"
         ]
       },
-      "cacheIdentity": "2a49fa5184c579f73253dba2ada5998d49b2db89e6a8dd7ee4ec41a94ab7a51c",
-      "measurementHash": "d19c95557c73c5ed6de94754f63cbcefc462a35eaae3583dcdded1900a2afe6e"
+      "cacheIdentity": "abec1e1f83d4d86c4d709ce0ff541edc24184d192834bf3bd52bfb86eac3f4eb",
+      "measurementHash": "078e63353004f68a2e5695767cba7e859d85bc385c18c6f7f865e0c8b3a5da15"
     },
     {
       "metricId": "sharpness.mtf.curves",
@@ -165,8 +166,8 @@
           "convergence_not_checked"
         ]
       },
-      "cacheIdentity": "fdf790c95e8b73934d536e5632bbce160d529ee1f63ac54b1c3a4cc1046de104",
-      "measurementHash": "be0c0f274334d394e1b73e0e2fb609a5f70e9943202d73cbc9584b7a0ada0648"
+      "cacheIdentity": "05602e832d04da4e84e14ac87fe0b9484bc04444ecdb086bdfb8be17d8d8a823",
+      "measurementHash": "152d42004543c7d87d726a66e1cfb4cc1d229197c28904643dc982679163f565"
     }
   ]
 }

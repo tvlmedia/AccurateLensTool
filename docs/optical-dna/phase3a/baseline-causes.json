@@ -1,0 +1,84 @@
+[
+  {
+    "status": "valid",
+    "flags": [],
+    "count": 3675
+  },
+  {
+    "status": "unconverged",
+    "flags": [
+      "refinement_tolerance_not_met"
+    ],
+    "count": 835
+  },
+  {
+    "status": "unconverged",
+    "flags": [
+      "engine_boundary_sampling_not_refined"
+    ],
+    "count": 390
+  },
+  {
+    "status": "not_evaluated",
+    "flags": [
+      "convergence_not_checked",
+      "isotropic_or_degenerate_orientation_undefined"
+    ],
+    "count": 95
+  },
+  {
+    "status": "insufficient_sampling",
+    "flags": [
+      "convergence_not_checked",
+      "low_in_sensor_accepted_count",
+      "sensor_window_clipped"
+    ],
+    "count": 285
+  },
+  {
+    "status": "insufficient_sampling",
+    "flags": [
+      "convergence_not_checked",
+      "low_in_sensor_accepted_count"
+    ],
+    "count": 439
+  },
+  {
+    "status": "insufficient_sampling",
+    "flags": [
+      "No positive in-sensor energy"
+    ],
+    "count": 40
+  },
+  {
+    "status": "insufficient_sampling",
+    "flags": [
+      "convergence_not_checked",
+      "sensor_window_clipped"
+    ],
+    "count": 110
+  },
+  {
+    "status": "calculation_failed",
+    "flags": [
+      "Finite source aiming failed for real sensor target"
+    ],
+    "count": 210
+  },
+  {
+    "status": "unconverged",
+    "flags": [
+      "FFT_sampling_limited"
+    ],
+    "count": 1
+  },
+  {
+    "status": "not_evaluated",
+    "flags": [
+      "convergence_not_checked",
+      "low_in_sensor_accepted_count",
+      "isotropic_or_degenerate_orientation_undefined"
+    ],
+    "count": 50
+  }
+]

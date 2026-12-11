@@ -1,13 +1,15 @@
 # Optical DNA roadmap and approval gates
 
-Phase 0 is complete as an audit/documentation exercise, not as implementation of the initiative. No later phase has started. Product rebranding/Bokeh Simulator are pre-existing infrastructure, not an Optical DNA UI.
+Phases 0–2 are complete. Phase 3A improves numerical reliability and preserves explicit limitations. Phases 3B and later remain unimplemented and require approval. Product rebranding and the original Bokeh Simulator predate Optical DNA.
 
 | Phase | Intended result | Exit gate / dependency |
 |---|---|---|
 | 0 — Technical Audit | Five reports, capability/evidence inventory, supplied-Helios benchmark, risks | Actual source/functions, reproducible measurements, passing existing tests, audit-only diff and commit. |
 | 1 — Optical DNA Core | Headless contracts, small registry, qualified evaluation wrappers and reproducibility | Acceptance criteria below; no Profile Maker/Comparator/Optimizer. Requires user approval after Phase0. |
 | 2 — DNA Profile Maker | Explicit capture recipes for lens/focus/field/source/sampling states | Profiles reproduce conditions; no silent fitting, aperture changes or missing-node filling. |
-| 3 — DNA Dashboard and Export | Read-only visualization and raw/schema/artifact export | Previews separate from linear measurements; units/status/evidence visible; round-trip tested. |
+| 3A — Measurement Reliability | Verified aiming, convergence studies, sampling/accounting and compact storage | Quantified failure causes, preserved baselines, full regressions; this delivery. |
+| 3B — Advanced Bokeh Character DNA | Qualified contour and character definitions, B/C protocol solvers | Explicit approval; independent sampling, rotation and reachability validation. |
+| 3C — Optical DNA Dashboard | Read-only visualization of qualified measurements | Units, missing fields, uncertainty and evidence visible; explicit approval. |
 | 4 — DNA Comparator | Declared cross-focal protocols and absolute/normalized residuals | Frame/condition alignment, uncertainty/invalid nodes and normalization tests pass. |
 | 5 — Lens Scaling | Explicit similarity transforms and candidate provenance | Correct scaling of dimensions/conjugates/apertures, wavelengths distinguished; no claim that scaling preserves fixed-gate wave-optical character or manufacturability. |
 | 6 — DNA Target Editor | Editable character targets/tolerances, physical requirements kept separate | User targets versioned; raw reference immutable; unsupported values cannot be invented. |
@@ -47,3 +49,10 @@ The authoritative reference is the supplied `Helios-44_59mm_F2.zmx`, hash record
 Add explicit parameter dependencies and feasible bounds, robust geometric collision/edge-thickness/airgap tests, mount data where packaging is constrained, actual focus-group states where needed and independent optical references. Separate a reference-matching goal from a manufacturer-feasible candidate. Reject constraints/fidelity failures before applying artistic weights; otherwise a search can improve a score by losing rays, failing a field or aliasing a raster.
 
 Stop after Phase0. User approval is required before starting Phase1.
+
+
+## Phase 3A reliability update — 20261211-dna3a
+
+See [Phase 3A implementation](PHASE_03A_IMPLEMENTATION.md), [reliability contract](MEASUREMENT_RELIABILITY.md), [MTF/PSF study](MTF_PSF_CONVERGENCE.md), [source aiming](SOURCE_AIMING_VALIDATION.md) and [lossless storage benchmarks](PROFILE_STORAGE_BENCHMARKS.md). Original Phase 0–2 findings above are historical; Phase3A values supersede current failure counts. Scientific schema2 remains compatible; default storage envelope3 is lossless, gzip optional. Numerical controls require recipe1.1.0; originalrecipes1.0.0 unchanged. No independently validated real-lens accuracy or match/optimizer feature.
+
+Roadmap: **3A Measurement Reliability (this delivery)** →3B Advanced Bokeh Character DNA →3C Optical DNA Dashboard →4 Comparator →5 Lens Scaling →6 Target Editor →7 Character Merit Function →8 Manual Optimization →9 Automatic Optimizer. Stop after3A; later phases need userapproval.

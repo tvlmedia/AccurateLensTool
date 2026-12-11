@@ -166,3 +166,20 @@ JSON-safe contracts, immutable snapshots, provenance/configuration identities, e
 - MTF pupil-grid refinement and PSF FFT-cap refinement are recipe-controlled. Failed refinement, bounded PSF, invalid source aiming, missing geometry and uncertain samples remain visible. Geometric detector uncropping does not establish a valid wave PSF.
 - ProtocolA (identical physical distances) is supported for separate foreground/background sources. ProtocolB andC are reserved unsupported; no framing/defocus solver is claimed.
 - Full and Quick execution/benchmark artifacts and a Reference plan are development data. Complete execution is distinct from valid optical nodes or independent physical validation. Comparator, targets, scoring, dashboard and optimization remain outside Phase2.
+
+
+## Phase 3A reliability update — 20261211-dna3a
+
+See [Phase 3A implementation](PHASE_03A_IMPLEMENTATION.md), [reliability contract](MEASUREMENT_RELIABILITY.md), [MTF/PSF study](MTF_PSF_CONVERGENCE.md), [source aiming](SOURCE_AIMING_VALIDATION.md) and [lossless storage benchmarks](PROFILE_STORAGE_BENCHMARKS.md). Original Phase 0–2 findings above are historical; Phase3A values supersede current failure counts. Scientific schema2 remains compatible; default storage envelope3 is lossless, gzip optional. Numerical controls require recipe1.1.0; originalrecipes1.0.0 unchanged. No independently validated real-lens accuracy or match/optimizer feature.
+
+Roadmap: **3A Measurement Reliability (this delivery)** →3B Advanced Bokeh Character DNA →3C Optical DNA Dashboard →4 Comparator →5 Lens Scaling →6 Target Editor →7 Character Merit Function →8 Manual Optimization →9 Automatic Optimizer. Stop after3A; later phases need userapproval.
+
+| Phase 3A capability | Implemented | Validation / limitation |
+|---|---|---|
+| Verified finite-source aiming | Yes, existing LLE in both directions | 21 historical failures corrected; final stop/sensor residual gates; centered symmetry only for fallback |
+| Global physical unreachability proof | No | Bounded numerical failure remains unresolved, never mislabeled optical obstruction |
+| Sampling ESS and energy variance | Yes | Descriptive weighted statistics, no QMC confidence interval or moment uncertainty guarantee |
+| Numerical MTF / PSF controls | Yes, opt-in | 83 / 17 studied cases; default values preserved; corner FFT PSF still unreliable |
+| Compact / gzip profile storage | Yes | Scientific data lossless; schema 1/2 compatible; high transient memory remains |
+| Worker-loss acknowledgment retention | Yes | Unknown in-flight work explicit; no automatic recovery/replay |
+| Matching eligibility | Contract only | Normalized MTF requires independent denominator evidence; no comparator or score |

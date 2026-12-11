@@ -1,0 +1,276 @@
+{
+  "rows": [
+    {
+      "nominalF": 2,
+      "focusMm": 800,
+      "paraxialNominalF": 1.9213547512723759,
+      "paraxialEpdMm": 30.49876578343335,
+      "physicalStopRadiusMm": 9.575,
+      "nominalMarginalStopHeightMm": 10.09798710273689,
+      "stopEquivalentF": 2.0262992687342765,
+      "physicalStopEquivalentEpdMm": 28.919197400957824,
+      "pupilMagnification": 1.5101408564468837,
+      "finiteConjugateStopEquivalentWorkingF": 2.1092401258980447,
+      "apertureAdjustment": {
+        "method": "imported-stop-radius × imported-nominal-F / requested-F; other apertures unchanged",
+        "originalRadius": 9.575,
+        "selectedRadius": 9.575,
+        "requestedFNumber": 2
+      }
+    },
+    {
+      "nominalF": 2,
+      "focusMm": 1500,
+      "paraxialNominalF": 1.9213547512723759,
+      "paraxialEpdMm": 30.49876578343335,
+      "physicalStopRadiusMm": 9.575,
+      "nominalMarginalStopHeightMm": 10.09798710273689,
+      "stopEquivalentF": 2.0262992687342765,
+      "physicalStopEquivalentEpdMm": 28.919197400957824,
+      "pupilMagnification": 1.5101408564468837,
+      "finiteConjugateStopEquivalentWorkingF": 2.1092401258980447,
+      "apertureAdjustment": {
+        "method": "imported-stop-radius × imported-nominal-F / requested-F; other apertures unchanged",
+        "originalRadius": 9.575,
+        "selectedRadius": 9.575,
+        "requestedFNumber": 2
+      }
+    },
+    {
+      "nominalF": 2,
+      "focusMm": 3000,
+      "paraxialNominalF": 1.9213547512723759,
+      "paraxialEpdMm": 30.49876578343335,
+      "physicalStopRadiusMm": 9.575,
+      "nominalMarginalStopHeightMm": 10.09798710273689,
+      "stopEquivalentF": 2.0262992687342765,
+      "physicalStopEquivalentEpdMm": 28.919197400957824,
+      "pupilMagnification": 1.5101408564468837,
+      "finiteConjugateStopEquivalentWorkingF": 2.1092401258980447,
+      "apertureAdjustment": {
+        "method": "imported-stop-radius × imported-nominal-F / requested-F; other apertures unchanged",
+        "originalRadius": 9.575,
+        "selectedRadius": 9.575,
+        "requestedFNumber": 2
+      }
+    },
+    {
+      "nominalF": 2.8,
+      "focusMm": 800,
+      "paraxialNominalF": 2.689962462291682,
+      "paraxialEpdMm": 21.784299731833563,
+      "physicalStopRadiusMm": 6.839285714285714,
+      "nominalMarginalStopHeightMm": 7.212671466649969,
+      "stopEquivalentF": 2.836818976227988,
+      "physicalStopEquivalentEpdMm": 20.656569572112726,
+      "pupilMagnification": 1.5101408564468835,
+      "finiteConjugateStopEquivalentWorkingF": 2.9528639320384196,
+      "apertureAdjustment": {
+        "method": "imported-stop-radius × imported-nominal-F / requested-F; other apertures unchanged",
+        "originalRadius": 9.575,
+        "selectedRadius": 6.839285714285714,
+        "requestedFNumber": 2.8
+      }
+    },
+    {
+      "nominalF": 2.8,
+      "focusMm": 1500,
+      "paraxialNominalF": 2.689962462291682,
+      "paraxialEpdMm": 21.784299731833563,
+      "physicalStopRadiusMm": 6.839285714285714,
+      "nominalMarginalStopHeightMm": 7.212671466649969,
+      "stopEquivalentF": 2.836818976227988,
+      "physicalStopEquivalentEpdMm": 20.656569572112726,
+      "pupilMagnification": 1.5101408564468835,
+      "finiteConjugateStopEquivalentWorkingF": 2.9528639320384196,
+      "apertureAdjustment": {
+        "method": "imported-stop-radius × imported-nominal-F / requested-F; other apertures unchanged",
+        "originalRadius": 9.575,
+        "selectedRadius": 6.839285714285714,
+        "requestedFNumber": 2.8
+      }
+    },
+    {
+      "nominalF": 2.8,
+      "focusMm": 3000,
+      "paraxialNominalF": 2.689962462291682,
+      "paraxialEpdMm": 21.784299731833563,
+      "physicalStopRadiusMm": 6.839285714285714,
+      "nominalMarginalStopHeightMm": 7.212671466649969,
+      "stopEquivalentF": 2.836818976227988,
+      "physicalStopEquivalentEpdMm": 20.656569572112726,
+      "pupilMagnification": 1.5101408564468835,
+      "finiteConjugateStopEquivalentWorkingF": 2.9528639320384196,
+      "apertureAdjustment": {
+        "method": "imported-stop-radius × imported-nominal-F / requested-F; other apertures unchanged",
+        "originalRadius": 9.575,
+        "selectedRadius": 6.839285714285714,
+        "requestedFNumber": 2.8
+      }
+    },
+    {
+      "nominalF": 4,
+      "focusMm": 800,
+      "paraxialNominalF": 3.8428534621006283,
+      "paraxialEpdMm": 15.24881162497176,
+      "physicalStopRadiusMm": 4.7875,
+      "nominalMarginalStopHeightMm": 5.0488044078383965,
+      "stopEquivalentF": 4.052598537468553,
+      "physicalStopEquivalentEpdMm": 14.459598700478914,
+      "pupilMagnification": 1.5101408564468841,
+      "finiteConjugateStopEquivalentWorkingF": 4.218322220648269,
+      "apertureAdjustment": {
+        "method": "imported-stop-radius × imported-nominal-F / requested-F; other apertures unchanged",
+        "originalRadius": 9.575,
+        "selectedRadius": 4.7875,
+        "requestedFNumber": 4
+      }
+    },
+    {
+      "nominalF": 4,
+      "focusMm": 1500,
+      "paraxialNominalF": 3.8428534621006283,
+      "paraxialEpdMm": 15.24881162497176,
+      "physicalStopRadiusMm": 4.7875,
+      "nominalMarginalStopHeightMm": 5.0488044078383965,
+      "stopEquivalentF": 4.052598537468553,
+      "physicalStopEquivalentEpdMm": 14.459598700478914,
+      "pupilMagnification": 1.5101408564468841,
+      "finiteConjugateStopEquivalentWorkingF": 4.218322220648269,
+      "apertureAdjustment": {
+        "method": "imported-stop-radius × imported-nominal-F / requested-F; other apertures unchanged",
+        "originalRadius": 9.575,
+        "selectedRadius": 4.7875,
+        "requestedFNumber": 4
+      }
+    },
+    {
+      "nominalF": 4,
+      "focusMm": 3000,
+      "paraxialNominalF": 3.8428534621006283,
+      "paraxialEpdMm": 15.24881162497176,
+      "physicalStopRadiusMm": 4.7875,
+      "nominalMarginalStopHeightMm": 5.0488044078383965,
+      "stopEquivalentF": 4.052598537468553,
+      "physicalStopEquivalentEpdMm": 14.459598700478914,
+      "pupilMagnification": 1.5101408564468841,
+      "finiteConjugateStopEquivalentWorkingF": 4.218322220648269,
+      "apertureAdjustment": {
+        "method": "imported-stop-radius × imported-nominal-F / requested-F; other apertures unchanged",
+        "originalRadius": 9.575,
+        "selectedRadius": 4.7875,
+        "requestedFNumber": 4
+      }
+    },
+    {
+      "nominalF": 5.6,
+      "focusMm": 800,
+      "paraxialNominalF": 5.380027751265263,
+      "paraxialEpdMm": 10.891941687877328,
+      "physicalStopRadiusMm": 3.419642857142857,
+      "nominalMarginalStopHeightMm": 3.6062668066289842,
+      "stopEquivalentF": 5.673637952455973,
+      "physicalStopEquivalentEpdMm": 10.328284786056368,
+      "pupilMagnification": 1.5101408564468841,
+      "finiteConjugateStopEquivalentWorkingF": 5.905614989863442,
+      "apertureAdjustment": {
+        "method": "imported-stop-radius × imported-nominal-F / requested-F; other apertures unchanged",
+        "originalRadius": 9.575,
+        "selectedRadius": 3.419642857142857,
+        "requestedFNumber": 5.6
+      }
+    },
+    {
+      "nominalF": 5.6,
+      "focusMm": 1500,
+      "paraxialNominalF": 5.380027751265263,
+      "paraxialEpdMm": 10.891941687877328,
+      "physicalStopRadiusMm": 3.419642857142857,
+      "nominalMarginalStopHeightMm": 3.6062668066289842,
+      "stopEquivalentF": 5.673637952455973,
+      "physicalStopEquivalentEpdMm": 10.328284786056368,
+      "pupilMagnification": 1.5101408564468841,
+      "finiteConjugateStopEquivalentWorkingF": 5.905614989863442,
+      "apertureAdjustment": {
+        "method": "imported-stop-radius × imported-nominal-F / requested-F; other apertures unchanged",
+        "originalRadius": 9.575,
+        "selectedRadius": 3.419642857142857,
+        "requestedFNumber": 5.6
+      }
+    },
+    {
+      "nominalF": 5.6,
+      "focusMm": 3000,
+      "paraxialNominalF": 5.380027751265263,
+      "paraxialEpdMm": 10.891941687877328,
+      "physicalStopRadiusMm": 3.419642857142857,
+      "nominalMarginalStopHeightMm": 3.6062668066289842,
+      "stopEquivalentF": 5.673637952455973,
+      "physicalStopEquivalentEpdMm": 10.328284786056368,
+      "pupilMagnification": 1.5101408564468841,
+      "finiteConjugateStopEquivalentWorkingF": 5.905614989863442,
+      "apertureAdjustment": {
+        "method": "imported-stop-radius × imported-nominal-F / requested-F; other apertures unchanged",
+        "originalRadius": 9.575,
+        "selectedRadius": 3.419642857142857,
+        "requestedFNumber": 5.6
+      }
+    },
+    {
+      "nominalF": 8,
+      "focusMm": 800,
+      "paraxialNominalF": 7.685778902293911,
+      "paraxialEpdMm": 7.624334409158386,
+      "physicalStopRadiusMm": 2.39375,
+      "nominalMarginalStopHeightMm": 2.5243785626385895,
+      "stopEquivalentF": 8.105197074937108,
+      "physicalStopEquivalentEpdMm": 7.229799350239455,
+      "pupilMagnification": 1.5101408564468837,
+      "finiteConjugateStopEquivalentWorkingF": 8.436565431272571,
+      "apertureAdjustment": {
+        "method": "imported-stop-radius × imported-nominal-F / requested-F; other apertures unchanged",
+        "originalRadius": 9.575,
+        "selectedRadius": 2.39375,
+        "requestedFNumber": 8
+      }
+    },
+    {
+      "nominalF": 8,
+      "focusMm": 1500,
+      "paraxialNominalF": 7.685778902293911,
+      "paraxialEpdMm": 7.624334409158386,
+      "physicalStopRadiusMm": 2.39375,
+      "nominalMarginalStopHeightMm": 2.5243785626385895,
+      "stopEquivalentF": 8.105197074937108,
+      "physicalStopEquivalentEpdMm": 7.229799350239455,
+      "pupilMagnification": 1.5101408564468837,
+      "finiteConjugateStopEquivalentWorkingF": 8.436565431272571,
+      "apertureAdjustment": {
+        "method": "imported-stop-radius × imported-nominal-F / requested-F; other apertures unchanged",
+        "originalRadius": 9.575,
+        "selectedRadius": 2.39375,
+        "requestedFNumber": 8
+      }
+    },
+    {
+      "nominalF": 8,
+      "focusMm": 3000,
+      "paraxialNominalF": 7.685778902293911,
+      "paraxialEpdMm": 7.624334409158386,
+      "physicalStopRadiusMm": 2.39375,
+      "nominalMarginalStopHeightMm": 2.5243785626385895,
+      "stopEquivalentF": 8.105197074937108,
+      "physicalStopEquivalentEpdMm": 7.229799350239455,
+      "pupilMagnification": 1.5101408564468837,
+      "finiteConjugateStopEquivalentWorkingF": 8.436565431272571,
+      "apertureAdjustment": {
+        "method": "imported-stop-radius × imported-nominal-F / requested-F; other apertures unchanged",
+        "originalRadius": 9.575,
+        "selectedRadius": 2.39375,
+        "requestedFNumber": 8
+      }
+    }
+  ],
+  "sourceHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+  "scope": "Paraxial centered-system stop-equivalent proxy, not a measured real-ray f-number; requested physical iris reduced only, no glass clear aperture changes"
+}

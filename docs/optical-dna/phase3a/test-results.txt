@@ -1,0 +1,86 @@
+
+> accurate-lens-tool@0.2.0 test
+> node scripts/check-all.cjs
+
+sample-f35.seq: EFL 35.0886, spot and SEQ export OK
+sample-doublet-f100.seq: EFL 100.0000, spot and SEQ export OK
+sample-gauss-f50.seq: EFL 50.0001, spot and SEQ export OK
+sample-wide-120.seq: EFL 2.9000, spot and SEQ export OK
+sample-plastic-asp-f4.seq: EFL 4.0000, spot and SEQ export OK
+JavaScript syntax, dependencies, and all sample checks passed.
+ARRI ALEXA Mini · Open Gate: fields, units and Zemax export OK
+ARRI ALEXA Mini LF · Open Gate: fields, units and Zemax export OK
+Fujifilm GFX · Full sensor: fields, units and Zemax export OK
+Sony VENICE · Full frame (nominal): fields, units and Zemax export OK
+ARRI ALEXA 65 · Open Gate: fields, units and Zemax export OK
+IMAX · 65mm 15-perf camera gate: fields, units and Zemax export OK
+A: Auto estimation remains field-dependent, without rewriting the prescription.
+B: Full-precision locked dimensions survive all six sensors, return-to-S35, focus and wavelengths.
+C: F2/F2.8/F4/F5.6/F8 affect only the stop; regular aperture editor uses the same physical stop.
+D: SEQ/ZMX/CSV circular apertures round-trip; native comments retain lock ownership; imported/manual shapes are protected.
+E: Required apertures never mutate lens; extreme-field failures stay incomplete; apply preserves STOP.
+Physical stop validation: forward/backward accepted counts 109/61/25/13/9; unnormalized throughput decreases consistently.
+Sensor action freezes the pre-change Auto geometry, remains invariant across every preset and leaves original/Undo snapshot untouched.
+Repeated sensor switches retain the displayed layout scale and origin.
+Bokeh phase 1: actual doublet vs thin-lens diameter 0.08424334838039331 0.08850045267273846 ; symmetry, stop/exposure, deterministic accumulation, clipping, sensor invariance, foreground defocus, PDF and bare Fresnel passed.
+Physical grid/frame/depth/foreground/random scenes and explicit fit passed.
+Linear diagnostics: ellipse moments, axis ratio, energy, threshold circularity and reliability flags passed.
+PNG embeds complete UTF-8 render configuration without altering existing chunks.
+Forward sensor power equals deposited energy; doubling source intensity doubles raw energy; sampled energy converges within specified tolerances.
+Off-axis physical pupil clipping reduces accepted fraction: 0.12335205078125 0.1064453125
+Sensor pixel coordinates, paraxial chart fit, object plane tilt, offsets and UV orientation OK.
+All sensor presets, matched output, fit/crop/non-square geometry, portrait, identity circle/square, cursor zoom and pixel-preserving PNG metadata passed.
+90 forward/backward paths agree within 1e-6 lens units and 1e-9 direction cosine; clipping, guards and immutable prescription OK.
+monochromatic: 1 wavelengths, existing glass dispersion, original prescription unchanged
+rgb: 3 wavelengths, existing glass dispersion, original prescription unchanged
+spectral: 9 wavelengths, existing glass dispersion, original prescription unchanged
+high: 21 wavelengths, existing glass dispersion, original prescription unchanged
+Transfer functions, index-table guard and wavelength-dependent backward ray paths OK.
+Sampling/PDF, blocked-ray denominator, exposure, Fresnel .9216 and progressive sample splitting OK.
+Beer-Lambert absorption, missing-data rejection and reduced flux with a smaller physical aperture agree with analytic references.
+Wave adapter: physical scale, focus units, unit energy, limited-FFT rejection. Image rendering remains unavailable.
+Real doublet PSF adapter passed without changing the lens prescription.
+Real geometric chart image: texture interpolation, physical inversion, sample splitting, ray counts and immutable lens OK.
+Full-support cone/hemisphere mixture integrates the sensor hemisphere cosine to pi.
+Real chart integrator respects letterbox mask, including its registered reference, without tracing outside the sensor.
+{
+  "singletOpenRmsMm": 1.4013445120809982,
+  "singletStoppedRmsMm": 0.10472793479979682,
+  "singletDefocusedRmsMm": 1.8402133075151064,
+  "singletChromaticFocusRangeMm": 0.8247622767910414,
+  "doubletRmsMm": 0.001445713224604666,
+  "doubletDistortionPercent": 0.0042741322632075225,
+  "maximumReciprocityErrorMm": 2.842170943040401e-14,
+  "bestSampledFocusOffsetMm": 0,
+  "illuminationChecks": [
+    {
+      "field": 0,
+      "reference": 0.01227160724536658,
+      "estimate": 0.012277517746297612,
+      "relativeError": 0.0004816403273715242
+    },
+    {
+      "field": 1,
+      "reference": 0.012265136179914248,
+      "estimate": 0.012273517305141863,
+      "relativeError": 0.000683329161998314
+    },
+    {
+      "field": 2,
+      "reference": 0.012257052010499212,
+      "estimate": 0.012262529496754486,
+      "relativeError": 0.00044688447520524477
+    }
+  ]
+}
+Report generated; partial/pending checks are NOT passed.
+Optical DNA contracts, registry, snapshots/hashes, field normalization, analytic thick-lens EFL, independent moments/orientation, cancellation, zero-vs-missing, convergence and strict JSON round trips passed.
+Optical DNA geometric scaling passed: [{"targetMm":35,"scale":0.5972803415160108,"fullScale":{"efl":35.000000000000014,"entrancePupilMm":17.500000000000007,"bfl":22.743379612010816,"nominalFNumber":2,"actualStopEquivalent":2.026299268734277,"diameterRatio":0.5972803414785911,"energyRatio":1,"acceptanceDelta":0},"fixedMiniLF":{"efl":35.000000000000014,"fieldOfView":{"horizontal":55.334761256156675,"vertical":40.089717932554656,"diagonal":65.13647260444957,"model":"rectilinear infinity approximation"},"momentDiameterMm":0.4688310370060236,"momentAspect":1.7637368175803811,"quality":{"status":"unconverged","flags":["convergence_not_checked"]}}},{"targetMm":85,"scale":1.450537972253169,"fullScale":{"efl":84.99999999999997,"entrancePupilMm":42.499999999999986,"bfl":55.233921914883375,"nominalFNumber":2,"actualStopEquivalent":2.026299268734276,"diameterRatio":1.4505379722813803,"energyRatio":1,"acceptanceDelta":0},"fixedMiniLF":{"efl":84.99999999999997,"fieldOfView":{"horizontal":24.36438567977622,"vertical":17.087899717345778,"diagonal":29.471595907779513,"model":"rectilinear infinity approximation"},"momentDiameterMm":4.108428710246437,"momentAspect":1.1563193112861276,"quality":{"status":"unconverged","flags":["convergence_not_checked"]}}}]
+One vs two headless workers, reversed metric/field execution: exact scientific values, quality and cache identities agree; per-request newly executed work may differ by cache order.
+Node/browser same-source identities and numerical results agree within abs/rel 1e-10: {"maxAbsoluteDifference":3.3306690738754696e-16,"maxRelativeDifference":4.1571229008947064e-14}
+Phase 2 recipes/plans/deduplication/budgets, real worker reproducibility, progress/cancellation/partial/failure isolation, optical-vs-sensor moments, aperture immutability, reruns, strict import and 35/85 compatibility passed.
+Current browser compact/gzip export strict validation and exact-input Node parity passed: {"count":95,"maxAbsoluteDifference":4.973799150320701e-14}
+Phase3A aiming/determinism/clipping, sampling ESS/cache, numerical diagnostics, lossless old/new storage, corruption/bomb rejection, budget, startup/crash acknowledgment and immutable prescription passed.
+Default LLE MTF/PSF numerics bit-for-bit equal to Phase2 engine at center/10°/20°; new numerical controls opt-in only.
+
+Additional strict tests passed: counts-only exact execution budget, targeted 8192-attempt rerun with 8192 cap, recipe1.1 numerical controls and no-energy sampling metadata.

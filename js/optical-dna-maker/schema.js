@@ -1,7 +1,7 @@
 'use strict';
 const R=require('./recipes'),D=require('../optical-dna/data');
 const str={type:'string'},obj={type:'object'},arr={type:'array'},number={type:'number'},hash={type:'string',pattern:'^[a-f0-9]{64}$'},strict=p=>({type:'object',properties:p,required:Object.keys(p),additionalProperties:false});
-const r=R.preset(),recipeProperties=Object.fromEntries(Object.entries(r).map(([k,v])=>[k,{type:Array.isArray(v)?'array':typeof v==='object'?'object':typeof v}]));recipeProperties.recipeVersion={const:R.version};
-const recipe=D.freeze({$schema:'https://json-schema.org/draft/2020-12/schema',$id:'urn:timos-lens-lab:dna-recipe:1.0.0',...strict(recipeProperties)});
+const r=R.preset(),recipeProperties=Object.fromEntries(Object.entries(r).map(([k,v])=>[k,{type:Array.isArray(v)?'array':typeof v==='object'?'object':typeof v}]));recipeProperties.recipeVersion={enum:[R.version,'1.1.0']};
+const recipe=D.freeze({$schema:'https://json-schema.org/draft/2020-12/schema',$id:'urn:timos-lens-lab:dna-recipe:1.0.0',...strict(recipeProperties),properties:{...recipeProperties,metricOptions:{type:'object'}}});
 const profile=D.freeze({$schema:'https://json-schema.org/draft/2020-12/schema',$id:'urn:timos-lens-lab:dna-profile:2.0.0',...strict({schemaVersion:{const:'2.0.0'},profileId:hash,name:str,lensName:str,prescriptionSnapshot:obj,prescriptionHash:hash,recipeSnapshot:recipe,recipeHash:hash,executionPlan:obj,executionPlanIdentity:hash,engineIdentity:obj,metricDefinitions:obj,responseDefinitionVersion:{const:'local-response/1.0.0'},measurements:arr,taskResults:arr,contexts:arr,qualitySummary:obj,samplingStatistics:obj,runtimeStatistics:obj,responseModes:arr,completionStatus:{enum:['complete','partial','cancelled']},masterReference:obj,unsupportedMetrics:arr,knownLimitations:arr,creation:strict({createdAt:str,creator:str}),extensions:obj,profileHash:hash})});
 module.exports={recipe,profile};

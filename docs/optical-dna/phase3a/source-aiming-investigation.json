@@ -1,0 +1,6145 @@
+{
+  "baselineFailureTasks": 21,
+  "rows": [
+    {
+      "taskId": "d2b0a784564ab7e22a8db2b186b61588b9dcfd7532b98033f7b109775d8b6ce8",
+      "sensorCoordinatesMm": [
+        9.175,
+        6.385
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 1500,
+      "sourceDistanceMm": 100000,
+      "aperture": 2,
+      "wavelengthNm": 486.1,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          9.175,
+          6.385
+        ],
+        "initialParameters": {
+          "xo": -15664.184244462627,
+          "yo": -10900.906419715953,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.11237707185748383,
+          "iterations": 31,
+          "evaluations": 45,
+          "stopResidualMm": -6.808620334197713e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": 7.497852645714709,
+              "valid": true
+            },
+            {
+              "x": -0.007023566991092739,
+              "residual": 7.217396067255111,
+              "valid": true
+            },
+            {
+              "x": -0.014047133982185479,
+              "residual": 6.936278652803457,
+              "valid": true
+            },
+            {
+              "x": -0.028094267964370957,
+              "residual": 6.37230511462137,
+              "valid": true
+            },
+            {
+              "x": -0.056188535928741914,
+              "residual": 5.239013659533544,
+              "valid": true
+            },
+            {
+              "x": -0.08428280389311288,
+              "residual": 4.101455241443533,
+              "valid": true
+            },
+            {
+              "x": -0.11237707185748383,
+              "residual": 2.9628118148031035,
+              "valid": true
+            },
+            {
+              "x": -0.14047133982185478,
+              "residual": 1.8260606695474892,
+              "valid": true
+            },
+            {
+              "x": -0.16856560778622576,
+              "residual": 0.6940475700162387,
+              "valid": true
+            },
+            {
+              "x": -0.22475414371496766,
+              "residual": -1.5446584420629472,
+              "valid": true
+            },
+            {
+              "x": -0.3371312155724515,
+              "residual": -5.838855948060987,
+              "valid": true
+            },
+            {
+              "x": -0.4495082874299353,
+              "residual": -9.664314480987095,
+              "valid": true
+            },
+            {
+              "x": -0.674262431144903,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.8990165748598706,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.1966598757505967,
+              "residual": -0.4304495362722056,
+              "valid": true
+            },
+            {
+              "x": -0.18261274176841125,
+              "residual": 0.13068687224218478,
+              "valid": true
+            },
+            {
+              "x": -0.189636308759504,
+              "residual": -0.15018098081139453,
+              "valid": true
+            },
+            {
+              "x": -0.18612452526395762,
+              "residual": -0.00981926024172819,
+              "valid": true
+            },
+            {
+              "x": -0.18436863351618443,
+              "residual": 0.06041609228142519,
+              "valid": true
+            },
+            {
+              "x": -0.18524657939007103,
+              "residual": 0.025293945388256134,
+              "valid": true
+            },
+            {
+              "x": -0.18568555232701434,
+              "residual": 0.007736219638525332,
+              "valid": true
+            },
+            {
+              "x": -0.18590503879548598,
+              "residual": -0.0010418016949920172,
+              "valid": true
+            },
+            {
+              "x": -0.18579529556125016,
+              "residual": 0.0033471387058892077,
+              "valid": true
+            },
+            {
+              "x": -0.18585016717836805,
+              "residual": 0.001152650928669896,
+              "valid": true
+            },
+            {
+              "x": -0.18587760298692702,
+              "residual": 0.00005542022135407443,
+              "valid": true
+            },
+            {
+              "x": -0.1858913208912065,
+              "residual": -0.0004931918358499487,
+              "valid": true
+            },
+            {
+              "x": -0.18588446193906677,
+              "residual": -0.00021888608198961101,
+              "valid": true
+            },
+            {
+              "x": -0.1858810324629969,
+              "residual": -0.00008173299899683073,
+              "valid": true
+            },
+            {
+              "x": -0.18587931772496197,
+              "residual": -0.000013156405993752784,
+              "valid": true
+            },
+            {
+              "x": -0.1858784603559445,
+              "residual": 0.000021131903388482698,
+              "valid": true
+            },
+            {
+              "x": -0.18587888904045324,
+              "residual": 0.00000398774762322418,
+              "valid": true
+            },
+            {
+              "x": -0.1858791033827076,
+              "residual": -0.000004584329450940672,
+              "valid": true
+            },
+            {
+              "x": -0.18587899621158044,
+              "residual": -2.9829098391331854e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18587894262601684,
+              "residual": 0.0000018447283045563978,
+              "valid": true
+            },
+            {
+              "x": -0.18587896941879864,
+              "residual": 7.732186597664281e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18587898281518955,
+              "residual": 2.3746383570610874e-7,
+              "valid": true
+            },
+            {
+              "x": -0.185878989513385,
+              "residual": -3.041357166111425e-8,
+              "valid": true
+            },
+            {
+              "x": -0.18587898616428727,
+              "residual": 1.0352513624134474e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18587898783883613,
+              "residual": 3.6555779958646895e-8,
+              "valid": true
+            },
+            {
+              "x": -0.18587898867611058,
+              "residual": 3.0711027054763917e-9,
+              "valid": true
+            },
+            {
+              "x": -0.1858789890947478,
+              "residual": -1.367123547701965e-8,
+              "valid": true
+            },
+            {
+              "x": -0.1858789888854292,
+              "residual": -5.300066829860839e-9,
+              "valid": true
+            },
+            {
+              "x": -0.1858789887807699,
+              "residual": -1.1144800637907792e-9,
+              "valid": true
+            },
+            {
+              "x": -0.18587898872844022,
+              "residual": 9.783100995974792e-10,
+              "valid": true
+            },
+            {
+              "x": -0.18587898875460507,
+              "residual": -6.808620334197713e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80,
+          "forwardPolish": {
+            "ok": true,
+            "iterations": 1,
+            "evaluations": 11,
+            "maxResidual": 9.902648657182656e-10,
+            "parameterization": "front-plane intercept and direction slopes; object coordinates derived, physical LLE traces only",
+            "maximumIterations": 12
+          }
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 2.6712030531549125e-10,
+        "finalResidualMm": 9.902648657182656e-10,
+        "fieldAngleDeg": 10.373771011345347,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "e1ac1a4b1a0f766b0d4e29850565476ed8753cfc608f533e4bab65592cd62bf1",
+      "sensorCoordinatesMm": [
+        13.762500000000001,
+        9.5775
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 1500,
+      "sourceDistanceMm": 100000,
+      "aperture": 2,
+      "wavelengthNm": 486.1,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          13.762500000000001,
+          9.5775
+        ],
+        "initialParameters": {
+          "xo": -23496.276366693943,
+          "yo": -16351.359629573932,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.16856560778622576,
+          "iterations": 34,
+          "evaluations": 48,
+          "stopResidualMm": 8.829914577290765e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.01053535048663911,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.02107070097327822,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.04214140194655644,
+              "residual": 9.47689788591868,
+              "valid": true
+            },
+            {
+              "x": -0.08428280389311288,
+              "residual": 7.772153217121403,
+              "valid": true
+            },
+            {
+              "x": -0.12642420583966932,
+              "residual": 6.053436406824707,
+              "valid": true
+            },
+            {
+              "x": -0.16856560778622576,
+              "residual": 4.331760455948763,
+              "valid": true
+            },
+            {
+              "x": -0.2107070097327822,
+              "residual": 2.6169765332543795,
+              "valid": true
+            },
+            {
+              "x": -0.25284841167933864,
+              "residual": 0.9181381240352906,
+              "valid": true
+            },
+            {
+              "x": -0.3371312155724515,
+              "residual": -2.397513123646675,
+              "valid": true
+            },
+            {
+              "x": -0.5056968233586773,
+              "residual": -8.437211129074925,
+              "valid": true
+            },
+            {
+              "x": -0.674262431144903,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.0113936467173545,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.348524862289806,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.29498981362589505,
+              "residual": -0.7561713524347482,
+              "valid": true
+            },
+            {
+              "x": -0.2739191126526168,
+              "residual": 0.07739056652020726,
+              "valid": true
+            },
+            {
+              "x": -0.28445446313925593,
+              "residual": -0.3403542039805685,
+              "valid": true
+            },
+            {
+              "x": -0.2791867878959364,
+              "residual": -0.13171456308061424,
+              "valid": true
+            },
+            {
+              "x": -0.2765529502742766,
+              "residual": -0.02721915957215426,
+              "valid": true
+            },
+            {
+              "x": -0.2752360314634467,
+              "residual": 0.02507154120360089,
+              "valid": true
+            },
+            {
+              "x": -0.27589449086886164,
+              "residual": -0.0010773657569520534,
+              "valid": true
+            },
+            {
+              "x": -0.2755652611661542,
+              "residual": 0.011996200580867589,
+              "valid": true
+            },
+            {
+              "x": -0.2757298760175079,
+              "residual": 0.005459195376264825,
+              "valid": true
+            },
+            {
+              "x": -0.2758121834431848,
+              "residual": 0.0021908592694672713,
+              "valid": true
+            },
+            {
+              "x": -0.2758533371560232,
+              "residual": 0.0005567328673063976,
+              "valid": true
+            },
+            {
+              "x": -0.27587391401244243,
+              "residual": -0.0002603199175481574,
+              "valid": true
+            },
+            {
+              "x": -0.27586362558423283,
+              "residual": 0.00014820560675499195,
+              "valid": true
+            },
+            {
+              "x": -0.27586876979833763,
+              "residual": -0.000056057372431972396,
+              "valid": true
+            },
+            {
+              "x": -0.27586619769128523,
+              "residual": 0.000046074062905576696,
+              "valid": true
+            },
+            {
+              "x": -0.2758674837448114,
+              "residual": -0.0000049916683302342335,
+              "valid": true
+            },
+            {
+              "x": -0.27586684071804835,
+              "residual": 0.000020541193896495002,
+              "valid": true
+            },
+            {
+              "x": -0.2758671622314299,
+              "residual": 0.000007774761934919994,
+              "valid": true
+            },
+            {
+              "x": -0.27586732298812067,
+              "residual": 0.0000013915465899572155,
+              "valid": true
+            },
+            {
+              "x": -0.27586740336646604,
+              "residual": -0.0000018000609234292142,
+              "valid": true
+            },
+            {
+              "x": -0.2758673631772933,
+              "residual": -2.0425717983663105e-7,
+              "valid": true
+            },
+            {
+              "x": -0.275867343082707,
+              "residual": 5.936447031729131e-7,
+              "valid": true
+            },
+            {
+              "x": -0.27586735313000016,
+              "residual": 1.9469376022485108e-7,
+              "valid": true
+            },
+            {
+              "x": -0.2758673581536467,
+              "residual": -4.781707252377032e-9,
+              "valid": true
+            },
+            {
+              "x": -0.2758673556418234,
+              "residual": 9.495602903974998e-8,
+              "valid": true
+            },
+            {
+              "x": -0.27586735689773506,
+              "residual": 4.508716133777568e-8,
+              "valid": true
+            },
+            {
+              "x": -0.2758673575256909,
+              "residual": 2.0152721935673412e-8,
+              "valid": true
+            },
+            {
+              "x": -0.2758673578396688,
+              "residual": 7.685505787335956e-9,
+              "valid": true
+            },
+            {
+              "x": -0.27586735799665774,
+              "residual": 1.45190415246077e-9,
+              "valid": true
+            },
+            {
+              "x": -0.2758673580751522,
+              "residual": -1.6649064349394394e-9,
+              "valid": true
+            },
+            {
+              "x": -0.275867358035905,
+              "residual": -1.0650480497531589e-10,
+              "valid": true
+            },
+            {
+              "x": -0.27586735801628137,
+              "residual": 6.726972312520729e-10,
+              "valid": true
+            },
+            {
+              "x": -0.2758673580260932,
+              "residual": 2.831004319858721e-10,
+              "valid": true
+            },
+            {
+              "x": -0.2758673580309991,
+              "residual": 8.829914577290765e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80,
+          "forwardPolish": {
+            "ok": false,
+            "iterations": 2,
+            "evaluations": 33,
+            "maxResidual": 1.6040387297373963e-9,
+            "parameterization": "front-plane intercept and direction slopes; object coordinates derived, physical LLE traces only",
+            "maximumIterations": 12
+          }
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 2.7323532129622047e-10,
+        "finalResidualMm": 1.6040387297373963e-9,
+        "fieldAngleDeg": 15.338456191169112,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "cfd1cfcc8c8d465643414aa6230b24f06de39c83424f8aa2df9fe10cfb44a2c7",
+      "sensorCoordinatesMm": [
+        4.5875,
+        3.1925
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 1500,
+      "sourceDistanceMm": 100000,
+      "aperture": 2,
+      "wavelengthNm": 587.5618,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          4.5875,
+          3.1925
+        ],
+        "initialParameters": {
+          "xo": -7825.9579067391305,
+          "yo": -5446.184330738893,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.05620536692502774,
+          "iterations": 32,
+          "evaluations": 46,
+          "stopResidualMm": -6.652434159093445e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": 3.77928660393524,
+              "valid": true
+            },
+            {
+              "x": -0.003512835432814234,
+              "residual": 3.6376903272668284,
+              "valid": true
+            },
+            {
+              "x": -0.007025670865628468,
+              "residual": 3.496016593251808,
+              "valid": true
+            },
+            {
+              "x": -0.014051341731256935,
+              "residual": 3.212462190975008,
+              "valid": true
+            },
+            {
+              "x": -0.02810268346251387,
+              "residual": 2.644700685416768,
+              "valid": true
+            },
+            {
+              "x": -0.0421540251937708,
+              "residual": 2.076395470630391,
+              "valid": true
+            },
+            {
+              "x": -0.05620536692502774,
+              "residual": 1.507929891768649,
+              "valid": true
+            },
+            {
+              "x": -0.07025670865628468,
+              "residual": 0.939679996068881,
+              "valid": true
+            },
+            {
+              "x": -0.0843080503875416,
+              "residual": 0.3720170705268523,
+              "valid": true
+            },
+            {
+              "x": -0.11241073385005548,
+              "residual": -0.7600719930178117,
+              "valid": true
+            },
+            {
+              "x": -0.1686161007750832,
+              "residual": -3.000824849337973,
+              "valid": true
+            },
+            {
+              "x": -0.22482146770011097,
+              "residual": -5.188936798013284,
+              "valid": true
+            },
+            {
+              "x": -0.3372322015501664,
+              "residual": -9.26788209524992,
+              "valid": true
+            },
+            {
+              "x": -0.44964293540022193,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.09835939211879854,
+              "residual": -0.19468993227603226,
+              "valid": true
+            },
+            {
+              "x": -0.09133372125317007,
+              "residual": 0.08852104499116997,
+              "valid": true
+            },
+            {
+              "x": -0.09484655668598431,
+              "residual": -0.053122956164670665,
+              "valid": true
+            },
+            {
+              "x": -0.09309013896957719,
+              "residual": 0.01768977669036098,
+              "valid": true
+            },
+            {
+              "x": -0.09396834782778074,
+              "residual": -0.01771895170176785,
+              "valid": true
+            },
+            {
+              "x": -0.09352924339867896,
+              "residual": -0.000015172366654048197,
+              "valid": true
+            },
+            {
+              "x": -0.09330969118412807,
+              "residual": 0.008837156650302713,
+              "valid": true
+            },
+            {
+              "x": -0.09341946729140352,
+              "residual": 0.004410955675979711,
+              "valid": true
+            },
+            {
+              "x": -0.09347435534504124,
+              "residual": 0.0021978825272065405,
+              "valid": true
+            },
+            {
+              "x": -0.0935017993718601,
+              "residual": 0.0010913527970389802,
+              "valid": true
+            },
+            {
+              "x": -0.09351552138526953,
+              "residual": 0.0005380896442119809,
+              "valid": true
+            },
+            {
+              "x": -0.09352238239197425,
+              "residual": 0.0002614584960126676,
+              "valid": true
+            },
+            {
+              "x": -0.0935258128953266,
+              "residual": 0.0001231430289848623,
+              "valid": true
+            },
+            {
+              "x": -0.09352752814700278,
+              "residual": 0.0000539853222415454,
+              "valid": true
+            },
+            {
+              "x": -0.09352838577284087,
+              "residual": 0.000019406475563310543,
+              "valid": true
+            },
+            {
+              "x": -0.09352881458575991,
+              "residual": 0.000002117053896633081,
+              "valid": true
+            },
+            {
+              "x": -0.09352902899221943,
+              "residual": -0.0000065276565168748135,
+              "valid": true
+            },
+            {
+              "x": -0.09352892178898967,
+              "residual": -0.0000022053013443157354,
+              "valid": true
+            },
+            {
+              "x": -0.0935288681873748,
+              "residual": -4.412373277862258e-8,
+              "valid": true
+            },
+            {
+              "x": -0.09352884138656736,
+              "residual": 0.000001036465079318205,
+              "valid": true
+            },
+            {
+              "x": -0.09352885478697108,
+              "residual": 4.961706726591686e-7,
+              "valid": true
+            },
+            {
+              "x": -0.09352886148717293,
+              "residual": 2.2602347049538452e-7,
+              "valid": true
+            },
+            {
+              "x": -0.09352886483727386,
+              "residual": 9.094986752611334e-8,
+              "valid": true
+            },
+            {
+              "x": -0.09352886651232434,
+              "residual": 2.341306881703531e-8,
+              "valid": true
+            },
+            {
+              "x": -0.09352886734984957,
+              "residual": -1.0355333257550114e-8,
+              "valid": true
+            },
+            {
+              "x": -0.09352886693108695,
+              "residual": 6.5288667805418754e-9,
+              "valid": true
+            },
+            {
+              "x": -0.09352886714046826,
+              "residual": -1.913233349526422e-9,
+              "valid": true
+            },
+            {
+              "x": -0.0935288670357776,
+              "residual": 2.3078188249314735e-9,
+              "valid": true
+            },
+            {
+              "x": -0.09352886708812294,
+              "residual": 1.9729329281403807e-10,
+              "valid": true
+            },
+            {
+              "x": -0.0935288671142956,
+              "residual": -8.579706944900067e-10,
+              "valid": true
+            },
+            {
+              "x": -0.09352886710120928,
+              "residual": -3.303389783937405e-10,
+              "valid": true
+            },
+            {
+              "x": -0.09352886709466611,
+              "residual": -6.652434159093445e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 1.0754005359910338e-9,
+        "finalResidualMm": 5.329439481247533e-9,
+        "fieldAngleDeg": 5.233811342875243,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "0fbdd201264df1a4d8e4b0cf0268c39d23b5b02cfc1844569d8ab32733316243",
+      "sensorCoordinatesMm": [
+        9.175,
+        6.385
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 1500,
+      "sourceDistanceMm": 100000,
+      "aperture": 2,
+      "wavelengthNm": 587.5618,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          9.175,
+          6.385
+        ],
+        "initialParameters": {
+          "xo": -15651.915813478261,
+          "yo": -10892.368661477785,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.11241073385005548,
+          "iterations": 33,
+          "evaluations": 47,
+          "stopResidualMm": -2.658673281530355e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": 7.525727783975695,
+              "valid": true
+            },
+            {
+              "x": -0.007025670865628468,
+              "residual": 7.244387337773289,
+              "valid": true
+            },
+            {
+              "x": -0.014051341731256935,
+              "residual": 6.962376413543732,
+              "valid": true
+            },
+            {
+              "x": -0.02810268346251387,
+              "residual": 6.3965893253708295,
+              "valid": true
+            },
+            {
+              "x": -0.05620536692502774,
+              "residual": 5.25957986910305,
+              "valid": true
+            },
+            {
+              "x": -0.0843080503875416,
+              "residual": 4.118207517150625,
+              "valid": true
+            },
+            {
+              "x": -0.11241073385005548,
+              "residual": 2.975679873978145,
+              "valid": true
+            },
+            {
+              "x": -0.14051341731256936,
+              "residual": 1.8349961121256049,
+              "valid": true
+            },
+            {
+              "x": -0.1686161007750832,
+              "residual": 0.6990218400455857,
+              "valid": true
+            },
+            {
+              "x": -0.22482146770011097,
+              "residual": -1.5476131340910975,
+              "valid": true
+            },
+            {
+              "x": -0.3372322015501664,
+              "residual": -5.856955074082862,
+              "valid": true
+            },
+            {
+              "x": -0.44964293540022193,
+              "residual": -9.6931366728956,
+              "valid": true
+            },
+            {
+              "x": -0.6744644031003328,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.8992858708004439,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.1967187842375971,
+              "residual": -0.42944554351054953,
+              "valid": true
+            },
+            {
+              "x": -0.18266744250634015,
+              "residual": 0.133675897138253,
+              "valid": true
+            },
+            {
+              "x": -0.18969311337196862,
+              "residual": -0.14818465980948492,
+              "valid": true
+            },
+            {
+              "x": -0.18618027793915437,
+              "residual": -0.007326613763086298,
+              "valid": true
+            },
+            {
+              "x": -0.18442386022274726,
+              "residual": 0.06315692387992677,
+              "valid": true
+            },
+            {
+              "x": -0.18530206908095082,
+              "residual": 0.027910683089864552,
+              "valid": true
+            },
+            {
+              "x": -0.1857411735100526,
+              "residual": 0.01029091135495741,
+              "valid": true
+            },
+            {
+              "x": -0.18596072572460348,
+              "residual": 0.0014818673041787633,
+              "valid": true
+            },
+            {
+              "x": -0.18607050183187893,
+              "residual": -0.0029224436854824454,
+              "valid": true
+            },
+            {
+              "x": -0.18601561377824122,
+              "residual": -0.0007203057942730684,
+              "valid": true
+            },
+            {
+              "x": -0.18598816975142235,
+              "residual": 0.0003807763553462795,
+              "valid": true
+            },
+            {
+              "x": -0.18600189176483178,
+              "residual": -0.0001697658195294327,
+              "valid": true
+            },
+            {
+              "x": -0.18599503075812707,
+              "residual": 0.00010550499291417381,
+              "valid": true
+            },
+            {
+              "x": -0.18599846126147943,
+              "residual": -0.000032130482060077625,
+              "valid": true
+            },
+            {
+              "x": -0.18599674600980326,
+              "residual": 0.000036687238243349185,
+              "valid": true
+            },
+            {
+              "x": -0.18599760363564133,
+              "residual": 0.000002278373795627786,
+              "valid": true
+            },
+            {
+              "x": -0.1859980324485604,
+              "residual": -0.000014926055206254674,
+              "valid": true
+            },
+            {
+              "x": -0.18599781804210086,
+              "residual": -0.0000063238409746535496,
+              "valid": true
+            },
+            {
+              "x": -0.1859977108388711,
+              "residual": -0.000002022733659678977,
+              "valid": true
+            },
+            {
+              "x": -0.1859976572372562,
+              "residual": 1.2782005276434916e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18599768403806366,
+              "residual": -9.474568063438937e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18599767063765993,
+              "residual": -4.098183781220399e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18599766393745806,
+              "residual": -1.4099916545440294e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18599766058735712,
+              "residual": -6.589556900138405e-9,
+              "valid": true
+            },
+            {
+              "x": -0.18599765891230666,
+              "residual": 6.061524793210538e-8,
+              "valid": true
+            },
+            {
+              "x": -0.1859976597498319,
+              "residual": 2.701284707029572e-8,
+              "valid": true
+            },
+            {
+              "x": -0.1859976601685945,
+              "residual": 1.0211645085078658e-8,
+              "valid": true
+            },
+            {
+              "x": -0.18599766037797583,
+              "residual": 1.811043981447824e-9,
+              "valid": true
+            },
+            {
+              "x": -0.18599766048266647,
+              "residual": -2.3892545719661484e-9,
+              "valid": true
+            },
+            {
+              "x": -0.18599766043032115,
+              "residual": -2.8910296379081046e-10,
+              "valid": true
+            },
+            {
+              "x": -0.1859976604041485,
+              "residual": 7.609692875831797e-10,
+              "valid": true
+            },
+            {
+              "x": -0.1859976604172348,
+              "residual": 2.3592949816020337e-10,
+              "valid": true
+            },
+            {
+              "x": -0.18599766042377797,
+              "residual": -2.658673281530355e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80,
+          "forwardPolish": {
+            "ok": true,
+            "iterations": 1,
+            "evaluations": 8,
+            "maxResidual": 3.168606248428845e-10,
+            "parameterization": "front-plane intercept and direction slopes; object coordinates derived, physical LLE traces only",
+            "maximumIterations": 12
+          }
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 8.116394953369939e-11,
+        "finalResidualMm": 3.168606248428845e-10,
+        "fieldAngleDeg": 10.372850400099754,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "9410ccc3770b7abb78b31abe1f24c2c345d4657873f62c8a2ae7ef943f21c987",
+      "sensorCoordinatesMm": [
+        13.762500000000001,
+        9.5775
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 1500,
+      "sourceDistanceMm": 100000,
+      "aperture": 2,
+      "wavelengthNm": 587.5618,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          13.762500000000001,
+          9.5775
+        ],
+        "initialParameters": {
+          "xo": -23477.87372021739,
+          "yo": -16338.55299221668,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.16861610077508324,
+          "iterations": 33,
+          "evaluations": 47,
+          "stopResidualMm": -8.427458730864146e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.010538506298442702,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.021077012596885405,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.04215402519377081,
+              "residual": 9.514667019428668,
+              "valid": true
+            },
+            {
+              "x": -0.08430805038754162,
+              "residual": 7.804745259923977,
+              "valid": true
+            },
+            {
+              "x": -0.12646207558131242,
+              "residual": 6.080506726138473,
+              "valid": true
+            },
+            {
+              "x": -0.16861610077508324,
+              "residual": 4.353058425489209,
+              "valid": true
+            },
+            {
+              "x": -0.21077012596885406,
+              "residual": 2.6323326454987095,
+              "valid": true
+            },
+            {
+              "x": -0.25292415116262484,
+              "residual": 0.9274538442994855,
+              "valid": true
+            },
+            {
+              "x": -0.3372322015501665,
+              "residual": -2.4002881095586064,
+              "valid": true
+            },
+            {
+              "x": -0.5058483023252497,
+              "residual": -8.460760820496008,
+              "valid": true
+            },
+            {
+              "x": -0.674464403100333,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.0116966046504994,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.348928806200666,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.29507817635639566,
+              "residual": -0.7529251978938065,
+              "valid": true
+            },
+            {
+              "x": -0.2740011637595102,
+              "residual": 0.08367061828016609,
+              "valid": true
+            },
+            {
+              "x": -0.28453967005795294,
+              "residual": -0.33559192509073,
+              "valid": true
+            },
+            {
+              "x": -0.27927041690873156,
+              "residual": -0.1261935263034284,
+              "valid": true
+            },
+            {
+              "x": -0.2766357903341209,
+              "residual": -0.021318637957368658,
+              "valid": true
+            },
+            {
+              "x": -0.27531847704681556,
+              "residual": 0.03116182340094409,
+              "valid": true
+            },
+            {
+              "x": -0.2759771336904682,
+              "residual": 0.004918034880442956,
+              "valid": true
+            },
+            {
+              "x": -0.2763064620122946,
+              "residual": -0.008201193017863373,
+              "valid": true
+            },
+            {
+              "x": -0.2761417978513814,
+              "residual": -0.0016418016861690088,
+              "valid": true
+            },
+            {
+              "x": -0.2760594657709248,
+              "residual": 0.0016380609743196217,
+              "valid": true
+            },
+            {
+              "x": -0.2761006318111531,
+              "residual": -0.0000018842655684636611,
+              "valid": true
+            },
+            {
+              "x": -0.2760800487910389,
+              "residual": 0.0008180848774559379,
+              "valid": true
+            },
+            {
+              "x": -0.276090340301096,
+              "residual": 0.00040809943664998904,
+              "valid": true
+            },
+            {
+              "x": -0.27609548605612455,
+              "residual": 0.00020310736820627895,
+              "valid": true
+            },
+            {
+              "x": -0.2760980589336388,
+              "residual": 0.0001006114969834826,
+              "valid": true
+            },
+            {
+              "x": -0.27609934537239594,
+              "residual": 0.000049363602127039385,
+              "valid": true
+            },
+            {
+              "x": -0.27609998859177454,
+              "residual": 0.000023739664881450295,
+              "valid": true
+            },
+            {
+              "x": -0.2761003102014638,
+              "residual": 0.0000109276988031759,
+              "valid": true
+            },
+            {
+              "x": -0.2761004710063084,
+              "residual": 0.000004521716404859433,
+              "valid": true
+            },
+            {
+              "x": -0.27610055140873074,
+              "residual": 0.0000013187253651292252,
+              "valid": true
+            },
+            {
+              "x": -0.27610059160994194,
+              "residual": -2.8277011532296115e-7,
+              "valid": true
+            },
+            {
+              "x": -0.2761005715093363,
+              "residual": 5.179776214614407e-7,
+              "valid": true
+            },
+            {
+              "x": -0.2761005815596391,
+              "residual": 1.1760375007163759e-7,
+              "valid": true
+            },
+            {
+              "x": -0.27610058658479053,
+              "residual": -8.258318029419343e-8,
+              "valid": true
+            },
+            {
+              "x": -0.2761005840722148,
+              "residual": 1.7510280114763077e-8,
+              "valid": true
+            },
+            {
+              "x": -0.2761005853285027,
+              "residual": -3.253645175504971e-8,
+              "valid": true
+            },
+            {
+              "x": -0.27610058470035875,
+              "residual": -7.513082600496546e-9,
+              "valid": true
+            },
+            {
+              "x": -0.2761005843862868,
+              "residual": 4.998600422467803e-9,
+              "valid": true
+            },
+            {
+              "x": -0.27610058454332276,
+              "residual": -1.2572392016352296e-9,
+              "valid": true
+            },
+            {
+              "x": -0.2761005844648048,
+              "residual": 1.8706791671263545e-9,
+              "valid": true
+            },
+            {
+              "x": -0.2761005845040638,
+              "residual": 3.0671820638872305e-10,
+              "valid": true
+            },
+            {
+              "x": -0.27610058452369324,
+              "residual": -4.752602755786484e-10,
+              "valid": true
+            },
+            {
+              "x": -0.27610058451387853,
+              "residual": -8.427458730864146e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80,
+          "forwardPolish": {
+            "ok": false,
+            "iterations": 4,
+            "evaluations": 34,
+            "maxResidual": 2.1883998244035084e-9,
+            "parameterization": "front-plane intercept and direction slopes; object coordinates derived, physical LLE traces only",
+            "maximumIterations": 12
+          }
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 4.833445515017928e-10,
+        "finalResidualMm": 2.1883998244035084e-9,
+        "fieldAngleDeg": 15.33666128431197,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "b1ecb9313e996e13de35d492b586722bf63293f9863258c1462929d790eaae76",
+      "sensorCoordinatesMm": [
+        4.5875,
+        3.1925
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 1500,
+      "sourceDistanceMm": 100000,
+      "aperture": 2.8,
+      "wavelengthNm": 587.5618,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          4.5875,
+          3.1925
+        ],
+        "initialParameters": {
+          "xo": -7825.957906739129,
+          "yo": -5446.184330738892,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.056205366925027735,
+          "iterations": 32,
+          "evaluations": 46,
+          "stopResidualMm": -6.65247856801443e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": 3.7792866039352395,
+              "valid": true
+            },
+            {
+              "x": -0.0035128354328142334,
+              "residual": 3.6376903272668284,
+              "valid": true
+            },
+            {
+              "x": -0.007025670865628467,
+              "residual": 3.496016593251808,
+              "valid": true
+            },
+            {
+              "x": -0.014051341731256934,
+              "residual": 3.212462190975008,
+              "valid": true
+            },
+            {
+              "x": -0.028102683462513867,
+              "residual": 2.6447006854167667,
+              "valid": true
+            },
+            {
+              "x": -0.0421540251937708,
+              "residual": 2.076395470630391,
+              "valid": true
+            },
+            {
+              "x": -0.056205366925027735,
+              "residual": 1.5079298917686488,
+              "valid": true
+            },
+            {
+              "x": -0.07025670865628467,
+              "residual": 0.939679996068881,
+              "valid": true
+            },
+            {
+              "x": -0.0843080503875416,
+              "residual": 0.3720170705268514,
+              "valid": true
+            },
+            {
+              "x": -0.11241073385005547,
+              "residual": -0.7600719930178124,
+              "valid": true
+            },
+            {
+              "x": -0.1686161007750832,
+              "residual": -3.000824849337976,
+              "valid": true
+            },
+            {
+              "x": -0.22482146770011094,
+              "residual": -5.188936798013286,
+              "valid": true
+            },
+            {
+              "x": -0.3372322015501664,
+              "residual": -9.267882095249922,
+              "valid": true
+            },
+            {
+              "x": -0.4496429354002219,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.09835939211879854,
+              "residual": -0.19468993227603326,
+              "valid": true
+            },
+            {
+              "x": -0.09133372125317007,
+              "residual": 0.08852104499116942,
+              "valid": true
+            },
+            {
+              "x": -0.09484655668598431,
+              "residual": -0.05312295616467133,
+              "valid": true
+            },
+            {
+              "x": -0.09309013896957719,
+              "residual": 0.017689776690360204,
+              "valid": true
+            },
+            {
+              "x": -0.09396834782778074,
+              "residual": -0.017718951701768404,
+              "valid": true
+            },
+            {
+              "x": -0.09352924339867896,
+              "residual": -0.000015172366654825353,
+              "valid": true
+            },
+            {
+              "x": -0.09330969118412807,
+              "residual": 0.008837156650301603,
+              "valid": true
+            },
+            {
+              "x": -0.09341946729140352,
+              "residual": 0.004410955675978712,
+              "valid": true
+            },
+            {
+              "x": -0.09347435534504124,
+              "residual": 0.0021978825272058744,
+              "valid": true
+            },
+            {
+              "x": -0.0935017993718601,
+              "residual": 0.001091352797038203,
+              "valid": true
+            },
+            {
+              "x": -0.09351552138526953,
+              "residual": 0.0005380896442113148,
+              "valid": true
+            },
+            {
+              "x": -0.09352238239197425,
+              "residual": 0.0002614584960122235,
+              "valid": true
+            },
+            {
+              "x": -0.0935258128953266,
+              "residual": 0.00012314302898375207,
+              "valid": true
+            },
+            {
+              "x": -0.09352752814700278,
+              "residual": 0.00005398532224076824,
+              "valid": true
+            },
+            {
+              "x": -0.09352838577284087,
+              "residual": 0.000019406475561978276,
+              "valid": true
+            },
+            {
+              "x": -0.09352881458575991,
+              "residual": 0.0000021170538954118356,
+              "valid": true
+            },
+            {
+              "x": -0.09352902899221943,
+              "residual": -0.000006527656517318903,
+              "valid": true
+            },
+            {
+              "x": -0.09352892178898967,
+              "residual": -0.000002205301345648003,
+              "valid": true
+            },
+            {
+              "x": -0.0935288681873748,
+              "residual": -4.412373322271179e-8,
+              "valid": true
+            },
+            {
+              "x": -0.09352884138656736,
+              "residual": 0.000001036465078207982,
+              "valid": true
+            },
+            {
+              "x": -0.09352885478697108,
+              "residual": 4.961706717709902e-7,
+              "valid": true
+            },
+            {
+              "x": -0.09352886148717293,
+              "residual": 2.260234698292507e-7,
+              "valid": true
+            },
+            {
+              "x": -0.09352886483727386,
+              "residual": 9.094986641589031e-8,
+              "valid": true
+            },
+            {
+              "x": -0.09352886651232434,
+              "residual": 2.3413067706812285e-8,
+              "valid": true
+            },
+            {
+              "x": -0.09352886734984957,
+              "residual": -1.035533392368393e-8,
+              "valid": true
+            },
+            {
+              "x": -0.09352886693108695,
+              "residual": 6.528865781341153e-9,
+              "valid": true
+            },
+            {
+              "x": -0.09352886714046826,
+              "residual": -1.9132339046379343e-9,
+              "valid": true
+            },
+            {
+              "x": -0.0935288670357776,
+              "residual": 2.3078176036861464e-9,
+              "valid": true
+            },
+            {
+              "x": -0.09352886708812294,
+              "residual": 1.972922936133159e-10,
+              "valid": true
+            },
+            {
+              "x": -0.0935288671142956,
+              "residual": -8.57971249601519e-10,
+              "valid": true
+            },
+            {
+              "x": -0.09352886710120928,
+              "residual": -3.3033997759446265e-10,
+              "valid": true
+            },
+            {
+              "x": -0.09352886709466611,
+              "residual": -6.65247856801443e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 1.0754005359910338e-9,
+        "finalResidualMm": 5.329437515871566e-9,
+        "fieldAngleDeg": 5.233811342875243,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "ee1a7083a8b484efbe699a4ec99075cf14d92052c330a59313b1d9be4c30b1be",
+      "sensorCoordinatesMm": [
+        9.175,
+        6.385
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 1500,
+      "sourceDistanceMm": 100000,
+      "aperture": 2.8,
+      "wavelengthNm": 587.5618,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          9.175,
+          6.385
+        ],
+        "initialParameters": {
+          "xo": -15651.915813478257,
+          "yo": -10892.368661477783,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.11241073385005547,
+          "iterations": 33,
+          "evaluations": 47,
+          "stopResidualMm": -2.658850917214295e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": 7.525727783975695,
+              "valid": true
+            },
+            {
+              "x": -0.007025670865628467,
+              "residual": 7.244387337773289,
+              "valid": true
+            },
+            {
+              "x": -0.014051341731256934,
+              "residual": 6.962376413543732,
+              "valid": true
+            },
+            {
+              "x": -0.028102683462513867,
+              "residual": 6.396589325370828,
+              "valid": true
+            },
+            {
+              "x": -0.056205366925027735,
+              "residual": 5.259579869103049,
+              "valid": true
+            },
+            {
+              "x": -0.0843080503875416,
+              "residual": 4.118207517150625,
+              "valid": true
+            },
+            {
+              "x": -0.11241073385005547,
+              "residual": 2.9756798739781454,
+              "valid": true
+            },
+            {
+              "x": -0.14051341731256933,
+              "residual": 1.8349961121256042,
+              "valid": true
+            },
+            {
+              "x": -0.1686161007750832,
+              "residual": 0.6990218400455828,
+              "valid": true
+            },
+            {
+              "x": -0.22482146770011094,
+              "residual": -1.5476131340911006,
+              "valid": true
+            },
+            {
+              "x": -0.3372322015501664,
+              "residual": -5.856955074082866,
+              "valid": true
+            },
+            {
+              "x": -0.4496429354002219,
+              "residual": -9.693136672895596,
+              "valid": true
+            },
+            {
+              "x": -0.6744644031003328,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.8992858708004438,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.1967187842375971,
+              "residual": -0.42944554351055064,
+              "valid": true
+            },
+            {
+              "x": -0.18266744250634015,
+              "residual": 0.13367589713825256,
+              "valid": true
+            },
+            {
+              "x": -0.18969311337196862,
+              "residual": -0.14818465980948714,
+              "valid": true
+            },
+            {
+              "x": -0.18618027793915437,
+              "residual": -0.007326613763086742,
+              "valid": true
+            },
+            {
+              "x": -0.18442386022274726,
+              "residual": 0.06315692387992411,
+              "valid": true
+            },
+            {
+              "x": -0.18530206908095082,
+              "residual": 0.02791068308986233,
+              "valid": true
+            },
+            {
+              "x": -0.1857411735100526,
+              "residual": 0.01029091135495519,
+              "valid": true
+            },
+            {
+              "x": -0.18596072572460348,
+              "residual": 0.001481867304177209,
+              "valid": true
+            },
+            {
+              "x": -0.18607050183187893,
+              "residual": -0.0029224436854839997,
+              "valid": true
+            },
+            {
+              "x": -0.18601561377824122,
+              "residual": -0.0007203057942741786,
+              "valid": true
+            },
+            {
+              "x": -0.18598816975142235,
+              "residual": 0.00038077635534450316,
+              "valid": true
+            },
+            {
+              "x": -0.18600189176483178,
+              "residual": -0.00016976581953032088,
+              "valid": true
+            },
+            {
+              "x": -0.18599503075812707,
+              "residual": 0.00010550499291284154,
+              "valid": true
+            },
+            {
+              "x": -0.18599846126147943,
+              "residual": -0.00003213048206207603,
+              "valid": true
+            },
+            {
+              "x": -0.18599674600980326,
+              "residual": 0.00003668723823690989,
+              "valid": true
+            },
+            {
+              "x": -0.18599760363564133,
+              "residual": 0.0000022783737936293846,
+              "valid": true
+            },
+            {
+              "x": -0.1859980324485604,
+              "residual": -0.000014926055208919209,
+              "valid": true
+            },
+            {
+              "x": -0.18599781804210086,
+              "residual": -0.000006323840976207862,
+              "valid": true
+            },
+            {
+              "x": -0.1859977108388711,
+              "residual": -0.0000020227336607892,
+              "valid": true
+            },
+            {
+              "x": -0.1859976572372562,
+              "residual": 1.278200505439031e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18599768403806366,
+              "residual": -9.474568083422952e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18599767063765993,
+              "residual": -4.0981837945430755e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18599766393745806,
+              "residual": -1.4099916523235834e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18599766058735712,
+              "residual": -6.589556456049195e-9,
+              "valid": true
+            },
+            {
+              "x": -0.18599765891230666,
+              "residual": 6.061524593370393e-8,
+              "valid": true
+            },
+            {
+              "x": -0.1859976597498319,
+              "residual": 2.7012845515983486e-8,
+              "valid": true
+            },
+            {
+              "x": -0.1859976601685945,
+              "residual": 1.0211642864632609e-8,
+              "valid": true
+            },
+            {
+              "x": -0.18599766037797583,
+              "residual": 1.8110419830463798e-9,
+              "valid": true
+            },
+            {
+              "x": -0.18599766048266647,
+              "residual": -2.3892572365014075e-9,
+              "valid": true
+            },
+            {
+              "x": -0.18599766043032115,
+              "residual": -2.891096251289582e-10,
+              "valid": true
+            },
+            {
+              "x": -0.1859976604041485,
+              "residual": 7.609666230479206e-10,
+              "valid": true
+            },
+            {
+              "x": -0.1859976604172348,
+              "residual": 2.3592838793717874e-10,
+              "valid": true
+            },
+            {
+              "x": -0.18599766042377797,
+              "residual": -2.658850917214295e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80,
+          "forwardPolish": {
+            "ok": true,
+            "iterations": 3,
+            "evaluations": 18,
+            "maxResidual": 1.4706805135214986e-11,
+            "parameterization": "front-plane intercept and direction slopes; object coordinates derived, physical LLE traces only",
+            "maximumIterations": 12
+          }
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 4.369440230781677e-12,
+        "finalResidualMm": 1.4706805135214986e-11,
+        "fieldAngleDeg": 10.372850400377546,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "0107eb7ec479fc4a9b5a07abfcc27240f39fb99c88073aa3a856138771e1aeb8",
+      "sensorCoordinatesMm": [
+        13.762500000000001,
+        9.5775
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 1500,
+      "sourceDistanceMm": 100000,
+      "aperture": 2.8,
+      "wavelengthNm": 587.5618,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          13.762500000000001,
+          9.5775
+        ],
+        "initialParameters": {
+          "xo": -23477.873720217387,
+          "yo": -16338.552992216677,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.1686161007750832,
+          "iterations": 33,
+          "evaluations": 47,
+          "stopResidualMm": -8.427480935324638e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.0105385062984427,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.0210770125968854,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.0421540251937708,
+              "residual": 9.51466701942867,
+              "valid": true
+            },
+            {
+              "x": -0.0843080503875416,
+              "residual": 7.804745259923977,
+              "valid": true
+            },
+            {
+              "x": -0.1264620755813124,
+              "residual": 6.080506726138473,
+              "valid": true
+            },
+            {
+              "x": -0.1686161007750832,
+              "residual": 4.353058425489202,
+              "valid": true
+            },
+            {
+              "x": -0.21077012596885403,
+              "residual": 2.6323326454987095,
+              "valid": true
+            },
+            {
+              "x": -0.2529241511626248,
+              "residual": 0.9274538442994864,
+              "valid": true
+            },
+            {
+              "x": -0.3372322015501664,
+              "residual": -2.4002881095586064,
+              "valid": true
+            },
+            {
+              "x": -0.5058483023252496,
+              "residual": -8.460760820496008,
+              "valid": true
+            },
+            {
+              "x": -0.6744644031003328,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.0116966046504992,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.3489288062006657,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.2950781763563956,
+              "residual": -0.7529251978938076,
+              "valid": true
+            },
+            {
+              "x": -0.2740011637595102,
+              "residual": 0.08367061828016431,
+              "valid": true
+            },
+            {
+              "x": -0.2845396700579529,
+              "residual": -0.3355919250907293,
+              "valid": true
+            },
+            {
+              "x": -0.27927041690873156,
+              "residual": -0.12619352630343172,
+              "valid": true
+            },
+            {
+              "x": -0.2766357903341209,
+              "residual": -0.021318637957369546,
+              "valid": true
+            },
+            {
+              "x": -0.27531847704681556,
+              "residual": 0.031161823400939426,
+              "valid": true
+            },
+            {
+              "x": -0.2759771336904682,
+              "residual": 0.004918034880441846,
+              "valid": true
+            },
+            {
+              "x": -0.2763064620122946,
+              "residual": -0.008201193017866704,
+              "valid": true
+            },
+            {
+              "x": -0.2761417978513814,
+              "residual": -0.0016418016861710072,
+              "valid": true
+            },
+            {
+              "x": -0.2760594657709248,
+              "residual": 0.0016380609743167351,
+              "valid": true
+            },
+            {
+              "x": -0.2761006318111531,
+              "residual": -0.0000018842655722384194,
+              "valid": true
+            },
+            {
+              "x": -0.2760800487910389,
+              "residual": 0.0008180848774541616,
+              "valid": true
+            },
+            {
+              "x": -0.276090340301096,
+              "residual": 0.00040809943664643633,
+              "valid": true
+            },
+            {
+              "x": -0.27609548605612455,
+              "residual": 0.00020310736820383646,
+              "valid": true
+            },
+            {
+              "x": -0.2760980589336388,
+              "residual": 0.0001006114969810401,
+              "valid": true
+            },
+            {
+              "x": -0.27609934537239594,
+              "residual": 0.00004936360212326463,
+              "valid": true
+            },
+            {
+              "x": -0.27609998859177454,
+              "residual": 0.000023739664877675537,
+              "valid": true
+            },
+            {
+              "x": -0.2761003102014638,
+              "residual": 0.00001092769880073341,
+              "valid": true
+            },
+            {
+              "x": -0.2761004710063084,
+              "residual": 0.0000045217164044153435,
+              "valid": true
+            },
+            {
+              "x": -0.27610055140873074,
+              "residual": 0.0000013187253637969576,
+              "valid": true
+            },
+            {
+              "x": -0.27610059160994194,
+              "residual": -2.8277012020794245e-7,
+              "valid": true
+            },
+            {
+              "x": -0.2761005715093363,
+              "residual": 5.179776199071284e-7,
+              "valid": true
+            },
+            {
+              "x": -0.2761005815596391,
+              "residual": 1.1760374829528075e-7,
+              "valid": true
+            },
+            {
+              "x": -0.27610058658479053,
+              "residual": -8.25831838469071e-8,
+              "valid": true
+            },
+            {
+              "x": -0.2761005840722148,
+              "residual": 1.7510277672272423e-8,
+              "valid": true
+            },
+            {
+              "x": -0.2761005853285027,
+              "residual": -3.253645175504971e-8,
+              "valid": true
+            },
+            {
+              "x": -0.27610058470035875,
+              "residual": -7.513084376853385e-9,
+              "valid": true
+            },
+            {
+              "x": -0.2761005843862868,
+              "residual": 4.998599090200173e-9,
+              "valid": true
+            },
+            {
+              "x": -0.27610058454332276,
+              "residual": -1.2572405339028592e-9,
+              "valid": true
+            },
+            {
+              "x": -0.2761005844648048,
+              "residual": 1.8706769466803053e-9,
+              "valid": true
+            },
+            {
+              "x": -0.2761005845040638,
+              "residual": 3.0671820638872305e-10,
+              "valid": true
+            },
+            {
+              "x": -0.27610058452369324,
+              "residual": -4.752662707829813e-10,
+              "valid": true
+            },
+            {
+              "x": -0.27610058451387853,
+              "residual": -8.427480935324638e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80,
+          "forwardPolish": {
+            "ok": false,
+            "iterations": 0,
+            "evaluations": 13,
+            "maxResidual": 4.944657932666489e-9,
+            "parameterization": "front-plane intercept and direction slopes; object coordinates derived, physical LLE traces only",
+            "maximumIterations": 12
+          }
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 1.007868983463113e-9,
+        "finalResidualMm": 4.944657932666489e-9,
+        "fieldAngleDeg": 15.336661286716849,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "c9b71b77452167eb653d614d293fc0c95ac63094483973e57c2c8751acdf192e",
+      "sensorCoordinatesMm": [
+        13.762500000000001,
+        9.5775
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 1500,
+      "sourceDistanceMm": 100000,
+      "aperture": 2.8,
+      "wavelengthNm": 656.3,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          13.762500000000001,
+          9.5775
+        ],
+        "initialParameters": {
+          "xo": -23455.44913243372,
+          "yo": -16322.947434396654,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.1686387243967919,
+          "iterations": 33,
+          "evaluations": 47,
+          "stopResidualMm": -9.12996345192596e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.010539920274799493,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.021079840549598987,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.042159681099197974,
+              "residual": 9.531628257737061,
+              "valid": true
+            },
+            {
+              "x": -0.08431936219839595,
+              "residual": 7.819395887934109,
+              "valid": true
+            },
+            {
+              "x": -0.1264790432975939,
+              "residual": 6.092678525573476,
+              "valid": true
+            },
+            {
+              "x": -0.1686387243967919,
+              "residual": 4.362632275233344,
+              "valid": true
+            },
+            {
+              "x": -0.21079840549598988,
+              "residual": 2.6392279819407576,
+              "valid": true
+            },
+            {
+              "x": -0.2529580865951878,
+              "residual": 0.9316218437084005,
+              "valid": true
+            },
+            {
+              "x": -0.3372774487935838,
+              "residual": -2.401598818713767,
+              "valid": true
+            },
+            {
+              "x": -0.5059161731903756,
+              "residual": -8.471649474330366,
+              "valid": true
+            },
+            {
+              "x": -0.6745548975871676,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.0118323463807513,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.3491097951743352,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.2951177676943858,
+              "residual": -0.7515035068549123,
+              "valid": true
+            },
+            {
+              "x": -0.2740379271447868,
+              "residual": 0.08646591017674288,
+              "valid": true
+            },
+            {
+              "x": -0.2845778474195863,
+              "residual": -0.3334835768893214,
+              "valid": true
+            },
+            {
+              "x": -0.2793078872821866,
+              "residual": -0.12374170931022888,
+              "valid": true
+            },
+            {
+              "x": -0.2766729072134867,
+              "residual": -0.018695080267638442,
+              "valid": true
+            },
+            {
+              "x": -0.27535541717913675,
+              "residual": 0.03387124950144149,
+              "valid": true
+            },
+            {
+              "x": -0.2760141621963117,
+              "residual": 0.007584527040592315,
+              "valid": true
+            },
+            {
+              "x": -0.2763435347048992,
+              "residual": -0.0055561680344105024,
+              "valid": true
+            },
+            {
+              "x": -0.2761788484506055,
+              "residual": 0.0010139569012266314,
+              "valid": true
+            },
+            {
+              "x": -0.2762611915777523,
+              "residual": -0.002271161248725617,
+              "valid": true
+            },
+            {
+              "x": -0.2762200200141789,
+              "residual": -0.0006286160903221649,
+              "valid": true
+            },
+            {
+              "x": -0.2761994342323922,
+              "residual": 0.00019266692680330877,
+              "valid": true
+            },
+            {
+              "x": -0.2762097271232855,
+              "residual": -0.00021797545148150022,
+              "valid": true
+            },
+            {
+              "x": -0.2762045806778388,
+              "residual": -0.00001265447976006584,
+              "valid": true
+            },
+            {
+              "x": -0.2762020074551155,
+              "residual": 0.00009000616916887694,
+              "valid": true
+            },
+            {
+              "x": -0.27620329406647715,
+              "residual": 0.00003867583111771822,
+              "valid": true
+            },
+            {
+              "x": -0.276203937372158,
+              "residual": 0.000013010672283098046,
+              "valid": true
+            },
+            {
+              "x": -0.2762042590249984,
+              "residual": 1.7809541619229208e-7,
+              "valid": true
+            },
+            {
+              "x": -0.27620441985141864,
+              "residual": -0.000006238192385987773,
+              "valid": true
+            },
+            {
+              "x": -0.27620433943820855,
+              "residual": -0.000003030048544960806,
+              "valid": true
+            },
+            {
+              "x": -0.2762042992316035,
+              "residual": -0.0000014259765770407995,
+              "valid": true
+            },
+            {
+              "x": -0.2762042791283009,
+              "residual": -6.239405876407034e-7,
+              "valid": true
+            },
+            {
+              "x": -0.27620426907664963,
+              "residual": -2.2292258972100853e-7,
+              "valid": true
+            },
+            {
+              "x": -0.276204264050824,
+              "residual": -2.2413582545510735e-8,
+              "valid": true
+            },
+            {
+              "x": -0.2762042615379112,
+              "residual": 7.784091238249857e-8,
+              "valid": true
+            },
+            {
+              "x": -0.2762042627943676,
+              "residual": 2.7713660699646425e-8,
+              "valid": true
+            },
+            {
+              "x": -0.2762042634225958,
+              "residual": 2.6500412975138943e-9,
+              "valid": true
+            },
+            {
+              "x": -0.2762042637367099,
+              "residual": -9.88177784044808e-9,
+              "valid": true
+            },
+            {
+              "x": -0.2762042635796529,
+              "residual": -3.6158707139577473e-9,
+              "valid": true
+            },
+            {
+              "x": -0.27620426350112437,
+              "residual": -4.829143751550191e-10,
+              "valid": true
+            },
+            {
+              "x": -0.2762042634618601,
+              "residual": 1.083562350956413e-9,
+              "valid": true
+            },
+            {
+              "x": -0.27620426348149224,
+              "residual": 3.003184367855738e-10,
+              "valid": true
+            },
+            {
+              "x": -0.27620426349130833,
+              "residual": -9.12996345192596e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80,
+          "forwardPolish": {
+            "ok": true,
+            "iterations": 2,
+            "evaluations": 13,
+            "maxResidual": 7.647135160163571e-10,
+            "parameterization": "front-plane intercept and direction slopes; object coordinates derived, physical LLE traces only",
+            "maximumIterations": 12
+          }
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 1.4674814451400406e-10,
+        "finalResidualMm": 7.647135160163571e-10,
+        "fieldAngleDeg": 15.336657563898907,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "b8c972eede79d52096a6cba57b6dc4ebe191faf388145cb613ff91010c1ae538",
+      "sensorCoordinatesMm": [
+        9.175,
+        6.385
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 1500,
+      "sourceDistanceMm": 100000,
+      "aperture": 4,
+      "wavelengthNm": 486.1,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          9.175,
+          6.385
+        ],
+        "initialParameters": {
+          "xo": -15664.184244462625,
+          "yo": -10900.906419715951,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.11237707185748386,
+          "iterations": 31,
+          "evaluations": 45,
+          "stopResidualMm": -6.80833167621131e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": 7.497852645714709,
+              "valid": true
+            },
+            {
+              "x": -0.007023566991092741,
+              "residual": 7.217396067255111,
+              "valid": true
+            },
+            {
+              "x": -0.014047133982185482,
+              "residual": 6.936278652803456,
+              "valid": true
+            },
+            {
+              "x": -0.028094267964370964,
+              "residual": 6.37230511462137,
+              "valid": true
+            },
+            {
+              "x": -0.05618853592874193,
+              "residual": 5.2390136595335415,
+              "valid": true
+            },
+            {
+              "x": -0.08428280389311289,
+              "residual": 4.101455241443532,
+              "valid": true
+            },
+            {
+              "x": -0.11237707185748386,
+              "residual": 2.962811814803102,
+              "valid": true
+            },
+            {
+              "x": -0.14047133982185483,
+              "residual": 1.8260606695474884,
+              "valid": true
+            },
+            {
+              "x": -0.16856560778622579,
+              "residual": 0.6940475700162396,
+              "valid": true
+            },
+            {
+              "x": -0.2247541437149677,
+              "residual": -1.5446584420629466,
+              "valid": true
+            },
+            {
+              "x": -0.33713121557245157,
+              "residual": -5.838855948060985,
+              "valid": true
+            },
+            {
+              "x": -0.4495082874299354,
+              "residual": -9.664314480987091,
+              "valid": true
+            },
+            {
+              "x": -0.6742624311449031,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.8990165748598709,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.19665987575059674,
+              "residual": -0.4304495362722045,
+              "valid": true
+            },
+            {
+              "x": -0.18261274176841125,
+              "residual": 0.1306868722421879,
+              "valid": true
+            },
+            {
+              "x": -0.189636308759504,
+              "residual": -0.15018098081139186,
+              "valid": true
+            },
+            {
+              "x": -0.18612452526395762,
+              "residual": -0.009819260241725525,
+              "valid": true
+            },
+            {
+              "x": -0.18436863351618443,
+              "residual": 0.06041609228142719,
+              "valid": true
+            },
+            {
+              "x": -0.18524657939007103,
+              "residual": 0.025293945388258576,
+              "valid": true
+            },
+            {
+              "x": -0.18568555232701434,
+              "residual": 0.007736219638527109,
+              "valid": true
+            },
+            {
+              "x": -0.18590503879548598,
+              "residual": -0.0010418016949900188,
+              "valid": true
+            },
+            {
+              "x": -0.18579529556125016,
+              "residual": 0.003347138705890096,
+              "valid": true
+            },
+            {
+              "x": -0.18585016717836805,
+              "residual": 0.0011526509286714504,
+              "valid": true
+            },
+            {
+              "x": -0.18587760298692702,
+              "residual": 0.000055420221355406696,
+              "valid": true
+            },
+            {
+              "x": -0.1858913208912065,
+              "residual": -0.0004931918358483944,
+              "valid": true
+            },
+            {
+              "x": -0.18588446193906677,
+              "residual": -0.00021888608198739057,
+              "valid": true
+            },
+            {
+              "x": -0.1858810324629969,
+              "residual": -0.00008173299899683073,
+              "valid": true
+            },
+            {
+              "x": -0.18587931772496197,
+              "residual": -0.000013156405992864606,
+              "valid": true
+            },
+            {
+              "x": -0.1858784603559445,
+              "residual": 0.000021131903390703144,
+              "valid": true
+            },
+            {
+              "x": -0.18587888904045324,
+              "residual": 0.000003987747626332805,
+              "valid": true
+            },
+            {
+              "x": -0.1858791033827076,
+              "residual": -0.000004584329448720226,
+              "valid": true
+            },
+            {
+              "x": -0.18587899621158044,
+              "residual": -2.982909823590063e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18587894262601684,
+              "residual": 0.000001844728308331156,
+              "valid": true
+            },
+            {
+              "x": -0.18587896941879864,
+              "residual": 7.732186599884727e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18587898281518955,
+              "residual": 2.374638385926886e-7,
+              "valid": true
+            },
+            {
+              "x": -0.185878989513385,
+              "residual": -3.041357077293583e-8,
+              "valid": true
+            },
+            {
+              "x": -0.18587898616428727,
+              "residual": 1.0352513646338934e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18587898783883613,
+              "residual": 3.6555783067271364e-8,
+              "valid": true
+            },
+            {
+              "x": -0.18587898867611058,
+              "residual": 3.071104703877836e-9,
+              "valid": true
+            },
+            {
+              "x": -0.1858789890947478,
+              "residual": -1.367123281248439e-8,
+              "valid": true
+            },
+            {
+              "x": -0.1858789888854292,
+              "residual": -5.300066163727024e-9,
+              "valid": true
+            },
+            {
+              "x": -0.1858789887807699,
+              "residual": -1.1144796197015694e-9,
+              "valid": true
+            },
+            {
+              "x": -0.18587898872844022,
+              "residual": 9.783125420881333e-10,
+              "valid": true
+            },
+            {
+              "x": -0.18587898875460507,
+              "residual": -6.80833167621131e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 2.0218348226831772e-9,
+        "finalResidualMm": 9.698296744212875e-9,
+        "fieldAngleDeg": 10.373771011315956,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "a75f8e9a1b40207f6d5c021c7c711140003bb66ed3a71428b56623c1c0d1dd0c",
+      "sensorCoordinatesMm": [
+        13.762500000000001,
+        9.5775
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 1500,
+      "sourceDistanceMm": 100000,
+      "aperture": 4,
+      "wavelengthNm": 486.1,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          13.762500000000001,
+          9.5775
+        ],
+        "initialParameters": {
+          "xo": -23496.27636669394,
+          "yo": -16351.359629573928,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.16856560778622579,
+          "iterations": 34,
+          "evaluations": 48,
+          "stopResidualMm": 8.82978135052781e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.010535350486639112,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.021070700973278223,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.042141401946556446,
+              "residual": 9.47689788591868,
+              "valid": true
+            },
+            {
+              "x": -0.08428280389311289,
+              "residual": 7.772153217121403,
+              "valid": true
+            },
+            {
+              "x": -0.12642420583966935,
+              "residual": 6.053436406824707,
+              "valid": true
+            },
+            {
+              "x": -0.16856560778622579,
+              "residual": 4.331760455948767,
+              "valid": true
+            },
+            {
+              "x": -0.21070700973278222,
+              "residual": 2.616976533254382,
+              "valid": true
+            },
+            {
+              "x": -0.2528484116793387,
+              "residual": 0.9181381240352928,
+              "valid": true
+            },
+            {
+              "x": -0.33713121557245157,
+              "residual": -2.3975131236466725,
+              "valid": true
+            },
+            {
+              "x": -0.5056968233586774,
+              "residual": -8.437211129074921,
+              "valid": true
+            },
+            {
+              "x": -0.6742624311449031,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.0113936467173548,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.3485248622898063,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.29498981362589516,
+              "residual": -0.75617135243475,
+              "valid": true
+            },
+            {
+              "x": -0.2739191126526169,
+              "residual": 0.07739056652020415,
+              "valid": true
+            },
+            {
+              "x": -0.28445446313925604,
+              "residual": -0.3403542039805698,
+              "valid": true
+            },
+            {
+              "x": -0.2791867878959365,
+              "residual": -0.1317145630806158,
+              "valid": true
+            },
+            {
+              "x": -0.27655295027427673,
+              "residual": -0.027219159572158036,
+              "valid": true
+            },
+            {
+              "x": -0.27523603146344683,
+              "residual": 0.025071541203599335,
+              "valid": true
+            },
+            {
+              "x": -0.27589449086886175,
+              "residual": -0.0010773657569524975,
+              "valid": true
+            },
+            {
+              "x": -0.2755652611661543,
+              "residual": 0.011996200580866034,
+              "valid": true
+            },
+            {
+              "x": -0.27572987601750804,
+              "residual": 0.0054591953762628265,
+              "valid": true
+            },
+            {
+              "x": -0.2758121834431849,
+              "residual": 0.002190859269465939,
+              "valid": true
+            },
+            {
+              "x": -0.27585333715602334,
+              "residual": 0.0005567328673061755,
+              "valid": true
+            },
+            {
+              "x": -0.27587391401244254,
+              "residual": -0.00026031991754926764,
+              "valid": true
+            },
+            {
+              "x": -0.27586362558423294,
+              "residual": 0.00014820560675299355,
+              "valid": true
+            },
+            {
+              "x": -0.27586876979833774,
+              "residual": -0.0000560573724339708,
+              "valid": true
+            },
+            {
+              "x": -0.27586619769128534,
+              "residual": 0.000046074062900247625,
+              "valid": true
+            },
+            {
+              "x": -0.2758674837448115,
+              "residual": -0.0000049916683313444565,
+              "valid": true
+            },
+            {
+              "x": -0.27586684071804846,
+              "residual": 0.000020541193891387977,
+              "valid": true
+            },
+            {
+              "x": -0.27586716223143,
+              "residual": 0.000007774761935808172,
+              "valid": true
+            },
+            {
+              "x": -0.2758673229881208,
+              "residual": 0.000001391546587958814,
+              "valid": true
+            },
+            {
+              "x": -0.27586740336646615,
+              "residual": -0.000001800060926315794,
+              "valid": true
+            },
+            {
+              "x": -0.27586736317729343,
+              "residual": -2.0425718294525552e-7,
+              "valid": true
+            },
+            {
+              "x": -0.2758673430827071,
+              "residual": 5.936447018406454e-7,
+              "valid": true
+            },
+            {
+              "x": -0.27586735313000027,
+              "residual": 1.9469376022485108e-7,
+              "valid": true
+            },
+            {
+              "x": -0.2758673581536468,
+              "residual": -4.781707474421637e-9,
+              "valid": true
+            },
+            {
+              "x": -0.2758673556418235,
+              "residual": 9.49560257090809e-8,
+              "valid": true
+            },
+            {
+              "x": -0.27586735689773517,
+              "residual": 4.5087158229151214e-8,
+              "valid": true
+            },
+            {
+              "x": -0.275867357525691,
+              "residual": 2.015271771682592e-8,
+              "valid": true
+            },
+            {
+              "x": -0.2758673578396689,
+              "residual": 7.685505343246746e-9,
+              "valid": true
+            },
+            {
+              "x": -0.27586735799665785,
+              "residual": 1.4519030422377455e-9,
+              "valid": true
+            },
+            {
+              "x": -0.27586735807515234,
+              "residual": -1.6649048806272049e-9,
+              "valid": true
+            },
+            {
+              "x": -0.2758673580359051,
+              "residual": -1.0650880177820454e-10,
+              "valid": true
+            },
+            {
+              "x": -0.2758673580162815,
+              "residual": 6.726943446722089e-10,
+              "valid": true
+            },
+            {
+              "x": -0.2758673580260933,
+              "residual": 2.830968792721933e-10,
+              "valid": true
+            },
+            {
+              "x": -0.2758673580309992,
+              "residual": 8.82978135052781e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80,
+          "forwardPolish": {
+            "ok": true,
+            "iterations": 1,
+            "evaluations": 6,
+            "maxResidual": 5.650588174388775e-11,
+            "parameterization": "front-plane intercept and direction slopes; object coordinates derived, physical LLE traces only",
+            "maximumIterations": 12
+          }
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 1.238273075842365e-11,
+        "finalResidualMm": 5.650588174388775e-11,
+        "fieldAngleDeg": 15.338456196566426,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "fdb54f4bc064002490e312b45c096d1711c4ea1bae851c1f58d32fc176d740a5",
+      "sensorCoordinatesMm": [
+        4.5875,
+        3.1925
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 1500,
+      "sourceDistanceMm": 100000,
+      "aperture": 4,
+      "wavelengthNm": 587.5618,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          4.5875,
+          3.1925
+        ],
+        "initialParameters": {
+          "xo": -7825.957906739126,
+          "yo": -5446.18433073889,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.05620536692502775,
+          "iterations": 32,
+          "evaluations": 46,
+          "stopResidualMm": -6.652467465784184e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": 3.77928660393524,
+              "valid": true
+            },
+            {
+              "x": -0.0035128354328142343,
+              "residual": 3.6376903272668284,
+              "valid": true
+            },
+            {
+              "x": -0.0070256708656284686,
+              "residual": 3.496016593251808,
+              "valid": true
+            },
+            {
+              "x": -0.014051341731256937,
+              "residual": 3.212462190975008,
+              "valid": true
+            },
+            {
+              "x": -0.028102683462513874,
+              "residual": 2.6447006854167676,
+              "valid": true
+            },
+            {
+              "x": -0.04215402519377081,
+              "residual": 2.076395470630391,
+              "valid": true
+            },
+            {
+              "x": -0.05620536692502775,
+              "residual": 1.507929891768649,
+              "valid": true
+            },
+            {
+              "x": -0.07025670865628468,
+              "residual": 0.9396799960688821,
+              "valid": true
+            },
+            {
+              "x": -0.08430805038754162,
+              "residual": 0.3720170705268526,
+              "valid": true
+            },
+            {
+              "x": -0.1124107338500555,
+              "residual": -0.7600719930178108,
+              "valid": true
+            },
+            {
+              "x": -0.16861610077508324,
+              "residual": -3.000824849337973,
+              "valid": true
+            },
+            {
+              "x": -0.224821467700111,
+              "residual": -5.188936798013283,
+              "valid": true
+            },
+            {
+              "x": -0.3372322015501665,
+              "residual": -9.26788209524992,
+              "valid": true
+            },
+            {
+              "x": -0.449642935400222,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.09835939211879856,
+              "residual": -0.19468993227603182,
+              "valid": true
+            },
+            {
+              "x": -0.09133372125317009,
+              "residual": 0.08852104499117008,
+              "valid": true
+            },
+            {
+              "x": -0.09484655668598432,
+              "residual": -0.05312295616467,
+              "valid": true
+            },
+            {
+              "x": -0.09309013896957721,
+              "residual": 0.01768977669036098,
+              "valid": true
+            },
+            {
+              "x": -0.09396834782778077,
+              "residual": -0.01771895170176785,
+              "valid": true
+            },
+            {
+              "x": -0.09352924339867899,
+              "residual": -0.00001517236665415922,
+              "valid": true
+            },
+            {
+              "x": -0.0933096911841281,
+              "residual": 0.008837156650302491,
+              "valid": true
+            },
+            {
+              "x": -0.09341946729140355,
+              "residual": 0.004410955675979267,
+              "valid": true
+            },
+            {
+              "x": -0.09347435534504127,
+              "residual": 0.0021978825272060964,
+              "valid": true
+            },
+            {
+              "x": -0.09350179937186012,
+              "residual": 0.0010913527970388692,
+              "valid": true
+            },
+            {
+              "x": -0.09351552138526956,
+              "residual": 0.0005380896442119809,
+              "valid": true
+            },
+            {
+              "x": -0.09352238239197427,
+              "residual": 0.0002614584960126676,
+              "valid": true
+            },
+            {
+              "x": -0.09352581289532663,
+              "residual": 0.00012314302898464025,
+              "valid": true
+            },
+            {
+              "x": -0.09352752814700281,
+              "residual": 0.00005398532224210051,
+              "valid": true
+            },
+            {
+              "x": -0.0935283857728409,
+              "residual": 0.000019406475562755432,
+              "valid": true
+            },
+            {
+              "x": -0.09352881458575994,
+              "residual": 0.000002117053896633081,
+              "valid": true
+            },
+            {
+              "x": -0.09352902899221946,
+              "residual": -0.0000065276565168748135,
+              "valid": true
+            },
+            {
+              "x": -0.0935289217889897,
+              "residual": -0.0000022053013447598246,
+              "valid": true
+            },
+            {
+              "x": -0.09352886818737483,
+              "residual": -4.412373222351107e-8,
+              "valid": true
+            },
+            {
+              "x": -0.09352884138656739,
+              "residual": 0.000001036465078541049,
+              "valid": true
+            },
+            {
+              "x": -0.09352885478697111,
+              "residual": 4.961706725481463e-7,
+              "valid": true
+            },
+            {
+              "x": -0.09352886148717296,
+              "residual": 2.260234703843622e-7,
+              "valid": true
+            },
+            {
+              "x": -0.09352886483727389,
+              "residual": 9.094986719304643e-8,
+              "valid": true
+            },
+            {
+              "x": -0.09352886651232437,
+              "residual": 2.341306704067847e-8,
+              "valid": true
+            },
+            {
+              "x": -0.0935288673498496,
+              "residual": -1.035533347959472e-8,
+              "valid": true
+            },
+            {
+              "x": -0.09352886693108697,
+              "residual": 6.5288667805418754e-9,
+              "valid": true
+            },
+            {
+              "x": -0.09352886714046829,
+              "residual": -1.913233571571027e-9,
+              "valid": true
+            },
+            {
+              "x": -0.09352886703577763,
+              "residual": 2.3078186028868686e-9,
+              "valid": true
+            },
+            {
+              "x": -0.09352886708812297,
+              "residual": 1.9729251565792083e-10,
+              "valid": true
+            },
+            {
+              "x": -0.09352886711429563,
+              "residual": -8.579706944900067e-10,
+              "valid": true
+            },
+            {
+              "x": -0.0935288671012093,
+              "residual": -3.3033942248295034e-10,
+              "valid": true
+            },
+            {
+              "x": -0.09352886709466614,
+              "residual": -6.652467465784184e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 2.840714091544482e-10,
+        "finalResidualMm": 1.1478350703889515e-9,
+        "fieldAngleDeg": 5.233811342875173,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "59fb17aef7fb0f78e835207c6846614c0ca8b572b69e369c11823b9ba46d079e",
+      "sensorCoordinatesMm": [
+        18.35,
+        12.77
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 1500,
+      "sourceDistanceMm": 100000,
+      "aperture": 4,
+      "wavelengthNm": 587.5618,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          18.35,
+          12.77
+        ],
+        "initialParameters": {
+          "xo": -31303.831626956504,
+          "yo": -21784.73732295556,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.224821467700111,
+          "iterations": 34,
+          "evaluations": 48,
+          "stopResidualMm": -5.842482053708409e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.014051341731256937,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.028102683462513874,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.05620536692502775,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.1124107338500555,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.16861610077508324,
+              "residual": 7.89024932716064,
+              "valid": true
+            },
+            {
+              "x": -0.224821467700111,
+              "residual": 5.564531339697041,
+              "valid": true
+            },
+            {
+              "x": -0.2810268346251387,
+              "residual": 3.255107205136882,
+              "valid": true
+            },
+            {
+              "x": -0.3372322015501665,
+              "residual": 0.9823576510526753,
+              "valid": true
+            },
+            {
+              "x": -0.449642935400222,
+              "residual": -3.3813600089850815,
+              "valid": true
+            },
+            {
+              "x": -0.674464403100333,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.899285870800444,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.348928806200666,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.798571741600888,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.39343756847519423,
+              "residual": -1.2354317609068717,
+              "valid": true
+            },
+            {
+              "x": -0.36533488501268035,
+              "residual": -0.13448765996656853,
+              "valid": true
+            },
+            {
+              "x": -0.3512835432814234,
+              "residual": 0.422079270288489,
+              "valid": true
+            },
+            {
+              "x": -0.35830921414705186,
+              "residual": 0.14331521514917034,
+              "valid": true
+            },
+            {
+              "x": -0.3618220495798661,
+              "residual": 0.004291563512083485,
+              "valid": true
+            },
+            {
+              "x": -0.3635784672962732,
+              "residual": -0.06512885913850397,
+              "valid": true
+            },
+            {
+              "x": -0.36270025843806963,
+              "residual": -0.030426318407572595,
+              "valid": true
+            },
+            {
+              "x": -0.36226115400896786,
+              "residual": -0.013069291076146072,
+              "valid": true
+            },
+            {
+              "x": -0.36204160179441697,
+              "residual": -0.0043893416863824974,
+              "valid": true
+            },
+            {
+              "x": -0.36193182568714155,
+              "residual": -0.00004900850038458415,
+              "valid": true
+            },
+            {
+              "x": -0.3618769376335038,
+              "residual": 0.0021212476603968966,
+              "valid": true
+            },
+            {
+              "x": -0.3619043816603227,
+              "residual": 0.0010361121176640786,
+              "valid": true
+            },
+            {
+              "x": -0.3619181036737321,
+              "residual": 0.0004935499429286061,
+              "valid": true
+            },
+            {
+              "x": -0.36192496468043683,
+              "residual": 0.0002222702548233535,
+              "valid": true
+            },
+            {
+              "x": -0.36192839518378916,
+              "residual": 0.00008663076061488084,
+              "valid": true
+            },
+            {
+              "x": -0.36193011043546536,
+              "residual": 0.000018811100958249227,
+              "valid": true
+            },
+            {
+              "x": -0.3619309680613034,
+              "residual": -0.000015098706997562772,
+              "valid": true
+            },
+            {
+              "x": -0.36193053924838436,
+              "residual": 0.0000018561951549145306,
+              "valid": true
+            },
+            {
+              "x": -0.3619307536548439,
+              "residual": -0.000006621256381844631,
+              "valid": true
+            },
+            {
+              "x": -0.3619306464516141,
+              "residual": -0.0000023825307251534866,
+              "valid": true
+            },
+            {
+              "x": -0.36193059284999923,
+              "residual": -2.6316781731594574e-7,
+              "valid": true
+            },
+            {
+              "x": -0.3619305660491918,
+              "residual": 7.965136643584003e-7,
+              "valid": true
+            },
+            {
+              "x": -0.3619305794495955,
+              "residual": 2.6667292596371794e-7,
+              "valid": true
+            },
+            {
+              "x": -0.36193058614979734,
+              "residual": 1.7525603190904349e-9,
+              "valid": true
+            },
+            {
+              "x": -0.3619305894998983,
+              "residual": -1.3070762738820463e-7,
+              "valid": true
+            },
+            {
+              "x": -0.3619305878248478,
+              "residual": -6.447753486682473e-8,
+              "valid": true
+            },
+            {
+              "x": -0.3619305869873226,
+              "residual": -3.136249704382976e-8,
+              "valid": true
+            },
+            {
+              "x": -0.36193058656856,
+              "residual": -1.4804967030102034e-8,
+              "valid": true
+            },
+            {
+              "x": -0.36193058635917863,
+              "residual": -6.5262066861748735e-9,
+              "valid": true
+            },
+            {
+              "x": -0.361930586254488,
+              "residual": -2.3868218512745898e-9,
+              "valid": true
+            },
+            {
+              "x": -0.3619305862021427,
+              "residual": -3.1712987791365777e-10,
+              "valid": true
+            },
+            {
+              "x": -0.36193058617597,
+              "residual": 7.177130001423393e-10,
+              "valid": true
+            },
+            {
+              "x": -0.3619305861890564,
+              "residual": 2.002891186236866e-10,
+              "valid": true
+            },
+            {
+              "x": -0.36193058619559954,
+              "residual": -5.842482053708409e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 1.8735200701834532e-10,
+        "finalResidualMm": 9.524057093386434e-10,
+        "fieldAngleDeg": 20.070597099218105,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "7eccccff02ecca0c639ee0d4560bc8695363004ce936a7fa5162ddf2752e0356",
+      "sensorCoordinatesMm": [
+        18.35,
+        12.77
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 1500,
+      "sourceDistanceMm": 100000,
+      "aperture": 4,
+      "wavelengthNm": 656.3,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          18.35,
+          12.77
+        ],
+        "initialParameters": {
+          "xo": -31273.93217657829,
+          "yo": -21763.92991252887,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.22485163252905593,
+          "iterations": 35,
+          "evaluations": 49,
+          "stopResidualMm": 2.6691093779618313e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.014053227033065996,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.02810645406613199,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.05621290813226398,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.11242581626452797,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.16863872439679195,
+              "residual": 7.908518723717441,
+              "valid": true
+            },
+            {
+              "x": -0.22485163252905593,
+              "residual": 5.579368277920436,
+              "valid": true
+            },
+            {
+              "x": -0.2810645406613199,
+              "residual": 3.2663107367675197,
+              "valid": true
+            },
+            {
+              "x": -0.3372774487935839,
+              "residual": 0.989811646146995,
+              "valid": true
+            },
+            {
+              "x": -0.44970326505811187,
+              "residual": -3.381431282025811,
+              "valid": true
+            },
+            {
+              "x": -0.6745548975871678,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.8994065301162237,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.3491097951743356,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.7988130602324475,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.3934903569258479,
+              "residual": -1.2317654090930805,
+              "valid": true
+            },
+            {
+              "x": -0.3653839028597159,
+              "residual": -0.12892779726466586,
+              "valid": true
+            },
+            {
+              "x": -0.3513306758266499,
+              "residual": 0.4285867858857415,
+              "valid": true
+            },
+            {
+              "x": -0.3583572893431829,
+              "residual": 0.14934897049253903,
+              "valid": true
+            },
+            {
+              "x": -0.3618705961014494,
+              "residual": 0.010088378823839061,
+              "valid": true
+            },
+            {
+              "x": -0.36362724948058267,
+              "residual": -0.059450519855555495,
+              "valid": true
+            },
+            {
+              "x": -0.362748922791016,
+              "residual": -0.02468874087852413,
+              "valid": true
+            },
+            {
+              "x": -0.36230975944623267,
+              "residual": -0.007302094577545493,
+              "valid": true
+            },
+            {
+              "x": -0.362090177773841,
+              "residual": 0.0013926642408663703,
+              "valid": true
+            },
+            {
+              "x": -0.36219996861003684,
+              "residual": -0.002954834702068254,
+              "valid": true
+            },
+            {
+              "x": -0.3621450731919389,
+              "residual": -0.0007811151061352106,
+              "valid": true
+            },
+            {
+              "x": -0.36211762548288995,
+              "residual": 0.00030576709947149894,
+              "valid": true
+            },
+            {
+              "x": -0.3621313493374144,
+              "residual": -0.0002376758704309978,
+              "valid": true
+            },
+            {
+              "x": -0.3621244874101522,
+              "residual": 0.000034045147762284955,
+              "valid": true
+            },
+            {
+              "x": -0.36212791837378333,
+              "residual": -0.00010181547802945445,
+              "valid": true
+            },
+            {
+              "x": -0.36212620289196773,
+              "residual": -0.000033885194303362454,
+              "valid": true
+            },
+            {
+              "x": -0.36212534515106,
+              "residual": 7.996943374166676e-8,
+              "valid": true
+            },
+            {
+              "x": -0.36212577402151386,
+              "residual": -0.00001690261425491002,
+              "valid": true
+            },
+            {
+              "x": -0.3621255595862869,
+              "residual": -0.000008411322871104687,
+              "valid": true
+            },
+            {
+              "x": -0.36212545236867344,
+              "residual": -0.000004165676832368348,
+              "valid": true
+            },
+            {
+              "x": -0.3621253987598667,
+              "residual": -0.000002042853722628024,
+              "valid": true
+            },
+            {
+              "x": -0.36212537195546335,
+              "residual": -9.814421511045168e-7,
+              "valid": true
+            },
+            {
+              "x": -0.36212535855326167,
+              "residual": -4.507363584593804e-7,
+              "valid": true
+            },
+            {
+              "x": -0.3621253518521608,
+              "residual": -1.853834605825e-7,
+              "valid": true
+            },
+            {
+              "x": -0.3621253485016104,
+              "residual": -5.2707011644059776e-8,
+              "valid": true
+            },
+            {
+              "x": -0.3621253468263352,
+              "residual": 1.3631209938580469e-8,
+              "valid": true
+            },
+            {
+              "x": -0.36212534766397275,
+              "residual": -1.953789885433821e-8,
+              "valid": true
+            },
+            {
+              "x": -0.362125347245154,
+              "residual": -2.9533446799234753e-9,
+              "valid": true
+            },
+            {
+              "x": -0.3621253470357446,
+              "residual": 5.338931075016262e-9,
+              "valid": true
+            },
+            {
+              "x": -0.3621253471404493,
+              "residual": 1.1927956400370476e-9,
+              "valid": true
+            },
+            {
+              "x": -0.36212534719280165,
+              "residual": -8.802762963000532e-10,
+              "valid": true
+            },
+            {
+              "x": -0.3621253471666255,
+              "residual": 1.5625012395048543e-10,
+              "valid": true
+            },
+            {
+              "x": -0.36212534717971356,
+              "residual": -3.620130861747839e-10,
+              "valid": true
+            },
+            {
+              "x": -0.3621253471731695,
+              "residual": -1.0287193319413745e-10,
+              "valid": true
+            },
+            {
+              "x": -0.3621253471698975,
+              "residual": 2.6691093779618313e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80,
+          "forwardPolish": {
+            "ok": false,
+            "iterations": 1,
+            "evaluations": 23,
+            "maxResidual": 3.082113046465224e-9,
+            "parameterization": "front-plane intercept and direction slopes; object coordinates derived, physical LLE traces only",
+            "maximumIterations": 12
+          }
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 8.093173217747545e-10,
+        "finalResidualMm": 3.082113046465224e-9,
+        "fieldAngleDeg": 20.070201496141262,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "218921c35b6e05391922b7f895365638825fec4e0485cba013fdd081b38034e1",
+      "sensorCoordinatesMm": [
+        13.762500000000001,
+        9.5775
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 800,
+      "sourceDistanceMm": 100000,
+      "aperture": 2,
+      "wavelengthNm": 486.1,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          13.762500000000001,
+          9.5775
+        ],
+        "initialParameters": {
+          "xo": -23496.276366693943,
+          "yo": -16351.359629573932,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.16501293390668384,
+          "iterations": 33,
+          "evaluations": 47,
+          "stopResidualMm": 5.7447158141599175e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.01031330836916774,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.02062661673833548,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.04125323347667096,
+              "residual": 9.455403822239386,
+              "valid": true
+            },
+            {
+              "x": -0.08250646695334192,
+              "residual": 7.729854037539301,
+              "valid": true
+            },
+            {
+              "x": -0.12375970043001289,
+              "residual": 5.990831957590975,
+              "valid": true
+            },
+            {
+              "x": -0.16501293390668384,
+              "residual": 4.249205056656715,
+              "valid": true
+            },
+            {
+              "x": -0.2062661673833548,
+              "residual": 2.514705150690978,
+              "valid": true
+            },
+            {
+              "x": -0.24751940086002577,
+              "residual": 0.7963017587267633,
+              "valid": true
+            },
+            {
+              "x": -0.3300258678133677,
+              "residual": -2.5580180664242778,
+              "valid": true
+            },
+            {
+              "x": -0.49503880172005155,
+              "residual": -8.6598320301016,
+              "valid": true
+            },
+            {
+              "x": -0.6600517356267354,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.9900776034401031,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.3201034712534707,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.28877263433669675,
+              "residual": -0.897445540537888,
+              "valid": true
+            },
+            {
+              "x": -0.26814601759836126,
+              "residual": -0.05418248043693907,
+              "valid": true
+            },
+            {
+              "x": -0.25783270922919355,
+              "residual": 0.37022307564491674,
+              "valid": true
+            },
+            {
+              "x": -0.26298936341377743,
+              "residual": 0.1578029141555346,
+              "valid": true
+            },
+            {
+              "x": -0.2655676905060693,
+              "residual": 0.05175483977024542,
+              "valid": true
+            },
+            {
+              "x": -0.26685685405221526,
+              "residual": -0.0012277935989251088,
+              "valid": true
+            },
+            {
+              "x": -0.2662122722791423,
+              "residual": 0.025260045898106265,
+              "valid": true
+            },
+            {
+              "x": -0.2665345631656788,
+              "residual": 0.0120152548369028,
+              "valid": true
+            },
+            {
+              "x": -0.26669570860894704,
+              "residual": 0.005393512538818035,
+              "valid": true
+            },
+            {
+              "x": -0.2667762813305812,
+              "residual": 0.0020828049183996278,
+              "valid": true
+            },
+            {
+              "x": -0.2668165676913982,
+              "residual": 0.00042749201791325575,
+              "valid": true
+            },
+            {
+              "x": -0.2668367108718067,
+              "residual": -0.0004001542014553383,
+              "valid": true
+            },
+            {
+              "x": -0.26682663928160244,
+              "residual": 0.000013668055553583969,
+              "valid": true
+            },
+            {
+              "x": -0.2668316750767046,
+              "residual": -0.0001932432861251332,
+              "valid": true
+            },
+            {
+              "x": -0.2668291571791535,
+              "residual": -0.0000897876685814758,
+              "valid": true
+            },
+            {
+              "x": -0.266827898230378,
+              "residual": -0.00003805981983995288,
+              "valid": true
+            },
+            {
+              "x": -0.2668272687559902,
+              "residual": -0.000012195885472188195,
+              "valid": true
+            },
+            {
+              "x": -0.2668269540187963,
+              "residual": 7.360842098069753e-7,
+              "valid": true
+            },
+            {
+              "x": -0.26682711138739323,
+              "residual": -0.000005729900838025159,
+              "valid": true
+            },
+            {
+              "x": -0.26682703270309477,
+              "residual": -0.000002496908366955708,
+              "valid": true
+            },
+            {
+              "x": -0.2668269933609455,
+              "residual": -8.804120947836225e-7,
+              "valid": true
+            },
+            {
+              "x": -0.2668269736898709,
+              "residual": -7.216394504183654e-8,
+              "valid": true
+            },
+            {
+              "x": -0.2668269638543336,
+              "residual": 3.319601329376809e-7,
+              "valid": true
+            },
+            {
+              "x": -0.2668269687721022,
+              "residual": 1.2989809339281067e-7,
+              "valid": true
+            },
+            {
+              "x": -0.26682697123098653,
+              "residual": 2.886707717308923e-8,
+              "valid": true
+            },
+            {
+              "x": -0.26682697246042875,
+              "residual": -2.1648433934373656e-8,
+              "valid": true
+            },
+            {
+              "x": -0.26682697184570764,
+              "residual": 3.609319954023249e-9,
+              "valid": true
+            },
+            {
+              "x": -0.26682697215306816,
+              "residual": -9.019551550082383e-9,
+              "valid": true
+            },
+            {
+              "x": -0.2668269719993879,
+              "residual": -2.7051163531410793e-9,
+              "valid": true
+            },
+            {
+              "x": -0.2668269719225478,
+              "residual": 4.520976926158937e-10,
+              "valid": true
+            },
+            {
+              "x": -0.26682697196096783,
+              "residual": -1.1265040011920746e-9,
+              "valid": true
+            },
+            {
+              "x": -0.2668269719417578,
+              "residual": -3.372035983773003e-10,
+              "valid": true
+            },
+            {
+              "x": -0.26682697193215277,
+              "residual": 5.7447158141599175e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80,
+          "forwardPolish": {
+            "ok": true,
+            "iterations": 5,
+            "evaluations": 38,
+            "maxResidual": 2.3306010304994267e-11,
+            "parameterization": "front-plane intercept and direction slopes; object coordinates derived, physical LLE traces only",
+            "maximumIterations": 12
+          }
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 2.9809888054189066e-12,
+        "finalResidualMm": 2.3306010304994267e-11,
+        "fieldAngleDeg": 14.840719121295194,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "8e0421108ab250102525f2f328dd3223e8a49e4137b23c3bc0fa7530bfb642ef",
+      "sensorCoordinatesMm": [
+        4.5875,
+        3.1925
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 800,
+      "sourceDistanceMm": 100000,
+      "aperture": 2,
+      "wavelengthNm": 587.5618,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          4.5875,
+          3.1925
+        ],
+        "initialParameters": {
+          "xo": -7825.9579067391305,
+          "yo": -5446.184330738893,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.055020440215731575,
+          "iterations": 31,
+          "evaluations": 45,
+          "stopResidualMm": -7.8358208810414e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": 3.77928660393524,
+              "valid": true
+            },
+            {
+              "x": -0.0034387775134832235,
+              "residual": 3.635709580268517,
+              "valid": true
+            },
+            {
+              "x": -0.006877555026966447,
+              "residual": 3.492056751701384,
+              "valid": true
+            },
+            {
+              "x": -0.013755110053932894,
+              "residual": 3.2045488892948866,
+              "valid": true
+            },
+            {
+              "x": -0.027510220107865788,
+              "residual": 2.6288977495096866,
+              "valid": true
+            },
+            {
+              "x": -0.04126533016179868,
+              "residual": 2.0527227976913647,
+              "valid": true
+            },
+            {
+              "x": -0.055020440215731575,
+              "residual": 1.476403596339448,
+              "valid": true
+            },
+            {
+              "x": -0.06877555026966448,
+              "residual": 0.9003125056234405,
+              "valid": true
+            },
+            {
+              "x": -0.08253066032359736,
+              "residual": 0.32481733458247375,
+              "valid": true
+            },
+            {
+              "x": -0.11004088043146315,
+              "residual": -0.8229214925983699,
+              "valid": true
+            },
+            {
+              "x": -0.16506132064719473,
+              "residual": -3.0949645367033187,
+              "valid": true
+            },
+            {
+              "x": -0.2200817608629263,
+              "residual": -5.314280110097935,
+              "valid": true
+            },
+            {
+              "x": -0.33012264129438945,
+              "residual": -9.451569949716038,
+              "valid": true
+            },
+            {
+              "x": -0.4401635217258526,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.09628577037753025,
+              "residual": -0.24971611093444052,
+              "valid": true
+            },
+            {
+              "x": -0.08940821535056381,
+              "residual": 0.03740754249995948,
+              "valid": true
+            },
+            {
+              "x": -0.09284699286404703,
+              "residual": -0.10619291222455463,
+              "valid": true
+            },
+            {
+              "x": -0.09112760410730542,
+              "residual": -0.03440198397448713,
+              "valid": true
+            },
+            {
+              "x": -0.09026790972893461,
+              "residual": 0.0015004991902830556,
+              "valid": true
+            },
+            {
+              "x": -0.09069775691812001,
+              "residual": -0.01645131799717492,
+              "valid": true
+            },
+            {
+              "x": -0.09048283332352731,
+              "residual": -0.007475552606270197,
+              "valid": true
+            },
+            {
+              "x": -0.09037537152623096,
+              "residual": -0.0029875624213999696,
+              "valid": true
+            },
+            {
+              "x": -0.09032164062758279,
+              "residual": -0.0007435405329982991,
+              "valid": true
+            },
+            {
+              "x": -0.09029477517825871,
+              "residual": 0.0003784771006458687,
+              "valid": true
+            },
+            {
+              "x": -0.09030820790292074,
+              "residual": -0.0001825322733455259,
+              "valid": true
+            },
+            {
+              "x": -0.09030149154058972,
+              "residual": 0.00009797227437979839,
+              "valid": true
+            },
+            {
+              "x": -0.09030484972175523,
+              "residual": -0.000042280034303843195,
+              "valid": true
+            },
+            {
+              "x": -0.09030317063117248,
+              "residual": 0.000027846111334550727,
+              "valid": true
+            },
+            {
+              "x": -0.09030401017646386,
+              "residual": -0.000007216963662126652,
+              "valid": true
+            },
+            {
+              "x": -0.09030359040381816,
+              "residual": 0.00001031457329148111,
+              "valid": true
+            },
+            {
+              "x": -0.09030380029014101,
+              "residual": 0.00000154880467873042,
+              "valid": true
+            },
+            {
+              "x": -0.09030390523330244,
+              "residual": -0.000002834079525393385,
+              "valid": true
+            },
+            {
+              "x": -0.09030385276172173,
+              "residual": -6.426374319357109e-7,
+              "valid": true
+            },
+            {
+              "x": -0.09030382652593137,
+              "residual": 4.530836211769085e-7,
+              "valid": true
+            },
+            {
+              "x": -0.09030383964382654,
+              "residual": -9.477690576797926e-8,
+              "valid": true
+            },
+            {
+              "x": -0.09030383308487896,
+              "residual": 1.791533572603754e-7,
+              "valid": true
+            },
+            {
+              "x": -0.09030383636435275,
+              "residual": 4.21882249135308e-8,
+              "valid": true
+            },
+            {
+              "x": -0.09030383800408964,
+              "residual": -2.6294339483534657e-8,
+              "valid": true
+            },
+            {
+              "x": -0.09030383718422119,
+              "residual": 7.946944546866064e-9,
+              "valid": true
+            },
+            {
+              "x": -0.09030383759415542,
+              "residual": -9.173698467535019e-9,
+              "valid": true
+            },
+            {
+              "x": -0.0903038373891883,
+              "residual": -6.13377570957141e-10,
+              "valid": true
+            },
+            {
+              "x": -0.09030383728670474,
+              "residual": 3.666781989153378e-9,
+              "valid": true
+            },
+            {
+              "x": -0.09030383733794653,
+              "residual": 1.5267034303434457e-9,
+              "valid": true
+            },
+            {
+              "x": -0.09030383736356742,
+              "residual": 4.5666292969315236e-10,
+              "valid": true
+            },
+            {
+              "x": -0.09030383737637787,
+              "residual": -7.8358208810414e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80,
+          "forwardPolish": {
+            "ok": true,
+            "iterations": 2,
+            "evaluations": 14,
+            "maxResidual": 7.190996121947585e-10,
+            "parameterization": "front-plane intercept and direction slopes; object coordinates derived, physical LLE traces only",
+            "maximumIterations": 12
+          }
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 1.6186746813223233e-10,
+        "finalResidualMm": 7.190996121947585e-10,
+        "fieldAngleDeg": 5.053775334022642,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "bf4084d11cfc66b82b5a38c4040c9233024509c8b237fc6fc91c1b3685be05cd",
+      "sensorCoordinatesMm": [
+        9.175,
+        6.385
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 800,
+      "sourceDistanceMm": 100000,
+      "aperture": 2,
+      "wavelengthNm": 587.5618,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          9.175,
+          6.385
+        ],
+        "initialParameters": {
+          "xo": -15651.915813478261,
+          "yo": -10892.368661477785,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.11004088043146315,
+          "iterations": 31,
+          "evaluations": 45,
+          "stopResidualMm": -6.002642827240834e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": 7.525727783975695,
+              "valid": true
+            },
+            {
+              "x": -0.006877555026966447,
+              "residual": 7.240522407288211,
+              "valid": true
+            },
+            {
+              "x": -0.013755110053932894,
+              "residual": 6.954660888835667,
+              "valid": true
+            },
+            {
+              "x": -0.027510220107865788,
+              "residual": 6.381212939100732,
+              "valid": true
+            },
+            {
+              "x": -0.055020440215731575,
+              "residual": 5.229025131888965,
+              "valid": true
+            },
+            {
+              "x": -0.08253066032359736,
+              "residual": 4.072632952499311,
+              "valid": true
+            },
+            {
+              "x": -0.11004088043146315,
+              "residual": 2.915207083308545,
+              "valid": true
+            },
+            {
+              "x": -0.13755110053932895,
+              "residual": 1.7597134553420875,
+              "valid": true
+            },
+            {
+              "x": -0.16506132064719473,
+              "residual": 0.6089904541913882,
+              "valid": true
+            },
+            {
+              "x": -0.2200817608629263,
+              "residual": -1.6670153142814257,
+              "valid": true
+            },
+            {
+              "x": -0.33012264129438945,
+              "residual": -6.0336811843737035,
+              "valid": true
+            },
+            {
+              "x": -0.4401635217258526,
+              "residual": -9.911666031303517,
+              "valid": true
+            },
+            {
+              "x": -0.6602452825887789,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.8803270434517052,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.1925715407550605,
+              "residual": -0.5341822842566046,
+              "valid": true
+            },
+            {
+              "x": -0.17881643070112763,
+              "residual": 0.03628703233516073,
+              "valid": true
+            },
+            {
+              "x": -0.18569398572809406,
+              "residual": -0.24924863847312162,
+              "valid": true
+            },
+            {
+              "x": -0.18225520821461083,
+              "residual": -0.10655332984945431,
+              "valid": true
+            },
+            {
+              "x": -0.18053581945786923,
+              "residual": -0.03515094044552103,
+              "valid": true
+            },
+            {
+              "x": -0.17967612507949843,
+              "residual": 0.0005636404804887363,
+              "valid": true
+            },
+            {
+              "x": -0.18010597226868383,
+              "residual": -0.017294756654011145,
+              "valid": true
+            },
+            {
+              "x": -0.17989104867409111,
+              "residual": -0.008365834091348834,
+              "valid": true
+            },
+            {
+              "x": -0.17978358687679477,
+              "residual": -0.0039011657236736053,
+              "valid": true
+            },
+            {
+              "x": -0.1797298559781466,
+              "residual": -0.0016687798407952759,
+              "valid": true
+            },
+            {
+              "x": -0.17970299052882252,
+              "residual": -0.0005525739836584886,
+              "valid": true
+            },
+            {
+              "x": -0.17968955780416046,
+              "residual": 0.00000553217270193862,
+              "valid": true
+            },
+            {
+              "x": -0.17969627416649148,
+              "residual": -0.00027352117442802637,
+              "valid": true
+            },
+            {
+              "x": -0.17969291598532597,
+              "residual": -0.00013399456809670696,
+              "valid": true
+            },
+            {
+              "x": -0.1796912368947432,
+              "residual": -0.00006423121450560565,
+              "valid": true
+            },
+            {
+              "x": -0.17969039734945183,
+              "residual": -0.000029349525104471752,
+              "valid": true
+            },
+            {
+              "x": -0.17968997757680616,
+              "residual": -0.000011908677254313105,
+              "valid": true
+            },
+            {
+              "x": -0.1796897676904833,
+              "residual": -0.0000031882525395321437,
+              "valid": true
+            },
+            {
+              "x": -0.1796896627473219,
+              "residual": 0.0000011719600145898568,
+              "valid": true
+            },
+            {
+              "x": -0.1796897152189026,
+              "residual": -0.0000010081462775701766,
+              "valid": true
+            },
+            {
+              "x": -0.17968968898311224,
+              "residual": 8.19068650681487e-8,
+              "valid": true
+            },
+            {
+              "x": -0.17968970210100743,
+              "residual": -4.631197074722593e-7,
+              "valid": true
+            },
+            {
+              "x": -0.17968969554205982,
+              "residual": -1.9060642353352364e-7,
+              "valid": true
+            },
+            {
+              "x": -0.17968969226258602,
+              "residual": -5.4349777789397535e-8,
+              "valid": true
+            },
+            {
+              "x": -0.17968969062284912,
+              "residual": 1.3778544527554004e-8,
+              "valid": true
+            },
+            {
+              "x": -0.17968969144271757,
+              "residual": -2.0285616519899463e-8,
+              "valid": true
+            },
+            {
+              "x": -0.17968969103278334,
+              "residual": -3.2535381055964763e-9,
+              "valid": true
+            },
+            {
+              "x": -0.17968969082781622,
+              "residual": 5.262504654268696e-9,
+              "valid": true
+            },
+            {
+              "x": -0.1796896909302998,
+              "residual": 1.004484273536832e-9,
+              "valid": true
+            },
+            {
+              "x": -0.17968969098154158,
+              "residual": -1.124527582163637e-9,
+              "valid": true
+            },
+            {
+              "x": -0.1796896909559207,
+              "residual": -6.002642827240834e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80,
+          "forwardPolish": {
+            "ok": true,
+            "iterations": 2,
+            "evaluations": 11,
+            "maxResidual": 7.432349456157881e-12,
+            "parameterization": "front-plane intercept and direction slopes; object coordinates derived, physical LLE traces only",
+            "maximumIterations": 12
+          }
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 2.374879639397685e-12,
+        "finalResidualMm": 7.432349456157881e-12,
+        "fieldAngleDeg": 10.023838942128044,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "6d9da69ef29abaf3ef6883c3dfbdb817daf23e351a22bc2eca0b65d19a17cc8d",
+      "sensorCoordinatesMm": [
+        18.35,
+        12.77
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 800,
+      "sourceDistanceMm": 100000,
+      "aperture": 2,
+      "wavelengthNm": 587.5618,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          18.35,
+          12.77
+        ],
+        "initialParameters": {
+          "xo": -31303.831626956522,
+          "yo": -21784.73732295557,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.2200817608629263,
+          "iterations": 35,
+          "evaluations": 49,
+          "stopResidualMm": -1.8669954471306482e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.013755110053932894,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.027510220107865788,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.055020440215731575,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.11004088043146315,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.16506132064719473,
+              "residual": 7.819227830039312,
+              "valid": true
+            },
+            {
+              "x": -0.2200817608629263,
+              "residual": 5.471456251935873,
+              "valid": true
+            },
+            {
+              "x": -0.2751022010786579,
+              "residual": 3.140419467806688,
+              "valid": true
+            },
+            {
+              "x": -0.33012264129438945,
+              "residual": 0.8463475397893099,
+              "valid": true
+            },
+            {
+              "x": -0.4401635217258526,
+              "residual": -3.5584345036687313,
+              "valid": true
+            },
+            {
+              "x": -0.6602452825887789,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.8803270434517052,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.3204905651775578,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -1.7606540869034104,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.385143081510121,
+              "residual": -1.392409531300371,
+              "valid": true
+            },
+            {
+              "x": -0.35763286140225525,
+              "residual": -0.2810436271121306,
+              "valid": true
+            },
+            {
+              "x": -0.3438777513483223,
+              "residual": 0.28078408058017246,
+              "valid": true
+            },
+            {
+              "x": -0.3507553063752888,
+              "residual": -0.000613734411081257,
+              "valid": true
+            },
+            {
+              "x": -0.34731652886180553,
+              "residual": 0.13996630024990742,
+              "valid": true
+            },
+            {
+              "x": -0.34903591761854713,
+              "residual": 0.0696462996617937,
+              "valid": true
+            },
+            {
+              "x": -0.349895611996918,
+              "residual": 0.03450875371357398,
+              "valid": true
+            },
+            {
+              "x": -0.35032545918610336,
+              "residual": 0.016945623288158185,
+              "valid": true
+            },
+            {
+              "x": -0.3505403827806961,
+              "residual": 0.008165472330998291,
+              "valid": true
+            },
+            {
+              "x": -0.3506478445779925,
+              "residual": 0.0037757508684865826,
+              "valid": true
+            },
+            {
+              "x": -0.3507015754766406,
+              "residual": 0.001580978697762525,
+              "valid": true
+            },
+            {
+              "x": -0.35072844092596467,
+              "residual": 0.00048361475959923794,
+              "valid": true
+            },
+            {
+              "x": -0.3507418736506267,
+              "residual": -0.00006506167180253541,
+              "valid": true
+            },
+            {
+              "x": -0.3507351572882957,
+              "residual": 0.00020927608239951212,
+              "valid": true
+            },
+            {
+              "x": -0.3507385154694612,
+              "residual": 0.00007210708992122505,
+              "valid": true
+            },
+            {
+              "x": -0.35074019456004396,
+              "residual": 0.000003522680214640417,
+              "valid": true
+            },
+            {
+              "x": -0.3507410341053353,
+              "residual": -0.000030769503012173516,
+              "valid": true
+            },
+            {
+              "x": -0.35074061433268966,
+              "residual": -0.000013623413195773537,
+              "valid": true
+            },
+            {
+              "x": -0.3507404044463668,
+              "residual": -0.00000505036694287142,
+              "valid": true
+            },
+            {
+              "x": -0.3507402995032054,
+              "residual": -7.638434782464287e-7,
+              "valid": true
+            },
+            {
+              "x": -0.35074024703162465,
+              "residual": 0.000001379418343994132,
+              "valid": true
+            },
+            {
+              "x": -0.350740273267415,
+              "residual": 3.0778742132753223e-7,
+              "valid": true
+            },
+            {
+              "x": -0.3507402863853102,
+              "residual": -2.2802802268628852e-7,
+              "valid": true
+            },
+            {
+              "x": -0.3507402798263626,
+              "residual": 3.9879703983558557e-8,
+              "valid": true
+            },
+            {
+              "x": -0.3507402831058364,
+              "residual": -9.407416579065853e-8,
+              "valid": true
+            },
+            {
+              "x": -0.3507402814660995,
+              "residual": -2.709723379012985e-8,
+              "valid": true
+            },
+            {
+              "x": -0.35074028064623103,
+              "residual": 6.391234652625144e-9,
+              "valid": true
+            },
+            {
+              "x": -0.3507402810561653,
+              "residual": -1.0352999790796957e-8,
+              "valid": true
+            },
+            {
+              "x": -0.3507402808511981,
+              "residual": -1.980881680907487e-9,
+              "valid": true
+            },
+            {
+              "x": -0.35074028074871455,
+              "residual": 2.2051822590185566e-9,
+              "valid": true
+            },
+            {
+              "x": -0.35074028079995634,
+              "residual": 1.1214673634185601e-10,
+              "valid": true
+            },
+            {
+              "x": -0.35074028082557723,
+              "residual": -9.3436858250584e-10,
+              "valid": true
+            },
+            {
+              "x": -0.35074028081276676,
+              "residual": -4.111035956100295e-10,
+              "valid": true
+            },
+            {
+              "x": -0.35074028080636155,
+              "residual": -1.4948486892762958e-10,
+              "valid": true
+            },
+            {
+              "x": -0.35074028080315894,
+              "residual": -1.8669954471306482e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80,
+          "forwardPolish": {
+            "ok": false,
+            "iterations": 2,
+            "evaluations": 30,
+            "maxResidual": 2.1584762986893967e-9,
+            "parameterization": "front-plane intercept and direction slopes; object coordinates derived, physical LLE traces only",
+            "maximumIterations": 12
+          }
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 5.426031470771629e-10,
+        "finalResidualMm": 2.1584762986893967e-9,
+        "fieldAngleDeg": 19.448903122232398,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "1b6e49a06e38ff83a7e8211dedaf6e3ee06cb9ee1913b61e4811f93485428261",
+      "sensorCoordinatesMm": [
+        9.175,
+        6.385
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 3000,
+      "sourceDistanceMm": 100000,
+      "aperture": 2,
+      "wavelengthNm": 486.1,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          9.175,
+          6.385
+        ],
+        "initialParameters": {
+          "xo": -15664.184244462627,
+          "yo": -10900.906419715953,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.11373184811117494,
+          "iterations": 33,
+          "evaluations": 47,
+          "stopResidualMm": 1.0078826662152096e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": 7.497852645714709,
+              "valid": true
+            },
+            {
+              "x": -0.007108240506948434,
+              "residual": 7.219595104086578,
+              "valid": true
+            },
+            {
+              "x": -0.014216481013896868,
+              "residual": 6.940667971219811,
+              "valid": true
+            },
+            {
+              "x": -0.028432962027793735,
+              "residual": 6.381050215254193,
+              "valid": true
+            },
+            {
+              "x": -0.05686592405558747,
+              "residual": 5.256381197346858,
+              "valid": true
+            },
+            {
+              "x": -0.08529888608338121,
+              "residual": 4.127344668578374,
+              "valid": true
+            },
+            {
+              "x": -0.11373184811117494,
+              "residual": 2.9971433284771427,
+              "valid": true
+            },
+            {
+              "x": -0.14216481013896867,
+              "residual": 1.8687731484410335,
+              "valid": true
+            },
+            {
+              "x": -0.17059777216676242,
+              "residual": 0.7450951736724425,
+              "valid": true
+            },
+            {
+              "x": -0.22746369622234988,
+              "residual": -1.477046287828504,
+              "valid": true
+            },
+            {
+              "x": -0.34119554433352484,
+              "residual": -5.739039810247659,
+              "valid": true
+            },
+            {
+              "x": -0.45492739244469976,
+              "residual": -9.540908422009693,
+              "valid": true
+            },
+            {
+              "x": -0.6823910886670497,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.9098547848893995,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.19903073419455614,
+              "residual": -0.3711026917255429,
+              "valid": true
+            },
+            {
+              "x": -0.18481425318065928,
+              "residual": 0.18588823427117784,
+              "valid": true
+            },
+            {
+              "x": -0.19192249368760772,
+              "residual": -0.09290585683003516,
+              "valid": true
+            },
+            {
+              "x": -0.18836837343413348,
+              "residual": 0.04641923816482785,
+              "valid": true
+            },
+            {
+              "x": -0.1901454335608706,
+              "residual": -0.02326163499815115,
+              "valid": true
+            },
+            {
+              "x": -0.18925690349750204,
+              "residual": 0.011574262435230187,
+              "valid": true
+            },
+            {
+              "x": -0.18970116852918634,
+              "residual": -0.005844826351004473,
+              "valid": true
+            },
+            {
+              "x": -0.1894790360133442,
+              "residual": 0.00286443368510092,
+              "valid": true
+            },
+            {
+              "x": -0.18959010227126527,
+              "residual": -0.0014902675047425706,
+              "valid": true
+            },
+            {
+              "x": -0.18953456914230474,
+              "residual": 0.0006870653075454758,
+              "valid": true
+            },
+            {
+              "x": -0.189562335706785,
+              "residual": -0.00040160554554713457,
+              "valid": true
+            },
+            {
+              "x": -0.18954845242454488,
+              "residual": 0.0001427287694262258,
+              "valid": true
+            },
+            {
+              "x": -0.18955539406566493,
+              "residual": -0.0001294386659764779,
+              "valid": true
+            },
+            {
+              "x": -0.1895519232451049,
+              "residual": 0.00000664498225044774,
+              "valid": true
+            },
+            {
+              "x": -0.18955365865538493,
+              "residual": -0.00006139685923267635,
+              "valid": true
+            },
+            {
+              "x": -0.1895527909502449,
+              "residual": -0.00002737594283397371,
+              "valid": true
+            },
+            {
+              "x": -0.1895523570976749,
+              "residual": -0.000010365481381446884,
+              "valid": true
+            },
+            {
+              "x": -0.18955214017138988,
+              "residual": -0.0000018602498357278563,
+              "valid": true
+            },
+            {
+              "x": -0.1895520317082474,
+              "residual": 0.000002392366138082025,
+              "valid": true
+            },
+            {
+              "x": -0.18955208593981865,
+              "residual": 2.660581335245382e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18955211305560427,
+              "residual": -7.970958566527742e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18955209949771146,
+              "residual": -2.655188591216273e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18955209271876505,
+              "residual": 2.696367573662428e-10,
+              "valid": true
+            },
+            {
+              "x": -0.18955209610823825,
+              "residual": -1.326246135135989e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18955209441350165,
+              "residual": -6.617748504744725e-8,
+              "valid": true
+            },
+            {
+              "x": -0.18955209356613334,
+              "residual": -3.2953926920598064e-8,
+              "valid": true
+            },
+            {
+              "x": -0.1895520931424492,
+              "residual": -1.6342144748549003e-8,
+              "valid": true
+            },
+            {
+              "x": -0.18955209293060712,
+              "residual": -8.036255216836707e-9,
+              "valid": true
+            },
+            {
+              "x": -0.1895520928246861,
+              "residual": -3.883309229735232e-9,
+              "valid": true
+            },
+            {
+              "x": -0.18955209277172558,
+              "residual": -1.8068362361844947e-9,
+              "valid": true
+            },
+            {
+              "x": -0.18955209274524532,
+              "residual": -7.686022929220826e-10,
+              "valid": true
+            },
+            {
+              "x": -0.18955209273200518,
+              "residual": -2.4948199062180265e-10,
+              "valid": true
+            },
+            {
+              "x": -0.18955209272538512,
+              "residual": 1.0078826662152096e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80,
+          "forwardPolish": {
+            "ok": true,
+            "iterations": 3,
+            "evaluations": 18,
+            "maxResidual": 1.9255887822326265e-11,
+            "parameterization": "front-plane intercept and direction slopes; object coordinates derived, physical LLE traces only",
+            "maximumIterations": 12
+          }
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 5.30990239230352e-12,
+        "finalResidualMm": 1.9255887822326265e-11,
+        "fieldAngleDeg": 10.577111347472954,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "72270b6a777feb1528e2d063003b6d257cbbc6787fc8237eb78ca13f809469ce",
+      "sensorCoordinatesMm": [
+        4.5875,
+        3.1925
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 3000,
+      "sourceDistanceMm": 100000,
+      "aperture": 2,
+      "wavelengthNm": 587.5618,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          4.5875,
+          3.1925
+        ],
+        "initialParameters": {
+          "xo": -7825.9579067391305,
+          "yo": -5446.184330738893,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.05688316337679846,
+          "iterations": 31,
+          "evaluations": 45,
+          "stopResidualMm": 6.303890742742624e-11,
+          "search": [
+            {
+              "x": 0,
+              "residual": 3.77928660393524,
+              "valid": true
+            },
+            {
+              "x": -0.003555197711049904,
+              "residual": 3.6388233198707245,
+              "valid": true
+            },
+            {
+              "x": -0.007110395422099808,
+              "residual": 3.498281580972971,
+              "valid": true
+            },
+            {
+              "x": -0.014220790844199615,
+              "residual": 3.216988298398655,
+              "valid": true
+            },
+            {
+              "x": -0.02844158168839923,
+              "residual": 2.653738423342856,
+              "valid": true
+            },
+            {
+              "x": -0.042662372532598844,
+              "residual": 2.0899323875587474,
+              "valid": true
+            },
+            {
+              "x": -0.05688316337679846,
+              "residual": 1.5259555742357946,
+              "valid": true
+            },
+            {
+              "x": -0.07110395422099808,
+              "residual": 0.962186017903191,
+              "valid": true
+            },
+            {
+              "x": -0.08532474506519769,
+              "residual": 0.39899687603078093,
+              "valid": true
+            },
+            {
+              "x": -0.11376632675359692,
+              "residual": -0.7241578200658316,
+              "valid": true
+            },
+            {
+              "x": -0.17064949013039538,
+              "residual": -2.9470695729326613,
+              "valid": true
+            },
+            {
+              "x": -0.22753265350719384,
+              "residual": -5.11742543565702,
+              "valid": true
+            },
+            {
+              "x": -0.34129898026079075,
+              "residual": -9.163309756522677,
+              "valid": true
+            },
+            {
+              "x": -0.4550653070143877,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.0995455359093973,
+              "residual": -0.16324121577650352,
+              "valid": true
+            },
+            {
+              "x": -0.09243514048729749,
+              "residual": 0.11773581927021637,
+              "valid": true
+            },
+            {
+              "x": -0.0959903381983474,
+              "residual": -0.022791093460054812,
+              "valid": true
+            },
+            {
+              "x": -0.09421273934282245,
+              "residual": 0.047463125838951625,
+              "valid": true
+            },
+            {
+              "x": -0.09510153877058493,
+              "residual": 0.012333661719949873,
+              "valid": true
+            },
+            {
+              "x": -0.09554593848446616,
+              "residual": -0.005229310138910259,
+              "valid": true
+            },
+            {
+              "x": -0.09532373862752555,
+              "residual": 0.0035520279297939217,
+              "valid": true
+            },
+            {
+              "x": -0.09543483855599585,
+              "residual": -0.0008386781580456137,
+              "valid": true
+            },
+            {
+              "x": -0.0953792885917607,
+              "residual": 0.0013566656335387561,
+              "valid": true
+            },
+            {
+              "x": -0.09540706357387828,
+              "residual": 0.00025899142328311697,
+              "valid": true
+            },
+            {
+              "x": -0.09542095106493706,
+              "residual": -0.000289843946169821,
+              "valid": true
+            },
+            {
+              "x": -0.09541400731940766,
+              "residual": -0.000015426406119289915,
+              "valid": true
+            },
+            {
+              "x": -0.09541053544664296,
+              "residual": 0.00012178247241645401,
+              "valid": true
+            },
+            {
+              "x": -0.09541227138302531,
+              "residual": 0.00005317802410864658,
+              "valid": true
+            },
+            {
+              "x": -0.09541313935121648,
+              "residual": 0.00001887580673454181,
+              "valid": true
+            },
+            {
+              "x": -0.09541357333531207,
+              "residual": 0.0000017246997432440736,
+              "valid": true
+            },
+            {
+              "x": -0.09541379032735986,
+              "residual": -0.0000068508533296318674,
+              "valid": true
+            },
+            {
+              "x": -0.09541368183133597,
+              "residual": -0.0000025630768279993887,
+              "valid": true
+            },
+            {
+              "x": -0.09541362758332403,
+              "residual": -4.1918855264722055e-7,
+              "valid": true
+            },
+            {
+              "x": -0.09541360045931804,
+              "residual": 6.527555936886031e-7,
+              "valid": true
+            },
+            {
+              "x": -0.09541361402132104,
+              "residual": 1.1678351896637906e-7,
+              "valid": true
+            },
+            {
+              "x": -0.09541362080232253,
+              "residual": -1.512025152861085e-7,
+              "valid": true
+            },
+            {
+              "x": -0.09541361741182178,
+              "residual": -1.7209497493730908e-8,
+              "valid": true
+            },
+            {
+              "x": -0.0954136157165714,
+              "residual": 4.9787010625301775e-8,
+              "valid": true
+            },
+            {
+              "x": -0.09541361656419658,
+              "residual": 1.628875734294155e-8,
+              "valid": true
+            },
+            {
+              "x": -0.09541361698800918,
+              "residual": -4.6037118561770285e-10,
+              "valid": true
+            },
+            {
+              "x": -0.09541361677610288,
+              "residual": 7.914193744795739e-9,
+              "valid": true
+            },
+            {
+              "x": -0.09541361688205603,
+              "residual": 3.726910779988657e-9,
+              "valid": true
+            },
+            {
+              "x": -0.09541361693503261,
+              "residual": 1.6332702967858381e-9,
+              "valid": true
+            },
+            {
+              "x": -0.0954136169615209,
+              "residual": 5.864490004725553e-10,
+              "valid": true
+            },
+            {
+              "x": -0.09541361697476504,
+              "residual": 6.303890742742624e-11,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 1.8539457735088238e-10,
+        "finalResidualMm": 1.285282729379976e-9,
+        "fieldAngleDeg": 5.33900581687891,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    },
+    {
+      "taskId": "901624b1454268408d384e15cea498e1a363818366c8864afb85875b939dce7d",
+      "sensorCoordinatesMm": [
+        9.175,
+        6.385
+      ],
+      "fieldAzimuthDeg": 34.83455115814083,
+      "focusDistanceMm": 3000,
+      "sourceDistanceMm": 100000,
+      "aperture": 2,
+      "wavelengthNm": 587.5618,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          9.175,
+          6.385
+        ],
+        "initialParameters": {
+          "xo": -15651.915813478261,
+          "yo": -10892.368661477785,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": false,
+          "residualMm": null,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-8,
+        "method": "safeguarded radial source aiming",
+        "fallback": {
+          "method": "axisymmetric reverse chief direction bracket/bisection to physical stop center, using existing LLE.traceBackward; unblocked forward retrace then separate physical clipping",
+          "initialGuess": -0.11376632675359692,
+          "iterations": 33,
+          "evaluations": 47,
+          "stopResidualMm": 5.6699089867606745e-12,
+          "search": [
+            {
+              "x": 0,
+              "residual": 7.525727783975695,
+              "valid": true
+            },
+            {
+              "x": -0.007110395422099808,
+              "residual": 7.246597905908377,
+              "valid": true
+            },
+            {
+              "x": -0.014220790844199615,
+              "residual": 6.966788871053442,
+              "valid": true
+            },
+            {
+              "x": -0.02844158168839923,
+              "residual": 6.4053809813054565,
+              "valid": true
+            },
+            {
+              "x": -0.05688316337679846,
+              "residual": 5.277041382317782,
+              "valid": true
+            },
+            {
+              "x": -0.08532474506519769,
+              "residual": 4.144238713394424,
+              "valid": true
+            },
+            {
+              "x": -0.11376632675359692,
+              "residual": 3.010200856547842,
+              "valid": true
+            },
+            {
+              "x": -0.14220790844199616,
+              "residual": 1.8779452297349768,
+              "valid": true
+            },
+            {
+              "x": -0.17064949013039538,
+              "residual": 0.7503523018521625,
+              "valid": true
+            },
+            {
+              "x": -0.22753265350719384,
+              "residual": -1.4796303260112116,
+              "valid": true
+            },
+            {
+              "x": -0.34129898026079075,
+              "residual": -5.756632245863457,
+              "valid": true
+            },
+            {
+              "x": -0.4550653070143877,
+              "residual": -9.56931121855434,
+              "valid": true
+            },
+            {
+              "x": -0.6825979605215815,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.9101306140287754,
+              "residual": null,
+              "valid": false
+            },
+            {
+              "x": -0.1990910718187946,
+              "residual": -0.36977100552920805,
+              "valid": true
+            },
+            {
+              "x": -0.18487028097459499,
+              "residual": 0.18918273667250007,
+              "valid": true
+            },
+            {
+              "x": -0.1919806763966948,
+              "residual": -0.09059289611155386,
+              "valid": true
+            },
+            {
+              "x": -0.1884254786856449,
+              "residual": 0.04922295632545559,
+              "valid": true
+            },
+            {
+              "x": -0.19020307754116986,
+              "residual": -0.02070330138547183,
+              "valid": true
+            },
+            {
+              "x": -0.1893142781134074,
+              "residual": 0.014255287176123455,
+              "valid": true
+            },
+            {
+              "x": -0.1897586778272886,
+              "residual": -0.0032251474994431373,
+              "valid": true
+            },
+            {
+              "x": -0.189536477970348,
+              "residual": 0.005514785404876932,
+              "valid": true
+            },
+            {
+              "x": -0.1896475778988183,
+              "residual": 0.0011447477612021029,
+              "valid": true
+            },
+            {
+              "x": -0.18970312786305346,
+              "residual": -0.0010402176773924854,
+              "valid": true
+            },
+            {
+              "x": -0.1896753528809359,
+              "residual": 0.00005226059113550008,
+              "valid": true
+            },
+            {
+              "x": -0.1896892403719947,
+              "residual": -0.0004939796559852994,
+              "valid": true
+            },
+            {
+              "x": -0.1896822966264653,
+              "residual": -0.0002208598106179238,
+              "valid": true
+            },
+            {
+              "x": -0.1896788247537006,
+              "residual": -0.00008429967928669235,
+              "valid": true
+            },
+            {
+              "x": -0.18967708881731826,
+              "residual": -0.000016019561463576082,
+              "valid": true
+            },
+            {
+              "x": -0.18967622084912708,
+              "residual": 0.000018120510490771125,
+              "valid": true
+            },
+            {
+              "x": -0.18967665483322266,
+              "residual": 0.0000010504734238026003,
+              "valid": true
+            },
+            {
+              "x": -0.18967687182527046,
+              "residual": -0.000007484544292113426,
+              "valid": true
+            },
+            {
+              "x": -0.18967676332924654,
+              "residual": -0.000003217035500213683,
+              "valid": true
+            },
+            {
+              "x": -0.1896767090812346,
+              "residual": -0.0000010832810517502622,
+              "valid": true
+            },
+            {
+              "x": -0.18967668195722864,
+              "residual": -1.6403817415522326e-8,
+              "valid": true
+            },
+            {
+              "x": -0.18967666839522565,
+              "residual": 5.170348036376282e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18967667517622716,
+              "residual": 2.5031549233389683e-7,
+              "valid": true
+            },
+            {
+              "x": -0.1896766785667279,
+              "residual": 1.1695583390647357e-7,
+              "valid": true
+            },
+            {
+              "x": -0.18967668026197826,
+              "residual": 5.027601024387707e-8,
+              "valid": true
+            },
+            {
+              "x": -0.18967668110960345,
+              "residual": 1.6936098301556513e-8,
+              "valid": true
+            },
+            {
+              "x": -0.18967668153341605,
+              "residual": 2.661397768832785e-10,
+              "valid": true
+            },
+            {
+              "x": -0.18967668174532235,
+              "residual": -8.068839818520246e-9,
+              "valid": true
+            },
+            {
+              "x": -0.18967668163936918,
+              "residual": -3.901350797974601e-9,
+              "valid": true
+            },
+            {
+              "x": -0.18967668158639261,
+              "residual": -1.817604733389544e-9,
+              "valid": true
+            },
+            {
+              "x": -0.18967668155990433,
+              "residual": -7.757312570078057e-10,
+              "valid": true
+            },
+            {
+              "x": -0.18967668154666018,
+              "residual": -2.5479462983923895e-10,
+              "valid": true
+            },
+            {
+              "x": -0.1896766815400381,
+              "residual": 5.6699089867606745e-12,
+              "valid": true
+            }
+          ],
+          "maximumIterationsPerBracket": 80,
+          "forwardPolish": {
+            "ok": true,
+            "iterations": 3,
+            "evaluations": 26,
+            "maxResidual": 3.0744787038762472e-12,
+            "parameterization": "front-plane intercept and direction slopes; object coordinates derived, physical LLE traces only",
+            "maximumIterations": 12
+          }
+        },
+        "classification": "verified_radial_fallback",
+        "physicallyMeaningfulSolution": "verified unclipped chief root; physical clipping retained",
+        "finalStopResidualMm": 2.402436455763835e-12,
+        "finalResidualMm": 3.0744787038762472e-12,
+        "fieldAngleDeg": 10.57629773684904,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      },
+      "verifiedSolution": true
+    }
+  ],
+  "corrected": 21,
+  "scope": "Legacy failures reproduced before changing the production adapter; every fallback retraced in the original LLE system, no aperture changes"
+}
