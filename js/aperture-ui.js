@@ -1,7 +1,7 @@
 (function(root){
 'use strict';
 function init({engine:E,getLens,getZoom,mutate,getSensor}){
- const A=root.AccurateLensApertures,el=id=>document.getElementById(id);let result=null,key=null,scaleState=null,coverage=null;
+ const A=root.AccurateLensApertures,el=id=>document.getElementById(id);let result=null,key=null,scaleState=null,lastFrame=null,coverage=null;
  const fingerprint=()=>JSON.stringify({lens:getLens(),zoom:getZoom()});
  function review(text,action){const dialog=el('apertureReview');el('apertureReviewText').textContent=text;el('apertureReviewConfirm').onclick=()=>{dialog.close();run(action);};dialog.showModal();}
  function note(text){el('apertureStatus').textContent=text;}
@@ -30,7 +30,8 @@ function init({engine:E,getLens,getZoom,mutate,getSensor}){
   }}
  function redraw(){el('tabs').querySelector('[data-tab=layout][aria-selected=true]')?.click();}
  for(const id of ['apertureGeometry','apertureRequiredOverlay','apertureMechanical','apertureFootprints','apertureBlocked','apertureSensor','apertureAxis','apertureStop','apertureScale'])el(id).addEventListener('change',()=>{if(id==='apertureScale')scaleState=null;redraw();});
- function framing(current){if(!el('apertureScale').checked)return current;if(!scaleState)scaleState={...current};return scaleState;}
+ function freezeLayout(){el('apertureScale').checked=true;scaleState=lastFrame?{...lastFrame}:null;}
+ function framing(current){lastFrame={...current};if(!el('apertureScale').checked)return current;if(!scaleState)scaleState={...current};return scaleState;}
  function overlay({ctx,x,y,S}){const unit={M:1,C:10,I:25.4}[getLens()?.dim]||1;
   if(el('apertureRequiredOverlay').checked&&result&&key===fingerprint()){ctx.save();ctx.strokeStyle='#e99c26';ctx.lineWidth=1.5;ctx.setLineDash([5,4]);for(const outline of result.outlines){ctx.beginPath();outline.pts.forEach(([Y,Z],i)=>i?ctx.lineTo(x(Z),y(Y)):ctx.moveTo(x(Z),y(Y)));ctx.stroke();}ctx.restore();}
   if(el('apertureMechanical').checked){ctx.save();ctx.strokeStyle='#949ca8';ctx.setLineDash([2,4]);getLens().surfaces.forEach((s,k)=>{if(!s.edg)return;const surface=S.surfs.find(v=>v.k===k);if(!surface)return;for(const sign of [-1,1]){const Y=surface.cy+sign*s.edg*surface.uy,Z=surface.cz+sign*s.edg*surface.uz;ctx.beginPath();ctx.arc(x(Z),y(Y),3,0,Math.PI*2);ctx.stroke();}});ctx.restore();}
@@ -39,7 +40,7 @@ function init({engine:E,getLens,getZoom,mutate,getSensor}){
  }
  document.addEventListener('accuratelens-sensor-change',update);
  function extraPoints(S){const points=[];if(el('apertureRequiredOverlay').checked&&result&&key===fingerprint())for(const outline of result.outlines)points.push(...outline.pts);if(el('apertureSensor').checked){const sensor=getSensor(),image=S.surfs.at(-1),unit={M:1,C:10,I:25.4}[getLens()?.dim]||1;if(sensor&&image)points.push([-sensor.height/2/unit,image.z],[sensor.height/2/unit,image.z]);}return points;}
- return {update,decorateTable,framing,overlay,extraPoints,show:id=>el(id).checked};
+ return {freezeLayout,update,decorateTable,framing,overlay,extraPoints,show:id=>el(id).checked};
 }
 root.AccurateLensApertureUI={init};
 })(typeof window!=='undefined'?window:globalThis);

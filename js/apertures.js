@@ -12,6 +12,11 @@ function lock(E,lens,zoom=0){editable(lens);const S=build(E,lens,zoom),changes=[
  for(const [k,radius] of changes){lens.surfaces[k].cir=radius;lens.surfaces[k].apertureLockSource='auto';}
  if(lens.ca==='NO')lens.ca='YES';return {changed:changes.length};
 }
+// Freeze the current lens before replacing the field bundle, never infer from the new sensor.
+function withSensorFields(E,lens,fields,zoom=0){
+ const copy=JSON.parse(JSON.stringify(lens));lock(E,copy,zoom);
+ copy.fieldType='IM';copy.fields=JSON.parse(JSON.stringify(fields));return copy;
+}
 function unlock(lens){let changed=0;
  for(const s of lens.surfaces.slice(1,-1))if(s.apertureLockSource==='auto'&&!s.sto){delete s.cir;delete s.apertureLockSource;changed++;}
  return {changed};
@@ -55,5 +60,5 @@ function setPupil(E,lens,value,zoom=0){
  const stop=lens.surfaces[S.stop];if(fixed(stop)){editable(lens);const r=Math.abs(S.par.marg.y[S.stop]);if(!(r>0))throw Error('Cannot set physical stop');if(stop.rex&&stop.rey){const f=r/stop.rey;stop.rex*=f;stop.rey*=f;}else stop.cir=r;delete stop.apertureLockSource;}
  lens.pupil.value=value;
 }
-const api={setPupil,fixed,state,lock,unlock,auto,fix,required,apply};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.AccurateLensApertures=api;
+const api={withSensorFields,setPupil,fixed,state,lock,unlock,auto,fix,required,apply};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.AccurateLensApertures=api;
 })(typeof window!=='undefined'?window:globalThis);

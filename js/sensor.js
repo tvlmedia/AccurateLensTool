@@ -40,7 +40,7 @@
     function choose(){const p=presets.find(p=>p.id===select.value);if(p){w.value=p.width;h.value=p.height;}el('sensorStatus').textContent='';save();render();document.dispatchEvent(new Event('accuratelens-sensor-change'));}
     select.addEventListener('change',choose);
     for(const input of [w,h])input.addEventListener('input',()=>{select.value='custom';el('sensorStatus').textContent='';save();render();document.dispatchEvent(new Event('accuratelens-sensor-change'));});
-    el('sensorApply').addEventListener('click',()=>{const lens=getLens();if(!lens||!metrics(+w.value,+h.value,50)||!summary)return;apply(fields(+w.value,+h.value,lens.dim));el('sensorStatus').textContent='Analysis fields set to centre, 50% and 100% of the sensor half-diagonal. Undo restores the previous fields.';});
+    el('sensorApply').addEventListener('click',()=>{const lens=getLens();if(!lens||!metrics(+w.value,+h.value,50)||!summary)return;try{const message=apply(fields(+w.value,+h.value,lens.dim));el('sensorStatus').textContent=message||'Analysis fields set to centre, 50% and 100% of the sensor half-diagonal. Undo restores the previous fields.';}catch(error){el('sensorStatus').textContent='Sensor fields unchanged: '+error.message;}});
     select.value='mini';w.value=28.25;h.value=18.17;
     try{const saved=JSON.parse(localStorage.getItem('accuratelens-sensor'));if(saved&&metrics(saved.width,saved.height,50)&&(saved.id==='custom'||presets.some(p=>p.id===saved.id))){select.value=saved.id;w.value=saved.width;h.value=saved.height;}}catch{}
     window.addEventListener('resize',render);render();

@@ -55,3 +55,13 @@ for(const fno of [2,2.8,4,5.6,8]){
 assert(counts[0]>counts.at(-1));assert(omegas.at(-1)<.2*omegas[0]);
 for(let i=1;i<counts.length;i++){assert(counts[i]<=counts[i-1]);assert(omegas[i]<=omegas[i-1]);}
 console.log(`Physical stop validation: forward/backward accepted counts ${counts.join('/')}; unnormalized throughput decreases consistently.`);
+
+// Regression: the actual sensor operation freezes the old bundle before applying the new one.
+const initial=clone(original),initialRaw=JSON.stringify(initial),initialSystem=system(initial);
+let switched=A.withSensorFields(E,initial,sensor.fields(sensor.presets[5].width,sensor.presets[5].height,initial.dim));
+assert.equal(JSON.stringify(initial),initialRaw,'Preparation must be atomic');
+for(let k=1;k<initialSystem.N;k++)assert.equal(switched.surfaces[k].cir,initialSystem.ap[k]?.r||initialSystem.semiDia[k]);
+const frozenGeometry=JSON.stringify(switched.surfaces);
+for(const preset of [...sensor.presets,sensor.presets[0]]){switched=A.withSensorFields(E,switched,sensor.fields(preset.width,preset.height,switched.dim));const S=system(switched);assert.equal(JSON.stringify(switched.surfaces),frozenGeometry);for(let k=1;k<S.N;k++)assert.equal(S.semiDia[k],switched.surfaces[k].cir);}
+assert.notEqual(switched.fields.at(-1).y,sensor.fields(sensor.presets[5].width,sensor.presets[5].height,switched.dim).at(-1).y);
+console.log('Sensor action freezes the pre-change Auto geometry, remains invariant across every preset and leaves original/Undo snapshot untouched.');

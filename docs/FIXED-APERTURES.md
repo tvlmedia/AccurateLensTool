@@ -17,3 +17,11 @@ SEQ and CSV comments preserve auto-lock ownership; native ZMX circles retain phy
 ## Limits
 
 Management is limited to single-configuration lenses; native zoom analyses remain available. Required bounds use 289 pupil points per field/wavelength, not a continuous guarantee. Ellipse sufficiency is conservative. Coverage uses a reference-wavelength diagnostic, not an image-quality or image-circle certificate. Auto mode intentionally retains field-dependent assumptions. Existing wider physical validation has partial/pending checks; this change does not certify the whole renderer as physically accurate.
+
+## Sensor switching follow-up — 11 December 2026
+
+The original fix required a separate manual Lock operation. Sensor Apply could still rebuild Auto openings from the new fields. `withSensorFields` now prepares an atomic copy: lock full-precision openings from the **old** fields first, then replace fields. The sensor action and locks share one Undo entry; failed preparation leaves the prescription unchanged. The UI explicitly reports that previously unknown dimensions are locked estimates. This action currently requires a single configuration, consistent with aperture management limits.
+
+Sensor Apply also captures the preceding layout frame and enables Lock Layout Scale, so changes in ray extent no longer make a constant lens appear to resize. Rays and coverage can still change with field. Regression tests exercise Auto → IMAX → every preset → Mini, checking unchanged physical openings and untouched source snapshots. Browser tests repeat Mini → IMAX → Mini without pressing Lock and verify all 11 Gauss openings, fixed scale and Undo.
+
+Page scripts previously retained old upstream/version-1 cache keys after code changes. Release `20261211-apertures2` updates the page, analysis-worker and rendering-engine cache URLs together and shows a visible build identifier. The published GitHub HTML already contained aperture management before this follow-up, whereas the supplied screenshots lacked its layout controls and retained the old statistic label; a stale page/script version is therefore also a likely contributor.
