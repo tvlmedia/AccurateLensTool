@@ -17,7 +17,7 @@ function start({lens,configuration:c,catalogs={},onPass=()=>{},onProgress=()=>{}
   dispatch();
  }
  const workerCount=Math.min(c.workers,c.sources.length);
- for(let i=0;i<workerCount;i++){const w=new Worker(new URL('bokeh-worker.js?v=20261211-bokeh1',c.workerBase||new URL('js/',document.baseURI)));w.ready=false;w.busy=false;workers.push(w);w.onerror=e=>fail(Error(e.message||'Bokeh worker error'));w.onmessage=e=>{if(settled)return;try{const m=e.data;if(m.type==='error')throw Error(m.error);if(m.type==='ready'){w.ready=true;dispatch();}else if(m.type==='batch'){w.busy=false;receive(m);}else throw Error('Unexpected worker response');}catch(error){fail(error);}};w.postMessage({type:'init',lens,configuration:c,catalogs});}
+ for(let i=0;i<workerCount;i++){const w=new Worker(new URL('bokeh-worker.js?v=20261211-timos1',c.workerBase||new URL('js/',document.baseURI)));w.ready=false;w.busy=false;workers.push(w);w.onerror=e=>fail(Error(e.message||'Bokeh worker error'));w.onmessage=e=>{if(settled)return;try{const m=e.data;if(m.type==='error')throw Error(m.error);if(m.type==='ready'){w.ready=true;dispatch();}else if(m.type==='batch'){w.busy=false;receive(m);}else throw Error('Unexpected worker response');}catch(error){fail(error);}};w.postMessage({type:'init',lens,configuration:c,catalogs});}
  return {promise,cancel(){if(settled)return;settled=true;close();resolve({cancelled:true});}};
 }
 root.AccurateLensBokehPool={start};

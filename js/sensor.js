@@ -35,7 +35,7 @@
       el('sensorFov').textContent=m&&m.hfov!==null?`Approx. field of view H / V / D: ${m.hfov.toFixed(1)}° / ${m.vfov.toFixed(1)}° / ${m.dfov.toFixed(1)}° (rectilinear, infinity)`:'Load a valid lens to calculate the field of view.';
       const cv=el('sensorPreview'),ctx=cv.getContext('2d');const width=cv.clientWidth||300,ratio=window.devicePixelRatio||1;cv.width=width*ratio;cv.height=180*ratio;ctx.scale(ratio,ratio);ctx.clearRect(0,0,width,180);if(!m)return;
       const k=Math.min((width-36)/Math.max(m.width,36),140/Math.max(m.height,24));
-      ctx.strokeStyle='#8a94a5';ctx.setLineDash([5,4]);ctx.strokeRect((width-36*k)/2,(180-24*k)/2,36*k,24*k);ctx.setLineDash([]);ctx.fillStyle='rgba(240,178,50,.12)';ctx.fillRect((width-m.width*k)/2,(180-m.height*k)/2,m.width*k,m.height*k);ctx.strokeStyle='#dca01e';ctx.lineWidth=2;ctx.strokeRect((width-m.width*k)/2,(180-m.height*k)/2,m.width*k,m.height*k);
+      ctx.strokeStyle='#8a94a5';ctx.setLineDash([5,4]);ctx.strokeRect((width-36*k)/2,(180-24*k)/2,36*k,24*k);ctx.setLineDash([]);ctx.fillStyle='rgba(37,99,235,.12)';ctx.fillRect((width-m.width*k)/2,(180-m.height*k)/2,m.width*k,m.height*k);ctx.strokeStyle='#3b82f6';ctx.lineWidth=2;ctx.strokeRect((width-m.width*k)/2,(180-m.height*k)/2,m.width*k,m.height*k);
     }
     function choose(){const p=presets.find(p=>p.id===select.value);if(p){w.value=p.width;h.value=p.height;}el('sensorStatus').textContent='';save();render();document.dispatchEvent(new Event('accuratelens-sensor-change'));}
     select.addEventListener('change',choose);

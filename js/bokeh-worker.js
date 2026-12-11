@@ -1,4 +1,4 @@
-importScripts('../data/glass.js','../data/absorb.js','engine.js?v=20261211-bokeh1','render-core.js','apertures.js','focus-search.js','bokeh-core.js');
+importScripts('../data/glass.js','../data/absorb.js','engine.js?v=20261211-timos1','render-core.js','apertures.js','focus-search.js','bokeh-core.js');
 let P,c;
 self.onmessage=event=>{const m=event.data;try{
  if(m.type==='init'){for(const [name,data]of Object.entries(m.catalogs||{}))self.LLE.addUserCatalog(name,data);self.LLE.setAbsorption(self.LL_ABSORB);c=m.configuration;P=self.AccurateLensBokehCore.prepare(self.LLE,m.lens,c);self.postMessage({type:'ready'});}

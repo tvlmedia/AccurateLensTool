@@ -1,4 +1,4 @@
-# AccurateLensTool
+# Timo’s Lens Lab
 
 Browser-based optical lens analysis, copied from [LightOn Plus Lab Lens](https://lens.lightonpluslab.com/) with the maker’s permission as reported by the repository owner.
 
@@ -61,3 +61,7 @@ Output defaults to the sensor aspect ratio (ALEXA Mini: 960×617 for a 960 px wi
 ## Physical Bokeh Test Bench
 
 Build `20261211-bokeh1` adds a separate **Bokeh Simulator** workspace: direct monochrome 3D point/disk-emitter tracing, six physical scenes, independent source/focus distances, physical stop controls, progressive workers, A/B configuration capture, linear diagnostics, directional pupil visibility and metadata-bearing PNG export. Sensor changes retain physical lens/source geometry. See [the implementation and validation report](docs/BOKEH-TEST-BENCH.md) and [browser benchmark](docs/BOKEH-BROWSER-BENCHMARK.json). Independent LensSim comparison remains pending; this is an experimental test bench with explicitly bounded support, not a certification of physical accuracy.
+
+## Timo’s Lens Lab branding
+
+Release `20261211-timos1` introduces the Timo’s Lens Lab identity, original blue lens icon, light/dark blue workbench theme, revised header, analysis navigation, form cards and workspace proportions. Original software and glass-data attribution is retained separately under Credits. The optical calculations and numerical inputs are unchanged; sample/export titles are renamed. Existing lens analysis, Image Simulation and Bokeh Simulator remain available.

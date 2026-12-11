@@ -1,5 +1,5 @@
 /* Dedicated experimental throughput worker; existing analysis workers untouched. */
-importScripts('../data/glass.js','../data/absorb.js','engine.js?v=20261211-bokeh1','image-geometry.js','render-core.js','image-simulation.js','chart-render.js');
+importScripts('../data/glass.js','../data/absorb.js','engine.js?v=20261211-timos1','image-geometry.js','render-core.js','image-simulation.js','chart-render.js');
 let system=null,texture=null,kind="diagnostic";
 self.onmessage=event=>{
  const m=event.data;
