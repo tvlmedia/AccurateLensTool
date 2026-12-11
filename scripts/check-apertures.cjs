@@ -65,3 +65,9 @@ const frozenGeometry=JSON.stringify(switched.surfaces);
 for(const preset of [...sensor.presets,sensor.presets[0]]){switched=A.withSensorFields(E,switched,sensor.fields(preset.width,preset.height,switched.dim));const S=system(switched);assert.equal(JSON.stringify(switched.surfaces),frozenGeometry);for(let k=1;k<S.N;k++)assert.equal(S.semiDia[k],switched.surfaces[k].cir);}
 assert.notEqual(switched.fields.at(-1).y,sensor.fields(sensor.presets[5].width,sensor.presets[5].height,switched.dim).at(-1).y);
 console.log('Sensor action freezes the pre-change Auto geometry, remains invariant across every preset and leaves original/Undo snapshot untouched.');
+// A second sensor change must freeze the displayed frame, not discarded auto-fit bounds.
+const controls={};c.document={getElementById(id){return controls[id]||(controls[id]={checked:false,addEventListener(){}});},addEventListener(){}};
+vm.runInContext(fs.readFileSync('js/aperture-ui.js','utf8'),c);
+const ui=c.AccurateLensApertureUI.init({engine:E,getLens:()=>null,getZoom:()=>0,mutate:()=>{},getSensor:()=>null});
+const frame={h:5,w:50,v:0};ui.framing(frame);ui.freezeLayout();assert.equal(ui.framing({h:2,w:60,v:4}).h,5);ui.freezeLayout();const stable=ui.framing({h:8,w:40,v:-2});assert.equal(stable.h,5);assert.equal(stable.w,50);assert.equal(stable.v,0);
+console.log('Repeated sensor switches retain the displayed layout scale and origin.');

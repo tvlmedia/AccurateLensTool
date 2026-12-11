@@ -101,7 +101,7 @@ No, R, d, nd, vd
     </div>
     <div class="sec">
       <div class="lbl" style="display:flex;justify-content:space-between"><span data-i18n="lbl_lensdata">Lens data</span><span class="muted small" id="unitNote"></span></div>
-      <section id="apertureManagement" class="note"><p class="small">Build 20261211-apertures2 · Sensor field changes preserve current physical openings.</p>
+      <section id="apertureManagement" class="note"><p class="small">Build 20261211-apertures3 · Sensor field changes preserve current physical openings.</p>
         <div class="tools"><label>Aperture management <select class="btn" id="apertureMode"><option value="auto">Auto Aperture Mode</option><option value="fixed">Fixed Aperture Mode</option></select></label><button class="btn primary" id="apertureLock" type="button">Lock Current Apertures</button><button class="btn" id="apertureUnlock" type="button">Unlock inferred apertures</button><button class="btn" id="apertureUndo" type="button" disabled>Undo aperture / lens change</button></div>
         <p id="apertureBanner"></p><p class="muted small">First-order and Seidel values are paraxial and do not establish coverage. Selected-field image heights are not an image-circle measurement. PSF/MTF and spot statistics normalize transmitted samples/energy; use relative illumination or physical-exposure rendering to measure light loss. Chief-ray aiming is an unclipped mathematical reference; final physical rays are clipped.</p><p class="muted small">Unlock releases only locks created from Auto, except STOP. Imported and manually entered physical apertures are retained. Individual Auto controls intentionally clear that surface's explicit opening.</p>
         <div class="tools"><button class="btn" id="apertureCalculate" type="button">Calculate Required Apertures</button><label>Safety margin <select class="btn" id="apertureMarginPreset"><option value="0">0%</option><option value="2">2%</option><option value="5">5%</option><option value="10">10%</option><option value="custom">Custom</option></select></label><label>Margin % <input id="apertureMargin" type="number" min="0" max="100" value="0" step="0.1" style="width:75px"></label><button class="btn" id="apertureApply" type="button" disabled>Apply Required Apertures…</button></div>
@@ -377,20 +377,20 @@ No, R, d, nd, vd
 
 <script src="data/glass.js?v=6a1d9ebccd"></script>
 <script src="data/sample.js?v=6a1d9ebccd"></script>
-<script src="js/i18n.js?v=20261211-apertures2"></script>
-<script src="js/engine.js?v=20261211-apertures2"></script>
-<script src="js/tasks.js?v=20261211-apertures2"></script>
-<script src="js/sensor.js?v=20261211-apertures2"></script>
-<script src="js/image-geometry.js?v=20261211-apertures2"></script>
-<script src="js/render-core.js?v=20261211-apertures2"></script>
-<script src="js/render-pool.js?v=20261211-apertures2"></script>
-<script src="js/spectral.js?v=20261211-apertures2"></script>
-<script src="js/image-viewer.js?v=20261211-apertures2"></script>
-<script src="js/diagnostic-output.js?v=20261211-apertures2"></script>
-<script src="js/focus-search.js?v=20261211-apertures2"></script>
-<script src="js/image-simulation.js?v=20261211-apertures2"></script>
-<script src="js/apertures.js?v=20261211-apertures2"></script>
-<script src="js/aperture-ui.js?v=20261211-apertures2"></script>
-<script src="js/app.js?v=20261211-apertures2"></script>
+<script src="js/i18n.js?v=20261211-apertures3"></script>
+<script src="js/engine.js?v=20261211-apertures3"></script>
+<script src="js/tasks.js?v=20261211-apertures3"></script>
+<script src="js/sensor.js?v=20261211-apertures3"></script>
+<script src="js/image-geometry.js?v=20261211-apertures3"></script>
+<script src="js/render-core.js?v=20261211-apertures3"></script>
+<script src="js/render-pool.js?v=20261211-apertures3"></script>
+<script src="js/spectral.js?v=20261211-apertures3"></script>
+<script src="js/image-viewer.js?v=20261211-apertures3"></script>
+<script src="js/diagnostic-output.js?v=20261211-apertures3"></script>
+<script src="js/focus-search.js?v=20261211-apertures3"></script>
+<script src="js/image-simulation.js?v=20261211-apertures3"></script>
+<script src="js/apertures.js?v=20261211-apertures3"></script>
+<script src="js/aperture-ui.js?v=20261211-apertures3"></script>
+<script src="js/app.js?v=20261211-apertures3"></script>
 
 </html>

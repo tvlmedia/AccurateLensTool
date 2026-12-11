@@ -31,7 +31,7 @@ function init({engine:E,getLens,getZoom,mutate,getSensor}){
  function redraw(){el('tabs').querySelector('[data-tab=layout][aria-selected=true]')?.click();}
  for(const id of ['apertureGeometry','apertureRequiredOverlay','apertureMechanical','apertureFootprints','apertureBlocked','apertureSensor','apertureAxis','apertureStop','apertureScale'])el(id).addEventListener('change',()=>{if(id==='apertureScale')scaleState=null;redraw();});
  function freezeLayout(){el('apertureScale').checked=true;scaleState=lastFrame?{...lastFrame}:null;}
- function framing(current){lastFrame={...current};if(!el('apertureScale').checked)return current;if(!scaleState)scaleState={...current};return scaleState;}
+ function framing(current){if(!el('apertureScale').checked){lastFrame={...current};return current;}if(!scaleState)scaleState={...current};lastFrame={...scaleState};return scaleState;}
  function overlay({ctx,x,y,S}){const unit={M:1,C:10,I:25.4}[getLens()?.dim]||1;
   if(el('apertureRequiredOverlay').checked&&result&&key===fingerprint()){ctx.save();ctx.strokeStyle='#e99c26';ctx.lineWidth=1.5;ctx.setLineDash([5,4]);for(const outline of result.outlines){ctx.beginPath();outline.pts.forEach(([Y,Z],i)=>i?ctx.lineTo(x(Z),y(Y)):ctx.moveTo(x(Z),y(Y)));ctx.stroke();}ctx.restore();}
   if(el('apertureMechanical').checked){ctx.save();ctx.strokeStyle='#949ca8';ctx.setLineDash([2,4]);getLens().surfaces.forEach((s,k)=>{if(!s.edg)return;const surface=S.surfs.find(v=>v.k===k);if(!surface)return;for(const sign of [-1,1]){const Y=surface.cy+sign*s.edg*surface.uy,Z=surface.cz+sign*s.edg*surface.uz;ctx.beginPath();ctx.arc(x(Z),y(Y),3,0,Math.PI*2);ctx.stroke();}});ctx.restore();}
