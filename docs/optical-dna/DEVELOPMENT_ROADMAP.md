@@ -1,0 +1,49 @@
+# Optical DNA roadmap and approval gates
+
+Phase 0 is complete as an audit/documentation exercise, not as implementation of the initiative. No later phase has started. Product rebranding/Bokeh Simulator are pre-existing infrastructure, not an Optical DNA UI.
+
+| Phase | Intended result | Exit gate / dependency |
+|---|---|---|
+| 0 — Technical Audit | Five reports, capability/evidence inventory, supplied-Helios benchmark, risks | Actual source/functions, reproducible measurements, passing existing tests, audit-only diff and commit. |
+| 1 — Optical DNA Core | Headless contracts, small registry, qualified evaluation wrappers and reproducibility | Acceptance criteria below; no Profile Maker/Comparator/Optimizer. Requires user approval after Phase0. |
+| 2 — DNA Profile Maker | Explicit capture recipes for lens/focus/field/source/sampling states | Profiles reproduce conditions; no silent fitting, aperture changes or missing-node filling. |
+| 3 — DNA Dashboard and Export | Read-only visualization and raw/schema/artifact export | Previews separate from linear measurements; units/status/evidence visible; round-trip tested. |
+| 4 — DNA Comparator | Declared cross-focal protocols and absolute/normalized residuals | Frame/condition alignment, uncertainty/invalid nodes and normalization tests pass. |
+| 5 — Lens Scaling | Explicit similarity transforms and candidate provenance | Correct scaling of dimensions/conjugates/apertures, wavelengths distinguished; no claim that scaling preserves fixed-gate wave-optical character or manufacturability. |
+| 6 — DNA Target Editor | Editable character targets/tolerances, physical requirements kept separate | User targets versioned; raw reference immutable; unsupported values cannot be invented. |
+| 7 — Character Merit Function | Unit-aware, confidence-gated residuals, robust loss, artistic weights | Sensitivity/normalization/zero-reference tests; no benefit from invalid/missing fields or clipping aliases. |
+| 8 — Manual Optimization | Reproducible parameter experiments and comparisons | Bounds/feasibility checks, replayable histories, full-profile verification. |
+| 9 — Automatic Optimization | Bounded search using qualified evaluator and physical feasibility | Finite-difference/step stability, held-out samples/fields, reproducible runs, no invalid-geometry exploitation. |
+| 10 — Manufacturing Constraints | Detailed packaging, glass availability, edge/center/air thickness, mount and tolerance systems | Actual supplied mechanical/material constraints and appropriate analytic/sampled/independent checks. Minimum feasibility checks must already gate Phases8–9; this phase adds manufacturing depth, not permission to optimize impossible lenses earlier. |
+| 11 — Spectral and Flare DNA | Actual spectral response and multi-path/scatter categories | Required coating/extinction/sensor/source data plus separate validated transport; no fabricated ghost/color values. |
+| 12 — Lens Family Manager | Reference and 35/58.6/85 mm family states, profiles, targets and run lineage | Immutable references/versioned groups, reproducible comparison protocols across the family. |
+| 13 — Physical Validation | Matching independent solver and manufactured-lens measurements | Traceable setup/uncertainties, prescription/material/mechanical correspondence; documented discrepancy budget. |
+
+## Recommended Phase 1 scope
+
+Build the **headless evaluation boundary** first. Include canonical immutable input snapshots and content fingerprints, explicit unit/frame/field/focus/aperture policies, a versioned registry/result/error schema and a minimal numerical scheduler adapter. Reuse E.buildSystem/summary/fieldState/spot/mtf and BC.prepare/batch/deposit/values plus qualified BM moments. Do not add a second tracer.
+
+Initial metrics: first-order raw values with nominal/working F/# labels, track and explicit stop dimensions; a few fixed physical sensor fields; sampled spots; MTF at declared frequencies with convergence flags; one isolated foreground and one background response with centroid/covariance/energy, confidence and clipping metadata. Exclude an unchecked PSF-derived objective, contour circularity, swirl score, measured T-stop, colour and flare. Existing raw PSF may be retained as an AVAILABLE diagnostic only if sampling limits are propagated.
+
+The authoritative reference is the supplied `Helios-44_59mm_F2.zmx`, hash recorded in the audit. Do not silently replace its model glasses with a custom-catalogue reconstruction. Initial target sensor: Mini LF36.70×25.54 mm. Reference capture must not assert exact manufactured Helios behavior or automatic equivalence of 85/35 mm lenses.
+
+## Explicit Phase 1 acceptance criteria
+
+1. **No UI dependency:** a documented Node invocation evaluates the approved minimal profile without DOM/localStorage/canvas/Worker. Browser workers use the same numerical adapter. No DNA UI, Profile Maker, Comparator or Optimizer is included.
+2. **Immutability:** input prescription, physical clear apertures and original reference file bytes remain unchanged on success/failure/cancellation. Sensor/field/profile changes cannot infer larger physical lens elements. Auto apertures are rejected or captured by an explicit, recorded policy.
+3. **Identity:** every result stores engine/catalogue/prescription/definition hashes, exact wavelengths/weights/reference, physical sensor/plane, field convention, source definition, focus mechanism, stop geometry and sampling details. No dependency on an unbumped caller lens-version cache key.
+4. **Nominal vs physical pupil:** preserve imported F2 and stop radius as independent inputs; detect/report the supplied reference inconsistency. Do not resize STOP or rewrite F/# to make the profile look correct. A later reconciliation strategy needs an explicit approved policy.
+5. **Typed validity:** each metric has definition, units, output shape, value/status and evidence. Missing/unsupported/failed/insufficient-sampling/FFT-limited outputs cannot be serialized as valid zeros. Chief failure is not proof of no light; no silent index-table wavelength fallback or missing-absorption transparency.
+6. **Bounded numerical evidence:** tests include independent analytic first-order cases/units, known aperture clipping, finite-source defocus, scalar Fresnel/Beer–Lambert where data exist, covariance/energy formulas, physical-coordinate orientation and source isolation. Existing regression suite remains green; merely adding smoke tests is not enough.
+7. **Convergence contract:** sample/grid/resolution refinement is recorded for included measurements. Define tolerances in the approved recipe before using values as scores. A provisional engineering gate could require <1% change in integrated energy and equivalent diameter across sample refinements and <0.01 absolute MTF change across two pupil refinements, but these thresholds are **proposals**, not current achievements or universal optical standards. The measured Helios48→96 MTF discrepancy fails that proposed gate.
+8. **Uncertainty/orientation:** nearly circular bokeh orientation is undefined or confidence-gated using eigengap and perturbation tests. Raw unweighted acceptance is labelled proposal-dependent. Insufficient counts, clipping, overlap and pixel undersampling survive export. No new contour/circularity validity claim is made without rotation/resolution/threshold tests.
+9. **Determinism:** fixed seeds/source IDs/sample ranges reproduce raw values to specified floating tolerances across partitioning/worker counts; different seeds are available for holdout verification. Results and sampling masks are hashed/tested; wall times are excluded from equality.
+10. **Radiometry/display:** changing display exposure/zoom/theme cannot change raw metrics. State relative source units, emission model and transport convention. Keep raw energy alongside any unit-energy shape descriptor. No per-ball brightness normalization in raw measurements.
+11. **Performance:** measure minimal-profile time, invalid-case cost, allocation and cache behavior against Phase0 on the same hardware/fixture. Document job granularity/cancellation/memory limits. No promised throughput based on empty/cached/early-rejected work.
+12. **Independent validation boundary:** record external-reference tests as pending until matching inputs/results exist. Phase1 completion may certify the headless contract and bounded numerical tests; it must not claim complete Helios/OMIT physical-character validation.
+
+## Before later optimization
+
+Add explicit parameter dependencies and feasible bounds, robust geometric collision/edge-thickness/airgap tests, mount data where packaging is constrained, actual focus-group states where needed and independent optical references. Separate a reference-matching goal from a manufacturer-feasible candidate. Reject constraints/fidelity failures before applying artistic weights; otherwise a search can improve a score by losing rays, failing a field or aliasing a raster.
+
+Stop after Phase0. User approval is required before starting Phase1.
