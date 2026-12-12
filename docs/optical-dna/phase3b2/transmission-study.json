@@ -1,0 +1,833 @@
+{
+  "scope": "Same optical paths; supported bare-interface weighting retained, not calibrated radiometry",
+  "rows": [
+    {
+      "transmission": "none",
+      "field": 0,
+      "sourceHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+      "engineIdentity": {
+        "engineVersion": "LLE/1.0.0",
+        "engineHash": "3e9c87cf5f3917055e7a242cc4ddb3e7b678ab8e15c5a5ca4136b14a3dcbf115",
+        "coreVersion": "optical-dna-core/1.0.0",
+        "coreHash": "ebb6820fd95ffeebf988f06ac8ae31a0afeb183931f1582106d5000be4158bdb",
+        "applicationBuild": "20261212-dna3b2",
+        "definitionHash": "d6c642ae64c273c444f8cb768d4fac69875d2824257e52abfcda92dba9f898ea",
+        "materialHash": "82d622582857487c0d729edf76a991a3af0e7f3b5204a38c4c2c3794da54dcee"
+      },
+      "configuration": {
+        "absorption": false,
+        "aperturePolicy": "reject_auto",
+        "bokeh": {
+          "sourceDistanceMm": 10000,
+          "sourceDiameterMm": 0,
+          "intensity": 1
+        },
+        "catalogs": {},
+        "chromaticWavelengthsNm": [
+          589.3,
+          434,
+          656.3,
+          587.5618
+        ],
+        "fields": [
+          {
+            "id": "center",
+            "normalizedSensor": [
+              0,
+              0
+            ],
+            "sensorMm": [
+              0,
+              0
+            ],
+            "imageHeightMm": 0,
+            "normalizedHalfDiagonal": 0,
+            "azimuthDeg": null,
+            "normalization": "u=x/(width/2); v=y/(height/2); diagonal u=v=p; physical sensor target (RI), not field angle"
+          },
+          {
+            "id": "diagonal-1",
+            "normalizedSensor": [
+              1,
+              1
+            ],
+            "sensorMm": [
+              18.35,
+              12.77
+            ],
+            "imageHeightMm": 22.356104311798152,
+            "normalizedHalfDiagonal": 1,
+            "azimuthDeg": 34.83455115814083,
+            "normalization": "u=x/(width/2); v=y/(height/2); diagonal u=v=p; physical sensor target (RI), not field angle"
+          }
+        ],
+        "focus": {
+          "model": "sensor-plane",
+          "criterion": "paraxial",
+          "distanceMm": 800,
+          "sensorOffsetMm": 0
+        },
+        "normalizationFloor": 1e-10,
+        "objectDistanceMm": 800,
+        "orientationGap": 0.05,
+        "referenceWavelengthNm": 587.5618,
+        "sampling": {
+          "method": "shifted-Halton",
+          "seed": 42,
+          "rays": 4096,
+          "pupilGrid": 48,
+          "psfMaxN": 512,
+          "minAccepted": 4096,
+          "batchSize": 1024
+        },
+        "sensor": {
+          "height": 25.54,
+          "name": "ARRI ALEXA Mini LF Open Gate",
+          "width": 36.7
+        },
+        "transmission": "none",
+        "wavelengthWeights": [
+          1
+        ],
+        "wavelengthsNm": [
+          587.5618
+        ]
+      },
+      "acceptance": {
+        "proposalAcceptance": 0.4425926208496094,
+        "relativeOpticalContribution": 0.000006620544089160683,
+        "relativeSensorContribution": 0.000006620544089160683,
+        "sensorCaptureFraction": 1,
+        "proposalDependent": true,
+        "calibratedRadiometry": false
+      },
+      "moments": {
+        "centroidMm": [
+          -0.00001046688760894948,
+          -0.00001846520744120054
+        ],
+        "covarianceMm2": [
+          [
+            0.2847034070545933,
+            -0.0000037353747100284804
+          ],
+          [
+            -0.0000037353747100284804,
+            0.28467715254983095
+          ]
+        ],
+        "eigenvaluesMm2": [
+          0.28470392816399304,
+          0.2846766314404312
+        ],
+        "majorMm": 2.1343061754640287,
+        "minorMm": 2.134203856956242,
+        "equivalentMomentDiameterMm": 2.1342550155969775,
+        "aspectRatio": 1.0000479422373139,
+        "orientation": {
+          "defined": false,
+          "angleDeg": null,
+          "eigenGap": 0.000047941088084984857,
+          "threshold": 0.05,
+          "confidenceKind": "deterministic eigengap identifiability, not a statistical confidence interval"
+        },
+        "centralMoments": {
+          "0,0": 0.9999999999978777,
+          "0,1": 0,
+          "1,0": 0,
+          "0,2": 0.28467715254983095,
+          "1,1": -0.0000037353747100284804,
+          "2,0": 0.2847034070545933,
+          "0,3": -0.0000011901022098359526,
+          "1,2": -0.0000021838014308134257,
+          "2,1": -0.0000014740043220162757,
+          "3,0": 0.0000035465114817667676,
+          "0,4": 0.1613818251248868,
+          "1,3": 0.0000043241509819630375,
+          "2,2": 0.05379370283268754,
+          "3,1": -0.000006849727487615032,
+          "4,0": 0.16140762581304768
+        },
+        "totalContribution": 1.735535909708938,
+        "effectiveSamples": 116023.00000078908,
+        "extremaMm": [
+          -1.0370036446772488,
+          -1.037131102922336,
+          1.0370813290295757,
+          1.0368455205395382
+        ],
+        "calculation": "compensated raw monomials about first positive-weight intercept, translated to weighted Welford centroid; no absolute-coordinate high-order subtraction"
+      },
+      "intensity": {
+        "circular": {
+          "centerDensityPerMm2": 0.2980858764177148,
+          "edgeDensityPerMm2": 0.2885206519188547,
+          "edgeToCenterRatio": 0.9679111784368605,
+          "centerDepressionRelativeToInterior": -0.06640924644013646,
+          "edgeEnergyFraction": 0.45158287580780365,
+          "regions": {
+            "centerRho": [
+              0,
+              0.25
+            ],
+            "edgeRho": [
+              0.75,
+              1
+            ]
+          }
+        },
+        "elliptical": {
+          "centerDensityPerMm2": 0.2980858764177147,
+          "edgeDensityPerMm2": 0.2885206519188546,
+          "edgeToCenterRatio": 0.9679111784368605,
+          "centerDepressionRelativeToInterior": -0.06640924644013668,
+          "edgeEnergyFraction": 0.45158287580780365,
+          "regions": {
+            "centerRho": [
+              0,
+              0.25
+            ],
+            "edgeRho": [
+              0.75,
+              1
+            ]
+          }
+        },
+        "coordinateDefinition": "moment-equivalent circular/elliptical rho; centre [0,.25], edge [.75,1]; relative area density, not calibrated brightness",
+        "normalization": "total transmitted contribution, including profile overflow; not cropped-bin renormalization"
+      },
+      "sampling": {
+        "attempted": 262144,
+        "accepted": 116023,
+        "inSensor": 116023,
+        "effectiveSamples": 116023.00000078908,
+        "executedNewRayAttempts": 524288,
+        "passes": 2,
+        "method": "shifted-Halton",
+        "seed": 42
+      },
+      "physicalStopDiameterMm": 19.15
+    },
+    {
+      "transmission": "none",
+      "field": 1,
+      "sourceHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+      "engineIdentity": {
+        "engineVersion": "LLE/1.0.0",
+        "engineHash": "3e9c87cf5f3917055e7a242cc4ddb3e7b678ab8e15c5a5ca4136b14a3dcbf115",
+        "coreVersion": "optical-dna-core/1.0.0",
+        "coreHash": "ebb6820fd95ffeebf988f06ac8ae31a0afeb183931f1582106d5000be4158bdb",
+        "applicationBuild": "20261212-dna3b2",
+        "definitionHash": "d6c642ae64c273c444f8cb768d4fac69875d2824257e52abfcda92dba9f898ea",
+        "materialHash": "82d622582857487c0d729edf76a991a3af0e7f3b5204a38c4c2c3794da54dcee"
+      },
+      "configuration": {
+        "absorption": false,
+        "aperturePolicy": "reject_auto",
+        "bokeh": {
+          "sourceDistanceMm": 10000,
+          "sourceDiameterMm": 0,
+          "intensity": 1
+        },
+        "catalogs": {},
+        "chromaticWavelengthsNm": [
+          589.3,
+          434,
+          656.3,
+          587.5618
+        ],
+        "fields": [
+          {
+            "id": "center",
+            "normalizedSensor": [
+              0,
+              0
+            ],
+            "sensorMm": [
+              0,
+              0
+            ],
+            "imageHeightMm": 0,
+            "normalizedHalfDiagonal": 0,
+            "azimuthDeg": null,
+            "normalization": "u=x/(width/2); v=y/(height/2); diagonal u=v=p; physical sensor target (RI), not field angle"
+          },
+          {
+            "id": "diagonal-1",
+            "normalizedSensor": [
+              1,
+              1
+            ],
+            "sensorMm": [
+              18.35,
+              12.77
+            ],
+            "imageHeightMm": 22.356104311798152,
+            "normalizedHalfDiagonal": 1,
+            "azimuthDeg": 34.83455115814083,
+            "normalization": "u=x/(width/2); v=y/(height/2); diagonal u=v=p; physical sensor target (RI), not field angle"
+          }
+        ],
+        "focus": {
+          "model": "sensor-plane",
+          "criterion": "paraxial",
+          "distanceMm": 800,
+          "sensorOffsetMm": 0
+        },
+        "normalizationFloor": 1e-10,
+        "objectDistanceMm": 800,
+        "orientationGap": 0.05,
+        "referenceWavelengthNm": 587.5618,
+        "sampling": {
+          "method": "shifted-Halton",
+          "seed": 42,
+          "rays": 4096,
+          "pupilGrid": 48,
+          "psfMaxN": 512,
+          "minAccepted": 4096,
+          "batchSize": 1024
+        },
+        "sensor": {
+          "height": 25.54,
+          "name": "ARRI ALEXA Mini LF Open Gate",
+          "width": 36.7
+        },
+        "transmission": "none",
+        "wavelengthWeights": [
+          1
+        ],
+        "wavelengthsNm": [
+          587.5618
+        ]
+      },
+      "acceptance": {
+        "proposalAcceptance": 0.17435836791992188,
+        "relativeOpticalContribution": 0.00000231758332375666,
+        "relativeSensorContribution": 4.814967344693698e-7,
+        "sensorCaptureFraction": 0.2077581114489956,
+        "proposalDependent": true,
+        "calibratedRadiometry": false
+      },
+      "moments": {
+        "centroidMm": [
+          18.30835931383816,
+          12.741068656011858
+        ],
+        "covarianceMm2": [
+          [
+            0.08991943277209412,
+            -0.057761727951611046
+          ],
+          [
+            -0.057761727951611046,
+            0.132755953033462
+          ]
+        ],
+        "eigenvaluesMm2": [
+          0.1729425553974024,
+          0.04973283040815375
+        ],
+        "majorMm": 1.6634545038438648,
+        "minorMm": 0.8920343527748581,
+        "equivalentMomentDiameterMm": 1.218137332859799,
+        "aspectRatio": 1.8647874923979597,
+        "orientation": {
+          "defined": true,
+          "angleDeg": -55.17248238080923,
+          "eigenGap": 0.5533154216552584,
+          "threshold": 0.05,
+          "confidenceKind": "deterministic eigengap identifiability, not a statistical confidence interval"
+        },
+        "centralMoments": {
+          "0,0": 0.999999999999924,
+          "0,1": -3.3556490919295356e-14,
+          "1,0": -2.4388130404062736e-13,
+          "0,2": 0.132755953033462,
+          "1,1": -0.057761727951611046,
+          "2,0": 0.08991943277209412,
+          "0,3": 0.002456730347549098,
+          "1,2": 0.0009323984311204805,
+          "2,1": 0.0003997632660541466,
+          "3,0": 0.0031544169716687057,
+          "0,4": 0.03231217716224058,
+          "1,3": -0.014549956090121446,
+          "2,2": 0.011955408866056526,
+          "3,1": -0.009235786094552948,
+          "4,0": 0.01467912876720461
+        },
+        "totalContribution": 0.6075405628228658,
+        "effectiveSamples": 45707.00000003001,
+        "extremaMm": [
+          17.817201010382036,
+          12.11424813358444,
+          18.887250634181957,
+          13.398651896422715
+        ],
+        "calculation": "compensated raw monomials about first positive-weight intercept, translated to weighted Welford centroid; no absolute-coordinate high-order subtraction"
+      },
+      "intensity": {
+        "circular": {
+          "centerDensityPerMm2": 0.6842402174705126,
+          "edgeDensityPerMm2": 0.5512197311945728,
+          "edgeToCenterRatio": 0.8055938793430067,
+          "centerDepressionRelativeToInterior": 0.015291511320806972,
+          "edgeEnergyFraction": 0.2810510425099534,
+          "regions": {
+            "centerRho": [
+              0,
+              0.25
+            ],
+            "edgeRho": [
+              0.75,
+              1
+            ]
+          }
+        },
+        "elliptical": {
+          "centerDensityPerMm2": 0.683639479790556,
+          "edgeDensityPerMm2": 0.8122402531359668,
+          "edgeToCenterRatio": 1.188111975898188,
+          "centerDepressionRelativeToInterior": 0.1734156528056937,
+          "edgeEnergyFraction": 0.4141378782245223,
+          "regions": {
+            "centerRho": [
+              0,
+              0.25
+            ],
+            "edgeRho": [
+              0.75,
+              1
+            ]
+          }
+        },
+        "coordinateDefinition": "moment-equivalent circular/elliptical rho; centre [0,.25], edge [.75,1]; relative area density, not calibrated brightness",
+        "normalization": "total transmitted contribution, including profile overflow; not cropped-bin renormalization"
+      },
+      "sampling": {
+        "attempted": 262144,
+        "accepted": 45707,
+        "inSensor": 9496,
+        "effectiveSamples": 45707.00000003001,
+        "executedNewRayAttempts": 524288,
+        "passes": 2,
+        "method": "shifted-Halton",
+        "seed": 42
+      },
+      "physicalStopDiameterMm": 19.15
+    },
+    {
+      "transmission": "bare",
+      "field": 0,
+      "sourceHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+      "engineIdentity": {
+        "engineVersion": "LLE/1.0.0",
+        "engineHash": "3e9c87cf5f3917055e7a242cc4ddb3e7b678ab8e15c5a5ca4136b14a3dcbf115",
+        "coreVersion": "optical-dna-core/1.0.0",
+        "coreHash": "ebb6820fd95ffeebf988f06ac8ae31a0afeb183931f1582106d5000be4158bdb",
+        "applicationBuild": "20261212-dna3b2",
+        "definitionHash": "d6c642ae64c273c444f8cb768d4fac69875d2824257e52abfcda92dba9f898ea",
+        "materialHash": "82d622582857487c0d729edf76a991a3af0e7f3b5204a38c4c2c3794da54dcee"
+      },
+      "configuration": {
+        "absorption": false,
+        "aperturePolicy": "reject_auto",
+        "bokeh": {
+          "sourceDistanceMm": 10000,
+          "sourceDiameterMm": 0,
+          "intensity": 1
+        },
+        "catalogs": {},
+        "chromaticWavelengthsNm": [
+          589.3,
+          434,
+          656.3,
+          587.5618
+        ],
+        "fields": [
+          {
+            "id": "center",
+            "normalizedSensor": [
+              0,
+              0
+            ],
+            "sensorMm": [
+              0,
+              0
+            ],
+            "imageHeightMm": 0,
+            "normalizedHalfDiagonal": 0,
+            "azimuthDeg": null,
+            "normalization": "u=x/(width/2); v=y/(height/2); diagonal u=v=p; physical sensor target (RI), not field angle"
+          },
+          {
+            "id": "diagonal-1",
+            "normalizedSensor": [
+              1,
+              1
+            ],
+            "sensorMm": [
+              18.35,
+              12.77
+            ],
+            "imageHeightMm": 22.356104311798152,
+            "normalizedHalfDiagonal": 1,
+            "azimuthDeg": 34.83455115814083,
+            "normalization": "u=x/(width/2); v=y/(height/2); diagonal u=v=p; physical sensor target (RI), not field angle"
+          }
+        ],
+        "focus": {
+          "model": "sensor-plane",
+          "criterion": "paraxial",
+          "distanceMm": 800,
+          "sensorOffsetMm": 0
+        },
+        "normalizationFloor": 1e-10,
+        "objectDistanceMm": 800,
+        "orientationGap": 0.05,
+        "referenceWavelengthNm": 587.5618,
+        "sampling": {
+          "method": "shifted-Halton",
+          "seed": 42,
+          "rays": 4096,
+          "pupilGrid": 48,
+          "psfMaxN": 512,
+          "minAccepted": 4096,
+          "batchSize": 1024
+        },
+        "sensor": {
+          "height": 25.54,
+          "name": "ARRI ALEXA Mini LF Open Gate",
+          "width": 36.7
+        },
+        "transmission": "bare",
+        "wavelengthWeights": [
+          1
+        ],
+        "wavelengthsNm": [
+          587.5618
+        ]
+      },
+      "acceptance": {
+        "proposalAcceptance": 0.4425926208496094,
+        "relativeOpticalContribution": 0.0000041607615660787094,
+        "relativeSensorContribution": 0.0000041607615660787094,
+        "sensorCaptureFraction": 1,
+        "proposalDependent": true,
+        "calibratedRadiometry": false
+      },
+      "moments": {
+        "centroidMm": [
+          -0.000010383463342688706,
+          -0.000018188222374527903
+        ],
+        "covarianceMm2": [
+          [
+            0.28408611494782776,
+            -0.0000037277801443785006
+          ],
+          [
+            -0.0000037277801443785006,
+            0.2840600325945783
+          ]
+        ],
+        "eigenvaluesMm2": [
+          0.2840866372749009,
+          0.2840595102675052
+        ],
+        "majorMm": 2.1319911342213445,
+        "minorMm": 2.13188934147157,
+        "equivalentMomentDiameterMm": 2.1319402372389256,
+        "aspectRatio": 1.0000477476704792,
+        "orientation": {
+          "defined": false,
+          "angleDeg": null,
+          "eigenGap": 0.000047746530559251745,
+          "threshold": 0.05,
+          "confidenceKind": "deterministic eigengap identifiability, not a statistical confidence interval"
+        },
+        "centralMoments": {
+          "0,0": 0.9999999999999983,
+          "0,1": 0,
+          "1,0": 2.7755575615628914e-17,
+          "0,2": 0.2840600325945783,
+          "1,1": -0.0000037277801443785006,
+          "2,0": 0.28408611494782776,
+          "0,3": -0.000001301934923148007,
+          "1,2": -0.000002174695086940015,
+          "2,1": -0.0000014312161411289548,
+          "3,0": 0.0000035056274951816846,
+          "0,4": 0.1608214382591745,
+          "1,3": 0.00000425965394154626,
+          "2,2": 0.053606851199472075,
+          "3,1": -0.00000677349615044176,
+          "4,0": 0.16084706235296337
+        },
+        "totalContribution": 1.0907186799781372,
+        "effectiveSamples": 116021.07425258927,
+        "extremaMm": [
+          -1.0370036446772488,
+          -1.037131102922336,
+          1.0370813290295757,
+          1.0368455205395382
+        ],
+        "calculation": "compensated raw monomials about first positive-weight intercept, translated to weighted Welford centroid; no absolute-coordinate high-order subtraction"
+      },
+      "intensity": {
+        "circular": {
+          "centerDensityPerMm2": 0.2992591713255707,
+          "edgeDensityPerMm2": 0.28880790755719377,
+          "edgeToCenterRatio": 0.9650762122942365,
+          "centerDepressionRelativeToInterior": -0.06828567060830837,
+          "edgeEnergyFraction": 0.4510524762795076,
+          "regions": {
+            "centerRho": [
+              0,
+              0.25
+            ],
+            "edgeRho": [
+              0.75,
+              1
+            ]
+          }
+        },
+        "elliptical": {
+          "centerDensityPerMm2": 0.29925917132557067,
+          "edgeDensityPerMm2": 0.28881343096035467,
+          "edgeToCenterRatio": 0.9650946692161629,
+          "centerDepressionRelativeToInterior": -0.06828567060830837,
+          "edgeEnergyFraction": 0.4510611025830404,
+          "regions": {
+            "centerRho": [
+              0,
+              0.25
+            ],
+            "edgeRho": [
+              0.75,
+              1
+            ]
+          }
+        },
+        "coordinateDefinition": "moment-equivalent circular/elliptical rho; centre [0,.25], edge [.75,1]; relative area density, not calibrated brightness",
+        "normalization": "total transmitted contribution, including profile overflow; not cropped-bin renormalization"
+      },
+      "sampling": {
+        "attempted": 262144,
+        "accepted": 116023,
+        "inSensor": 116023,
+        "effectiveSamples": 116021.07425258927,
+        "executedNewRayAttempts": 524288,
+        "passes": 2,
+        "method": "shifted-Halton",
+        "seed": 42
+      },
+      "physicalStopDiameterMm": 19.15
+    },
+    {
+      "transmission": "bare",
+      "field": 1,
+      "sourceHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+      "engineIdentity": {
+        "engineVersion": "LLE/1.0.0",
+        "engineHash": "3e9c87cf5f3917055e7a242cc4ddb3e7b678ab8e15c5a5ca4136b14a3dcbf115",
+        "coreVersion": "optical-dna-core/1.0.0",
+        "coreHash": "ebb6820fd95ffeebf988f06ac8ae31a0afeb183931f1582106d5000be4158bdb",
+        "applicationBuild": "20261212-dna3b2",
+        "definitionHash": "d6c642ae64c273c444f8cb768d4fac69875d2824257e52abfcda92dba9f898ea",
+        "materialHash": "82d622582857487c0d729edf76a991a3af0e7f3b5204a38c4c2c3794da54dcee"
+      },
+      "configuration": {
+        "absorption": false,
+        "aperturePolicy": "reject_auto",
+        "bokeh": {
+          "sourceDistanceMm": 10000,
+          "sourceDiameterMm": 0,
+          "intensity": 1
+        },
+        "catalogs": {},
+        "chromaticWavelengthsNm": [
+          589.3,
+          434,
+          656.3,
+          587.5618
+        ],
+        "fields": [
+          {
+            "id": "center",
+            "normalizedSensor": [
+              0,
+              0
+            ],
+            "sensorMm": [
+              0,
+              0
+            ],
+            "imageHeightMm": 0,
+            "normalizedHalfDiagonal": 0,
+            "azimuthDeg": null,
+            "normalization": "u=x/(width/2); v=y/(height/2); diagonal u=v=p; physical sensor target (RI), not field angle"
+          },
+          {
+            "id": "diagonal-1",
+            "normalizedSensor": [
+              1,
+              1
+            ],
+            "sensorMm": [
+              18.35,
+              12.77
+            ],
+            "imageHeightMm": 22.356104311798152,
+            "normalizedHalfDiagonal": 1,
+            "azimuthDeg": 34.83455115814083,
+            "normalization": "u=x/(width/2); v=y/(height/2); diagonal u=v=p; physical sensor target (RI), not field angle"
+          }
+        ],
+        "focus": {
+          "model": "sensor-plane",
+          "criterion": "paraxial",
+          "distanceMm": 800,
+          "sensorOffsetMm": 0
+        },
+        "normalizationFloor": 1e-10,
+        "objectDistanceMm": 800,
+        "orientationGap": 0.05,
+        "referenceWavelengthNm": 587.5618,
+        "sampling": {
+          "method": "shifted-Halton",
+          "seed": 42,
+          "rays": 4096,
+          "pupilGrid": 48,
+          "psfMaxN": 512,
+          "minAccepted": 4096,
+          "batchSize": 1024
+        },
+        "sensor": {
+          "height": 25.54,
+          "name": "ARRI ALEXA Mini LF Open Gate",
+          "width": 36.7
+        },
+        "transmission": "bare",
+        "wavelengthWeights": [
+          1
+        ],
+        "wavelengthsNm": [
+          587.5618
+        ]
+      },
+      "acceptance": {
+        "proposalAcceptance": 0.17435836791992188,
+        "relativeOpticalContribution": 0.000001453616136949599,
+        "relativeSensorContribution": 3.0232914992427374e-7,
+        "sensorCaptureFraction": 0.2079841728771042,
+        "proposalDependent": true,
+        "calibratedRadiometry": false
+      },
+      "moments": {
+        "centroidMm": [
+          18.308337132834204,
+          12.741052475867503
+        ],
+        "covarianceMm2": [
+          [
+            0.08980488958943691,
+            -0.057606213350728734
+          ],
+          [
+            -0.057606213350728734,
+            0.13252611927940164
+          ]
+        ],
+        "eigenvaluesMm2": [
+          0.17260451226466794,
+          0.0497264966041706
+        ],
+        "majorMm": 1.6618279683031836,
+        "minorMm": 0.8919775477368976,
+        "equivalentMomentDiameterMm": 1.217502868960753,
+        "aspectRatio": 1.8630827339987766,
+        "orientation": {
+          "defined": true,
+          "angleDeg": -55.17249116729741,
+          "eigenGap": 0.5526805113046005,
+          "threshold": 0.05,
+          "confidenceKind": "deterministic eigengap identifiability, not a statistical confidence interval"
+        },
+        "centralMoments": {
+          "0,0": 1.0000000000000047,
+          "0,1": 4.814204590530835e-14,
+          "1,0": 6.811218256075335e-14,
+          "0,2": 0.13252611927940164,
+          "1,1": -0.057606213350728734,
+          "2,0": 0.08980488958943691,
+          "0,3": 0.0024553287470472154,
+          "1,2": 0.0009324187132775455,
+          "2,1": 0.0004005130391466858,
+          "3,0": 0.0031534129905184966,
+          "0,4": 0.03222543500895374,
+          "1,3": -0.014497932111778983,
+          "2,2": 0.01191848229867388,
+          "3,1": -0.00920695752788408,
+          "4,0": 0.014652306293699888
+        },
+        "totalContribution": 0.38105674860451566,
+        "effectiveSamples": 45706.69013363026,
+        "extremaMm": [
+          17.817201010382036,
+          12.11424813358444,
+          18.887250634181957,
+          13.398651896422715
+        ],
+        "calculation": "compensated raw monomials about first positive-weight intercept, translated to weighted Welford centroid; no absolute-coordinate high-order subtraction"
+      },
+      "intensity": {
+        "circular": {
+          "centerDensityPerMm2": 0.6852319394811657,
+          "edgeDensityPerMm2": 0.5515562997981017,
+          "edgeToCenterRatio": 0.8049191347030925,
+          "centerDepressionRelativeToInterior": 0.015192201171683184,
+          "edgeEnergyFraction": 0.2809297771438064,
+          "regions": {
+            "centerRho": [
+              0,
+              0.25
+            ],
+            "edgeRho": [
+              0.75,
+              1
+            ]
+          }
+        },
+        "elliptical": {
+          "centerDensityPerMm2": 0.6858426738409086,
+          "edgeDensityPerMm2": 0.8126429186914841,
+          "edgeToCenterRatio": 1.1848824077108808,
+          "centerDepressionRelativeToInterior": 0.17158272463389912,
+          "edgeEnergyFraction": 0.4139116788785824,
+          "regions": {
+            "centerRho": [
+              0,
+              0.25
+            ],
+            "edgeRho": [
+              0.75,
+              1
+            ]
+          }
+        },
+        "coordinateDefinition": "moment-equivalent circular/elliptical rho; centre [0,.25], edge [.75,1]; relative area density, not calibrated brightness",
+        "normalization": "total transmitted contribution, including profile overflow; not cropped-bin renormalization"
+      },
+      "sampling": {
+        "attempted": 262144,
+        "accepted": 45707,
+        "inSensor": 9496,
+        "effectiveSamples": 45706.69013363026,
+        "executedNewRayAttempts": 524288,
+        "passes": 2,
+        "method": "shifted-Halton",
+        "seed": 42
+      },
+      "physicalStopDiameterMm": 19.15
+    }
+  ]
+}

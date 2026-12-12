@@ -60,3 +60,8 @@ Roadmap: **3A Measurement Reliability (this delivery)** →3B Advanced Bokeh Cha
 ## Phase 3B.1 response-map foundation
 
 Phase3A remains complete. Phase3B.1 numerical response-map foundation and bounded qualification infrastructure are now implemented and validated; Phase3B.2 advanced descriptors remain unimplemented and require approval. Recommended next scope: descriptor-specific convergence definitions using retained linear maps, without artistic weighting, comparator or optimization. Native128² sampling noise, absence of continuous support/reachability certificates, model radiometry and physical validation limits remain explicit. See [implementation and readiness](PHASE_03B1_IMPLEMENTATION.md).
+
+
+## Phase 3B.2 update — 20261212-dna3b2
+
+Phase3B.2 is implemented and validated under this explicit authorization. This supersedes historical statements above that advanced descriptors are unimplemented. Basic measurement previews and protocol controls are included, not a full3C dashboard or4Comparator. [Readiness](BOKEH_OPTIMIZATION_READINESS.md): proceed with3C only after approval;4has mathematical primitives but no artistic weighting/combined score. Contour/peak and global feasibility limitations remain. Stop after3B.2.

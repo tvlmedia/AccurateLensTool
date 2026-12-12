@@ -4,8 +4,9 @@ class Stopped extends Error{constructor(){super('Evaluation cancelled');this.sta
 const stop=signal=>{if(signal?.aborted)throw new Stopped();};
 const tick=()=>new Promise(resolve=>setImmediate(resolve));
 function request(context,opts={}){
- const allowed=['field','rays','pupilGrid','psfMaxN','convergence','mtfOwnReference','psfPupilGrid','psfPitchScale','psfPaddingFactor','psfMinN'];for(const k of Object.keys(opts))if(!allowed.includes(k))throw Error('Unknown measurement option '+k);
+ const allowed=['field','rays','pupilGrid','psfMaxN','convergence','mtfOwnReference','psfPupilGrid','psfPitchScale','psfPaddingFactor','psfMinN','character'];for(const k of Object.keys(opts))if(!allowed.includes(k))throw Error('Unknown measurement option '+k);
  if(opts.mtfOwnReference!==undefined&&typeof opts.mtfOwnReference!=='boolean')throw Error('Invalid MTF reference flag');for(const k of ['psfPupilGrid','psfMinN'])if(opts[k]!==undefined&&(!Number.isInteger(opts[k])||opts[k]<(k==='psfMinN'?128:8)||opts[k]>(k==='psfMinN'?2048:512)))throw Error('Invalid '+k);if(opts.psfMinN!==undefined&&(opts.psfMinN&(opts.psfMinN-1)))throw Error('PSF minN must be power of two');if(opts.psfPitchScale!==undefined&&(!Number.isFinite(opts.psfPitchScale)||opts.psfPitchScale<.1||opts.psfPitchScale>4))throw Error('Invalid pitch scale');if(opts.psfPaddingFactor!==undefined&&![1,2,4,8].includes(opts.psfPaddingFactor))throw Error('Invalid padding factor');
+ if(opts.character!==undefined)require('./character').options(opts.character);
  const c=context.configuration,s={...c.sampling,...Object.fromEntries(['rays','pupilGrid','psfMaxN'].filter(k=>opts[k]!==undefined).map(k=>[k,opts[k]]))};
  for(const [k,min,max]of [['rays',16,1048576],['pupilGrid',8,256],['psfMaxN',128,2048]])if(!Number.isInteger(s[k])||s[k]<min||s[k]>max)throw Error('Invalid requested '+k);
  if((s.psfMaxN&(s.psfMaxN-1))!==0)throw Error('Invalid FFT limit');return {fieldIndex:C.fieldIndex(context,opts.field),sampling:s};
@@ -51,6 +52,7 @@ function sampledStatus(def,r,stats){
 }
 async function evaluate(context,def,opts,hooks={}){
  stop(hooks.signal);const r=C.privateRuntime(context),req=request(context,opts),index=req.fieldIndex,s=req.sampling;let out;
+ if(def.family==='character')return require('./character').evaluate(context,def,opts,hooks);
  if(def.family==='reserved')return result(null,'unsupported',def.limitations);
  if(r.failure)return result(null,r.failure.status,[r.failure.reason]);
  if(def.family==='firstOrder')out=firstOrder(r,def.id);

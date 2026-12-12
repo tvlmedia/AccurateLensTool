@@ -187,3 +187,8 @@ Roadmap: **3A Measurement Reliability (this delivery)** →3B Advanced Bokeh Cha
 ## Phase 3B.1 response-map foundation
 
 Build20261212-dna3b1 adds the headless `DNA.responseMaps` numerical detector API and optional diagnostic/profile retention. No advanced metric identifier is promoted or reinterpreted. Fixed/pilot/bounded replay support, sensor/optical separation, inverse-PDF relative weights, moments/EE validation and conservative resampling are implemented. Native map reliability is conditional on measured sampling/raster/support criteria. Full128² maps remain unconverged in the reported maximum-budget cases;32² qualification is explicitly separate. See [implementation](PHASE_03B1_IMPLEMENTATION.md).
+
+
+## Phase 3B.2 update — 20261212-dna3b2
+
+Current extension: direct weighted character tensors, anisotropy, normalization, profiles, quantiles, energy and region intensity are implemented with individual sampling gates. HDR contours/peaks remain experimental/unqualified. Equivalent framing and matched central defocus are supported in the declared finite-conjugate model; global reachability is not certified. See [convergence](BOKEH_DESCRIPTOR_CONVERGENCE.md) and [protocols](CROSS_FOCAL_LENGTH_PROTOCOLS.md).

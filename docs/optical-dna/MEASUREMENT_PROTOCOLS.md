@@ -67,3 +67,8 @@ The regression tests compare original bokeh.trace outputs after changing only nu
 Maker aperture sweeps reduce only the explicit circular iris; original/source prescriptions are never mutated. Other clear apertures stay fixed. Aperture labels are nominal; the original paraxial-stop mismatch is retained. All color samples share the sensor focus constructed at the recipe reference wavelength; evaluated optical state uses the resulting prescribed sensor plane. `focusConstruction` documents this distinction. Source foreground/background distances remain explicit physical millimeters (ProtocolA). B/C are reserved unsupported.
 
 Geometric detector-uncropping cannot solve a bounded complex-pupil FFT PSF. Its clipping flag concerns numerical FFT/pupil sampling, not simply rays landing outside the camera gate. The adapter retains null/unconverged capped PSFs. MTF refinement changes pupil/raster discretization, not an arbitrary geometric blur kernel; recorded refinements can fail. The optical engine is not altered to make them pass. Some extreme foreground/field combinations fail real-image source aiming; those null/calculation_failed responses are retained rather than treated as absence of light.
+
+
+## Phase 3B.2 update — 20261212-dna3b2
+
+B/C are no longer globally reserved: explicit finite-conjugate B, safeguarded/independently verified central-moment C, separate branches and fixed-condition vergence sweeps are implemented. Old recipes without explicit verified conditions remain unsupported. See [current protocol contract and actual35/85results](CROSS_FOCAL_LENGTH_PROTOCOLS.md).

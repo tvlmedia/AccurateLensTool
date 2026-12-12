@@ -73,3 +73,8 @@ This fragment extends a complete recipe; it is not a standalone recipe. `psfMaxN
 ## Phase 3B.1 response-map foundation
 
 Existing scientific schemas1/2 and storage envelope3 are unchanged. Response definition `bokeh-response-map/1.0.0` includes bounds, dimensions/pitch, physical coordinate convention, raw double arrays or explicit null retention, kernel, weighting, contribution partitions, sampling and exact pilot/replay counts, physical/source/sensor/iris provenance, convergence and quality. Standalone response codec uses a dedicated `kind:bokeh-response-map` carrier schema2 through the existing lossless DAG store; it is not a Profile Maker profile. Optional scientific-profile `extensions.responseMaps` is explicitly validated, including related prescription hashes. Captures are separate diagnostic executions and do not silently alter old recipe/plan budgets. No retained rays or advanced descriptors are required. See [foundation](BOKEH_RESPONSE_MAP_FOUNDATION.md).
+
+
+## Phase 3B.2 update — 20261212-dna3b2
+
+Scientific schema2/compact envelope3 remain unchanged. New character recipe1.2 requires level,bins,maxRho,mapWidth,retainMaps,seeds,mapPositions,protocolSolution. Every optional map is validated as a linear response. Historic exact legacy registry sets and their matching definition hashes are accepted alongside exact current sets; arbitrary registry subsets or modified definitions remain rejected. Candidate solver hash and solved recipe conditions must match. See [metrics](BOKEH_CHARACTER_METRICS.md).

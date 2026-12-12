@@ -1,0 +1,142 @@
+{
+  "build": {
+    "engineVersion": "LLE/1.0.0",
+    "engineHash": "3e9c87cf5f3917055e7a242cc4ddb3e7b678ab8e15c5a5ca4136b14a3dcbf115",
+    "coreVersion": "optical-dna-core/1.0.0",
+    "coreHash": "ebb6820fd95ffeebf988f06ac8ae31a0afeb183931f1582106d5000be4158bdb",
+    "applicationBuild": "20261212-dna3b2",
+    "definitionHash": "d6c642ae64c273c444f8cb768d4fac69875d2824257e52abfcda92dba9f898ea",
+    "materialHash": "82d622582857487c0d729edf76a991a3af0e7f3b5204a38c4c2c3794da54dcee"
+  },
+  "originalFileSha256": "6677b2666cab9821cfab491a58147aa960966f733ad186056187cc77d7764eb5",
+  "prescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+  "tests": {
+    "command": "npm test",
+    "exitCode": 0,
+    "scripts": 24,
+    "log": "test-results.txt"
+  },
+  "provenance": "Browser evidence imported from actual Chromium download, scientific studies from recorded headless tracer calls; generated study gzip is lossless",
+  "files": [
+    {
+      "file": "benchmarks.json",
+      "bytes": 24998,
+      "sha256": "55d89475258c24a01f278ec0a62eb6b6d237fc975645f103e6f82fc1f6612f9c"
+    },
+    {
+      "file": "bin-convergence.json",
+      "bytes": 87118,
+      "sha256": "88347363a81e8c4dfb4f0e166696a918c5cdf4adf4f2c7efe99f4267c7b13a79"
+    },
+    {
+      "file": "browser-character.json.gz",
+      "bytes": 39735,
+      "sha256": "364d3629157061ce4b6c56bc6b714eca5c28c90e5d8cb827ff13d469baeef899"
+    },
+    {
+      "file": "browser-evidence.json.gz",
+      "bytes": 139939,
+      "sha256": "abafa2437573a0c00755115c66299b616ef3ffe16460f40d0d850e7947888463"
+    },
+    {
+      "file": "browser-protocol.jpg",
+      "bytes": 207846,
+      "sha256": "269181dce9bb73a98bee7a9673a35803cf89c64573d76cf3d0e7284722332cd1"
+    },
+    {
+      "file": "browser-quick.json.gz",
+      "bytes": 58231,
+      "sha256": "720e590ccea418998612ae84fecad35a617542f53bbda52e8793a359660e7d74"
+    },
+    {
+      "file": "browser-validation.html",
+      "bytes": 5256,
+      "sha256": "e9ca908c58e5c46d6309a38e5fbdc59f59315a9aefcfd52411fe8fbeb0699f99"
+    },
+    {
+      "file": "browser-validation.jpg",
+      "bytes": 42338,
+      "sha256": "926c0388e31106470d41e96f413188ec833d69d92039fafbec5615e91a37d871"
+    },
+    {
+      "file": "browser-worker-validation.json",
+      "bytes": 4429,
+      "sha256": "c762bdf33b23ff85c3218851f73facc54123ca7d9027d34e23eecc8275326247"
+    },
+    {
+      "file": "character-detailed.json.gz",
+      "bytes": 892058,
+      "sha256": "f1aaacb82966539b9b25cc1332161b4bd07bcf3d8eb8122d560c6b412b998847"
+    },
+    {
+      "file": "character-fast.json.gz",
+      "bytes": 69716,
+      "sha256": "2be947fed2850442f76b2594f5713df80a9a11a3bf0869b666589a035fa5066f"
+    },
+    {
+      "file": "character-reference.json.gz",
+      "bytes": 1607082,
+      "sha256": "48a5c82e1d051b79279f3e9adba94a6edb7f231cf5e4aa73b39160fbb0943e5e"
+    },
+    {
+      "file": "cross-focal-protocols.json.gz",
+      "bytes": 1298564,
+      "sha256": "264f0e6f4f2d1e9d47f41c6fee519dd09a6f2ad411654fc4251656d20f0195e6"
+    },
+    {
+      "file": "descriptor-convergence.json",
+      "bytes": 23281,
+      "sha256": "a0a68cfb1865156c9e63dfe1ee009f9a8c5b21598c99ec791ffa1754fb23f1cf"
+    },
+    {
+      "file": "focus-transition.json",
+      "bytes": 638537,
+      "sha256": "da6bf149819f2dba20f912c927971b831e719f8e167664b65d2c30c0624fc813"
+    },
+    {
+      "file": "helios-character.json.gz",
+      "bytes": 849111,
+      "sha256": "7390a7f611f1e23562f0bad9013e8dd56b13cf121ccff031935db058af87f7f4"
+    },
+    {
+      "file": "helios-map-0.json.gz",
+      "bytes": 84257,
+      "sha256": "18ccf1c48ce10878c8ead1081f607f3bc05f45c403d57d9a1cd986a1b711a260"
+    },
+    {
+      "file": "helios-map-1.json.gz",
+      "bytes": 78568,
+      "sha256": "40c03f216f5ce5b4ea0440f02811bdcd872ec07ede85450ec94d163c421f11d1"
+    },
+    {
+      "file": "profile-sensitivity.json.gz",
+      "bytes": 250511,
+      "sha256": "880c2e652477ed3aec6cf530924e1a75c783e868efb8f64cbc60e9cb8dae4101"
+    },
+    {
+      "file": "sampling-study.json.gz",
+      "bytes": 1486982,
+      "sha256": "2a0bb2433d11a5a695ec4ee373245ed443838edd7addb24e449fa556ddd274ed"
+    },
+    {
+      "file": "screenshot-save.html",
+      "bytes": 743,
+      "sha256": "e63f51f69aa23dc09e9a498bda72cbced05c5ae8c6cf06ae7c098675a076afa6"
+    },
+    {
+      "file": "synthetic-study.json.gz",
+      "bytes": 281519,
+      "sha256": "c2e1b535ef59ec992b738288c2da33e3470eadb7f6b365b904f9ec88652d7d6d"
+    },
+    {
+      "file": "test-results.txt",
+      "bytes": 8337,
+      "sha256": "7dcdd6319e1ed1c219be9a320827dc3c2ab17b69b7e99f3eea6678631f2cd3a1"
+    },
+    {
+      "file": "transmission-study.json",
+      "bytes": 26933,
+      "sha256": "16a8da67026030e0e2162ddd6ac02e1721874e0cd569acd688ca8b79d4f79d48"
+    }
+  ]
+}

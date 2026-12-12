@@ -659,3 +659,8 @@ Inputs: immutable prescription; material identity; sensor/field/focus/wavelength
 Sampling: {"convergenceRequired":false,"defaultConvergence":{"absoluteTolerance":0.000001,"relativeTolerance":0.01,"nearZeroFloor":1e-10}}. Cost: unavailable. Validation: UNSUPPORTED; Phase 0 capability audit; no independent manufactured-lens validation.
 
 Limitations: Not implemented or sufficiently defined/validated in Phase 1. Optimization suitability: Unavailable.
+
+
+## Phase 3B.2 update — 20261212-dna3b2
+
+Fifteen new `bokeh.character.*` version1.0 definitions coexist with unchanged legacy metrics. All-transmitted direct measurements, field-domain nulls, finite-bin area density and unqualified HDR/peaks are specified in [Bokeh Character metrics](BOKEH_CHARACTER_METRICS.md).

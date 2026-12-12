@@ -1,0 +1,889 @@
+{
+  "elapsedMs": 67338.872917,
+  "rssStartBytes": 62832640,
+  "sampledPeakRssBytes": 1338654720,
+  "processPeakRssBytes": 1391345664,
+  "scope": "whole sequential study and worker recipes, not per map",
+  "benchmarks": [
+    {
+      "name": "character-fast",
+      "recipe": {
+        "recipeId": "timos.dna.character.fast",
+        "recipeVersion": "1.2.0",
+        "name": "fast Character DNA",
+        "description": "All-transmitted optical character; descriptor-specific quality, not an OMIT Master",
+        "sensor": {
+          "height": 25.54,
+          "name": "ARRI ALEXA Mini LF Open Gate",
+          "width": 36.7
+        },
+        "fields": {
+          "axes": [
+            "diagonal"
+          ],
+          "positions": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            0.9,
+            1
+          ]
+        },
+        "apertures": [
+          2
+        ],
+        "focusDistancesMm": [
+          800
+        ],
+        "wavelengthsNm": [
+          587.5618
+        ],
+        "referenceWavelengthNm": 587.5618,
+        "metrics": {
+          "character": [
+            "bokeh.character.moments",
+            "bokeh.character.directional",
+            "bokeh.character.anisotropy",
+            "bokeh.character.orientation",
+            "bokeh.character.higher_moments",
+            "bokeh.character.normalization",
+            "bokeh.character.acceptance"
+          ]
+        },
+        "matrix": {
+          "strategy": "aperture-and-focus-sweeps",
+          "anchorFocusMm": 800,
+          "anchorAperture": 2
+        },
+        "sampling": {
+          "rays": 16384,
+          "pupilGrid": 48,
+          "psfMaxN": 512,
+          "seed": 42,
+          "minAccepted": 1024,
+          "batchSize": 1024
+        },
+        "convergence": {
+          "bokehLevels": [
+            4096,
+            16384
+          ],
+          "mtfLevels": [
+            24,
+            48
+          ],
+          "psfLevels": [
+            256,
+            512
+          ]
+        },
+        "defocus": {
+          "protocol": "A-identical-distances",
+          "sources": [
+            {
+              "id": "foreground",
+              "kind": "foreground",
+              "distanceMm": 400
+            },
+            {
+              "id": "background",
+              "kind": "background",
+              "distanceMm": 10000
+            }
+          ],
+          "diameterMm": 0,
+          "intensity": 1
+        },
+        "responseModes": [
+          "unclipped-optical"
+        ],
+        "transmission": {
+          "model": "none",
+          "absorption": false
+        },
+        "physicalApertures": {
+          "policy": "reject_auto",
+          "stopAdjustment": "reduce-iris-only"
+        },
+        "quality": {
+          "requireConvergence": true,
+          "requireValidForMaster": true
+        },
+        "execution": {
+          "workers": 2,
+          "maxTasks": 50000,
+          "retention": "moments",
+          "adaptive": false
+        },
+        "character": {
+          "level": "fast",
+          "bins": 128,
+          "maxRho": 4,
+          "mapWidth": 0,
+          "retainMaps": false,
+          "seeds": [
+            42
+          ],
+          "mapPositions": [
+            0,
+            1
+          ],
+          "protocolSolution": null
+        }
+      },
+      "runMs": 341.21745799999917,
+      "serializeMs": 36.46208299999853,
+      "validateMs": 22.973541999999725,
+      "compactBytes": 383069,
+      "gzipBytes": 69716,
+      "work": {
+        "acceptedRays": 69549,
+        "cachedRayLookups": 228,
+        "executedRayAttempts": 245760,
+        "knownAcceptedLowerBound": 69549,
+        "knownExecutedLowerBound": 245760,
+        "knownRejectedLowerBound": 176211,
+        "method": {
+          "batchSize": 1024,
+          "minAccepted": 1024,
+          "psfMaxN": 512,
+          "pupilGrid": 48,
+          "rays": 16384,
+          "seed": 42
+        },
+        "rejectedRays": 176211,
+        "requestedRayAttempts": 245760,
+        "scope": "Primary bokeh Monte Carlo attempts only; aiming/bounds/MTF/PSF/illumination internal ray counts not exposed",
+        "skippedOrUnexecutedRayAttempts": 0,
+        "unknownWorkUnits": []
+      },
+      "quality": {
+        "by": {
+          "aperture": {
+            "2": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 17,
+              "invalid_geometry": 0,
+              "not_evaluated": 5,
+              "unconverged": 39,
+              "unsupported": 0,
+              "valid": 23
+            }
+          },
+          "category": {
+            "character": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 17,
+              "invalid_geometry": 0,
+              "not_evaluated": 5,
+              "unconverged": 39,
+              "unsupported": 0,
+              "valid": 23
+            }
+          },
+          "field": {
+            "center": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 2,
+              "invalid_geometry": 0,
+              "not_evaluated": 4,
+              "unconverged": 3,
+              "unsupported": 0,
+              "valid": 5
+            },
+            "diagonal-0.25": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 2,
+              "invalid_geometry": 0,
+              "not_evaluated": 1,
+              "unconverged": 7,
+              "unsupported": 0,
+              "valid": 4
+            },
+            "diagonal-0.5": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 2,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 6,
+              "unsupported": 0,
+              "valid": 6
+            },
+            "diagonal-0.75": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 3,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 7,
+              "unsupported": 0,
+              "valid": 4
+            },
+            "diagonal-0.9": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 4,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 7,
+              "unsupported": 0,
+              "valid": 3
+            },
+            "diagonal-1": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 4,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 9,
+              "unsupported": 0,
+              "valid": 1
+            }
+          },
+          "focus": {
+            "800": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 17,
+              "invalid_geometry": 0,
+              "not_evaluated": 5,
+              "unconverged": 39,
+              "unsupported": 0,
+              "valid": 23
+            }
+          },
+          "wavelength": {
+            "587.5618": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 17,
+              "invalid_geometry": 0,
+              "not_evaluated": 5,
+              "unconverged": 39,
+              "unsupported": 0,
+              "valid": 23
+            }
+          }
+        },
+        "calculation_failed": 0,
+        "cancelled": 0,
+        "completedMeasurements": 84,
+        "insufficient_sampling": 17,
+        "invalid_geometry": 0,
+        "meaning": "Numerical result counts, not optical quality or match percentage",
+        "not_evaluated": 5,
+        "opticalResponseDescriptors": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 0,
+          "unsupported": 0,
+          "valid": 0
+        },
+        "plannedMeasurements": 84,
+        "unconverged": 39,
+        "unsupported": 0,
+        "valid": 23
+      },
+      "memory": {
+        "rss": 471580672,
+        "heapTotal": 219922432,
+        "heapUsed": 80356320,
+        "external": 3382029,
+        "arrayBuffers": 1339985
+      }
+    },
+    {
+      "name": "character-detailed",
+      "recipe": {
+        "recipeId": "timos.dna.character.detailed",
+        "recipeVersion": "1.2.0",
+        "name": "detailed Character DNA",
+        "description": "All-transmitted optical character; descriptor-specific quality, not an OMIT Master",
+        "sensor": {
+          "height": 25.54,
+          "name": "ARRI ALEXA Mini LF Open Gate",
+          "width": 36.7
+        },
+        "fields": {
+          "axes": [
+            "diagonal"
+          ],
+          "positions": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            0.9,
+            1
+          ]
+        },
+        "apertures": [
+          2,
+          2.8,
+          4
+        ],
+        "focusDistancesMm": [
+          800
+        ],
+        "wavelengthsNm": [
+          587.5618
+        ],
+        "referenceWavelengthNm": 587.5618,
+        "metrics": {
+          "character": [
+            "bokeh.character.moments",
+            "bokeh.character.directional",
+            "bokeh.character.anisotropy",
+            "bokeh.character.orientation",
+            "bokeh.character.higher_moments",
+            "bokeh.character.normalization",
+            "bokeh.character.acceptance",
+            "bokeh.character.radial_profiles",
+            "bokeh.character.directional_profiles",
+            "bokeh.character.quantiles",
+            "bokeh.character.energy_curve",
+            "bokeh.character.intensity",
+            "bokeh.character.asymmetry"
+          ]
+        },
+        "matrix": {
+          "strategy": "aperture-and-focus-sweeps",
+          "anchorFocusMm": 800,
+          "anchorAperture": 2
+        },
+        "sampling": {
+          "rays": 65536,
+          "pupilGrid": 48,
+          "psfMaxN": 512,
+          "seed": 42,
+          "minAccepted": 1024,
+          "batchSize": 1024
+        },
+        "convergence": {
+          "bokehLevels": [
+            16384,
+            65536
+          ],
+          "mtfLevels": [
+            24,
+            48
+          ],
+          "psfLevels": [
+            256,
+            512
+          ]
+        },
+        "defocus": {
+          "protocol": "A-identical-distances",
+          "sources": [
+            {
+              "id": "foreground",
+              "kind": "foreground",
+              "distanceMm": 400
+            },
+            {
+              "id": "background",
+              "kind": "background",
+              "distanceMm": 10000
+            }
+          ],
+          "diameterMm": 0,
+          "intensity": 1
+        },
+        "responseModes": [
+          "unclipped-optical"
+        ],
+        "transmission": {
+          "model": "none",
+          "absorption": false
+        },
+        "physicalApertures": {
+          "policy": "reject_auto",
+          "stopAdjustment": "reduce-iris-only"
+        },
+        "quality": {
+          "requireConvergence": true,
+          "requireValidForMaster": true
+        },
+        "execution": {
+          "workers": 2,
+          "maxTasks": 50000,
+          "retention": "moments",
+          "adaptive": false
+        },
+        "character": {
+          "level": "detailed",
+          "bins": 128,
+          "maxRho": 4,
+          "mapWidth": 0,
+          "retainMaps": false,
+          "seeds": [
+            42
+          ],
+          "mapPositions": [
+            0,
+            1
+          ],
+          "protocolSolution": null
+        }
+      },
+      "runMs": 3497.390290999996,
+      "serializeMs": 282.5428749999992,
+      "validateMs": 158.39483299999847,
+      "compactBytes": 4103293,
+      "gzipBytes": 892058,
+      "work": {
+        "acceptedRays": 1137060,
+        "cachedRayLookups": 1332,
+        "executedRayAttempts": 5898240,
+        "knownAcceptedLowerBound": 1137060,
+        "knownExecutedLowerBound": 5898240,
+        "knownRejectedLowerBound": 4761180,
+        "method": {
+          "batchSize": 1024,
+          "minAccepted": 1024,
+          "psfMaxN": 512,
+          "pupilGrid": 48,
+          "rays": 65536,
+          "seed": 42
+        },
+        "rejectedRays": 4761180,
+        "requestedRayAttempts": 5898240,
+        "scope": "Primary bokeh Monte Carlo attempts only; aiming/bounds/MTF/PSF/illumination internal ray counts not exposed",
+        "skippedOrUnexecutedRayAttempts": 0,
+        "unknownWorkUnits": []
+      },
+      "quality": {
+        "by": {
+          "aperture": {
+            "2": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 5,
+              "unconverged": 49,
+              "unsupported": 0,
+              "valid": 102
+            },
+            "4": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 36,
+              "invalid_geometry": 0,
+              "not_evaluated": 8,
+              "unconverged": 67,
+              "unsupported": 0,
+              "valid": 45
+            },
+            "2.8": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 6,
+              "unconverged": 62,
+              "unsupported": 0,
+              "valid": 88
+            }
+          },
+          "category": {
+            "character": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 36,
+              "invalid_geometry": 0,
+              "not_evaluated": 19,
+              "unconverged": 178,
+              "unsupported": 0,
+              "valid": 235
+            }
+          },
+          "field": {
+            "center": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 6,
+              "invalid_geometry": 0,
+              "not_evaluated": 12,
+              "unconverged": 14,
+              "unsupported": 0,
+              "valid": 46
+            },
+            "diagonal-0.25": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 6,
+              "invalid_geometry": 0,
+              "not_evaluated": 5,
+              "unconverged": 27,
+              "unsupported": 0,
+              "valid": 40
+            },
+            "diagonal-0.5": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 6,
+              "invalid_geometry": 0,
+              "not_evaluated": 2,
+              "unconverged": 35,
+              "unsupported": 0,
+              "valid": 35
+            },
+            "diagonal-0.75": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 6,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 34,
+              "unsupported": 0,
+              "valid": 38
+            },
+            "diagonal-0.9": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 6,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 34,
+              "unsupported": 0,
+              "valid": 38
+            },
+            "diagonal-1": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 6,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 34,
+              "unsupported": 0,
+              "valid": 38
+            }
+          },
+          "focus": {
+            "800": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 36,
+              "invalid_geometry": 0,
+              "not_evaluated": 19,
+              "unconverged": 178,
+              "unsupported": 0,
+              "valid": 235
+            }
+          },
+          "wavelength": {
+            "587.5618": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 36,
+              "invalid_geometry": 0,
+              "not_evaluated": 19,
+              "unconverged": 178,
+              "unsupported": 0,
+              "valid": 235
+            }
+          }
+        },
+        "calculation_failed": 0,
+        "cancelled": 0,
+        "completedMeasurements": 468,
+        "insufficient_sampling": 36,
+        "invalid_geometry": 0,
+        "meaning": "Numerical result counts, not optical quality or match percentage",
+        "not_evaluated": 19,
+        "opticalResponseDescriptors": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 0,
+          "unsupported": 0,
+          "valid": 0
+        },
+        "plannedMeasurements": 468,
+        "unconverged": 178,
+        "unsupported": 0,
+        "valid": 235
+      },
+      "memory": {
+        "rss": 720797696,
+        "heapTotal": 353271808,
+        "heapUsed": 248453656,
+        "external": 13865945,
+        "arrayBuffers": 11823901
+      }
+    },
+    {
+      "name": "character-reference",
+      "recipe": {
+        "recipeId": "timos.dna.character.reference",
+        "recipeVersion": "1.2.0",
+        "name": "reference Character DNA",
+        "description": "All-transmitted optical character; descriptor-specific quality, not an OMIT Master",
+        "sensor": {
+          "height": 25.54,
+          "name": "ARRI ALEXA Mini LF Open Gate",
+          "width": 36.7
+        },
+        "fields": {
+          "axes": [
+            "diagonal"
+          ],
+          "positions": [
+            0,
+            1
+          ]
+        },
+        "apertures": [
+          2
+        ],
+        "focusDistancesMm": [
+          800
+        ],
+        "wavelengthsNm": [
+          587.5618
+        ],
+        "referenceWavelengthNm": 587.5618,
+        "metrics": {
+          "character": [
+            "bokeh.character.moments",
+            "bokeh.character.directional",
+            "bokeh.character.anisotropy",
+            "bokeh.character.orientation",
+            "bokeh.character.higher_moments",
+            "bokeh.character.normalization",
+            "bokeh.character.acceptance",
+            "bokeh.character.radial_profiles",
+            "bokeh.character.directional_profiles",
+            "bokeh.character.quantiles",
+            "bokeh.character.energy_curve",
+            "bokeh.character.intensity",
+            "bokeh.character.asymmetry",
+            "bokeh.character.contours",
+            "bokeh.character.peaks"
+          ]
+        },
+        "matrix": {
+          "strategy": "aperture-and-focus-sweeps",
+          "anchorFocusMm": 800,
+          "anchorAperture": 2
+        },
+        "sampling": {
+          "rays": 1048576,
+          "pupilGrid": 48,
+          "psfMaxN": 512,
+          "seed": 42,
+          "minAccepted": 1024,
+          "batchSize": 1024
+        },
+        "convergence": {
+          "bokehLevels": [
+            65536,
+            262144,
+            1048576
+          ],
+          "mtfLevels": [
+            24,
+            48
+          ],
+          "psfLevels": [
+            256,
+            512
+          ]
+        },
+        "defocus": {
+          "protocol": "A-identical-distances",
+          "sources": [
+            {
+              "id": "background",
+              "kind": "background",
+              "distanceMm": 10000
+            }
+          ],
+          "diameterMm": 0,
+          "intensity": 1
+        },
+        "responseModes": [
+          "unclipped-optical"
+        ],
+        "transmission": {
+          "model": "none",
+          "absorption": false
+        },
+        "physicalApertures": {
+          "policy": "reject_auto",
+          "stopAdjustment": "reduce-iris-only"
+        },
+        "quality": {
+          "requireConvergence": true,
+          "requireValidForMaster": true
+        },
+        "execution": {
+          "workers": 2,
+          "maxTasks": 50000,
+          "retention": "moments",
+          "adaptive": false
+        },
+        "character": {
+          "level": "reference",
+          "bins": 512,
+          "maxRho": 4,
+          "mapWidth": 128,
+          "retainMaps": true,
+          "seeds": [
+            7,
+            42,
+            123
+          ],
+          "mapPositions": [
+            0,
+            1
+          ],
+          "protocolSolution": null
+        }
+      },
+      "runMs": 12375.572166999998,
+      "serializeMs": 799.8930000000037,
+      "validateMs": 313.01070799998706,
+      "compactBytes": 9658035,
+      "gzipBytes": 1607082,
+      "work": {
+        "acceptedRays": 5094458,
+        "cachedRayLookups": 348,
+        "executedRayAttempts": 16515072,
+        "knownAcceptedLowerBound": 5094458,
+        "knownExecutedLowerBound": 16515072,
+        "knownRejectedLowerBound": 11420614,
+        "method": {
+          "batchSize": 1024,
+          "minAccepted": 1024,
+          "psfMaxN": 512,
+          "pupilGrid": 48,
+          "rays": 1048576,
+          "seed": 42
+        },
+        "rejectedRays": 11420614,
+        "requestedRayAttempts": 16515072,
+        "scope": "Primary bokeh Monte Carlo attempts only; aiming/bounds/MTF/PSF/illumination internal ray counts not exposed",
+        "skippedOrUnexecutedRayAttempts": 0,
+        "unknownWorkUnits": []
+      },
+      "quality": {
+        "by": {
+          "aperture": {
+            "2": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 6,
+              "unconverged": 24,
+              "unsupported": 0,
+              "valid": 60
+            }
+          },
+          "category": {
+            "character": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 6,
+              "unconverged": 24,
+              "unsupported": 0,
+              "valid": 60
+            }
+          },
+          "field": {
+            "center": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 6,
+              "unconverged": 6,
+              "unsupported": 0,
+              "valid": 33
+            },
+            "diagonal-1": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 18,
+              "unsupported": 0,
+              "valid": 27
+            }
+          },
+          "focus": {
+            "800": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 6,
+              "unconverged": 24,
+              "unsupported": 0,
+              "valid": 60
+            }
+          },
+          "wavelength": {
+            "587.5618": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 6,
+              "unconverged": 24,
+              "unsupported": 0,
+              "valid": 60
+            }
+          }
+        },
+        "calculation_failed": 0,
+        "cancelled": 0,
+        "completedMeasurements": 90,
+        "insufficient_sampling": 0,
+        "invalid_geometry": 0,
+        "meaning": "Numerical result counts, not optical quality or match percentage",
+        "not_evaluated": 6,
+        "opticalResponseDescriptors": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 0,
+          "unsupported": 0,
+          "valid": 0
+        },
+        "plannedMeasurements": 90,
+        "unconverged": 24,
+        "unsupported": 0,
+        "valid": 60
+      },
+      "memory": {
+        "rss": 1338654720,
+        "heapTotal": 842072064,
+        "heapUsed": 756757720,
+        "external": 27846264,
+        "arrayBuffers": 25805225
+      }
+    }
+  ],
+  "immutableSourceHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+  "sourceFileSha256": "6677b2666cab9821cfab491a58147aa960966f733ad186056187cc77d7764eb5"
+}

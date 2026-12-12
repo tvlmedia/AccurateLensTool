@@ -13,6 +13,14 @@ function compare(a,b,{absoluteTolerance=0,relativeTolerance=0,nearZeroFloor=1e-1
  walk(a,b,'value');if(!pairs.length)throw Error('No numeric convergence values');return {passed:pairs.every(p=>p.passed),maxAbsoluteDifference:Math.max(...pairs.map(p=>p.absoluteDifference)),maxRelativeDifference:Math.max(...pairs.map(p=>p.relativeDifference)),absoluteTolerance,relativeTolerance,nearZeroFloor,components:pairs};
 }
 function defaultsFor(id){
+ if(['bokeh.character.moments','bokeh.character.directional','bokeh.character.normalization'].includes(id))return {absoluteTolerance:.001,relativeTolerance:0,nearZeroFloor:1e-8};
+ if(['bokeh.character.radial_profiles','bokeh.character.directional_profiles'].includes(id))return {absoluteTolerance:.03,relativeTolerance:0,nearZeroFloor:1e-8};
+ if(id==='bokeh.character.energy_curve')return {absoluteTolerance:.01,relativeTolerance:0,nearZeroFloor:1e-8};
+ if(id==='bokeh.character.acceptance')return {absoluteTolerance:.002,relativeTolerance:.01,nearZeroFloor:1e-12};
+ if(id==='bokeh.character.anisotropy')return {absoluteTolerance:.005,relativeTolerance:0,nearZeroFloor:1e-8};
+ if(id==='bokeh.character.orientation')return {absoluteTolerance:.2,relativeTolerance:0,nearZeroFloor:1e-8};
+ if(id==='bokeh.character.higher_moments')return {absoluteTolerance:.03,relativeTolerance:.02,nearZeroFloor:1e-8};
+ if(id.startsWith('bokeh.character.'))return {absoluteTolerance:.001,relativeTolerance:.01,nearZeroFloor:1e-6};
  if(id.startsWith('sharpness.mtf'))return {absoluteTolerance:.01,relativeTolerance:0,nearZeroFloor:1e-12};
  if(id==='bokeh.relative_energy')return {absoluteTolerance:1e-10,relativeTolerance:.01,nearZeroFloor:1e-12};
  if(id==='bokeh.centroid')return {absoluteTolerance:1e-4,relativeTolerance:.01,nearZeroFloor:1e-4};

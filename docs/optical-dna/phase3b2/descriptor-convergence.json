@@ -1,0 +1,784 @@
+{
+  "rows": [
+    {
+      "id": "bokeh.character.moments",
+      "tolerances": {
+        "absoluteTolerance": 0.001,
+        "relativeTolerance": 0,
+        "nearZeroFloor": 1e-8
+      },
+      "minimumDemonstratedAttempts": 1048576,
+      "trials": [
+        {
+          "attempts": 16384,
+          "minimumEss": 2859.0000000000823,
+          "requiredEss": 1024,
+          "definedRefinements": 6,
+          "refinementPasses": 1,
+          "seedPairs": 4,
+          "seedPasses": 2,
+          "passed": false
+        },
+        {
+          "attempts": 65536,
+          "minimumEss": 11429.000000002257,
+          "requiredEss": 1024,
+          "definedRefinements": 6,
+          "refinementPasses": 3,
+          "seedPairs": 4,
+          "seedPasses": 2,
+          "passed": false
+        },
+        {
+          "attempts": 262144,
+          "minimumEss": 45703.000000030035,
+          "requiredEss": 1024,
+          "definedRefinements": 6,
+          "refinementPasses": 4,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": false
+        },
+        {
+          "attempts": 1048576,
+          "minimumEss": 182803.99999978952,
+          "requiredEss": 1024,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        }
+      ],
+      "scope": "F2 800mm focus 10000mm point source, center/corner; undefined center radial/orientation excluded; bin512 rho4. Adjacent refinement plus seeds7/42/123, not universal physical validation."
+    },
+    {
+      "id": "bokeh.character.directional",
+      "tolerances": {
+        "absoluteTolerance": 0.001,
+        "relativeTolerance": 0,
+        "nearZeroFloor": 1e-8
+      },
+      "minimumDemonstratedAttempts": 262144,
+      "trials": [
+        {
+          "attempts": 16384,
+          "minimumEss": 2859.0000000000823,
+          "requiredEss": 1024,
+          "definedRefinements": 6,
+          "refinementPasses": 3,
+          "seedPairs": 4,
+          "seedPasses": 2,
+          "passed": false
+        },
+        {
+          "attempts": 65536,
+          "minimumEss": 11429.000000002257,
+          "requiredEss": 1024,
+          "definedRefinements": 6,
+          "refinementPasses": 4,
+          "seedPairs": 4,
+          "seedPasses": 3,
+          "passed": false
+        },
+        {
+          "attempts": 262144,
+          "minimumEss": 45703.000000030035,
+          "requiredEss": 1024,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        },
+        {
+          "attempts": 1048576,
+          "minimumEss": 182803.99999978952,
+          "requiredEss": 1024,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        }
+      ],
+      "scope": "F2 800mm focus 10000mm point source, center/corner; undefined center radial/orientation excluded; bin512 rho4. Adjacent refinement plus seeds7/42/123, not universal physical validation."
+    },
+    {
+      "id": "bokeh.character.anisotropy",
+      "tolerances": {
+        "absoluteTolerance": 0.005,
+        "relativeTolerance": 0,
+        "nearZeroFloor": 1e-8
+      },
+      "minimumDemonstratedAttempts": 65536,
+      "trials": [
+        {
+          "attempts": 16384,
+          "minimumEss": 2859.0000000000823,
+          "requiredEss": 1024,
+          "definedRefinements": 3,
+          "refinementPasses": 2,
+          "seedPairs": 2,
+          "seedPasses": 2,
+          "passed": false
+        },
+        {
+          "attempts": 65536,
+          "minimumEss": 11429.000000002257,
+          "requiredEss": 1024,
+          "definedRefinements": 3,
+          "refinementPasses": 3,
+          "seedPairs": 2,
+          "seedPasses": 2,
+          "passed": true
+        },
+        {
+          "attempts": 262144,
+          "minimumEss": 45703.000000030035,
+          "requiredEss": 1024,
+          "definedRefinements": 3,
+          "refinementPasses": 3,
+          "seedPairs": 2,
+          "seedPasses": 2,
+          "passed": true
+        },
+        {
+          "attempts": 1048576,
+          "minimumEss": 182803.99999978952,
+          "requiredEss": 1024,
+          "definedRefinements": 3,
+          "refinementPasses": 3,
+          "seedPairs": 2,
+          "seedPasses": 2,
+          "passed": true
+        }
+      ],
+      "scope": "F2 800mm focus 10000mm point source, center/corner; undefined center radial/orientation excluded; bin512 rho4. Adjacent refinement plus seeds7/42/123, not universal physical validation."
+    },
+    {
+      "id": "bokeh.character.orientation",
+      "tolerances": {
+        "absoluteTolerance": 0.2,
+        "relativeTolerance": 0,
+        "nearZeroFloor": 1e-8
+      },
+      "minimumDemonstratedAttempts": 65536,
+      "trials": [
+        {
+          "attempts": 16384,
+          "minimumEss": 2859.0000000000823,
+          "requiredEss": 4096,
+          "definedRefinements": 3,
+          "refinementPasses": 2,
+          "seedPairs": 2,
+          "seedPasses": 2,
+          "passed": false
+        },
+        {
+          "attempts": 65536,
+          "minimumEss": 11429.000000002257,
+          "requiredEss": 4096,
+          "definedRefinements": 3,
+          "refinementPasses": 3,
+          "seedPairs": 2,
+          "seedPasses": 2,
+          "passed": true
+        },
+        {
+          "attempts": 262144,
+          "minimumEss": 45703.000000030035,
+          "requiredEss": 4096,
+          "definedRefinements": 3,
+          "refinementPasses": 3,
+          "seedPairs": 2,
+          "seedPasses": 2,
+          "passed": true
+        },
+        {
+          "attempts": 1048576,
+          "minimumEss": 182803.99999978952,
+          "requiredEss": 4096,
+          "definedRefinements": 3,
+          "refinementPasses": 3,
+          "seedPairs": 2,
+          "seedPasses": 2,
+          "passed": true
+        }
+      ],
+      "scope": "F2 800mm focus 10000mm point source, center/corner; undefined center radial/orientation excluded; bin512 rho4. Adjacent refinement plus seeds7/42/123, not universal physical validation."
+    },
+    {
+      "id": "bokeh.character.higher_moments",
+      "tolerances": {
+        "absoluteTolerance": 0.03,
+        "relativeTolerance": 0.02,
+        "nearZeroFloor": 1e-8
+      },
+      "minimumDemonstratedAttempts": 65536,
+      "trials": [
+        {
+          "attempts": 16384,
+          "minimumEss": 2859.0000000000823,
+          "requiredEss": 8192,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": false
+        },
+        {
+          "attempts": 65536,
+          "minimumEss": 11429.000000002257,
+          "requiredEss": 8192,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        },
+        {
+          "attempts": 262144,
+          "minimumEss": 45703.000000030035,
+          "requiredEss": 8192,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        },
+        {
+          "attempts": 1048576,
+          "minimumEss": 182803.99999978952,
+          "requiredEss": 8192,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        }
+      ],
+      "scope": "F2 800mm focus 10000mm point source, center/corner; undefined center radial/orientation excluded; bin512 rho4. Adjacent refinement plus seeds7/42/123, not universal physical validation."
+    },
+    {
+      "id": "bokeh.character.normalization",
+      "tolerances": {
+        "absoluteTolerance": 0.001,
+        "relativeTolerance": 0,
+        "nearZeroFloor": 1e-8
+      },
+      "minimumDemonstratedAttempts": 262144,
+      "trials": [
+        {
+          "attempts": 16384,
+          "minimumEss": 2859.0000000000823,
+          "requiredEss": 1024,
+          "definedRefinements": 6,
+          "refinementPasses": 3,
+          "seedPairs": 4,
+          "seedPasses": 2,
+          "passed": false
+        },
+        {
+          "attempts": 65536,
+          "minimumEss": 11429.000000002257,
+          "requiredEss": 1024,
+          "definedRefinements": 6,
+          "refinementPasses": 5,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": false
+        },
+        {
+          "attempts": 262144,
+          "minimumEss": 45703.000000030035,
+          "requiredEss": 1024,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        },
+        {
+          "attempts": 1048576,
+          "minimumEss": 182803.99999978952,
+          "requiredEss": 1024,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        }
+      ],
+      "scope": "F2 800mm focus 10000mm point source, center/corner; undefined center radial/orientation excluded; bin512 rho4. Adjacent refinement plus seeds7/42/123, not universal physical validation."
+    },
+    {
+      "id": "bokeh.character.acceptance",
+      "tolerances": {
+        "absoluteTolerance": 0.002,
+        "relativeTolerance": 0.01,
+        "nearZeroFloor": 1e-12
+      },
+      "minimumDemonstratedAttempts": 262144,
+      "trials": [
+        {
+          "attempts": 16384,
+          "minimumEss": 2859.0000000000823,
+          "requiredEss": 1024,
+          "definedRefinements": 6,
+          "refinementPasses": 4,
+          "seedPairs": 4,
+          "seedPasses": 3,
+          "passed": false
+        },
+        {
+          "attempts": 65536,
+          "minimumEss": 11429.000000002257,
+          "requiredEss": 1024,
+          "definedRefinements": 6,
+          "refinementPasses": 5,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": false
+        },
+        {
+          "attempts": 262144,
+          "minimumEss": 45703.000000030035,
+          "requiredEss": 1024,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        },
+        {
+          "attempts": 1048576,
+          "minimumEss": 182803.99999978952,
+          "requiredEss": 1024,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        }
+      ],
+      "scope": "F2 800mm focus 10000mm point source, center/corner; undefined center radial/orientation excluded; bin512 rho4. Adjacent refinement plus seeds7/42/123, not universal physical validation."
+    },
+    {
+      "id": "bokeh.character.radial_profiles",
+      "tolerances": {
+        "absoluteTolerance": 0.03,
+        "relativeTolerance": 0,
+        "nearZeroFloor": 1e-8
+      },
+      "minimumDemonstratedAttempts": 1048576,
+      "trials": [
+        {
+          "attempts": 16384,
+          "minimumEss": 2859.0000000000823,
+          "requiredEss": 4096,
+          "definedRefinements": 6,
+          "refinementPasses": 1,
+          "seedPairs": 4,
+          "seedPasses": 2,
+          "passed": false
+        },
+        {
+          "attempts": 65536,
+          "minimumEss": 11429.000000002257,
+          "requiredEss": 4096,
+          "definedRefinements": 6,
+          "refinementPasses": 3,
+          "seedPairs": 4,
+          "seedPasses": 2,
+          "passed": false
+        },
+        {
+          "attempts": 262144,
+          "minimumEss": 45703.000000030035,
+          "requiredEss": 4096,
+          "definedRefinements": 6,
+          "refinementPasses": 4,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": false
+        },
+        {
+          "attempts": 1048576,
+          "minimumEss": 182803.99999978952,
+          "requiredEss": 4096,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        }
+      ],
+      "scope": "F2 800mm focus 10000mm point source, center/corner; undefined center radial/orientation excluded; bin512 rho4. Adjacent refinement plus seeds7/42/123, not universal physical validation."
+    },
+    {
+      "id": "bokeh.character.directional_profiles",
+      "tolerances": {
+        "absoluteTolerance": 0.03,
+        "relativeTolerance": 0,
+        "nearZeroFloor": 1e-8
+      },
+      "minimumDemonstratedAttempts": 1048576,
+      "trials": [
+        {
+          "attempts": 16384,
+          "minimumEss": 2859.0000000000823,
+          "requiredEss": 4096,
+          "definedRefinements": 6,
+          "refinementPasses": 0,
+          "seedPairs": 4,
+          "seedPasses": 0,
+          "passed": false
+        },
+        {
+          "attempts": 65536,
+          "minimumEss": 11429.000000002257,
+          "requiredEss": 4096,
+          "definedRefinements": 6,
+          "refinementPasses": 0,
+          "seedPairs": 4,
+          "seedPasses": 2,
+          "passed": false
+        },
+        {
+          "attempts": 262144,
+          "minimumEss": 45703.000000030035,
+          "requiredEss": 4096,
+          "definedRefinements": 6,
+          "refinementPasses": 3,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": false
+        },
+        {
+          "attempts": 1048576,
+          "minimumEss": 182803.99999978952,
+          "requiredEss": 4096,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        }
+      ],
+      "scope": "F2 800mm focus 10000mm point source, center/corner; undefined center radial/orientation excluded; bin512 rho4. Adjacent refinement plus seeds7/42/123, not universal physical validation."
+    },
+    {
+      "id": "bokeh.character.quantiles",
+      "tolerances": {
+        "absoluteTolerance": 0.001,
+        "relativeTolerance": 0.01,
+        "nearZeroFloor": 0.000001
+      },
+      "minimumDemonstratedAttempts": 1048576,
+      "trials": [
+        {
+          "attempts": 16384,
+          "minimumEss": 2859.0000000000823,
+          "requiredEss": 8192,
+          "definedRefinements": 6,
+          "refinementPasses": 3,
+          "seedPairs": 4,
+          "seedPasses": 2,
+          "passed": false
+        },
+        {
+          "attempts": 65536,
+          "minimumEss": 11429.000000002257,
+          "requiredEss": 8192,
+          "definedRefinements": 6,
+          "refinementPasses": 5,
+          "seedPairs": 4,
+          "seedPasses": 3,
+          "passed": false
+        },
+        {
+          "attempts": 262144,
+          "minimumEss": 45703.000000030035,
+          "requiredEss": 8192,
+          "definedRefinements": 6,
+          "refinementPasses": 4,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": false
+        },
+        {
+          "attempts": 1048576,
+          "minimumEss": 182803.99999978952,
+          "requiredEss": 8192,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        }
+      ],
+      "scope": "F2 800mm focus 10000mm point source, center/corner; undefined center radial/orientation excluded; bin512 rho4. Adjacent refinement plus seeds7/42/123, not universal physical validation."
+    },
+    {
+      "id": "bokeh.character.energy_curve",
+      "tolerances": {
+        "absoluteTolerance": 0.01,
+        "relativeTolerance": 0,
+        "nearZeroFloor": 1e-8
+      },
+      "minimumDemonstratedAttempts": 65536,
+      "trials": [
+        {
+          "attempts": 16384,
+          "minimumEss": 2859.0000000000823,
+          "requiredEss": 4096,
+          "definedRefinements": 6,
+          "refinementPasses": 3,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": false
+        },
+        {
+          "attempts": 65536,
+          "minimumEss": 11429.000000002257,
+          "requiredEss": 4096,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        },
+        {
+          "attempts": 262144,
+          "minimumEss": 45703.000000030035,
+          "requiredEss": 4096,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        },
+        {
+          "attempts": 1048576,
+          "minimumEss": 182803.99999978952,
+          "requiredEss": 4096,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        }
+      ],
+      "scope": "F2 800mm focus 10000mm point source, center/corner; undefined center radial/orientation excluded; bin512 rho4. Adjacent refinement plus seeds7/42/123, not universal physical validation."
+    },
+    {
+      "id": "bokeh.character.intensity",
+      "tolerances": {
+        "absoluteTolerance": 0.001,
+        "relativeTolerance": 0.01,
+        "nearZeroFloor": 0.000001
+      },
+      "minimumDemonstratedAttempts": null,
+      "trials": [
+        {
+          "attempts": 16384,
+          "minimumEss": 2859.0000000000823,
+          "requiredEss": 8192,
+          "definedRefinements": 6,
+          "refinementPasses": 1,
+          "seedPairs": 4,
+          "seedPasses": 0,
+          "passed": false
+        },
+        {
+          "attempts": 65536,
+          "minimumEss": 11429.000000002257,
+          "requiredEss": 8192,
+          "definedRefinements": 6,
+          "refinementPasses": 2,
+          "seedPairs": 4,
+          "seedPasses": 2,
+          "passed": false
+        },
+        {
+          "attempts": 262144,
+          "minimumEss": 45703.000000030035,
+          "requiredEss": 8192,
+          "definedRefinements": 6,
+          "refinementPasses": 3,
+          "seedPairs": 4,
+          "seedPasses": 2,
+          "passed": false
+        },
+        {
+          "attempts": 1048576,
+          "minimumEss": 182803.99999978952,
+          "requiredEss": 8192,
+          "definedRefinements": 6,
+          "refinementPasses": 5,
+          "seedPairs": 4,
+          "seedPasses": 3,
+          "passed": false
+        }
+      ],
+      "scope": "F2 800mm focus 10000mm point source, center/corner; undefined center radial/orientation excluded; bin512 rho4. Adjacent refinement plus seeds7/42/123, not universal physical validation."
+    },
+    {
+      "id": "bokeh.character.asymmetry",
+      "tolerances": {
+        "absoluteTolerance": 0.001,
+        "relativeTolerance": 0.01,
+        "nearZeroFloor": 0.000001
+      },
+      "minimumDemonstratedAttempts": 262144,
+      "trials": [
+        {
+          "attempts": 16384,
+          "minimumEss": 2859.0000000000823,
+          "requiredEss": 4096,
+          "definedRefinements": 6,
+          "refinementPasses": 0,
+          "seedPairs": 4,
+          "seedPasses": 2,
+          "passed": false
+        },
+        {
+          "attempts": 65536,
+          "minimumEss": 11429.000000002257,
+          "requiredEss": 4096,
+          "definedRefinements": 6,
+          "refinementPasses": 3,
+          "seedPairs": 4,
+          "seedPasses": 3,
+          "passed": false
+        },
+        {
+          "attempts": 262144,
+          "minimumEss": 45703.000000030035,
+          "requiredEss": 4096,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        },
+        {
+          "attempts": 1048576,
+          "minimumEss": 182803.99999978952,
+          "requiredEss": 4096,
+          "definedRefinements": 6,
+          "refinementPasses": 6,
+          "seedPairs": 4,
+          "seedPasses": 4,
+          "passed": true
+        }
+      ],
+      "scope": "F2 800mm focus 10000mm point source, center/corner; undefined center radial/orientation excluded; bin512 rho4. Adjacent refinement plus seeds7/42/123, not universal physical validation."
+    },
+    {
+      "id": "bokeh.character.contours",
+      "tolerances": {
+        "absoluteTolerance": 0.001,
+        "relativeTolerance": 0.01,
+        "nearZeroFloor": 0.000001
+      },
+      "minimumDemonstratedAttempts": null,
+      "trials": [
+        {
+          "attempts": 16384,
+          "minimumEss": 2859.0000000000823,
+          "requiredEss": 16384,
+          "definedRefinements": 0,
+          "refinementPasses": 0,
+          "seedPairs": 0,
+          "seedPasses": 0,
+          "passed": false
+        },
+        {
+          "attempts": 65536,
+          "minimumEss": 11429.000000002257,
+          "requiredEss": 16384,
+          "definedRefinements": 0,
+          "refinementPasses": 0,
+          "seedPairs": 0,
+          "seedPasses": 0,
+          "passed": false
+        },
+        {
+          "attempts": 262144,
+          "minimumEss": 45703.000000030035,
+          "requiredEss": 16384,
+          "definedRefinements": 0,
+          "refinementPasses": 0,
+          "seedPairs": 0,
+          "seedPasses": 0,
+          "passed": false
+        },
+        {
+          "attempts": 1048576,
+          "minimumEss": 182803.99999978952,
+          "requiredEss": 16384,
+          "definedRefinements": 0,
+          "refinementPasses": 0,
+          "seedPairs": 0,
+          "seedPasses": 0,
+          "passed": false
+        }
+      ],
+      "scope": "F2 800mm focus 10000mm point source, center/corner; undefined center radial/orientation excluded; bin512 rho4. Adjacent refinement plus seeds7/42/123, not universal physical validation."
+    },
+    {
+      "id": "bokeh.character.peaks",
+      "tolerances": {
+        "absoluteTolerance": 0.001,
+        "relativeTolerance": 0.01,
+        "nearZeroFloor": 0.000001
+      },
+      "minimumDemonstratedAttempts": null,
+      "trials": [
+        {
+          "attempts": 16384,
+          "minimumEss": 2859.0000000000823,
+          "requiredEss": 16384,
+          "definedRefinements": 6,
+          "refinementPasses": 0,
+          "seedPairs": 4,
+          "seedPasses": 0,
+          "passed": false
+        },
+        {
+          "attempts": 65536,
+          "minimumEss": 11429.000000002257,
+          "requiredEss": 16384,
+          "definedRefinements": 6,
+          "refinementPasses": 0,
+          "seedPairs": 4,
+          "seedPasses": 0,
+          "passed": false
+        },
+        {
+          "attempts": 262144,
+          "minimumEss": 45703.000000030035,
+          "requiredEss": 16384,
+          "definedRefinements": 6,
+          "refinementPasses": 0,
+          "seedPairs": 4,
+          "seedPasses": 0,
+          "passed": false
+        },
+        {
+          "attempts": 1048576,
+          "minimumEss": 182803.99999978952,
+          "requiredEss": 16384,
+          "definedRefinements": 6,
+          "refinementPasses": 0,
+          "seedPairs": 4,
+          "seedPasses": 0,
+          "passed": false
+        }
+      ],
+      "scope": "F2 800mm focus 10000mm point source, center/corner; undefined center radial/orientation excluded; bin512 rho4. Adjacent refinement plus seeds7/42/123, not universal physical validation."
+    }
+  ]
+}

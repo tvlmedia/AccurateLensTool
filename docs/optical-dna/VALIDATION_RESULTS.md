@@ -200,3 +200,8 @@ Phase 3A completed suite: `npm test` exited 0; all 20 test scripts passed, inclu
 ## Phase 3B.1 response-map foundation
 
 The complete suite passes with two new response foundation/browser-parity scripts. Reproduced prerequisite numeric results exactly (timings excluded); added110 synthetic cases,50 raster cells,68 optical sampling/foreground records and35 rotation records. Relative synthetic energy residual≤6.661e-16. Actual same-source browser/Node raw-cell parity is tested. Native128² map convergence is not claimed;32² centre/corner maps meet the declared criteria at1048576 attempts across seeds7/42/123. [Current report](PHASE_03B1_IMPLEMENTATION.md), [retained tests](phase3b1/test-results.txt). Original ZMX hash unchanged.
+
+
+## Phase 3B.2 update — 20261212-dna3b2
+
+Phase3B.2: all24 scripts passed (22 existing plus2character suites). Actual Chromium/Node new character numerical maximum difference5.684341886080802e−14. New synthetic and original Helios studies preserve separate physical/normalization/raster quality. See [current validation](BOKEH_CHARACTER_VALIDATION.md), [convergence](BOKEH_DESCRIPTOR_CONVERGENCE.md) and [benchmarks](BOKEH_OPTIMIZATION_READINESS.md). Historical results above retain their original scope.

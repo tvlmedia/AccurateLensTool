@@ -41,3 +41,8 @@ These are exact planned sums of explicit refinement passes, not all optical engi
 ProtocolA uses identical physical focus and source distances across focal lengths and preserves absolute moment axes in mm. ProtocolB-equivalent-framing and ProtocolC-matched-central-defocus are reserved and explicitly unsupported; no approximate thin-lens solver or hidden iris/geometry adjustment is used. Foreground and background are separate source IDs and task metadata, never pooled.
 
 `phase2/recipe.schema.json` is the structural schema; runtime validation supplies the detailed numeric, metric-category, anchor and budget invariants. Quick/Full artifacts and the Reference plan are development fixtures, not IronGlass OMIT Master DNA.
+
+
+## Phase 3B.2 update — 20261212-dna3b2
+
+Legacy quick/full/reference1.0 and optional-controls1.1 presets remain unchanged. Version1.2 adds `character-fast`, `character-detailed`, `character-reference` with category-specific matrices, seeds, profile bins and optional representative maps. Fast allocates no raster. Reference maps only selected field positions. Explicit B/C solutions can be applied under the documented default conventions, with candidate/conditions/branch verification. See [implementation](PHASE_03B2_IMPLEMENTATION.md) and [readiness benchmarks](BOKEH_OPTIMIZATION_READINESS.md).
