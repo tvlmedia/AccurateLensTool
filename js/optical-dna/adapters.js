@@ -88,4 +88,4 @@ async function evaluate(context,def,opts,hooks={}){
  else throw Error('No adapter for '+def.id);
  stop(hooks.signal);return out;
 }
-module.exports={evaluate,request,stop,Stopped,rays};
+module.exports={evaluate,request,stop,Stopped,rays,sourceState};

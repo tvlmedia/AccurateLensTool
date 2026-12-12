@@ -1,0 +1,173 @@
+{
+  "checkedCoreMeasurements": 101,
+  "numericCompared": 95,
+  "maxAbsoluteDifference": 4.973799150320701e-14,
+  "tolerance": "abs/rel1e-10",
+  "recipeIdentitiesEqual": true,
+  "sourceIdentitiesEqual": true,
+  "cacheIdentitiesEqual": true,
+  "scope": "Node re-execution of the exact browser-exported source snapshot and recipe; no metadata normalization or hidden field changes",
+  "browserCases": {
+    "quick": {
+      "elapsedMs": 1339.800000011921,
+      "workers": 2,
+      "quality": {
+        "by": {
+          "aperture": {
+            "2": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 14,
+              "invalid_geometry": 0,
+              "not_evaluated": 2,
+              "unconverged": 18,
+              "unsupported": 6,
+              "valid": 61
+            }
+          },
+          "category": {
+            "aberrations": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 0,
+              "unsupported": 6,
+              "valid": 15
+            },
+            "bokeh": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 14,
+              "invalid_geometry": 0,
+              "not_evaluated": 2,
+              "unconverged": 7,
+              "unsupported": 0,
+              "valid": 37
+            },
+            "firstOrder": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 0,
+              "unsupported": 0,
+              "valid": 8
+            },
+            "illumination": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 6,
+              "unsupported": 0,
+              "valid": 0
+            },
+            "mtf": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 5,
+              "unsupported": 0,
+              "valid": 1
+            }
+          },
+          "field": {
+            "center": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 2,
+              "unconverged": 7,
+              "unsupported": 2,
+              "valid": 28
+            },
+            "diagonal-0.5": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 7,
+              "unsupported": 2,
+              "valid": 22
+            },
+            "diagonal-1": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 14,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 4,
+              "unsupported": 2,
+              "valid": 11
+            }
+          },
+          "focus": {
+            "1500": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 14,
+              "invalid_geometry": 0,
+              "not_evaluated": 2,
+              "unconverged": 18,
+              "unsupported": 6,
+              "valid": 61
+            }
+          },
+          "wavelength": {
+            "587.5618": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 14,
+              "invalid_geometry": 0,
+              "not_evaluated": 2,
+              "unconverged": 18,
+              "unsupported": 6,
+              "valid": 61
+            }
+          }
+        },
+        "calculation_failed": 0,
+        "cancelled": 0,
+        "completedMeasurements": 101,
+        "insufficient_sampling": 14,
+        "invalid_geometry": 0,
+        "meaning": "Numerical result counts, not optical quality or match percentage",
+        "not_evaluated": 2,
+        "opticalResponseDescriptors": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 14,
+          "invalid_geometry": 0,
+          "not_evaluated": 2,
+          "unconverged": 7,
+          "unsupported": 0,
+          "valid": 37
+        },
+        "plannedMeasurements": 101,
+        "unconverged": 18,
+        "unsupported": 6,
+        "valid": 61
+      },
+      "executedRayAttempts": 36864
+    },
+    "full": null
+  },
+  "verified": [
+    "Current actual browser Quick generation",
+    "Current exact browser export/import identity",
+    "Current same-source Node/browser scientific parity"
+  ],
+  "pending": [
+    "Independent physical lens validation",
+    "Browser absolute RSS measurement",
+    "Cross-browser beyond tested Chromium157"
+  ]
+}

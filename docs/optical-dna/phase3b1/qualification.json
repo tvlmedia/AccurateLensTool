@@ -1,0 +1,2364 @@
+[
+  {
+    "seed": 7,
+    "field": 0,
+    "rays": 16384,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0002758620690371189,
+      "centroidMm": 0.0009382285091261222,
+      "covarianceMm2": 0.0006385464626870174,
+      "aspectAbsolute": 0.0021537380109852844,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.5800012172623025,
+      "encircledEnergy": 0.004331475740393165,
+      "rasterCentroidMm": 0.00012446833963519088,
+      "rasterCovarianceMm2": 0.00033577808855045355
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0,
+    "rays": 16384,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0002758620690371189,
+      "centroidMm": 0.0009382285091261222,
+      "covarianceMm2": 0.0006385464626870174,
+      "aspectAbsolute": 0.0021537380109852844,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.1030175171653006,
+      "encircledEnergy": 0.00678403104012415,
+      "rasterCentroidMm": 0.00043693970138871454,
+      "rasterCovarianceMm2": 0.0012300777641741645
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0,
+    "rays": 65536,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0002757859897854167,
+      "centroidMm": 0.0004001737305094327,
+      "covarianceMm2": 0.00023980152623448436,
+      "aspectAbsolute": 0.0008458939715285663,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.2717804838617664,
+      "encircledEnergy": 0.0012403617551768609,
+      "rasterCentroidMm": 0.000052186270910664946,
+      "rasterCovarianceMm2": 0.00013659920713854357
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0,
+    "rays": 65536,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0002757859897854167,
+      "centroidMm": 0.0004001737305094327,
+      "covarianceMm2": 0.00023980152623448436,
+      "aspectAbsolute": 0.0008458939715285663,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.03893669285048596,
+      "encircledEnergy": 0.001299750841633883,
+      "rasterCentroidMm": 0.00013646841282088338,
+      "rasterCovarianceMm2": 0.0010172397172931724
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0,
+    "rays": 262144,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00006895124896083284,
+      "centroidMm": 0.00005350546954109091,
+      "covarianceMm2": 0.00003562928836164936,
+      "aspectAbsolute": 0.0001282143951719661,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.11402326644554894,
+      "encircledEnergy": 0.0005564946948489746,
+      "rasterCentroidMm": 0.000013702491457886741,
+      "rasterCovarianceMm2": 0.00004853061661019842
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0,
+    "rays": 262144,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.00006895124896083284,
+      "centroidMm": 0.00005350546954109091,
+      "covarianceMm2": 0.00003562928836164936,
+      "aspectAbsolute": 0.0001282143951719661,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.01607459802808548,
+      "encircledEnergy": 0.0005965775968597153,
+      "rasterCentroidMm": 0.00005082012225525389,
+      "rasterCovarianceMm2": 0.000913615313450078
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0,
+    "rays": 1048576,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.000004309481323306746,
+      "centroidMm": 0.00002909776243597936,
+      "covarianceMm2": 0.000014724723797043815,
+      "aspectAbsolute": 0.000033441111498611065,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.033516941531555086,
+      "encircledEnergy": 0.0001974072367909585,
+      "rasterCentroidMm": 0.0000031128946084778386,
+      "rasterCovarianceMm2": 0.00003784519701049982
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0,
+    "rays": 1048576,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.000004309481323306746,
+      "centroidMm": 0.00002909776243597936,
+      "covarianceMm2": 0.000014724723797043815,
+      "aspectAbsolute": 0.000033441111498611065,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.004514189378011609,
+      "encircledEnergy": 0.00013710853858162064,
+      "rasterCentroidMm": 0.000005690930761547613,
+      "rasterCovarianceMm2": 0.0008983601600320856
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.5,
+    "rays": 16384,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "covarianceMm2_tolerance_not_met",
+        "orientationDeg_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0005587632707539879,
+      "centroidMm": 0.0012249640209009982,
+      "covarianceMm2": 0.0013275564712338164,
+      "aspectAbsolute": 0.0070988176822366356,
+      "orientationDeg": 0.4303306209851314,
+      "mapTotalVariation": 0.6111028439233605,
+      "encircledEnergy": 0.006822625738093557,
+      "rasterCentroidMm": 0.00008980373188727242,
+      "rasterCovarianceMm2": 0.00005621457162860444
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.5,
+    "rays": 16384,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "covarianceMm2_tolerance_not_met",
+        "orientationDeg_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0005587632707539879,
+      "centroidMm": 0.0012249640209009982,
+      "covarianceMm2": 0.0013275564712338164,
+      "aspectAbsolute": 0.0070988176822366356,
+      "orientationDeg": 0.4303306209851314,
+      "mapTotalVariation": 0.1320952984695902,
+      "encircledEnergy": 0.0045540108011953295,
+      "rasterCentroidMm": 0.0005207704601257745,
+      "rasterCovarianceMm2": 0.0006733691603839076
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.5,
+    "rays": 65536,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.000046565774223722675,
+      "centroidMm": 0.00060386736275575,
+      "covarianceMm2": 0.00007071195814924852,
+      "aspectAbsolute": 0.000335795041230158,
+      "orientationDeg": 0.030501098562680795,
+      "mapTotalVariation": 0.3356097685783376,
+      "encircledEnergy": 0.0017534195249549467,
+      "rasterCentroidMm": 0.00004849617868707412,
+      "rasterCovarianceMm2": 0.00005368432423738523
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.5,
+    "rays": 65536,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.000046565774223722675,
+      "centroidMm": 0.00060386736275575,
+      "covarianceMm2": 0.00007071195814924852,
+      "aspectAbsolute": 0.000335795041230158,
+      "orientationDeg": 0.030501098562680795,
+      "mapTotalVariation": 0.048264492556435286,
+      "encircledEnergy": 0.0018660047948486636,
+      "rasterCentroidMm": 0.00011527455113302665,
+      "rasterCovarianceMm2": 0.000672560467153166
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.5,
+    "rays": 262144,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0004309190206716272,
+      "centroidMm": 0.00022895066254768892,
+      "covarianceMm2": 0.0002296252233774665,
+      "aspectAbsolute": 0.0012600101292625787,
+      "orientationDeg": 0.01799137493214431,
+      "mapTotalVariation": 0.14602014414575187,
+      "encircledEnergy": 0.0011281094729355123,
+      "rasterCentroidMm": 0.0000029819932070296318,
+      "rasterCovarianceMm2": 0.0000359341124450685
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.5,
+    "rays": 262144,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.0004309190206716272,
+      "centroidMm": 0.00022895066254768892,
+      "covarianceMm2": 0.0002296252233774665,
+      "aspectAbsolute": 0.0012600101292625787,
+      "orientationDeg": 0.01799137493214431,
+      "mapTotalVariation": 0.018745268422228293,
+      "encircledEnergy": 0.0006709667996890878,
+      "rasterCentroidMm": 0.00004783348214942862,
+      "rasterCovarianceMm2": 0.0006502614084399061
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.75,
+    "rays": 16384,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "centroidMm_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0035587188610996952,
+      "centroidMm": 0.0034544689953097674,
+      "covarianceMm2": 0.0008949991791111223,
+      "aspectAbsolute": 0.004500765761464409,
+      "orientationDeg": 0.0120931895823162,
+      "mapTotalVariation": 0.6234875444839677,
+      "encircledEnergy": 0.0072801220131671895,
+      "rasterCentroidMm": 0.00007115337720087211,
+      "rasterCovarianceMm2": 0.0001313610020596545
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.75,
+    "rays": 16384,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "centroidMm_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0035587188610996952,
+      "centroidMm": 0.0034544689953097674,
+      "covarianceMm2": 0.0008949991791111223,
+      "aspectAbsolute": 0.004500765761464409,
+      "orientationDeg": 0.0120931895823162,
+      "mapTotalVariation": 0.1413929842399575,
+      "encircledEnergy": 0.0074902558887489645,
+      "rasterCentroidMm": 0.00032685565627232904,
+      "rasterCovarianceMm2": 0.0006023511425390926
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.75,
+    "rays": 65536,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.001009321379432934,
+      "centroidMm": 0.0011318983249921644,
+      "covarianceMm2": 0.00013095062224881965,
+      "aspectAbsolute": 0.00093479717947198,
+      "orientationDeg": 0.06309566616661044,
+      "mapTotalVariation": 0.3745808492061213,
+      "encircledEnergy": 0.002309966250716,
+      "rasterCentroidMm": 0.00002410391134510803,
+      "rasterCovarianceMm2": 0.00004373909326835235
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.75,
+    "rays": 65536,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.001009321379432934,
+      "centroidMm": 0.0011318983249921644,
+      "covarianceMm2": 0.00013095062224881965,
+      "aspectAbsolute": 0.00093479717947198,
+      "orientationDeg": 0.06309566616661044,
+      "mapTotalVariation": 0.05454609096964004,
+      "encircledEnergy": 0.0017341509042006487,
+      "rasterCentroidMm": 0.00010005932342771473,
+      "rasterCovarianceMm2": 0.0004745762267860665
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.75,
+    "rays": 262144,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00026710194468392874,
+      "centroidMm": 0.0002439356591530384,
+      "covarianceMm2": 0.00015434126025329342,
+      "aspectAbsolute": 0.000891190386839158,
+      "orientationDeg": 0.05350318804335075,
+      "mapTotalVariation": 0.17321252794051367,
+      "encircledEnergy": 0.0011519380330463624,
+      "rasterCentroidMm": 0.000013916697792382138,
+      "rasterCovarianceMm2": 0.00003649296424468318
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.75,
+    "rays": 262144,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.00026710194468392874,
+      "centroidMm": 0.0002439356591530384,
+      "covarianceMm2": 0.00015434126025329342,
+      "aspectAbsolute": 0.000891190386839158,
+      "orientationDeg": 0.05350318804335075,
+      "mapTotalVariation": 0.02164057792813768,
+      "encircledEnergy": 0.000883535705608729,
+      "rasterCentroidMm": 0.000029090828112643408,
+      "rasterCovarianceMm2": 0.0005485984216744011
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.9,
+    "rays": 16384,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met",
+        "encircledEnergy_tolerance_not_met",
+        "low_effective_sample_count"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.005512039454539162,
+      "centroidMm": 0.001218289214520496,
+      "covarianceMm2": 0.000861153495618508,
+      "aspectAbsolute": 0.0041472177073018646,
+      "orientationDeg": 0.18532820792254512,
+      "mapTotalVariation": 0.6396802522884276,
+      "encircledEnergy": 0.010763760887880114,
+      "rasterCentroidMm": 0.000035602137952395196,
+      "rasterCovarianceMm2": 0.00005995589785767752
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.9,
+    "rays": 16384,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met",
+        "low_effective_sample_count"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.005512039454539162,
+      "centroidMm": 0.001218289214520496,
+      "covarianceMm2": 0.000861153495618508,
+      "aspectAbsolute": 0.0041472177073018646,
+      "orientationDeg": 0.18532820792254512,
+      "mapTotalVariation": 0.16027194939606296,
+      "encircledEnergy": 0.0063420781908288815,
+      "rasterCentroidMm": 0.0000626601991875475,
+      "rasterCovarianceMm2": 0.00040650011329387836
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.9,
+    "rays": 65536,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0007257947449321845,
+      "centroidMm": 0.0006047266392847916,
+      "covarianceMm2": 0.0008270920125253989,
+      "aspectAbsolute": 0.008030927421764478,
+      "orientationDeg": 0.1528688624932073,
+      "mapTotalVariation": 0.40843929789223427,
+      "encircledEnergy": 0.004670858715384862,
+      "rasterCentroidMm": 0.00002406795502807313,
+      "rasterCovarianceMm2": 0.00002183323812454674
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.9,
+    "rays": 65536,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0007257947449321845,
+      "centroidMm": 0.0006047266392847916,
+      "covarianceMm2": 0.0008270920125253989,
+      "aspectAbsolute": 0.008030927421764478,
+      "orientationDeg": 0.1528688624932073,
+      "mapTotalVariation": 0.06753980174580276,
+      "encircledEnergy": 0.004698820868696274,
+      "rasterCentroidMm": 0.00019544746821686942,
+      "rasterCovarianceMm2": 0.00037000452736796197
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.9,
+    "rays": 262144,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0004901515847659991,
+      "centroidMm": 0.00019484225337862426,
+      "covarianceMm2": 0.00017334851260872308,
+      "aspectAbsolute": 0.0007805339472886086,
+      "orientationDeg": 0.05483472481055429,
+      "mapTotalVariation": 0.2009724068477606,
+      "encircledEnergy": 0.001162670873831373,
+      "rasterCentroidMm": 7.695997954471068e-7,
+      "rasterCovarianceMm2": 0.000011293621480126803
+    }
+  },
+  {
+    "seed": 7,
+    "field": 0.9,
+    "rays": 262144,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.0004901515847659991,
+      "centroidMm": 0.00019484225337862426,
+      "covarianceMm2": 0.00017334851260872308,
+      "aspectAbsolute": 0.0007805339472886086,
+      "orientationDeg": 0.05483472481055429,
+      "mapTotalVariation": 0.0264851244753454,
+      "encircledEnergy": 0.0012826598907166586,
+      "rasterCentroidMm": 0.00005922111365208593,
+      "rasterCovarianceMm2": 0.0004355252828864842
+    }
+  },
+  {
+    "seed": 7,
+    "field": 1,
+    "rays": 16384,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met",
+        "low_effective_sample_count"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0020993701889409407,
+      "centroidMm": 0.0009791084825856444,
+      "covarianceMm2": 0.0006862323422057726,
+      "aspectAbsolute": 0.008906331760096808,
+      "orientationDeg": 0.08263581154852773,
+      "mapTotalVariation": 0.6511487647674676,
+      "encircledEnergy": 0.006659292534819117,
+      "rasterCentroidMm": 0.00016444103942880872,
+      "rasterCovarianceMm2": 0.00010122251790400938
+    }
+  },
+  {
+    "seed": 7,
+    "field": 1,
+    "rays": 16384,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met",
+        "low_effective_sample_count"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0020993701889409407,
+      "centroidMm": 0.0009791084825856444,
+      "covarianceMm2": 0.0006862323422057726,
+      "aspectAbsolute": 0.008906331760096808,
+      "orientationDeg": 0.08263581154852773,
+      "mapTotalVariation": 0.17925716254267393,
+      "encircledEnergy": 0.00851133159351014,
+      "rasterCentroidMm": 0.0004035836613383026,
+      "rasterCovarianceMm2": 0.0003063217831311138
+    }
+  },
+  {
+    "seed": 7,
+    "field": 1,
+    "rays": 65536,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0020159523181620454,
+      "centroidMm": 0.00023778742795244057,
+      "covarianceMm2": 0.00021127935842762957,
+      "aspectAbsolute": 0.002392289384862911,
+      "orientationDeg": 0.07801231854951851,
+      "mapTotalVariation": 0.4494585842846334,
+      "encircledEnergy": 0.002859239519694412,
+      "rasterCentroidMm": 0.000033675915002362444,
+      "rasterCovarianceMm2": 0.000049723166373832894
+    }
+  },
+  {
+    "seed": 7,
+    "field": 1,
+    "rays": 65536,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0020159523181620454,
+      "centroidMm": 0.00023778742795244057,
+      "covarianceMm2": 0.00021127935842762957,
+      "aspectAbsolute": 0.002392289384862911,
+      "orientationDeg": 0.07801231854951851,
+      "mapTotalVariation": 0.07268054924043121,
+      "encircledEnergy": 0.0028237562565019414,
+      "rasterCentroidMm": 0.00006255922242814904,
+      "rasterCovarianceMm2": 0.00043424393465610334
+    }
+  },
+  {
+    "seed": 7,
+    "field": 1,
+    "rays": 262144,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0014441381120245216,
+      "centroidMm": 0.0005616894170863418,
+      "covarianceMm2": 0.00017210233675607478,
+      "aspectAbsolute": 0.0009388890803057048,
+      "orientationDeg": 0.01354188245065302,
+      "mapTotalVariation": 0.22935169545983322,
+      "encircledEnergy": 0.0012867545714786988,
+      "rasterCentroidMm": 0.000017426575286805246,
+      "rasterCovarianceMm2": 0.000011506476088288253
+    }
+  },
+  {
+    "seed": 7,
+    "field": 1,
+    "rays": 262144,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0014441381120245216,
+      "centroidMm": 0.0005616894170863418,
+      "covarianceMm2": 0.00017210233675607478,
+      "aspectAbsolute": 0.0009388890803057048,
+      "orientationDeg": 0.01354188245065302,
+      "mapTotalVariation": 0.031061109473064116,
+      "encircledEnergy": 0.0012804486432582696,
+      "rasterCentroidMm": 0.0000826996608154218,
+      "rasterCovarianceMm2": 0.00041639759661260545
+    }
+  },
+  {
+    "seed": 7,
+    "field": 1,
+    "rays": 1048576,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00009298509457797875,
+      "centroidMm": 0.000041435512425636034,
+      "covarianceMm2": 0.000003931747870417057,
+      "aspectAbsolute": 0.00006215220200611604,
+      "orientationDeg": 0.0003784021227986045,
+      "mapTotalVariation": 0.06343320320118398,
+      "encircledEnergy": 0.0002951068633378906,
+      "rasterCentroidMm": 0.000008603005937857233,
+      "rasterCovarianceMm2": 0.000018008274334624375
+    }
+  },
+  {
+    "seed": 7,
+    "field": 1,
+    "rays": 1048576,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.00009298509457797875,
+      "centroidMm": 0.000041435512425636034,
+      "covarianceMm2": 0.000003931747870417057,
+      "aspectAbsolute": 0.00006215220200611604,
+      "orientationDeg": 0.0003784021227986045,
+      "mapTotalVariation": 0.008423339032175712,
+      "encircledEnergy": 0.00033141075392256747,
+      "rasterCentroidMm": 0.0000513853944177356,
+      "rasterCovarianceMm2": 0.0004366753213671526
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0,
+    "rays": 16384,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00013787398310771356,
+      "centroidMm": 0.0007805514299220259,
+      "covarianceMm2": 0.00043836913596112526,
+      "aspectAbsolute": 0.00005737630852187259,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.585550730515355,
+      "encircledEnergy": 0.0018644547411288404,
+      "rasterCentroidMm": 0.00008267866379515332,
+      "rasterCovarianceMm2": 0.000023547433312276587
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0,
+    "rays": 16384,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00013787398310771356,
+      "centroidMm": 0.0007805514299220259,
+      "covarianceMm2": 0.00043836913596112526,
+      "aspectAbsolute": 0.00005737630852187259,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.09811616077003806,
+      "encircledEnergy": 0.0047846758960874425,
+      "rasterCentroidMm": 0.00039309166437928144,
+      "rasterCovarianceMm2": 0.0009018419309647641
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0,
+    "rays": 65536,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00031031272655591583,
+      "centroidMm": 0.0002720193130936388,
+      "covarianceMm2": 0.00020198787686215303,
+      "aspectAbsolute": 0.0007710074844364811,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.26699575176709756,
+      "encircledEnergy": 0.0013191844321999158,
+      "rasterCentroidMm": 0.000029754750554471486,
+      "rasterCovarianceMm2": 0.00005558348553193121
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0,
+    "rays": 65536,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00031031272655591583,
+      "centroidMm": 0.0002720193130936388,
+      "covarianceMm2": 0.00020198787686215303,
+      "aspectAbsolute": 0.0007710074844364811,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.04276773661704284,
+      "encircledEnergy": 0.0016219291348534837,
+      "rasterCentroidMm": 0.0001098589249416556,
+      "rasterCovarianceMm2": 0.0008060674910761456
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0,
+    "rays": 262144,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00009480879041653018,
+      "centroidMm": 0.00004184234085643919,
+      "covarianceMm2": 0.000033100657575877476,
+      "aspectAbsolute": 0.00008229117265678987,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.1132294932376701,
+      "encircledEnergy": 0.0007996689318446881,
+      "rasterCentroidMm": 0.000010864974795218516,
+      "rasterCovarianceMm2": 0.000038183383912926416
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0,
+    "rays": 262144,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.00009480879041653018,
+      "centroidMm": 0.00004184234085643919,
+      "covarianceMm2": 0.000033100657575877476,
+      "aspectAbsolute": 0.00008229117265678987,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.01699589179462304,
+      "encircledEnergy": 0.0006201686958471342,
+      "rasterCentroidMm": 0.00005292159414993397,
+      "rasterCovarianceMm2": 0.0008858094902846614
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0,
+    "rays": 1048576,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0000021547310017857632,
+      "centroidMm": 0.000014634899781369212,
+      "covarianceMm2": 0.000014481138277400163,
+      "aspectAbsolute": 0.000037438409896006775,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.03397069621722368,
+      "encircledEnergy": 0.0001365578458730754,
+      "rasterCentroidMm": 0.000010506939230897054,
+      "rasterCovarianceMm2": 0.000030344263847903452
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0,
+    "rays": 1048576,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.0000021547310017857632,
+      "centroidMm": 0.000014634899781369212,
+      "covarianceMm2": 0.000014481138277400163,
+      "aspectAbsolute": 0.000037438409896006775,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.0039292401549797205,
+      "encircledEnergy": 0.00018232074338231374,
+      "rasterCentroidMm": 0.000014163883836750557,
+      "rasterCovarianceMm2": 0.0008839741359317754
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.5,
+    "rays": 16384,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "orientationDeg_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0005589714923277828,
+      "centroidMm": 0.001018011546475961,
+      "covarianceMm2": 0.0006515396858320366,
+      "aspectAbsolute": 0.00022814178709817945,
+      "orientationDeg": 0.3727182277201422,
+      "mapTotalVariation": 0.614122929544155,
+      "encircledEnergy": 0.00578479222386441,
+      "rasterCentroidMm": 0.0001365442473453271,
+      "rasterCovarianceMm2": 0.00005683875422793361
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.5,
+    "rays": 16384,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "orientationDeg_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0005589714923277828,
+      "centroidMm": 0.001018011546475961,
+      "covarianceMm2": 0.0006515396858320366,
+      "aspectAbsolute": 0.00022814178709817945,
+      "orientationDeg": 0.3727182277201422,
+      "mapTotalVariation": 0.13248416351645706,
+      "encircledEnergy": 0.005756864490850666,
+      "rasterCentroidMm": 0.0003447976585455592,
+      "rasterCovarianceMm2": 0.0006513469193241972
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.5,
+    "rays": 65536,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00009317059542785903,
+      "centroidMm": 0.0008589603096504916,
+      "covarianceMm2": 0.0002913956823966668,
+      "aspectAbsolute": 0.0008172800461527796,
+      "orientationDeg": 0.13480838621987346,
+      "mapTotalVariation": 0.3360403930899803,
+      "encircledEnergy": 0.002316288357057217,
+      "rasterCentroidMm": 0.00004526366396362391,
+      "rasterCovarianceMm2": 0.00003763360568106999
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.5,
+    "rays": 65536,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00009317059542785903,
+      "centroidMm": 0.0008589603096504916,
+      "covarianceMm2": 0.0002913956823966668,
+      "aspectAbsolute": 0.0008172800461527796,
+      "orientationDeg": 0.13480838621987346,
+      "mapTotalVariation": 0.04989242849772956,
+      "encircledEnergy": 0.002211061309652651,
+      "rasterCentroidMm": 0.00011212066893762085,
+      "rasterCovarianceMm2": 0.0006270056681660363
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.5,
+    "rays": 262144,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00018637591874096727,
+      "centroidMm": 0.00004604430460286579,
+      "covarianceMm2": 0.00008334506893586946,
+      "aspectAbsolute": 0.00016043246147123824,
+      "orientationDeg": 0.006515490536969537,
+      "mapTotalVariation": 0.14328087544900578,
+      "encircledEnergy": 0.0015672505758346222,
+      "rasterCentroidMm": 0.000007765998692121912,
+      "rasterCovarianceMm2": 0.000035476992771898974
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.5,
+    "rays": 262144,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.00018637591874096727,
+      "centroidMm": 0.00004604430460286579,
+      "covarianceMm2": 0.00008334506893586946,
+      "aspectAbsolute": 0.00016043246147123824,
+      "orientationDeg": 0.006515490536969537,
+      "mapTotalVariation": 0.018349210102887117,
+      "encircledEnergy": 0.0006848876594628406,
+      "rasterCentroidMm": 0.000058151667714057,
+      "rasterCovarianceMm2": 0.0006543982964133943
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.75,
+    "rays": 16384,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "covarianceMm2_tolerance_not_met",
+        "aspectAbsolute_tolerance_not_met",
+        "orientationDeg_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.008807426803032918,
+      "centroidMm": 0.0014503344257885686,
+      "covarianceMm2": 0.0023198923280983233,
+      "aspectAbsolute": 0.0201806625290748,
+      "orientationDeg": 0.2628777504585855,
+      "mapTotalVariation": 0.6334121535950294,
+      "encircledEnergy": 0.008922215811967227,
+      "rasterCentroidMm": 0.00003317633775345996,
+      "rasterCovarianceMm2": 0.00015642880167976436
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.75,
+    "rays": 16384,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "covarianceMm2_tolerance_not_met",
+        "aspectAbsolute_tolerance_not_met",
+        "orientationDeg_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met",
+        "encircledEnergy_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.008807426803032918,
+      "centroidMm": 0.0014503344257885686,
+      "covarianceMm2": 0.0023198923280983233,
+      "aspectAbsolute": 0.0201806625290748,
+      "orientationDeg": 0.2628777504585855,
+      "mapTotalVariation": 0.15000339565095802,
+      "encircledEnergy": 0.01022239570143979,
+      "rasterCentroidMm": 0.0002801402260868002,
+      "rasterCovarianceMm2": 0.0008267411232604216
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.75,
+    "rays": 65536,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0018414018417688889,
+      "centroidMm": 0.0006956958263337754,
+      "covarianceMm2": 0.00029653666796199823,
+      "aspectAbsolute": 0.002416054655766109,
+      "orientationDeg": 0.04148589205487241,
+      "mapTotalVariation": 0.3845463555532622,
+      "encircledEnergy": 0.0026867038532977228,
+      "rasterCentroidMm": 0.000053002289565284855,
+      "rasterCovarianceMm2": 0.00005475370850349659
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.75,
+    "rays": 65536,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0018414018417688889,
+      "centroidMm": 0.0006956958263337754,
+      "covarianceMm2": 0.00029653666796199823,
+      "aspectAbsolute": 0.002416054655766109,
+      "orientationDeg": 0.04148589205487241,
+      "mapTotalVariation": 0.05754033276051774,
+      "encircledEnergy": 0.0019917896137425506,
+      "rasterCentroidMm": 0.000205419539065943,
+      "rasterCovarianceMm2": 0.0006032865277067756
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.75,
+    "rays": 262144,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0004601386360928083,
+      "centroidMm": 0.0002627359268903007,
+      "covarianceMm2": 0.0001928660549675651,
+      "aspectAbsolute": 0.0017849625355148557,
+      "orientationDeg": 0.016793760255559675,
+      "mapTotalVariation": 0.17138095069252288,
+      "encircledEnergy": 0.0011622303920779675,
+      "rasterCentroidMm": 0.000021478676114128348,
+      "rasterCovarianceMm2": 0.00001311549505247922
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.75,
+    "rays": 262144,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.0004601386360928083,
+      "centroidMm": 0.0002627359268903007,
+      "covarianceMm2": 0.0001928660549675651,
+      "aspectAbsolute": 0.0017849625355148557,
+      "orientationDeg": 0.016793760255559675,
+      "mapTotalVariation": 0.02431219982094954,
+      "encircledEnergy": 0.0009138268575044073,
+      "rasterCentroidMm": 0.00011889818524046802,
+      "rasterCovarianceMm2": 0.0005278625623157673
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.9,
+    "rays": 16384,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "centroidMm_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met",
+        "low_effective_sample_count"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.004067402672805538,
+      "centroidMm": 0.005072038357264219,
+      "covarianceMm2": 0.0005013264607919288,
+      "aspectAbsolute": 0.009644893060978488,
+      "orientationDeg": 0.12166301684380443,
+      "mapTotalVariation": 0.6385822196397247,
+      "encircledEnergy": 0.006541473743580439,
+      "rasterCentroidMm": 0.00014581013308401225,
+      "rasterCovarianceMm2": 0.00008697471362009712
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.9,
+    "rays": 16384,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "centroidMm_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met",
+        "low_effective_sample_count"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.004067402672805538,
+      "centroidMm": 0.005072038357264219,
+      "covarianceMm2": 0.0005013264607919288,
+      "aspectAbsolute": 0.009644893060978488,
+      "orientationDeg": 0.12166301684380443,
+      "mapTotalVariation": 0.16824395195053451,
+      "encircledEnergy": 0.004812539451896941,
+      "rasterCentroidMm": 0.00038173428058918546,
+      "rasterCovarianceMm2": 0.000592820448156367
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.9,
+    "rays": 65536,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00043598314167224135,
+      "centroidMm": 0.0014317365241467428,
+      "covarianceMm2": 0.00030336582571788284,
+      "aspectAbsolute": 0.002592202135451638,
+      "orientationDeg": 0.08324729677109843,
+      "mapTotalVariation": 0.4084386424449289,
+      "encircledEnergy": 0.002709504761756021,
+      "rasterCentroidMm": 0.000046427298880047374,
+      "rasterCovarianceMm2": 0.00005760078151059722
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.9,
+    "rays": 65536,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00043598314167224135,
+      "centroidMm": 0.0014317365241467428,
+      "covarianceMm2": 0.00030336582571788284,
+      "aspectAbsolute": 0.002592202135451638,
+      "orientationDeg": 0.08324729677109843,
+      "mapTotalVariation": 0.06777333875687042,
+      "encircledEnergy": 0.002830301563238158,
+      "rasterCentroidMm": 0.00010205866526469265,
+      "rasterCovarianceMm2": 0.0003739922737216739
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.9,
+    "rays": 262144,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0007261109489045672,
+      "centroidMm": 0.00047783785791288835,
+      "covarianceMm2": 0.00003121456757549518,
+      "aspectAbsolute": 0.0006538705898635477,
+      "orientationDeg": 0.002189586110638686,
+      "mapTotalVariation": 0.2030424966853767,
+      "encircledEnergy": 0.0008486929563968348,
+      "rasterCentroidMm": 0.000021724353416630038,
+      "rasterCovarianceMm2": 0.00001664683050568716
+    }
+  },
+  {
+    "seed": 42,
+    "field": 0.9,
+    "rays": 262144,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.0007261109489045672,
+      "centroidMm": 0.00047783785791288835,
+      "covarianceMm2": 0.00003121456757549518,
+      "aspectAbsolute": 0.0006538705898635477,
+      "orientationDeg": 0.002189586110638686,
+      "mapTotalVariation": 0.02794297010001366,
+      "encircledEnergy": 0.0009230451980854482,
+      "rasterCentroidMm": 0.000021431373696145783,
+      "rasterCovarianceMm2": 0.00046294599006596604
+    }
+  },
+  {
+    "seed": 42,
+    "field": 1,
+    "rays": 16384,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "energyRelative_tolerance_not_met",
+        "covarianceMm2_tolerance_not_met",
+        "orientationDeg_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met",
+        "encircledEnergy_tolerance_not_met",
+        "low_effective_sample_count"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.011220196353433796,
+      "centroidMm": 0.0011657749492872682,
+      "covarianceMm2": 0.0013996678741729496,
+      "aspectAbsolute": 0.005075432876061825,
+      "orientationDeg": 0.39384487832096227,
+      "mapTotalVariation": 0.6504048421910928,
+      "encircledEnergy": 0.010649239553181533,
+      "rasterCentroidMm": 0.00018073274616625667,
+      "rasterCovarianceMm2": 0.00009860309578998971
+    }
+  },
+  {
+    "seed": 42,
+    "field": 1,
+    "rays": 16384,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "energyRelative_tolerance_not_met",
+        "covarianceMm2_tolerance_not_met",
+        "orientationDeg_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met",
+        "encircledEnergy_tolerance_not_met",
+        "low_effective_sample_count"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.011220196353433796,
+      "centroidMm": 0.0011657749492872682,
+      "covarianceMm2": 0.0013996678741729496,
+      "aspectAbsolute": 0.005075432876061825,
+      "orientationDeg": 0.39384487832096227,
+      "mapTotalVariation": 0.19428545850615359,
+      "encircledEnergy": 0.011127192066287261,
+      "rasterCentroidMm": 0.00015790151732275604,
+      "rasterCovarianceMm2": 0.0004634330795125208
+    }
+  },
+  {
+    "seed": 42,
+    "field": 1,
+    "rays": 65536,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0016627286253697625,
+      "centroidMm": 0.0008034721296610314,
+      "covarianceMm2": 0.00019299008861900502,
+      "aspectAbsolute": 0.0030714803894025255,
+      "orientationDeg": 0.013409931607306191,
+      "mapTotalVariation": 0.45208838936249773,
+      "encircledEnergy": 0.004665446898777126,
+      "rasterCentroidMm": 0.000024420578373707258,
+      "rasterCovarianceMm2": 0.000012949046482024773
+    }
+  },
+  {
+    "seed": 42,
+    "field": 1,
+    "rays": 65536,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0016627286253697625,
+      "centroidMm": 0.0008034721296610314,
+      "covarianceMm2": 0.00019299008861900502,
+      "aspectAbsolute": 0.0030714803894025255,
+      "orientationDeg": 0.013409931607306191,
+      "mapTotalVariation": 0.07733949550601421,
+      "encircledEnergy": 0.004144731892375186,
+      "rasterCentroidMm": 0.00011900571337974952,
+      "rasterCovarianceMm2": 0.00039991919939147413
+    }
+  },
+  {
+    "seed": 42,
+    "field": 1,
+    "rays": 262144,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.000021878486978801705,
+      "centroidMm": 0.00013138644066046368,
+      "covarianceMm2": 0.00005150113944618617,
+      "aspectAbsolute": 0.0007541323375916953,
+      "orientationDeg": 0.01644025320754139,
+      "mapTotalVariation": 0.22914071276830875,
+      "encircledEnergy": 0.0012149519903013606,
+      "rasterCentroidMm": 0.000006544623913029568,
+      "rasterCovarianceMm2": 0.000023036465525150263
+    }
+  },
+  {
+    "seed": 42,
+    "field": 1,
+    "rays": 262144,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.000021878486978801705,
+      "centroidMm": 0.00013138644066046368,
+      "covarianceMm2": 0.00005150113944618617,
+      "aspectAbsolute": 0.0007541323375916953,
+      "orientationDeg": 0.01644025320754139,
+      "mapTotalVariation": 0.0315819280052867,
+      "encircledEnergy": 0.0008554972772341074,
+      "rasterCentroidMm": 0.00005836657385316357,
+      "rasterCovarianceMm2": 0.00043939889045271907
+    }
+  },
+  {
+    "seed": 42,
+    "field": 1,
+    "rays": 1048576,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.000043755058720120614,
+      "centroidMm": 0.00005073138629008156,
+      "covarianceMm2": 0.00002827584924761095,
+      "aspectAbsolute": 0.00042296916782369465,
+      "orientationDeg": 0.0023195127856467934,
+      "mapTotalVariation": 0.06290267399025262,
+      "encircledEnergy": 0.0003354359888613212,
+      "rasterCentroidMm": 0.000004306305239509811,
+      "rasterCovarianceMm2": 0.000020163979354781425
+    }
+  },
+  {
+    "seed": 42,
+    "field": 1,
+    "rays": 1048576,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.000043755058720120614,
+      "centroidMm": 0.00005073138629008156,
+      "covarianceMm2": 0.00002827584924761095,
+      "aspectAbsolute": 0.00042296916782369465,
+      "orientationDeg": 0.0023195127856467934,
+      "mapTotalVariation": 0.008456237169743457,
+      "encircledEnergy": 0.000406204821556011,
+      "rasterCentroidMm": 0.000056593263689563855,
+      "rasterCovarianceMm2": 0.000435172716245269
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0,
+    "rays": 16384,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0005515719800717778,
+      "centroidMm": 0.0004322413176897397,
+      "covarianceMm2": 0.0004544580745749724,
+      "aspectAbsolute": 0.0007202740778113892,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.5838389409818059,
+      "encircledEnergy": 0.002072352119636911,
+      "rasterCentroidMm": 0.00008807877080825439,
+      "rasterCovarianceMm2": 0.000052776621227490494
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0,
+    "rays": 16384,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0005515719800717778,
+      "centroidMm": 0.0004322413176897397,
+      "covarianceMm2": 0.0004544580745749724,
+      "aspectAbsolute": 0.0007202740778113892,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.09811467096235295,
+      "encircledEnergy": 0.004309079994924692,
+      "rasterCentroidMm": 0.00017172673086001512,
+      "rasterCovarianceMm2": 0.000814512674983503
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0,
+    "rays": 65536,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00010343044331331315,
+      "centroidMm": 0.00037184934497013145,
+      "covarianceMm2": 0.0001461879986462966,
+      "aspectAbsolute": 0.00041098407060946585,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.2678127513439197,
+      "encircledEnergy": 0.001743508474865818,
+      "rasterCentroidMm": 0.0000992227232288113,
+      "rasterCovarianceMm2": 0.00007659831799466943
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0,
+    "rays": 65536,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00010343044331331315,
+      "centroidMm": 0.00037184934497013145,
+      "covarianceMm2": 0.0001461879986462966,
+      "aspectAbsolute": 0.00041098407060946585,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.04014635341130772,
+      "encircledEnergy": 0.002221425010832445,
+      "rasterCentroidMm": 0.00002537088074762782,
+      "rasterCovarianceMm2": 0.0009300434172141436
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0,
+    "rays": 262144,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.000008619131799552068,
+      "centroidMm": 0.00002757601677788012,
+      "covarianceMm2": 0.000053007657055526445,
+      "aspectAbsolute": 0.00012290159580063964,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.1168897223087865,
+      "encircledEnergy": 0.0005867209629710768,
+      "rasterCentroidMm": 0.000003744282956827643,
+      "rasterCovarianceMm2": 0.00003453981970469311
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0,
+    "rays": 262144,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.000008619131799552068,
+      "centroidMm": 0.00002757601677788012,
+      "covarianceMm2": 0.000053007657055526445,
+      "aspectAbsolute": 0.00012290159580063964,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.016648263218479644,
+      "encircledEnergy": 0.0004853982797683454,
+      "rasterCentroidMm": 0.000036213686978346226,
+      "rasterCovarianceMm2": 0.0008736884683456236
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0,
+    "rays": 1048576,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.000010773786008685623,
+      "centroidMm": 0.000012025413025732955,
+      "covarianceMm2": 0.000015546325933590843,
+      "aspectAbsolute": 0.000041119550332258115,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.034279690604566974,
+      "encircledEnergy": 0.000366398855695671,
+      "rasterCentroidMm": 0.000007416958545278673,
+      "rasterCovarianceMm2": 0.00004336693041318007
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0,
+    "rays": 1048576,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.000010773786008685623,
+      "centroidMm": 0.000012025413025732955,
+      "covarianceMm2": 0.000015546325933590843,
+      "aspectAbsolute": 0.000041119550332258115,
+      "orientationDeg": null,
+      "mapTotalVariation": 0.004789264549046773,
+      "encircledEnergy": 0.000253863512625907,
+      "rasterCentroidMm": 0.000005269923026012419,
+      "rasterCovarianceMm2": 0.000891239584760728
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.5,
+    "rays": 16384,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "covarianceMm2_tolerance_not_met",
+        "orientationDeg_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.002605135839352623,
+      "centroidMm": 0.0017859487903546523,
+      "covarianceMm2": 0.001030351330795598,
+      "aspectAbsolute": 0.000568002376292398,
+      "orientationDeg": 0.45312371105549687,
+      "mapTotalVariation": 0.6226313336311673,
+      "encircledEnergy": 0.0038617015192241727,
+      "rasterCentroidMm": 0.00015057606801072154,
+      "rasterCovarianceMm2": 0.00015489305085747418
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.5,
+    "rays": 16384,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "covarianceMm2_tolerance_not_met",
+        "orientationDeg_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.002605135839352623,
+      "centroidMm": 0.0017859487903546523,
+      "covarianceMm2": 0.001030351330795598,
+      "aspectAbsolute": 0.000568002376292398,
+      "orientationDeg": 0.45312371105549687,
+      "mapTotalVariation": 0.12399523787025664,
+      "encircledEnergy": 0.00481338148522148,
+      "rasterCentroidMm": 0.00029136943252083825,
+      "rasterCovarianceMm2": 0.0011221814158471066
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.5,
+    "rays": 65536,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "orientationDeg_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.001537529702346071,
+      "centroidMm": 0.0013685590931951097,
+      "covarianceMm2": 0.0005856760220385449,
+      "aspectAbsolute": 0.0018005705774826186,
+      "orientationDeg": 0.2724204226668121,
+      "mapTotalVariation": 0.3297065473768278,
+      "encircledEnergy": 0.0025125764505952164,
+      "rasterCentroidMm": 0.000025780726469193382,
+      "rasterCovarianceMm2": 0.000046487785767296286
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.5,
+    "rays": 65536,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "orientationDeg_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.001537529702346071,
+      "centroidMm": 0.0013685590931951097,
+      "covarianceMm2": 0.0005856760220385449,
+      "aspectAbsolute": 0.0018005705774826186,
+      "orientationDeg": 0.2724204226668121,
+      "mapTotalVariation": 0.051235661769543056,
+      "encircledEnergy": 0.0023363529461649657,
+      "rasterCentroidMm": 0.00014192542427604593,
+      "rasterCovarianceMm2": 0.0006985057931832017
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.5,
+    "rays": 262144,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00009317493743280918,
+      "centroidMm": 0.0002524999420909779,
+      "covarianceMm2": 0.00004920959489998489,
+      "aspectAbsolute": 0.0003096925534056272,
+      "orientationDeg": 0.002267677821649272,
+      "mapTotalVariation": 0.1433086456436092,
+      "encircledEnergy": 0.0005213811195369233,
+      "rasterCentroidMm": 0.000025643647995288177,
+      "rasterCovarianceMm2": 0.00003564262982341804
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.5,
+    "rays": 262144,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.00009317493743280918,
+      "centroidMm": 0.0002524999420909779,
+      "covarianceMm2": 0.00004920959489998489,
+      "aspectAbsolute": 0.0003096925534056272,
+      "orientationDeg": 0.002267677821649272,
+      "mapTotalVariation": 0.021236286686423123,
+      "encircledEnergy": 0.0007821481929477514,
+      "rasterCentroidMm": 0.000057827641846586175,
+      "rasterCovarianceMm2": 0.0007033218942038566
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.75,
+    "rays": 16384,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "covarianceMm2_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.004038964124385113,
+      "centroidMm": 0.0017971203354409937,
+      "covarianceMm2": 0.001591742247552791,
+      "aspectAbsolute": 0.008378046630834968,
+      "orientationDeg": 0.1629822037866333,
+      "mapTotalVariation": 0.6284075925996497,
+      "encircledEnergy": 0.005401457073942906,
+      "rasterCentroidMm": 0.00007160854138987816,
+      "rasterCovarianceMm2": 0.00016413739891396606
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.75,
+    "rays": 16384,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "covarianceMm2_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.004038964124385113,
+      "centroidMm": 0.0017971203354409937,
+      "covarianceMm2": 0.001591742247552791,
+      "aspectAbsolute": 0.008378046630834968,
+      "orientationDeg": 0.1629822037866333,
+      "mapTotalVariation": 0.14683547976981187,
+      "encircledEnergy": 0.006677802382669351,
+      "rasterCentroidMm": 0.00020671503445690576,
+      "rasterCovarianceMm2": 0.0006420584717031219
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.75,
+    "rays": 65536,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0010679957283852247,
+      "centroidMm": 0.0003777522883314788,
+      "covarianceMm2": 0.0002950629589765219,
+      "aspectAbsolute": 0.0005641983973447839,
+      "orientationDeg": 0.09430222238276542,
+      "mapTotalVariation": 0.3805459422970944,
+      "encircledEnergy": 0.003106170041633438,
+      "rasterCentroidMm": 0.0000453709377659095,
+      "rasterCovarianceMm2": 0.000040299356795225894
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.75,
+    "rays": 65536,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0010679957283852247,
+      "centroidMm": 0.0003777522883314788,
+      "covarianceMm2": 0.0002950629589765219,
+      "aspectAbsolute": 0.0005641983973447839,
+      "orientationDeg": 0.09430222238276542,
+      "mapTotalVariation": 0.0605478385879276,
+      "encircledEnergy": 0.0017660371268653427,
+      "rasterCentroidMm": 0.000036128664021362056,
+      "rasterCovarianceMm2": 0.000617900072499622
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.75,
+    "rays": 262144,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0006827964961818591,
+      "centroidMm": 0.00020008901599055662,
+      "covarianceMm2": 0.00013329830442870144,
+      "aspectAbsolute": 0.0014499094705688886,
+      "orientationDeg": 0.014532658675406651,
+      "mapTotalVariation": 0.17656438880948977,
+      "encircledEnergy": 0.0007776642777306275,
+      "rasterCentroidMm": 0.0000057544576428369965,
+      "rasterCovarianceMm2": 0.000026879464512130635
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.75,
+    "rays": 262144,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.0006827964961818591,
+      "centroidMm": 0.00020008901599055662,
+      "covarianceMm2": 0.00013329830442870144,
+      "aspectAbsolute": 0.0014499094705688886,
+      "orientationDeg": 0.014532658675406651,
+      "mapTotalVariation": 0.024068868031093264,
+      "encircledEnergy": 0.0010583643380053243,
+      "rasterCentroidMm": 0.000025260172463958952,
+      "rasterCovarianceMm2": 0.0005423273041000876
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.9,
+    "rays": 16384,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "covarianceMm2_tolerance_not_met",
+        "aspectAbsolute_tolerance_not_met",
+        "orientationDeg_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met",
+        "low_effective_sample_count"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.004072134962247076,
+      "centroidMm": 0.0011418722597973385,
+      "covarianceMm2": 0.0015262821907865085,
+      "aspectAbsolute": 0.020684906428740657,
+      "orientationDeg": 0.2517863325112799,
+      "mapTotalVariation": 0.6414084423493968,
+      "encircledEnergy": 0.0073630078119528986,
+      "rasterCentroidMm": 0.0001185559424321525,
+      "rasterCovarianceMm2": 0.00007220283349318457
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.9,
+    "rays": 16384,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "covarianceMm2_tolerance_not_met",
+        "aspectAbsolute_tolerance_not_met",
+        "orientationDeg_tolerance_not_met",
+        "mapTotalVariation_tolerance_not_met",
+        "low_effective_sample_count"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.004072134962247076,
+      "centroidMm": 0.0011418722597973385,
+      "covarianceMm2": 0.0015262821907865085,
+      "aspectAbsolute": 0.020684906428740657,
+      "orientationDeg": 0.2517863325112799,
+      "mapTotalVariation": 0.17318740786128112,
+      "encircledEnergy": 0.007429404980217713,
+      "rasterCentroidMm": 0.00022265209020844168,
+      "rasterCovarianceMm2": 0.00029012738574042685
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.9,
+    "rays": 65536,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0014522218998190388,
+      "centroidMm": 0.0011341631866450541,
+      "covarianceMm2": 0.00041988817406726775,
+      "aspectAbsolute": 0.0003458768195732098,
+      "orientationDeg": 0.18651319123481613,
+      "mapTotalVariation": 0.400430716005369,
+      "encircledEnergy": 0.0028098677423661345,
+      "rasterCentroidMm": 0.000020097432752663735,
+      "rasterCovarianceMm2": 0.000013316083755848807
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.9,
+    "rays": 65536,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0014522218998190388,
+      "centroidMm": 0.0011341631866450541,
+      "covarianceMm2": 0.00041988817406726775,
+      "aspectAbsolute": 0.0003458768195732098,
+      "orientationDeg": 0.18651319123481613,
+      "mapTotalVariation": 0.06464085513313199,
+      "encircledEnergy": 0.002154255872017896,
+      "rasterCentroidMm": 0.00015007006537715029,
+      "rasterCovarianceMm2": 0.00036470342764369224
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.9,
+    "rays": 262144,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00010890478007003393,
+      "centroidMm": 0.00017406114640294845,
+      "covarianceMm2": 0.00022033032849550632,
+      "aspectAbsolute": 0.002838610902234251,
+      "orientationDeg": 0.03846854559535018,
+      "mapTotalVariation": 0.20202535637319918,
+      "encircledEnergy": 0.0012101146250824701,
+      "rasterCentroidMm": 0.000004835566162597615,
+      "rasterCovarianceMm2": 0.000013362700120089777
+    }
+  },
+  {
+    "seed": 123,
+    "field": 0.9,
+    "rays": 262144,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.00010890478007003393,
+      "centroidMm": 0.00017406114640294845,
+      "covarianceMm2": 0.00022033032849550632,
+      "aspectAbsolute": 0.002838610902234251,
+      "orientationDeg": 0.03846854559535018,
+      "mapTotalVariation": 0.026903830119674055,
+      "encircledEnergy": 0.0015407775438796567,
+      "rasterCentroidMm": 0.00006051431102349625,
+      "rasterCovarianceMm2": 0.00045902252451407444
+    }
+  },
+  {
+    "seed": 123,
+    "field": 1,
+    "rays": 16384,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met",
+        "low_effective_sample_count"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.007002801120450549,
+      "centroidMm": 0.001968447701742093,
+      "covarianceMm2": 0.0006161087533927273,
+      "aspectAbsolute": 0.008372365542826499,
+      "orientationDeg": 0.10748866175266159,
+      "mapTotalVariation": 0.6485178215931565,
+      "encircledEnergy": 0.007891056283430009,
+      "rasterCentroidMm": 0.00006062539940465683,
+      "rasterCovarianceMm2": 0.00009327704175744744
+    }
+  },
+  {
+    "seed": 123,
+    "field": 1,
+    "rays": 16384,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met",
+        "low_effective_sample_count"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.007002801120450549,
+      "centroidMm": 0.001968447701742093,
+      "covarianceMm2": 0.0006161087533927273,
+      "aspectAbsolute": 0.008372365542826499,
+      "orientationDeg": 0.10748866175266159,
+      "mapTotalVariation": 0.1733427028669524,
+      "encircledEnergy": 0.007611528617009089,
+      "rasterCentroidMm": 0.00036534986377390055,
+      "rasterCovarianceMm2": 0.0006478358266655548
+    }
+  },
+  {
+    "seed": 123,
+    "field": 1,
+    "rays": 65536,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0006997900631654591,
+      "centroidMm": 0.0006334817084674427,
+      "covarianceMm2": 0.0005199600660275305,
+      "aspectAbsolute": 0.008223448135686207,
+      "orientationDeg": 0.06960827333104191,
+      "mapTotalVariation": 0.4470401526600653,
+      "encircledEnergy": 0.003219377323936623,
+      "rasterCentroidMm": 0.000011618586414741117,
+      "rasterCovarianceMm2": 0.00004764035001653122
+    }
+  },
+  {
+    "seed": 123,
+    "field": 1,
+    "rays": 65536,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.0006997900631654591,
+      "centroidMm": 0.0006334817084674427,
+      "covarianceMm2": 0.0005199600660275305,
+      "aspectAbsolute": 0.008223448135686207,
+      "orientationDeg": 0.06960827333104191,
+      "mapTotalVariation": 0.0715564742341967,
+      "encircledEnergy": 0.0035847089009165556,
+      "rasterCentroidMm": 0.0002411587633410761,
+      "rasterCovarianceMm2": 0.0004507088387614433
+    }
+  },
+  {
+    "seed": 123,
+    "field": 1,
+    "rays": 262144,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00056890289274743,
+      "centroidMm": 0.0006885671256124937,
+      "covarianceMm2": 0.00016327162961668473,
+      "aspectAbsolute": 0.001837285235969821,
+      "orientationDeg": 0.019940951038051935,
+      "mapTotalVariation": 0.22941290887425228,
+      "encircledEnergy": 0.0013429983740782525,
+      "rasterCentroidMm": 0.000015752785706979466,
+      "rasterCovarianceMm2": 0.00002740165951570228
+    }
+  },
+  {
+    "seed": 123,
+    "field": 1,
+    "rays": 262144,
+    "width": 32,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00056890289274743,
+      "centroidMm": 0.0006885671256124937,
+      "covarianceMm2": 0.00016327162961668473,
+      "aspectAbsolute": 0.001837285235969821,
+      "orientationDeg": 0.019940951038051935,
+      "mapTotalVariation": 0.03147424552993622,
+      "encircledEnergy": 0.002040797874064193,
+      "rasterCentroidMm": 0.00007849590665998107,
+      "rasterCovarianceMm2": 0.00044694968515934796
+    }
+  },
+  {
+    "seed": 123,
+    "field": 1,
+    "rays": 1048576,
+    "width": 128,
+    "quality": {
+      "status": "unconverged",
+      "flags": [
+        "mapTotalVariation_tolerance_not_met"
+      ]
+    },
+    "checks": {
+      "energyRelative": 0.00004922955696848704,
+      "centroidMm": 0.0000804168156864904,
+      "covarianceMm2": 0.000010147118971792768,
+      "aspectAbsolute": 0.00019376285361771828,
+      "orientationDeg": 0.001049221370223563,
+      "mapTotalVariation": 0.06326255361308256,
+      "encircledEnergy": 0.0004889595287487225,
+      "rasterCentroidMm": 0.000005885890981716102,
+      "rasterCovarianceMm2": 0.00002275250589170441
+    }
+  },
+  {
+    "seed": 123,
+    "field": 1,
+    "rays": 1048576,
+    "width": 32,
+    "quality": {
+      "status": "valid",
+      "flags": []
+    },
+    "checks": {
+      "energyRelative": 0.00004922955696848704,
+      "centroidMm": 0.0000804168156864904,
+      "covarianceMm2": 0.000010147118971792768,
+      "aspectAbsolute": 0.00019376285361771828,
+      "orientationDeg": 0.001049221370223563,
+      "mapTotalVariation": 0.008970829226210926,
+      "encircledEnergy": 0.0003978952962522264,
+      "rasterCentroidMm": 0.0000580874382514196,
+      "rasterCovarianceMm2": 0.00044949122080689685
+    }
+  }
+]

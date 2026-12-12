@@ -196,3 +196,7 @@ Roadmap: **3A Measurement Reliability (this delivery)** →3B Advanced Bokeh Cha
 Phase 3A completed suite: `npm test` exited 0; all 20 test scripts passed, including existing optical rendering / physical apertures / Bokeh / worker regressions. [Retained test output](phase3a/test-results.txt). [Browser interaction evidence](phase3a/browser-interactions.json), [current Quick parity](phase3a/browser-checks.json), [current Full parity](phase3a/full-browser-parity.json), [browser screenshot](phase3a/browser-full.jpg). Tested Chromium 157; browser memory and independent physical accuracy remain unvalidated. Input ZMX hash rechecked unchanged.
 
 `engine-parity.cjs` compares default engine results against Git commit `6d658169face8d448e499d0d0666c95af49fc5be`. A shallow clone must fetch that baseline commit before running the complete suite; it is not replaced with self-generated expected values.
+
+## Phase 3B.1 response-map foundation
+
+The complete suite passes with two new response foundation/browser-parity scripts. Reproduced prerequisite numeric results exactly (timings excluded); added110 synthetic cases,50 raster cells,68 optical sampling/foreground records and35 rotation records. Relative synthetic energy residual≤6.661e-16. Actual same-source browser/Node raw-cell parity is tested. Native128² map convergence is not claimed;32² centre/corner maps meet the declared criteria at1048576 attempts across seeds7/42/123. [Current report](PHASE_03B1_IMPLEMENTATION.md), [retained tests](phase3b1/test-results.txt). Original ZMX hash unchanged.

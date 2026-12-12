@@ -1,0 +1,2581 @@
+[
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 4096,
+      "pilotAttempts": 4096,
+      "width": 128,
+      "margin": 0.2
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 1813,
+      "sensorContained": 1813,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 1812.9999999999577,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 4096,
+      "executedNewRayAttempts": 8192,
+      "acceptedWork": 3626,
+      "rejectedWork": 4566,
+      "requestedMaximumRayAttempts": 8192
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 24.66654200000005
+  },
+  {
+    "field": "diagonal-0.5",
+    "options": {
+      "field": "diagonal-0.5",
+      "rays": 4096,
+      "pilotAttempts": 4096,
+      "width": 128,
+      "margin": 0.2
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 1341,
+      "sensorContained": 1341,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 1341.0000000000796,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 4096,
+      "executedNewRayAttempts": 8192,
+      "acceptedWork": 2682,
+      "rejectedWork": 5510,
+      "requestedMaximumRayAttempts": 8192
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 13.711916999999971
+  },
+  {
+    "field": "diagonal-0.75",
+    "options": {
+      "field": "diagonal-0.75",
+      "rays": 4096,
+      "pilotAttempts": 4096,
+      "width": 128,
+      "margin": 0.2
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 1041,
+      "sensorContained": 1041,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 1041.0000000000582,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 4096,
+      "executedNewRayAttempts": 8192,
+      "acceptedWork": 2082,
+      "rejectedWork": 6110,
+      "requestedMaximumRayAttempts": 8192
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 11.205082999999945
+  },
+  {
+    "field": "diagonal-0.9",
+    "options": {
+      "field": "diagonal-0.9",
+      "rays": 4096,
+      "pilotAttempts": 4096,
+      "width": 128,
+      "margin": 0.2
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 857,
+      "sensorContained": 857,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 857.0000000000022,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 4096,
+      "executedNewRayAttempts": 8192,
+      "acceptedWork": 1714,
+      "rejectedWork": 6478,
+      "requestedMaximumRayAttempts": 8192
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 10.693125000000009
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 4096,
+      "pilotAttempts": 4096,
+      "width": 128,
+      "margin": 0.2
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 705,
+      "sensorContained": 144,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 704.9999999999769,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 4096,
+      "executedNewRayAttempts": 8192,
+      "acceptedWork": 1410,
+      "rejectedWork": 6782,
+      "requestedMaximumRayAttempts": 8192
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 10.634625000000028
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 4096,
+      "width": 128,
+      "boundsMm": [
+        -1.4356664330647553,
+        -1.439319177932477,
+        1.4353575640371725,
+        1.4379892458365315
+      ]
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 1813,
+      "sensorContained": 1813,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 1812.9999999999577,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 4096,
+      "acceptedWork": 1813,
+      "rejectedWork": 2283,
+      "requestedMaximumRayAttempts": 4096
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 12.897832999999991
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 16384,
+      "width": 128,
+      "boundsMm": [
+        -1.4356664330647553,
+        -1.439319177932477,
+        1.4353575640371725,
+        1.4379892458365315
+      ]
+    },
+    "sampling": {
+      "attempted": 16384,
+      "accepted": 7250,
+      "sensorContained": 7250,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 7249.99999999935,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 16384,
+      "acceptedWork": 7250,
+      "rejectedWork": 9134,
+      "requestedMaximumRayAttempts": 16384
+    },
+    "status": "unconverged",
+    "elapsedMs": 18.69337500000006
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 65536,
+      "width": 128,
+      "boundsMm": [
+        -1.4356664330647553,
+        -1.439319177932477,
+        1.4353575640371725,
+        1.4379892458365315
+      ]
+    },
+    "sampling": {
+      "attempted": 65536,
+      "accepted": 29008,
+      "sensorContained": 29008,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 29007.999999966298,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 65536,
+      "acceptedWork": 29008,
+      "rejectedWork": 36528,
+      "requestedMaximumRayAttempts": 65536
+    },
+    "status": "unconverged",
+    "elapsedMs": 59.449540999999954
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 262144,
+      "width": 128,
+      "boundsMm": [
+        -1.4356664330647553,
+        -1.439319177932477,
+        1.4353575640371725,
+        1.4379892458365315
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 116024,
+      "sensorContained": 116024,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 116024.0000007891,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 116024,
+      "rejectedWork": 146120,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 228.92558299999985
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 1048576,
+      "width": 128,
+      "boundsMm": [
+        -1.4356664330647553,
+        -1.439319177932477,
+        1.4353575640371725,
+        1.4379892458365315
+      ]
+    },
+    "sampling": {
+      "attempted": 1048576,
+      "accepted": 464094,
+      "sensorContained": 464094,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 464093.9999900415,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 1048576,
+      "acceptedWork": 464094,
+      "rejectedWork": 584482,
+      "requestedMaximumRayAttempts": 1048576
+    },
+    "status": "unconverged",
+    "elapsedMs": 914.6319169999997
+  },
+  {
+    "field": "diagonal-0.5",
+    "options": {
+      "field": "diagonal-0.5",
+      "rays": 4096,
+      "width": 128,
+      "boundsMm": [
+        8.004640467277918,
+        5.103178154249538,
+        10.25691519401868,
+        7.576637365438203
+      ]
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 1343,
+      "sensorContained": 1343,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 1343.0000000000798,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 4096,
+      "acceptedWork": 1343,
+      "rejectedWork": 2753,
+      "requestedMaximumRayAttempts": 4096
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 7.794165999999677
+  },
+  {
+    "field": "diagonal-0.5",
+    "options": {
+      "field": "diagonal-0.5",
+      "rays": 16384,
+      "width": 128,
+      "boundsMm": [
+        8.004640467277918,
+        5.103178154249538,
+        10.25691519401868,
+        7.576637365438203
+      ]
+    },
+    "sampling": {
+      "attempted": 16384,
+      "accepted": 5369,
+      "sensorContained": 5369,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 5368.999999999383,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 16384,
+      "acceptedWork": 5369,
+      "rejectedWork": 11015,
+      "requestedMaximumRayAttempts": 16384
+    },
+    "status": "unconverged",
+    "elapsedMs": 14.877958999999919
+  },
+  {
+    "field": "diagonal-0.5",
+    "options": {
+      "field": "diagonal-0.5",
+      "rays": 65536,
+      "width": 128,
+      "boundsMm": [
+        8.004640467277918,
+        5.103178154249538,
+        10.25691519401868,
+        7.576637365438203
+      ]
+    },
+    "sampling": {
+      "attempted": 65536,
+      "accepted": 21475,
+      "sensorContained": 21475,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 21474.999999988326,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 65536,
+      "acceptedWork": 21475,
+      "rejectedWork": 44061,
+      "requestedMaximumRayAttempts": 65536
+    },
+    "status": "unconverged",
+    "elapsedMs": 56.23120800000015
+  },
+  {
+    "field": "diagonal-0.5",
+    "options": {
+      "field": "diagonal-0.5",
+      "rays": 262144,
+      "width": 128,
+      "boundsMm": [
+        8.004640467277918,
+        5.103178154249538,
+        10.25691519401868,
+        7.576637365438203
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 85863,
+      "sensorContained": 85863,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 85863.0000001003,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 85863,
+      "rejectedWork": 176281,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 221.205958
+  },
+  {
+    "field": "diagonal-0.75",
+    "options": {
+      "field": "diagonal-0.75",
+      "rays": 4096,
+      "width": 128,
+      "boundsMm": [
+        12.811445325207409,
+        8.468114209926794,
+        14.68290334537425,
+        10.624971637417227
+      ]
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 1050,
+      "sensorContained": 1050,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 1050.0000000000593,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 4096,
+      "acceptedWork": 1050,
+      "rejectedWork": 3046,
+      "requestedMaximumRayAttempts": 4096
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 7.79879099999971
+  },
+  {
+    "field": "diagonal-0.75",
+    "options": {
+      "field": "diagonal-0.75",
+      "rays": 16384,
+      "width": 128,
+      "boundsMm": [
+        12.811445325207409,
+        8.468114209926794,
+        14.68290334537425,
+        10.624971637417227
+      ]
+    },
+    "sampling": {
+      "attempted": 16384,
+      "accepted": 4215,
+      "sensorContained": 4215,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 4214.999999999022,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 16384,
+      "acceptedWork": 4215,
+      "rejectedWork": 12169,
+      "requestedMaximumRayAttempts": 16384
+    },
+    "status": "unconverged",
+    "elapsedMs": 14.089582999999948
+  },
+  {
+    "field": "diagonal-0.75",
+    "options": {
+      "field": "diagonal-0.75",
+      "rays": 65536,
+      "width": 128,
+      "boundsMm": [
+        12.811445325207409,
+        8.468114209926794,
+        14.68290334537425,
+        10.624971637417227
+      ]
+    },
+    "sampling": {
+      "attempted": 65536,
+      "accepted": 16843,
+      "sensorContained": 16843,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 16843.000000015803,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 65536,
+      "acceptedWork": 16843,
+      "rejectedWork": 48693,
+      "requestedMaximumRayAttempts": 65536
+    },
+    "status": "unconverged",
+    "elapsedMs": 53.161291999999776
+  },
+  {
+    "field": "diagonal-0.75",
+    "options": {
+      "field": "diagonal-0.75",
+      "rays": 262144,
+      "width": 128,
+      "boundsMm": [
+        12.811445325207409,
+        8.468114209926794,
+        14.68290334537425,
+        10.624971637417227
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 67390,
+      "sensorContained": 67390,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 67390.00000007634,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 67390,
+      "rejectedWork": 194754,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 208.27587499999981
+  },
+  {
+    "field": "diagonal-0.9",
+    "options": {
+      "field": "diagonal-0.9",
+      "rays": 4096,
+      "width": 128,
+      "boundsMm": [
+        15.693655214739653,
+        10.498047677106788,
+        17.329689756432483,
+        12.446674673932725
+      ]
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 857,
+      "sensorContained": 857,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 857.0000000000022,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 4096,
+      "acceptedWork": 857,
+      "rejectedWork": 3239,
+      "requestedMaximumRayAttempts": 4096
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 8.00045799999998
+  },
+  {
+    "field": "diagonal-0.9",
+    "options": {
+      "field": "diagonal-0.9",
+      "rays": 16384,
+      "width": 128,
+      "boundsMm": [
+        15.693655214739653,
+        10.498047677106788,
+        17.329689756432483,
+        12.446674673932725
+      ]
+    },
+    "sampling": {
+      "attempted": 16384,
+      "accepted": 3447,
+      "sensorContained": 3447,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 3446.99999999982,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 16384,
+      "acceptedWork": 3447,
+      "rejectedWork": 12937,
+      "requestedMaximumRayAttempts": 16384
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 14.142832999999882
+  },
+  {
+    "field": "diagonal-0.9",
+    "options": {
+      "field": "diagonal-0.9",
+      "rays": 65536,
+      "width": 128,
+      "boundsMm": [
+        15.693655214739653,
+        10.498047677106788,
+        17.329689756432483,
+        12.446674673932725
+      ]
+    },
+    "sampling": {
+      "attempted": 65536,
+      "accepted": 13778,
+      "sensorContained": 13778,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 13778.000000010119,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 65536,
+      "acceptedWork": 13778,
+      "rejectedWork": 51758,
+      "requestedMaximumRayAttempts": 65536
+    },
+    "status": "unconverged",
+    "elapsedMs": 52.70395800000006
+  },
+  {
+    "field": "diagonal-0.9",
+    "options": {
+      "field": "diagonal-0.9",
+      "rays": 262144,
+      "width": 128,
+      "boundsMm": [
+        15.693655214739653,
+        10.498047677106788,
+        17.329689756432483,
+        12.446674673932725
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 55085,
+      "sensorContained": 55085,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 55084.99999994903,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 55085,
+      "rejectedWork": 207059,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 208.36974999999984
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 4096,
+      "width": 128,
+      "boundsMm": [
+        17.607407797254545,
+        11.8598994496737,
+        19.087400631512793,
+        13.645289460223085
+      ]
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 713,
+      "sensorContained": 145,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 712.9999999999765,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 4096,
+      "acceptedWork": 713,
+      "rejectedWork": 3383,
+      "requestedMaximumRayAttempts": 4096
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 7.377250000000004
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 16384,
+      "width": 128,
+      "boundsMm": [
+        17.607407797254545,
+        11.8598994496737,
+        19.087400631512793,
+        13.645289460223085
+      ]
+    },
+    "sampling": {
+      "attempted": 16384,
+      "accepted": 2858,
+      "sensorContained": 594,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 2858.0000000000823,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 16384,
+      "acceptedWork": 2858,
+      "rejectedWork": 13526,
+      "requestedMaximumRayAttempts": 16384
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 13.660249999999905
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 65536,
+      "width": 128,
+      "boundsMm": [
+        17.607407797254545,
+        11.8598994496737,
+        19.087400631512793,
+        13.645289460223085
+      ]
+    },
+    "sampling": {
+      "attempted": 65536,
+      "accepted": 11409,
+      "sensorContained": 2375,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 11409.000000002201,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 65536,
+      "acceptedWork": 11409,
+      "rejectedWork": 54127,
+      "requestedMaximumRayAttempts": 65536
+    },
+    "status": "unconverged",
+    "elapsedMs": 53.03187500000013
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 262144,
+      "width": 128,
+      "boundsMm": [
+        17.607407797254545,
+        11.8598994496737,
+        19.087400631512793,
+        13.645289460223085
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 45702,
+      "sensorContained": 9506,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 45702.00000003004,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 45702,
+      "rejectedWork": 216442,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 204.3773329999999
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 1048576,
+      "width": 128,
+      "boundsMm": [
+        17.607407797254545,
+        11.8598994496737,
+        19.087400631512793,
+        13.645289460223085
+      ]
+    },
+    "sampling": {
+      "attempted": 1048576,
+      "accepted": 182825,
+      "sensorContained": 38016,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 182824.99999978865,
+      "method": "shifted-Halton",
+      "seed": 7,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 1048576,
+      "acceptedWork": 182825,
+      "rejectedWork": 865751,
+      "requestedMaximumRayAttempts": 1048576
+    },
+    "status": "unconverged",
+    "elapsedMs": 817.1104579999997
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 4096,
+      "width": 128,
+      "boundsMm": [
+        -1.4356664330647553,
+        -1.439319177932477,
+        1.4353575640371725,
+        1.4379892458365315
+      ]
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 1813,
+      "sensorContained": 1813,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 1812.9999999999577,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 4096,
+      "acceptedWork": 1813,
+      "rejectedWork": 2283,
+      "requestedMaximumRayAttempts": 4096
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 9.338582999999744
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 16384,
+      "width": 128,
+      "boundsMm": [
+        -1.4356664330647553,
+        -1.439319177932477,
+        1.4353575640371725,
+        1.4379892458365315
+      ]
+    },
+    "sampling": {
+      "attempted": 16384,
+      "accepted": 7253,
+      "sensorContained": 7253,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 7252.999999999349,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 16384,
+      "acceptedWork": 7253,
+      "rejectedWork": 9131,
+      "requestedMaximumRayAttempts": 16384
+    },
+    "status": "unconverged",
+    "elapsedMs": 17.294667000000118
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 65536,
+      "width": 128,
+      "boundsMm": [
+        -1.4356664330647553,
+        -1.439319177932477,
+        1.4353575640371725,
+        1.4379892458365315
+      ]
+    },
+    "sampling": {
+      "attempted": 65536,
+      "accepted": 29003,
+      "sensorContained": 29003,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 29002.999999966312,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 65536,
+      "acceptedWork": 29003,
+      "rejectedWork": 36533,
+      "requestedMaximumRayAttempts": 65536
+    },
+    "status": "unconverged",
+    "elapsedMs": 64.82491599999958
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 262144,
+      "width": 128,
+      "boundsMm": [
+        -1.4356664330647553,
+        -1.439319177932477,
+        1.4353575640371725,
+        1.4379892458365315
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 116023,
+      "sensorContained": 116023,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 116023.00000078908,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 116023,
+      "rejectedWork": 146121,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 253.57645800000046
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 1048576,
+      "width": 128,
+      "boundsMm": [
+        -1.4356664330647553,
+        -1.439319177932477,
+        1.4353575640371725,
+        1.4379892458365315
+      ]
+    },
+    "sampling": {
+      "attempted": 1048576,
+      "accepted": 464093,
+      "sensorContained": 464093,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 464092.99999004154,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 1048576,
+      "acceptedWork": 464093,
+      "rejectedWork": 584483,
+      "requestedMaximumRayAttempts": 1048576
+    },
+    "status": "unconverged",
+    "elapsedMs": 1010.6681669999998
+  },
+  {
+    "field": "diagonal-0.5",
+    "options": {
+      "field": "diagonal-0.5",
+      "rays": 4096,
+      "width": 128,
+      "boundsMm": [
+        8.004640467277918,
+        5.103178154249538,
+        10.25691519401868,
+        7.576637365438203
+      ]
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 1341,
+      "sensorContained": 1341,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 1341.0000000000796,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 4096,
+      "acceptedWork": 1341,
+      "rejectedWork": 2755,
+      "requestedMaximumRayAttempts": 4096
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 9.108916000000136
+  },
+  {
+    "field": "diagonal-0.5",
+    "options": {
+      "field": "diagonal-0.5",
+      "rays": 16384,
+      "width": 128,
+      "boundsMm": [
+        8.004640467277918,
+        5.103178154249538,
+        10.25691519401868,
+        7.576637365438203
+      ]
+    },
+    "sampling": {
+      "attempted": 16384,
+      "accepted": 5367,
+      "sensorContained": 5367,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 5366.999999999385,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 16384,
+      "acceptedWork": 5367,
+      "rejectedWork": 11017,
+      "requestedMaximumRayAttempts": 16384
+    },
+    "status": "unconverged",
+    "elapsedMs": 17.034166999999798
+  },
+  {
+    "field": "diagonal-0.5",
+    "options": {
+      "field": "diagonal-0.5",
+      "rays": 65536,
+      "width": 128,
+      "boundsMm": [
+        8.004640467277918,
+        5.103178154249538,
+        10.25691519401868,
+        7.576637365438203
+      ]
+    },
+    "sampling": {
+      "attempted": 65536,
+      "accepted": 21466,
+      "sensorContained": 21466,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 21465.99999998835,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 65536,
+      "acceptedWork": 21466,
+      "rejectedWork": 44070,
+      "requestedMaximumRayAttempts": 65536
+    },
+    "status": "unconverged",
+    "elapsedMs": 59.3027919999995
+  },
+  {
+    "field": "diagonal-0.5",
+    "options": {
+      "field": "diagonal-0.5",
+      "rays": 262144,
+      "width": 128,
+      "boundsMm": [
+        8.004640467277918,
+        5.103178154249538,
+        10.25691519401868,
+        7.576637365438203
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 85848,
+      "sensorContained": 85848,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 85848.00000010012,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 85848,
+      "rejectedWork": 176296,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 245.55795800000033
+  },
+  {
+    "field": "diagonal-0.75",
+    "options": {
+      "field": "diagonal-0.75",
+      "rays": 4096,
+      "width": 128,
+      "boundsMm": [
+        12.811445325207409,
+        8.468114209926794,
+        14.68290334537425,
+        10.624971637417227
+      ]
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 1041,
+      "sensorContained": 1041,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 1041.0000000000582,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 4096,
+      "acceptedWork": 1041,
+      "rejectedWork": 3055,
+      "requestedMaximumRayAttempts": 4096
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 8.697500000000218
+  },
+  {
+    "field": "diagonal-0.75",
+    "options": {
+      "field": "diagonal-0.75",
+      "rays": 16384,
+      "width": 128,
+      "boundsMm": [
+        12.811445325207409,
+        8.468114209926794,
+        14.68290334537425,
+        10.624971637417227
+      ]
+    },
+    "sampling": {
+      "attempted": 16384,
+      "accepted": 4201,
+      "sensorContained": 4201,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 4200.99999999903,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 16384,
+      "acceptedWork": 4201,
+      "rejectedWork": 12183,
+      "requestedMaximumRayAttempts": 16384
+    },
+    "status": "unconverged",
+    "elapsedMs": 15.476125000000138
+  },
+  {
+    "field": "diagonal-0.75",
+    "options": {
+      "field": "diagonal-0.75",
+      "rays": 65536,
+      "width": 128,
+      "boundsMm": [
+        12.811445325207409,
+        8.468114209926794,
+        14.68290334537425,
+        10.624971637417227
+      ]
+    },
+    "sampling": {
+      "attempted": 65536,
+      "accepted": 16835,
+      "sensorContained": 16835,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 16835.00000001578,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 65536,
+      "acceptedWork": 16835,
+      "rejectedWork": 48701,
+      "requestedMaximumRayAttempts": 65536
+    },
+    "status": "unconverged",
+    "elapsedMs": 58.28391600000032
+  },
+  {
+    "field": "diagonal-0.75",
+    "options": {
+      "field": "diagonal-0.75",
+      "rays": 262144,
+      "width": 128,
+      "boundsMm": [
+        12.811445325207409,
+        8.468114209926794,
+        14.68290334537425,
+        10.624971637417227
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 67371,
+      "sensorContained": 67371,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 67371.00000007631,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 67371,
+      "rejectedWork": 194773,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 216.9729580000003
+  },
+  {
+    "field": "diagonal-0.9",
+    "options": {
+      "field": "diagonal-0.9",
+      "rays": 4096,
+      "width": 128,
+      "boundsMm": [
+        15.693655214739653,
+        10.498047677106788,
+        17.329689756432483,
+        12.446674673932725
+      ]
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 857,
+      "sensorContained": 857,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 857.0000000000022,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 4096,
+      "acceptedWork": 857,
+      "rejectedWork": 3239,
+      "requestedMaximumRayAttempts": 4096
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 6.876083000000108
+  },
+  {
+    "field": "diagonal-0.9",
+    "options": {
+      "field": "diagonal-0.9",
+      "rays": 16384,
+      "width": 128,
+      "boundsMm": [
+        15.693655214739653,
+        10.498047677106788,
+        17.329689756432483,
+        12.446674673932725
+      ]
+    },
+    "sampling": {
+      "attempted": 16384,
+      "accepted": 3442,
+      "sensorContained": 3442,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 3441.999999999819,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 16384,
+      "acceptedWork": 3442,
+      "rejectedWork": 12942,
+      "requestedMaximumRayAttempts": 16384
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 14.682707999999366
+  },
+  {
+    "field": "diagonal-0.9",
+    "options": {
+      "field": "diagonal-0.9",
+      "rays": 65536,
+      "width": 128,
+      "boundsMm": [
+        15.693655214739653,
+        10.498047677106788,
+        17.329689756432483,
+        12.446674673932725
+      ]
+    },
+    "sampling": {
+      "attempted": 65536,
+      "accepted": 13762,
+      "sensorContained": 13762,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 13762.000000010083,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 65536,
+      "acceptedWork": 13762,
+      "rejectedWork": 51774,
+      "requestedMaximumRayAttempts": 65536
+    },
+    "status": "unconverged",
+    "elapsedMs": 53.51087499999994
+  },
+  {
+    "field": "diagonal-0.9",
+    "options": {
+      "field": "diagonal-0.9",
+      "rays": 262144,
+      "width": 128,
+      "boundsMm": [
+        15.693655214739653,
+        10.498047677106788,
+        17.329689756432483,
+        12.446674673932725
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 55088,
+      "sensorContained": 55088,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 55087.99999994901,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 55088,
+      "rejectedWork": 207056,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 208.34770900000058
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 4096,
+      "width": 128,
+      "boundsMm": [
+        17.607407797254545,
+        11.8598994496737,
+        19.087400631512793,
+        13.645289460223085
+      ]
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 705,
+      "sensorContained": 144,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 704.9999999999769,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 4096,
+      "acceptedWork": 705,
+      "rejectedWork": 3391,
+      "requestedMaximumRayAttempts": 4096
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 7.916374999999789
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 16384,
+      "width": 128,
+      "boundsMm": [
+        17.607407797254545,
+        11.8598994496737,
+        19.087400631512793,
+        13.645289460223085
+      ]
+    },
+    "sampling": {
+      "attempted": 16384,
+      "accepted": 2852,
+      "sensorContained": 595,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 2852.000000000082,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 16384,
+      "acceptedWork": 2852,
+      "rejectedWork": 13532,
+      "requestedMaximumRayAttempts": 16384
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 14.434792000000016
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 65536,
+      "width": 128,
+      "boundsMm": [
+        17.607407797254545,
+        11.8598994496737,
+        19.087400631512793,
+        13.645289460223085
+      ]
+    },
+    "sampling": {
+      "attempted": 65536,
+      "accepted": 11427,
+      "sensorContained": 2373,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 11427.000000002252,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 65536,
+      "acceptedWork": 11427,
+      "rejectedWork": 54109,
+      "requestedMaximumRayAttempts": 65536
+    },
+    "status": "unconverged",
+    "elapsedMs": 51.59208299999955
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 262144,
+      "width": 128,
+      "boundsMm": [
+        17.607407797254545,
+        11.8598994496737,
+        19.087400631512793,
+        13.645289460223085
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 45707,
+      "sensorContained": 9490,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 45707.00000003001,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 45707,
+      "rejectedWork": 216437,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 212.80120799999986
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 1048576,
+      "width": 128,
+      "boundsMm": [
+        17.607407797254545,
+        11.8598994496737,
+        19.087400631512793,
+        13.645289460223085
+      ]
+    },
+    "sampling": {
+      "attempted": 1048576,
+      "accepted": 182836,
+      "sensorContained": 38009,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 182835.99999978818,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 1048576,
+      "acceptedWork": 182836,
+      "rejectedWork": 865740,
+      "requestedMaximumRayAttempts": 1048576
+    },
+    "status": "unconverged",
+    "elapsedMs": 835.8323339999997
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 4096,
+      "width": 128,
+      "boundsMm": [
+        -1.4356664330647553,
+        -1.439319177932477,
+        1.4353575640371725,
+        1.4379892458365315
+      ]
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 1812,
+      "sensorContained": 1812,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 1811.999999999958,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 4096,
+      "acceptedWork": 1812,
+      "rejectedWork": 2284,
+      "requestedMaximumRayAttempts": 4096
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 7.4997080000002825
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 16384,
+      "width": 128,
+      "boundsMm": [
+        -1.4356664330647553,
+        -1.439319177932477,
+        1.4353575640371725,
+        1.4379892458365315
+      ]
+    },
+    "sampling": {
+      "attempted": 16384,
+      "accepted": 7252,
+      "sensorContained": 7252,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 7251.99999999935,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 16384,
+      "acceptedWork": 7252,
+      "rejectedWork": 9132,
+      "requestedMaximumRayAttempts": 16384
+    },
+    "status": "unconverged",
+    "elapsedMs": 17.704208000000108
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 65536,
+      "width": 128,
+      "boundsMm": [
+        -1.4356664330647553,
+        -1.439319177932477,
+        1.4353575640371725,
+        1.4379892458365315
+      ]
+    },
+    "sampling": {
+      "attempted": 65536,
+      "accepted": 29005,
+      "sensorContained": 29005,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 29004.999999966305,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 65536,
+      "acceptedWork": 29005,
+      "rejectedWork": 36531,
+      "requestedMaximumRayAttempts": 65536
+    },
+    "status": "unconverged",
+    "elapsedMs": 59.744040999999925
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 262144,
+      "width": 128,
+      "boundsMm": [
+        -1.4356664330647553,
+        -1.439319177932477,
+        1.4353575640371725,
+        1.4379892458365315
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 116021,
+      "sensorContained": 116021,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 116021.00000078903,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 116021,
+      "rejectedWork": 146123,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 243.91075000000092
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 1048576,
+      "width": 128,
+      "boundsMm": [
+        -1.4356664330647553,
+        -1.439319177932477,
+        1.4353575640371725,
+        1.4379892458365315
+      ]
+    },
+    "sampling": {
+      "attempted": 1048576,
+      "accepted": 464089,
+      "sensorContained": 464089,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 464088.99999004183,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 1048576,
+      "acceptedWork": 464089,
+      "rejectedWork": 584487,
+      "requestedMaximumRayAttempts": 1048576
+    },
+    "status": "unconverged",
+    "elapsedMs": 970.0306250000012
+  },
+  {
+    "field": "diagonal-0.5",
+    "options": {
+      "field": "diagonal-0.5",
+      "rays": 4096,
+      "width": 128,
+      "boundsMm": [
+        8.004640467277918,
+        5.103178154249538,
+        10.25691519401868,
+        7.576637365438203
+      ]
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 1347,
+      "sensorContained": 1347,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 1347.0000000000805,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 4096,
+      "acceptedWork": 1347,
+      "rejectedWork": 2749,
+      "requestedMaximumRayAttempts": 4096
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 10.350333999998838
+  },
+  {
+    "field": "diagonal-0.5",
+    "options": {
+      "field": "diagonal-0.5",
+      "rays": 16384,
+      "width": 128,
+      "boundsMm": [
+        8.004640467277918,
+        5.103178154249538,
+        10.25691519401868,
+        7.576637365438203
+      ]
+    },
+    "sampling": {
+      "attempted": 16384,
+      "accepted": 5374,
+      "sensorContained": 5374,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 5373.999999999382,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 16384,
+      "acceptedWork": 5374,
+      "rejectedWork": 11010,
+      "requestedMaximumRayAttempts": 16384
+    },
+    "status": "unconverged",
+    "elapsedMs": 15.476291999999376
+  },
+  {
+    "field": "diagonal-0.5",
+    "options": {
+      "field": "diagonal-0.5",
+      "rays": 65536,
+      "width": 128,
+      "boundsMm": [
+        8.004640467277918,
+        5.103178154249538,
+        10.25691519401868,
+        7.576637365438203
+      ]
+    },
+    "sampling": {
+      "attempted": 65536,
+      "accepted": 21463,
+      "sensorContained": 21463,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 21462.999999988355,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 65536,
+      "acceptedWork": 21463,
+      "rejectedWork": 44073,
+      "requestedMaximumRayAttempts": 65536
+    },
+    "status": "unconverged",
+    "elapsedMs": 58.35449999999946
+  },
+  {
+    "field": "diagonal-0.5",
+    "options": {
+      "field": "diagonal-0.5",
+      "rays": 262144,
+      "width": 128,
+      "boundsMm": [
+        8.004640467277918,
+        5.103178154249538,
+        10.25691519401868,
+        7.576637365438203
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 85860,
+      "sensorContained": 85860,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 85860.00000010028,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 85860,
+      "rejectedWork": 176284,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 255.25554199999897
+  },
+  {
+    "field": "diagonal-0.75",
+    "options": {
+      "field": "diagonal-0.75",
+      "rays": 4096,
+      "width": 128,
+      "boundsMm": [
+        12.811445325207409,
+        8.468114209926794,
+        14.68290334537425,
+        10.624971637417227
+      ]
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 1048,
+      "sensorContained": 1048,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 1048.0000000000591,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 4096,
+      "acceptedWork": 1048,
+      "rejectedWork": 3048,
+      "requestedMaximumRayAttempts": 4096
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 10.937208999999712
+  },
+  {
+    "field": "diagonal-0.75",
+    "options": {
+      "field": "diagonal-0.75",
+      "rays": 16384,
+      "width": 128,
+      "boundsMm": [
+        12.811445325207409,
+        8.468114209926794,
+        14.68290334537425,
+        10.624971637417227
+      ]
+    },
+    "sampling": {
+      "attempted": 16384,
+      "accepted": 4209,
+      "sensorContained": 4209,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 4208.999999999025,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 16384,
+      "acceptedWork": 4209,
+      "rejectedWork": 12175,
+      "requestedMaximumRayAttempts": 16384
+    },
+    "status": "unconverged",
+    "elapsedMs": 16.975542000000132
+  },
+  {
+    "field": "diagonal-0.75",
+    "options": {
+      "field": "diagonal-0.75",
+      "rays": 65536,
+      "width": 128,
+      "boundsMm": [
+        12.811445325207409,
+        8.468114209926794,
+        14.68290334537425,
+        10.624971637417227
+      ]
+    },
+    "sampling": {
+      "attempted": 65536,
+      "accepted": 16854,
+      "sensorContained": 16854,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 16854.000000015832,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 65536,
+      "acceptedWork": 16854,
+      "rejectedWork": 48682,
+      "requestedMaximumRayAttempts": 65536
+    },
+    "status": "unconverged",
+    "elapsedMs": 61.04924999999821
+  },
+  {
+    "field": "diagonal-0.75",
+    "options": {
+      "field": "diagonal-0.75",
+      "rays": 262144,
+      "width": 128,
+      "boundsMm": [
+        12.811445325207409,
+        8.468114209926794,
+        14.68290334537425,
+        10.624971637417227
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 67370,
+      "sensorContained": 67370,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 67370.0000000763,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 67370,
+      "rejectedWork": 194774,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 229.66170799999963
+  },
+  {
+    "field": "diagonal-0.9",
+    "options": {
+      "field": "diagonal-0.9",
+      "rays": 4096,
+      "width": 128,
+      "boundsMm": [
+        15.693655214739653,
+        10.498047677106788,
+        17.329689756432483,
+        12.446674673932725
+      ]
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 863,
+      "sensorContained": 863,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 863.0000000000025,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 4096,
+      "acceptedWork": 863,
+      "rejectedWork": 3233,
+      "requestedMaximumRayAttempts": 4096
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 7.929000000000087
+  },
+  {
+    "field": "diagonal-0.9",
+    "options": {
+      "field": "diagonal-0.9",
+      "rays": 16384,
+      "width": 128,
+      "boundsMm": [
+        15.693655214739653,
+        10.498047677106788,
+        17.329689756432483,
+        12.446674673932725
+      ]
+    },
+    "sampling": {
+      "attempted": 16384,
+      "accepted": 3438,
+      "sensorContained": 3438,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 3437.9999999998186,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 16384,
+      "acceptedWork": 3438,
+      "rejectedWork": 12946,
+      "requestedMaximumRayAttempts": 16384
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 20.093791999999667
+  },
+  {
+    "field": "diagonal-0.9",
+    "options": {
+      "field": "diagonal-0.9",
+      "rays": 65536,
+      "width": 128,
+      "boundsMm": [
+        15.693655214739653,
+        10.498047677106788,
+        17.329689756432483,
+        12.446674673932725
+      ]
+    },
+    "sampling": {
+      "attempted": 65536,
+      "accepted": 13772,
+      "sensorContained": 13772,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 13772.000000010104,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 65536,
+      "acceptedWork": 13772,
+      "rejectedWork": 51764,
+      "requestedMaximumRayAttempts": 65536
+    },
+    "status": "unconverged",
+    "elapsedMs": 62.631249999998545
+  },
+  {
+    "field": "diagonal-0.9",
+    "options": {
+      "field": "diagonal-0.9",
+      "rays": 262144,
+      "width": 128,
+      "boundsMm": [
+        15.693655214739653,
+        10.498047677106788,
+        17.329689756432483,
+        12.446674673932725
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 55094,
+      "sensorContained": 55094,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 55093.99999994898,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 55094,
+      "rejectedWork": 207050,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 209.95175000000017
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 4096,
+      "width": 128,
+      "boundsMm": [
+        17.607407797254545,
+        11.8598994496737,
+        19.087400631512793,
+        13.645289460223085
+      ]
+    },
+    "sampling": {
+      "attempted": 4096,
+      "accepted": 719,
+      "sensorContained": 147,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 718.9999999999761,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 4096,
+      "acceptedWork": 719,
+      "rejectedWork": 3377,
+      "requestedMaximumRayAttempts": 4096
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 7.302041000000827
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 16384,
+      "width": 128,
+      "boundsMm": [
+        17.607407797254545,
+        11.8598994496737,
+        19.087400631512793,
+        13.645289460223085
+      ]
+    },
+    "sampling": {
+      "attempted": 16384,
+      "accepted": 2856,
+      "sensorContained": 586,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 2856.0000000000823,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 16384,
+      "acceptedWork": 2856,
+      "rejectedWork": 13528,
+      "requestedMaximumRayAttempts": 16384
+    },
+    "status": "insufficient_sampling",
+    "elapsedMs": 14.402874999999767
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 65536,
+      "width": 128,
+      "boundsMm": [
+        17.607407797254545,
+        11.8598994496737,
+        19.087400631512793,
+        13.645289460223085
+      ]
+    },
+    "sampling": {
+      "attempted": 65536,
+      "accepted": 11432,
+      "sensorContained": 2368,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 11432.000000002266,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 65536,
+      "acceptedWork": 11432,
+      "rejectedWork": 54104,
+      "requestedMaximumRayAttempts": 65536
+    },
+    "status": "unconverged",
+    "elapsedMs": 53.60516699999971
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 262144,
+      "width": 128,
+      "boundsMm": [
+        17.607407797254545,
+        11.8598994496737,
+        19.087400631512793,
+        13.645289460223085
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 45702,
+      "sensorContained": 9492,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 45702.00000003004,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 45702,
+      "rejectedWork": 216442,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 208.34462499999972
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 1048576,
+      "width": 128,
+      "boundsMm": [
+        17.607407797254545,
+        11.8598994496737,
+        19.087400631512793,
+        13.645289460223085
+      ]
+    },
+    "sampling": {
+      "attempted": 1048576,
+      "accepted": 182817,
+      "sensorContained": 38016,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 182816.999999789,
+      "method": "shifted-Halton",
+      "seed": 123,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 1048576,
+      "acceptedWork": 182817,
+      "rejectedWork": 865759,
+      "requestedMaximumRayAttempts": 1048576
+    },
+    "status": "unconverged",
+    "elapsedMs": 854.803041000001
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 262144,
+      "width": 32,
+      "boundsMm": [
+        -1.4356664330647553,
+        -1.439319177932477,
+        1.4353575640371725,
+        1.4379892458365315
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 116023,
+      "sensorContained": 116023,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 116023.00000078908,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 116023,
+      "rejectedWork": 146121,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 231.65741700000035
+  },
+  {
+    "field": "diagonal-0.5",
+    "options": {
+      "field": "diagonal-0.5",
+      "rays": 262144,
+      "width": 32,
+      "boundsMm": [
+        8.004640467277918,
+        5.103178154249538,
+        10.25691519401868,
+        7.576637365438203
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 85848,
+      "sensorContained": 85848,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 85848.00000010012,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 85848,
+      "rejectedWork": 176296,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 219.16025000000081
+  },
+  {
+    "field": "diagonal-0.75",
+    "options": {
+      "field": "diagonal-0.75",
+      "rays": 262144,
+      "width": 32,
+      "boundsMm": [
+        12.811445325207409,
+        8.468114209926794,
+        14.68290334537425,
+        10.624971637417227
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 67371,
+      "sensorContained": 67371,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 67371.00000007631,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 67371,
+      "rejectedWork": 194773,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 199.62774999999965
+  },
+  {
+    "field": "diagonal-0.9",
+    "options": {
+      "field": "diagonal-0.9",
+      "rays": 262144,
+      "width": 32,
+      "boundsMm": [
+        15.693655214739653,
+        10.498047677106788,
+        17.329689756432483,
+        12.446674673932725
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 55088,
+      "sensorContained": 55088,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 55087.99999994901,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 55088,
+      "rejectedWork": 207056,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 192.7060419999998
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 262144,
+      "width": 32,
+      "boundsMm": [
+        17.607407797254545,
+        11.8598994496737,
+        19.087400631512793,
+        13.645289460223085
+      ]
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 45707,
+      "sensorContained": 9490,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 45707.00000003001,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 0,
+      "executedNewRayAttempts": 262144,
+      "acceptedWork": 45707,
+      "rejectedWork": 216437,
+      "requestedMaximumRayAttempts": 262144
+    },
+    "status": "unconverged",
+    "elapsedMs": 202.0727079999997
+  },
+  {
+    "field": "azimuth-0",
+    "options": {
+      "field": "azimuth-0",
+      "rays": 262144,
+      "width": 256,
+      "pilotAttempts": 4096,
+      "margin": 0.2
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 85864,
+      "sensorContained": 85864,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 85864.00000010032,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 4096,
+      "executedNewRayAttempts": 266240,
+      "acceptedWork": 87210,
+      "rejectedWork": 179030,
+      "requestedMaximumRayAttempts": 266240
+    },
+    "status": "unconverged",
+    "elapsedMs": 226.81062500000007
+  },
+  {
+    "field": "azimuth-15",
+    "options": {
+      "field": "azimuth-15",
+      "rays": 262144,
+      "width": 256,
+      "pilotAttempts": 4096,
+      "margin": 0.2
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 85840,
+      "sensorContained": 85840,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 85840.00000010002,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 4096,
+      "executedNewRayAttempts": 266240,
+      "acceptedWork": 87181,
+      "rejectedWork": 179059,
+      "requestedMaximumRayAttempts": 266240
+    },
+    "status": "unconverged",
+    "elapsedMs": 232.53491700000086
+  },
+  {
+    "field": "azimuth-30",
+    "options": {
+      "field": "azimuth-30",
+      "rays": 262144,
+      "width": 256,
+      "pilotAttempts": 4096,
+      "margin": 0.2
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 85849,
+      "sensorContained": 85849,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 85849.00000010013,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 4096,
+      "executedNewRayAttempts": 266240,
+      "acceptedWork": 87191,
+      "rejectedWork": 179049,
+      "requestedMaximumRayAttempts": 266240
+    },
+    "status": "unconverged",
+    "elapsedMs": 227.33970799999952
+  },
+  {
+    "field": "azimuth-45",
+    "options": {
+      "field": "azimuth-45",
+      "rays": 262144,
+      "width": 256,
+      "pilotAttempts": 4096,
+      "margin": 0.2
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 85846,
+      "sensorContained": 85846,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 85846.00000010009,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 4096,
+      "executedNewRayAttempts": 266240,
+      "acceptedWork": 87189,
+      "rejectedWork": 179051,
+      "requestedMaximumRayAttempts": 266240
+    },
+    "status": "unconverged",
+    "elapsedMs": 224.0806250000005
+  },
+  {
+    "field": "azimuth-60",
+    "options": {
+      "field": "azimuth-60",
+      "rays": 262144,
+      "width": 256,
+      "pilotAttempts": 4096,
+      "margin": 0.2
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 85850,
+      "sensorContained": 85850,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 85850.00000010013,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 4096,
+      "executedNewRayAttempts": 266240,
+      "acceptedWork": 87188,
+      "rejectedWork": 179052,
+      "requestedMaximumRayAttempts": 266240
+    },
+    "status": "unconverged",
+    "elapsedMs": 224.8000830000001
+  },
+  {
+    "field": "azimuth-90",
+    "options": {
+      "field": "azimuth-90",
+      "rays": 262144,
+      "width": 256,
+      "pilotAttempts": 4096,
+      "margin": 0.2
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 85847,
+      "sensorContained": 85847,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 85847.0000001001,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 4096,
+      "executedNewRayAttempts": 266240,
+      "acceptedWork": 87190,
+      "rejectedWork": 179050,
+      "requestedMaximumRayAttempts": 266240
+    },
+    "status": "unconverged",
+    "elapsedMs": 227.21245799999997
+  },
+  {
+    "field": "azimuth-135",
+    "options": {
+      "field": "azimuth-135",
+      "rays": 262144,
+      "width": 256,
+      "pilotAttempts": 4096,
+      "margin": 0.2
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 85841,
+      "sensorContained": 85841,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 85841.00000010003,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 4096,
+      "executedNewRayAttempts": 266240,
+      "acceptedWork": 87178,
+      "rejectedWork": 179062,
+      "requestedMaximumRayAttempts": 266240
+    },
+    "status": "unconverged",
+    "elapsedMs": 226.5530409999992
+  },
+  {
+    "field": "center",
+    "options": {
+      "field": "center",
+      "rays": 262144,
+      "width": 128,
+      "pilotAttempts": 4096,
+      "margin": 0.2
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 99090,
+      "sensorContained": 99090,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 99089.99999987763,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 4096,
+      "executedNewRayAttempts": 266240,
+      "acceptedWork": 100637,
+      "rejectedWork": 165603,
+      "requestedMaximumRayAttempts": 266240
+    },
+    "status": "unconverged",
+    "elapsedMs": 223.416792
+  },
+  {
+    "field": "diagonal-1",
+    "options": {
+      "field": "diagonal-1",
+      "rays": 262144,
+      "width": 128,
+      "pilotAttempts": 4096,
+      "margin": 0.2
+    },
+    "sampling": {
+      "attempted": 262144,
+      "accepted": 39908,
+      "sensorContained": 5663,
+      "numericallyOutside": 0,
+      "sensorNumericallyOutside": 0,
+      "effectiveOpticalSamples": 39908.00000003584,
+      "method": "shifted-Halton",
+      "seed": 42,
+      "pilotAttempts": 4096,
+      "executedNewRayAttempts": 266240,
+      "acceptedWork": 40537,
+      "rejectedWork": 225703,
+      "requestedMaximumRayAttempts": 266240
+    },
+    "status": "unconverged",
+    "elapsedMs": 197.78258300000016
+  }
+]

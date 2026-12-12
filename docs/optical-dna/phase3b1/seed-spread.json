@@ -1,0 +1,376 @@
+[
+  {
+    "field": 0,
+    "rays": 4096,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 3.651989878777067e-9,
+    "diameterRangeMm": 0.0009671157677226816,
+    "aspectRange": 0.002206653337545106,
+    "centroidRangeMm": [
+      0.0018925037092537979,
+      0.0009462551945569343
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 0,
+    "rays": 16384,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 2.738992409082165e-9,
+    "diameterRangeMm": 0.00026524295026142397,
+    "aspectRange": 0.0004267483782858239,
+    "centroidRangeMm": [
+      0.0005220338824379361,
+      0.00021137755205740267
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 0,
+    "rays": 65536,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 1.14124683711651e-9,
+    "diameterRangeMm": 0.00007145534825836464,
+    "aspectRange": 0.00004356667062288544,
+    "centroidRangeMm": [
+      0.00011190559647787643,
+      0.00003658605523261922
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 0,
+    "rays": 262144,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 1.7118702556874704e-10,
+    "diameterRangeMm": 0.000017200407725681544,
+    "aspectRange": 0.000013474322004602968,
+    "centroidRangeMm": [
+      0.000036204007817276456,
+      0.000021610658017426224
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 0,
+    "rays": 1048576,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 7.132792731819369e-11,
+    "diameterRangeMm": 0.0000023550387009407814,
+    "aspectRange": 0.00000652077612817159,
+    "centroidRangeMm": [
+      0.000017712306808234094,
+      0.000004538308607179817
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 0.5,
+    "rays": 4096,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 2.124473106566417e-8,
+    "diameterRangeMm": 0.0018583488975707496,
+    "aspectRange": 0.009156616639003579,
+    "centroidRangeMm": [
+      0.0003374296289067047,
+      0.0029623865957910667
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 0.5,
+    "rays": 16384,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 6.1963798941505675e-9,
+    "diameterRangeMm": 0.0009174239869862433,
+    "aspectRange": 0.002625801333059341,
+    "centroidRangeMm": [
+      0.0010275560626968883,
+      0.0025571936889203783
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 0.5,
+    "rays": 65536,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 2.655591383207386e-9,
+    "diameterRangeMm": 0.0003527917460859342,
+    "aspectRange": 0.0011610257968068805,
+    "centroidRangeMm": [
+      0.0004110987562828683,
+      0.000329674286074777
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 0.5,
+    "rays": 262144,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 8.298723072586609e-10,
+    "diameterRangeMm": 0.00013704941772108015,
+    "aspectRange": 0.00040867688586132545,
+    "centroidRangeMm": [
+      0.00016218282543611906,
+      0.00003113003938093328
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 0.75,
+    "rays": 4096,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 3.070150811988602e-8,
+    "diameterRangeMm": 0.0005931692854277415,
+    "aspectRange": 0.0222685436345631,
+    "centroidRangeMm": [
+      0.004136459978871798,
+      0.004597696008657337
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 0.75,
+    "rays": 16384,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 1.193947537995271e-8,
+    "diameterRangeMm": 0.0005637121534534106,
+    "aspectRange": 0.006588646866952708,
+    "centroidRangeMm": [
+      0.0014142145319642196,
+      0.0017996948917797795
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 0.75,
+    "rays": 65536,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 4.0508934324879786e-9,
+    "diameterRangeMm": 0.00037384589235878174,
+    "aspectRange": 0.0032377950317146187,
+    "centroidRangeMm": [
+      0.0002623246244883859,
+      0.00029004427845613634
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 0.75,
+    "rays": 262144,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 1.066024587498954e-9,
+    "diameterRangeMm": 0.00014773776963772356,
+    "aspectRange": 0.000561642109360605,
+    "centroidRangeMm": [
+      0.00022845950812921956,
+      0.00017699047123187484
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 0.9,
+    "rays": 4096,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 1.9891792144833625e-8,
+    "diameterRangeMm": 0.0042904263386063235,
+    "aspectRange": 0.03136250385005512,
+    "centroidRangeMm": [
+      0.004629395714687234,
+      0.006393271452134641
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 0.9,
+    "rays": 16384,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 7.459422054311656e-9,
+    "diameterRangeMm": 0.000026442306860996467,
+    "aspectRange": 0.010949400783442753,
+    "centroidRangeMm": [
+      0.0029127692583408304,
+      0.002056592963024073
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 0.9,
+    "rays": 65536,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 3.3152986908085687e-9,
+    "diameterRangeMm": 0.00038561353719090974,
+    "aspectRange": 0.003970783315360826,
+    "centroidRangeMm": [
+      0.00043144461833932723,
+      0.0006987769600481641
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 0.9,
+    "rays": 262144,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 4.662138783930492e-10,
+    "diameterRangeMm": 0.00011730203768589575,
+    "aspectRange": 0.0008330964915344019,
+    "centroidRangeMm": [
+      0.00013104772072836113,
+      0.000082789910877068
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 1,
+    "rays": 4096,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 4.543187385052137e-8,
+    "diameterRangeMm": 0.007089544886788257,
+    "aspectRange": 0.01360978144984415,
+    "centroidRangeMm": [
+      0.0020829696902673334,
+      0.0028808385697711714
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 1,
+    "rays": 16384,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 4.867700769698718e-9,
+    "diameterRangeMm": 0.0005874917104571331,
+    "aspectRange": 0.014086720269373743,
+    "centroidRangeMm": [
+      0.0014043085159656243,
+      0.0022445775481720887
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 1,
+    "rays": 65536,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 4.664879904299475e-9,
+    "diameterRangeMm": 0.0005484503294732601,
+    "aspectRange": 0.0027917917442850104,
+    "centroidRangeMm": [
+      0.000418619862252001,
+      0.0011718293504117128
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 1,
+    "rays": 262144,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 2.5352608175434747e-10,
+    "diameterRangeMm": 0.0000046558450845779475,
+    "aspectRange": 0.000516470774974298,
+    "centroidRangeMm": [
+      0.00009427049235455343,
+      0.0000784271922871227
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  },
+  {
+    "field": 1,
+    "rays": 1048576,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "energyMeanRange": 2.408497776646184e-10,
+    "diameterRangeMm": 0.00003294048226898383,
+    "aspectRange": 0.00006018154862696967,
+    "centroidRangeMm": [
+      0.00004764656541667023,
+      0.000043425135825003736
+    ],
+    "interpretation": "Empirical spread over three deterministic Halton shifts; not a confidence interval or proof of independence"
+  }
+]

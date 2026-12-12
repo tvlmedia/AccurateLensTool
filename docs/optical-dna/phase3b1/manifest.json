@@ -1,0 +1,30 @@
+{
+  "sourceHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+  "sourceFileSha256": "6677b2666cab9821cfab491a58147aa960966f733ad186056187cc77d7764eb5",
+  "responseVersion": "bokeh-response-map/1.0.0",
+  "sensor": {
+    "name": "ARRI ALEXA Mini LF · Open Gate",
+    "width": 36.7,
+    "height": 25.54
+  },
+  "focusDistanceMm": 800,
+  "backgroundSourceDistanceMm": 10000,
+  "foregroundSourceDistanceMm": 400,
+  "sourceDiameterMm": 0,
+  "wavelengthNm": 587.5618,
+  "nominalFNumber": 2,
+  "seeds": [
+    7,
+    42,
+    123
+  ],
+  "executedCaptureCalls": 85,
+  "executedPrimaryRayAttempts": 15261696,
+  "bounds": "per-field fixed physical bounds from seed42 pilot4096 with 20% side padding; pilot attempts accounted in pilot capture, reused metadata in fixed-bound captures",
+  "limitations": [
+    "Relative supported emitter estimator, not calibrated radiometry",
+    "No global continuous-support or physical-unreachability certificate",
+    "Synthetic quadrature is mathematical validation only",
+    "No contour/cat-eye/swirl/artistic descriptors or B/C solvers"
+  ]
+}

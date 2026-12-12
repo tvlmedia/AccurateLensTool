@@ -1,0 +1,22 @@
+{
+  "build": "20261212-dna3b1",
+  "scope": "Actual controlled Chromium UI and downloaded worker evidence; not independent physical lens validation",
+  "referenceWorkerEvidence": "browser-evidence.json.gz",
+  "checks": [
+    "Actual original-reference browser worker: six core measurements, one response capture, 101-measurement Quick profile, export and import",
+    "Diagnostic on sample f35 rejects unspecified physical apertures explicitly",
+    "Sample's inferred apertures explicitly locked through existing UI; original Helios prescription untouched",
+    "Sample diagnostic returned unconverged, 10842 accepted / 65536 final attempts, 69632 executed including pilot, zero numerical and sensor contribution loss",
+    "Optical/sensor response-window selector operational",
+    "Linear and log previews labelled separately; raw values remain in export metadata",
+    "Preview preserves physical aspect ratio and +Y-up display; observed canvas CSS width 256px, height 254.435px for the sample bounds",
+    "Existing Bokeh Simulator tab selected and Physical Bokeh Test Bench heading observed",
+    "Existing Image Simulation tab selected and Setup/source/sensor/render-settings/focus/render-output headings observed"
+  ],
+  "limitations": [
+    "Native original-ZMX file chooser stalled; original-reference data were instead exercised through the preserved hash-verified snapshot in actual browser workers",
+    "No claim that the built-in f35 UI diagnostic is a physical Helios measurement",
+    "No new browser Full-profile run or browser RSS measurement claimed",
+    "Per-view canvas previews are display-only and do not enter numerical validation"
+  ]
+}

@@ -183,3 +183,7 @@ Roadmap: **3A Measurement Reliability (this delivery)** →3B Advanced Bokeh Cha
 | Compact / gzip profile storage | Yes | Scientific data lossless; schema 1/2 compatible; high transient memory remains |
 | Worker-loss acknowledgment retention | Yes | Unknown in-flight work explicit; no automatic recovery/replay |
 | Matching eligibility | Contract only | Normalized MTF requires independent denominator evidence; no comparator or score |
+
+## Phase 3B.1 response-map foundation
+
+Build20261212-dna3b1 adds the headless `DNA.responseMaps` numerical detector API and optional diagnostic/profile retention. No advanced metric identifier is promoted or reinterpreted. Fixed/pilot/bounded replay support, sensor/optical separation, inverse-PDF relative weights, moments/EE validation and conservative resampling are implemented. Native map reliability is conditional on measured sampling/raster/support criteria. Full128² maps remain unconverged in the reported maximum-budget cases;32² qualification is explicitly separate. See [implementation](PHASE_03B1_IMPLEMENTATION.md).

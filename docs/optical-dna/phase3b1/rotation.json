@@ -1,0 +1,513 @@
+[
+  {
+    "kind": "synthetic-ellipse",
+    "method": "nearest",
+    "angle": 0,
+    "shift": [
+      0,
+      0
+    ],
+    "centroidErrorMm": 4.247229132418363e-16,
+    "covarianceErrorMm2": 0.00016228914261207095,
+    "aspectError": 0.0003106182931140733,
+    "orientationErrorDeg": 1.352402557425793e-15,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "nearest",
+    "angle": 0,
+    "shift": [
+      0.013,
+      -0.009
+    ],
+    "centroidErrorMm": 0.00005930328369124771,
+    "covarianceErrorMm2": 0.0001897451575134934,
+    "aspectError": 0.00041848250037035406,
+    "orientationErrorDeg": 0.000011107800146298786,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "nearest",
+    "angle": 15,
+    "shift": [
+      0,
+      0
+    ],
+    "centroidErrorMm": 3.0780838490042373e-16,
+    "covarianceErrorMm2": 0.00023503924299317358,
+    "aspectError": 0.00016880606430680345,
+    "orientationErrorDeg": 0.01686928149655742,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "nearest",
+    "angle": 15,
+    "shift": [
+      0.013,
+      -0.009
+    ],
+    "centroidErrorMm": 0.000040706634521634616,
+    "covarianceErrorMm2": 0.00023414779607844327,
+    "aspectError": 0.00011926466779721423,
+    "orientationErrorDeg": 0.0015889135727515935,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "nearest",
+    "angle": 30,
+    "shift": [
+      0,
+      0
+    ],
+    "centroidErrorMm": 2.4937327593524405e-16,
+    "covarianceErrorMm2": 0.0001487181098390189,
+    "aspectError": 0.0007759949958960899,
+    "orientationErrorDeg": 0.011431745999296083,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "nearest",
+    "angle": 30,
+    "shift": [
+      0.013,
+      -0.009
+    ],
+    "centroidErrorMm": 0.00007058334350594844,
+    "covarianceErrorMm2": 0.0001821058420666266,
+    "aspectError": 0.00037002110039430214,
+    "orientationErrorDeg": 0.000058188740347020484,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "nearest",
+    "angle": 45,
+    "shift": [
+      0,
+      0
+    ],
+    "centroidErrorMm": 2.0828201359804344e-16,
+    "covarianceErrorMm2": 0.00019332051277232143,
+    "aspectError": 0.0008133156357041926,
+    "orientationErrorDeg": 1.4210854715202004e-14,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "nearest",
+    "angle": 45,
+    "shift": [
+      0.013,
+      -0.009
+    ],
+    "centroidErrorMm": 0.00005656814575070307,
+    "covarianceErrorMm2": 0.00018157296238208165,
+    "aspectError": 0.000009840137773053925,
+    "orientationErrorDeg": 0.003450996152388086,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "nearest",
+    "angle": 60,
+    "shift": [
+      0,
+      0
+    ],
+    "centroidErrorMm": 3.777224843667937e-16,
+    "covarianceErrorMm2": 0.00014871810983838052,
+    "aspectError": 0.0007759949958956458,
+    "orientationErrorDeg": 0.011431745999246345,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "nearest",
+    "angle": 60,
+    "shift": [
+      0.013,
+      -0.009
+    ],
+    "centroidErrorMm": 0.00011824417114239191,
+    "covarianceErrorMm2": 0.00025012549055636324,
+    "aspectError": 0.0001600043091596337,
+    "orientationErrorDeg": 0.003769153978311124,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "nearest",
+    "angle": 90,
+    "shift": [
+      0,
+      0
+    ],
+    "centroidErrorMm": 1.4210502349495946e-16,
+    "covarianceErrorMm2": 0.00016228914261018357,
+    "aspectError": 0.00031061829311340716,
+    "orientationErrorDeg": 0,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "nearest",
+    "angle": 90,
+    "shift": [
+      0.013,
+      -0.009
+    ],
+    "centroidErrorMm": 0.000123512268066419,
+    "covarianceErrorMm2": 0.000209034536056113,
+    "aspectError": 0.0004358169388198885,
+    "orientationErrorDeg": 0.0000303671954497986,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "nearest",
+    "angle": 135,
+    "shift": [
+      0,
+      0
+    ],
+    "centroidErrorMm": 4.403080547735194e-16,
+    "covarianceErrorMm2": 0.0001933205127712112,
+    "aspectError": 0.0008133156357028604,
+    "orientationErrorDeg": 2.842170943040401e-14,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "nearest",
+    "angle": 135,
+    "shift": [
+      0.013,
+      -0.009
+    ],
+    "centroidErrorMm": 0.00005656814575154441,
+    "covarianceErrorMm2": 0.00018157296238269227,
+    "aspectError": 0.000015670465345118956,
+    "orientationErrorDeg": 0.0034510193401331435,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "bilinear",
+    "angle": 0,
+    "shift": [
+      0,
+      0
+    ],
+    "centroidErrorMm": 4.0021263848449384e-16,
+    "covarianceErrorMm2": 0.0003677168750522153,
+    "aspectError": 0.0007177041521133631,
+    "orientationErrorDeg": 1.3339647928450466e-15,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "bilinear",
+    "angle": 0,
+    "shift": [
+      0.013,
+      -0.009
+    ],
+    "centroidErrorMm": 2.185751579730777e-16,
+    "covarianceErrorMm2": 0.00036599576901596986,
+    "aspectError": 0.0007119136614077703,
+    "orientationErrorDeg": 1.1773214586705551e-15,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "bilinear",
+    "angle": 15,
+    "shift": [
+      0,
+      0
+    ],
+    "centroidErrorMm": 4.682393897257036e-16,
+    "covarianceErrorMm2": 0.0003658355566300564,
+    "aspectError": 0.0007124021000428638,
+    "orientationErrorDeg": 0.0000011854631924990144,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "bilinear",
+    "angle": 15,
+    "shift": [
+      0.013,
+      -0.009
+    ],
+    "centroidErrorMm": 5.898059818321144e-17,
+    "covarianceErrorMm2": 0.00036671902366008924,
+    "aspectError": 0.0007145181726531113,
+    "orientationErrorDeg": 0.000011742892672472749,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "bilinear",
+    "angle": 30,
+    "shift": [
+      0,
+      0
+    ],
+    "centroidErrorMm": 3.450478707891038e-16,
+    "covarianceErrorMm2": 0.00036677801972706536,
+    "aspectError": 0.000710348256008686,
+    "orientationErrorDeg": 0.0001215521761324112,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "bilinear",
+    "angle": 30,
+    "shift": [
+      0.013,
+      -0.009
+    ],
+    "centroidErrorMm": 5.863365348801608e-16,
+    "covarianceErrorMm2": 0.0003662903625669123,
+    "aspectError": 0.0007134329538893702,
+    "orientationErrorDeg": 0.000024279182827768864,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "bilinear",
+    "angle": 45,
+    "shift": [
+      0,
+      0
+    ],
+    "centroidErrorMm": 2.7949503808902786e-16,
+    "covarianceErrorMm2": 0.00036648311233838937,
+    "aspectError": 0.0007137551875691095,
+    "orientationErrorDeg": 0,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "bilinear",
+    "angle": 45,
+    "shift": [
+      0.013,
+      -0.009
+    ],
+    "centroidErrorMm": 5.793976409762536e-16,
+    "covarianceErrorMm2": 0.0003662266565332417,
+    "aspectError": 0.0007131235081110354,
+    "orientationErrorDeg": 0.000010032270736815008,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "bilinear",
+    "angle": 60,
+    "shift": [
+      0,
+      0
+    ],
+    "centroidErrorMm": 1.2551097043188991e-15,
+    "covarianceErrorMm2": 0.0003667780197242898,
+    "aspectError": 0.0007103482560077978,
+    "orientationErrorDeg": 0.00012155217620346548,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "bilinear",
+    "angle": 60,
+    "shift": [
+      0.013,
+      -0.009
+    ],
+    "centroidErrorMm": 9.402201239794294e-16,
+    "covarianceErrorMm2": 0.00036683350682653604,
+    "aspectError": 0.0007145162604156319,
+    "orientationErrorDeg": 0.000036628177447539656,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "bilinear",
+    "angle": 90,
+    "shift": [
+      0,
+      0
+    ],
+    "centroidErrorMm": 1.4910066860633273e-15,
+    "covarianceErrorMm2": 0.0003677168750527149,
+    "aspectError": 0.0007177041521140293,
+    "orientationErrorDeg": 0,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "bilinear",
+    "angle": 90,
+    "shift": [
+      0.013,
+      -0.009
+    ],
+    "centroidErrorMm": 5.898059818321144e-16,
+    "covarianceErrorMm2": 0.0003658089028322209,
+    "aspectError": 0.0007098368421067924,
+    "orientationErrorDeg": 0,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "bilinear",
+    "angle": 135,
+    "shift": [
+      0,
+      0
+    ],
+    "centroidErrorMm": 5.337662820417699e-16,
+    "covarianceErrorMm2": 0.00036648311233772324,
+    "aspectError": 0.0007137551875684434,
+    "orientationErrorDeg": 2.842170943040401e-14,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "synthetic-ellipse",
+    "method": "bilinear",
+    "angle": 135,
+    "shift": [
+      0.013,
+      -0.009
+    ],
+    "centroidErrorMm": 1.3600232051658168e-15,
+    "covarianceErrorMm2": 0.0003662266565312433,
+    "aspectError": 0.0007131235081128118,
+    "orientationErrorDeg": 0.000010032270608917315,
+    "relativeEnergyError": 0
+  },
+  {
+    "kind": "physical-Helios-field",
+    "angle": 0,
+    "imageHeightMm": 11.178052155899076,
+    "attempted": 262144,
+    "accepted": 85864,
+    "energyMean": 0.000004750410386001336,
+    "centroidFieldAlignedMm": [
+      11.13199306525429,
+      -0.00002937243570317725
+    ],
+    "radialVarianceMm2": 0.15053055430317755,
+    "tangentialVarianceMm2": 0.2524301748969242,
+    "aspect": 1.2949658611037183,
+    "orientationRelativeDeg": 90.01481438097066,
+    "sensorEnergyMean": 0.000004750410386001336
+  },
+  {
+    "kind": "physical-Helios-field",
+    "angle": 15,
+    "imageHeightMm": 11.178052155899076,
+    "attempted": 262144,
+    "accepted": 85840,
+    "energyMean": 0.000004749082590309722,
+    "centroidFieldAlignedMm": [
+      11.132056188268917,
+      -0.000032156231360325194
+    ],
+    "radialVarianceMm2": 0.15053847091523817,
+    "tangentialVarianceMm2": 0.252283878447901,
+    "aspect": 1.2945564736867083,
+    "orientationRelativeDeg": 89.99531559754396,
+    "sensorEnergyMean": 0.000004749082590309722
+  },
+  {
+    "kind": "physical-Helios-field",
+    "angle": 30,
+    "imageHeightMm": 11.178052155899076,
+    "attempted": 262144,
+    "accepted": 85849,
+    "energyMean": 0.000004749580513694078,
+    "centroidFieldAlignedMm": [
+      11.132114844130143,
+      -0.00003798233577434473
+    ],
+    "radialVarianceMm2": 0.15049928360681789,
+    "tangentialVarianceMm2": 0.2524007633749331,
+    "aspect": 1.2950248942870326,
+    "orientationRelativeDeg": 90.0041504383137,
+    "sensorEnergyMean": 0.000004749580513694078
+  },
+  {
+    "kind": "physical-Helios-field",
+    "angle": 45,
+    "imageHeightMm": 11.178052155899076,
+    "attempted": 262144,
+    "accepted": 85846,
+    "energyMean": 0.000004749414539232626,
+    "centroidFieldAlignedMm": [
+      11.13214135101357,
+      0.00001352023245448919
+    ],
+    "radialVarianceMm2": 0.1505060069503545,
+    "tangentialVarianceMm2": 0.2523701362226446,
+    "aspect": 1.294917394891492,
+    "orientationRelativeDeg": 89.99696155426288,
+    "sensorEnergyMean": 0.000004749414539232626
+  },
+  {
+    "kind": "physical-Helios-field",
+    "angle": 60,
+    "imageHeightMm": 11.178052155899076,
+    "attempted": 262144,
+    "accepted": 85850,
+    "energyMean": 0.0000047496358385145615,
+    "centroidFieldAlignedMm": [
+      11.132098896682677,
+      -0.000050208507545335124
+    ],
+    "radialVarianceMm2": 0.15046634344996865,
+    "tangentialVarianceMm2": 0.2524642981018866,
+    "aspect": 1.2953296378993637,
+    "orientationRelativeDeg": 90.00202871489931,
+    "sensorEnergyMean": 0.0000047496358385145615
+  },
+  {
+    "kind": "physical-Helios-field",
+    "angle": 90,
+    "imageHeightMm": 11.178052155899076,
+    "attempted": 262144,
+    "accepted": 85847,
+    "energyMean": 0.00000474946986405311,
+    "centroidFieldAlignedMm": [
+      11.132045814656358,
+      0.00013833733328096038
+    ],
+    "radialVarianceMm2": 0.15047673058135155,
+    "tangentialVarianceMm2": 0.252431059290151,
+    "aspect": 1.2951997143376328,
+    "orientationRelativeDeg": 90.01605279837034,
+    "sensorEnergyMean": 0.00000474946986405311
+  },
+  {
+    "kind": "physical-Helios-field",
+    "angle": 135,
+    "imageHeightMm": 11.178052155899076,
+    "attempted": 262144,
+    "accepted": 85841,
+    "energyMean": 0.000004749137915130206,
+    "centroidFieldAlignedMm": [
+      11.132031072932222,
+      -0.00001798055569057766
+    ],
+    "radialVarianceMm2": 0.15051593761209658,
+    "tangentialVarianceMm2": 0.2523265152438062,
+    "aspect": 1.2947627685764576,
+    "orientationRelativeDeg": 89.99498726373761,
+    "sensorEnergyMean": 0.000004749137915130206
+  }
+]
