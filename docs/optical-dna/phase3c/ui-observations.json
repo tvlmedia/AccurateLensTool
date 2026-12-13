@@ -1,0 +1,515 @@
+[
+  {
+    "section": "Overview",
+    "text": "Overview\n234 / 2106 matching records\n● valid · 149\n△ unconverged · 80\n○ not_evaluated · 5\nefl\n58.5989 mm\nvalid · 1 matching record(s) · inspect\nf_number.nominal\n2 f/#\nvalid · 1 matching record(s) · inspect\nf_number.actual\n2.0263 f/#\nvalid · 1 matching record(s) · inspect\nentrance_pupil.diameter\n29.2995 mm\nvalid · 1 matching record(s) · inspect\nbfl\n38.0782 mm\nvalid · 1 matching record(s) · inspect\nfield_of_view\nH 34.775 / V 24.588 / D 41.765 deg\nvalid · 1 matching record(s) · inspect\ntrack_length\n82.3525 mm\nvalid · 1 matching record(s) · inspect\nmagnification\n-0.0765243 1\nvalid · 1 matching record(s) · inspect\nOptical DNA Fingerprint\n\nIndependent small multiples; units and quality retained. No combined score. Recorded foreground/background series remain separate.\n\nExport fingerprint SVG\nRepresentative measured responses · first recorded center / outermost matching field\n\nExact conditions are shown below. Available retained rasters are loaded; otherwise these are explicitly labelled moment ellipses. FOV above is a rectilinear approximation, not an image-circle coverage measurement.\n\ncenter · F2 · focus 800mm · 587.5618nm · center · foreground source 400mm · A-identical-distances · unclipped-optical · detailed · seed 42 · valid\n\ndiagonal-1 · F2 · focus 800mm · 587.5618nm · diagonal · foreground source 400mm · A-identical-distances · unclipped-optical · detailed · seed 42 · unconverged\n\nShowing series 1–2 of 2 distinct conditions; no averaging. Previous seriesNext series\n\nSagittal MTF at 20 lp/mm\nfraction · 6 measured points · ● valid / △ unconverged / × insufficient\n0\n0.03019\n0.06038\n0.09057\n0.1208\n0\n0.25\n0.5\n0.75\n1\nNormalized half diagonal\n△\n△\n△\n△\n△\n△\nMarkers are measured samples; no interpolation across gaps. Hover/select to inspect conditions.\nHelios · Dashboard Demonstration · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · Aperture F/#=2 · Wavelength n\nSVG\nPNG\nCSV series\nSeries conditions, method and definition\n\nShowing series 1–2 of 2 distinct condit",
+    "timings": "[\n  {\n    \"operation\": \"profile-load-index-render\",\n    \"ms\": 16100.799999952316,\n    \"bytes\": 4408179\n  },\n  {\n    \"operation\": \"render-Overview\",\n    \"ms\": 536.3999999761581,\n    \"selected\": 234,\n    \"charts\": 4\n  }\n]"
+  },
+  {
+    "check": "Display controls preserve retained measurements",
+    "unchanged": true
+  },
+  {
+    "check": "Sensor-clipped response",
+    "diameterMm": 0.4968444929707935,
+    "status": "unconverged",
+    "mode": "sensor-clipped",
+    "energy": {
+      "acceptedOptical": 0.15194163199573021,
+      "insideNumerical": 0.15194163199573021,
+      "insideSensor": 0.031674998604300446,
+      "interpretation": "Raw sums of supported ray contributions. Divide by attempted rays for the Monte Carlo mean; never normalized to hide sensor/numerical loss.",
+      "outsideNumerical": 0,
+      "outsideSensor": 0.12026663339142976,
+      "sensorInsideNumerical": 0.031674998604300446,
+      "sensorOutsideNumerical": 0
+    }
+  },
+  {
+    "check": "Measured focus sweep final frame",
+    "value": {
+      "frame": 6,
+      "focusMm": 800,
+      "sourceMm": 9999.999999999996,
+      "objectVergenceOffset": -0.00115,
+      "imageSpaceDefocusMm": -4.1396816342352665,
+      "physicalStopMm": 19.15,
+      "wavelengthNm": 587.5618,
+      "field": 1,
+      "quality": "unconverged",
+      "geometricNotDiffraction": true,
+      "intensity": {
+        "circular": {
+          "centerDensityPerMm2": 0.6485066186108576,
+          "centerDepressionRelativeToInterior": 0.06574394463666455,
+          "edgeDensityPerMm2": 0.5387065562005469,
+          "edgeEnergyFraction": 0.27466759972008453,
+          "edgeToCenterRatio": 0.8306878306878203,
+          "regions": {
+            "centerRho": [
+              0,
+              0.25
+            ],
+            "edgeRho": [
+              0.75,
+              1
+            ]
+          }
+        },
+        "coordinateDefinition": "moment-equivalent circular/elliptical rho; centre [0,.25], edge [.75,1]; relative area density, not calibrated brightness",
+        "elliptical": {
+          "centerDensityPerMm2": 0.6917403931849146,
+          "centerDepressionRelativeToInterior": 0.16370235934663024,
+          "edgeDensityPerMm2": 0.8077167091057871,
+          "edgeEnergyFraction": 0.4118264520643811,
+          "edgeToCenterRatio": 1.1676587301587142,
+          "regions": {
+            "centerRho": [
+              0,
+              0.25
+            ],
+            "edgeRho": [
+              0.75,
+              1
+            ]
+          }
+        },
+        "normalization": "total transmitted contribution, including profile overflow; not cropped-bin renormalization"
+      },
+      "asymmetryAvailable": "Use retained per-field raw measurements; no deconvolution"
+    }
+  },
+  {
+    "section": "Illumination",
+    "text": "Illumination\n234 / 2106 matching records\n● valid · 149\n△ unconverged · 80\n○ not_evaluated · 5\n\nShowing series 1–2 of 2 distinct conditions; no averaging. Previous seriesNext series\n\nRelative geometric illumination\nprojected sr × n_image² · 6 measured points · ● valid / △ unconverged / × insufficient\n0\n0.04093\n0.08185\n0.1228\n0.1637\n0\n0.25\n0.5\n0.75\n1\nNormalized half diagonal\n△\n△\n△\n△\n△\n△\nMarkers are measured samples; no interpolation across gaps. Hover/select to inspect conditions.\nHelios · Dashboard Demonstration · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · Aperture F/#=2 · Wavelength n\nSVG\nPNG\nCSV series\nSeries conditions, method and definition\n\nShowing series 1–2 of 2 distinct conditions; no averaging. Previous seriesNext series\n\nCenter-normalized illumination\nratio · 6 measured points · ● valid / △ unconverged / × insufficient\n0\n0.25\n0.5\n0.75\n1\n0\n0.25\n0.5\n0.75\n1\nNormalized half diagonal\n△\n△\n△\n△\n△\n△\nMarkers are measured samples; no interpolation across gaps. Hover/sel"
+  },
+  {
+    "section": "Aberrations",
+    "text": "Aberrations\n234 / 2106 matching records\n● valid · 149\n△ unconverged · 80\n○ not_evaluated · 5\n\nShowing series 1–2 of 2 distinct conditions; no averaging. Previous seriesNext series\n\nThird-order spherical coefficient\nwaves · 6 measured points · ● valid / △ unconverged / × insufficient\n0\n5.663\n11.33\n16.99\n22.65\n0\n0.25\n0.5\n0.75\n1\nNormalized half diagonal\n●\n●\n●\n●\n●\n●\nMarkers are measured samples; no interpolation across gaps. Hover/select to inspect conditions.\nHelios · Dashboard Demonstration · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · Aperture F/#=2 · Wavelength n\nSVG\nPNG\nCSV series\nSeries conditions, method and definition\n\nShowing series 1–2 of 2 distinct conditions; no averaging. Previous seriesNext series\n\nThird-order coma coefficient\nwaves · 6 measured points · ● valid / △ unconverged / × insufficient\n0\n11.67\n23.33\n35\n46.67\n0\n0.25\n0.5\n0.75\n1\nNormalized half diagonal\n●\n●\n●\n●\n●\n●\nMarkers are measured samples; no interpolation across gaps. Hover/select to inspect condi"
+  },
+  {
+    "section": "Chromatic Behavior",
+    "text": "Chromatic Behavior\n234 / 2106 matching records\n● valid · 149\n△ unconverged · 80\n○ not_evaluated · 5\n\nShowing series 1–1 of 1 distinct conditions; no averaging. Previous seriesNext series\n\nFocal variation\nmm · 1 measured points · ● valid / △ unconverged / × insufficient\n0\n14.65\n29.3\n43.95\n58.6\n587.6\n587.6\n587.6\n587.6\n587.6\nWavelength nm\n●\nMarkers are measured samples; no interpolation across gaps. Hover/select to inspect conditions.\nHelios · Dashboard Demonstration · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · Aperture F/#=2 · Wavelength n\nSVG\nPNG\nCSV series\nSeries conditions, method and definition\n\nShowing series 1–3 of 6 distinct conditions; no averaging. Previous seriesNext series\n\nSagittal MTF 20 lp/mm versus wavelength\nfraction · 3 measured points · ● valid / △ unconverged / × insufficient\n0\n0.03019\n0.06038\n0.09057\n0.1208\n587.6\n587.6\n587.6\n587.6\n587.6\nWavelength nm\n△\n△\n△\nMarkers are measured samples; no interpolation across gaps. Hover/select to inspect conditions."
+  },
+  {
+    "section": "Aperture Behavior",
+    "text": "Aperture Behavior\n234 / 2106 matching records\n● valid · 149\n△ unconverged · 80\n○ not_evaluated · 5\n\nShowing series 1–3 of 6 distinct conditions; no averaging. Previous seriesNext series\n\nSagittal MTF 20 lp/mm versus iris\nfraction · 3 measured points · ● valid / △ unconverged / × insufficient\n0\n0.03019\n0.06038\n0.09057\n0.1208\n2\n2\n2\n2\n2\nRequested nominal F/#\n△\n△\n△\nMarkers are measured samples; no interpolation across gaps. Hover/select to inspect conditions.\nHelios · Dashboard Demonstration · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · Aperture F/#=2 · Wavelength n\nSVG\nPNG\nCSV series\nSeries conditions, method and definition\n\nShowing series 1–3 of 16 distinct conditions; no averaging. Previous seriesNext series\n\nOptical diameter versus iris\nmm · 3 measured points · ● valid / △ unconverged / × insufficient\n0\n0.5336\n1.067\n1.601\n2.134\n2\n2\n2\n2\n2\nRequested nominal F/#\n●\n●\n△\nMarkers are measured samples; no interpolation across gaps. Hover/select to inspect conditions.\nHelios · "
+  },
+  {
+    "section": "Measurement Quality",
+    "text": "Measurement Quality\n234 / 2106 matching records\n● valid · 149\n△ unconverged · 80\n○ not_evaluated · 5\nMeasured records and quality · page 1 / 5\nMeasurement\tConditions\tQuality\tValue / units\nfirst_order.efl\tF2 · focus 800mm · 587.5618nm · center · not-applicable source —mm · A-identical-distances · analysis · not-applicable · seed — · field 0\tvalid\n\t58.59894854594303 mm\nfirst_order.f_number.nominal\tF2 · focus 800mm · 587.5618nm · center · not-applicable source —mm · A-identical-distances · analysis · not-applicable · seed — · field 0\tvalid\n\t2 f/#\nfirst_order.f_number.actual\tF2 · focus 800mm · 587.5618nm · center · not-applicable source —mm · A-identical-distances · analysis · not-applicable · seed — · field 0\tvalid\n\t2.0262992687342765 f/#\nfirst_order.entrance_pupil.diameter\tF2 · focus 800mm · 587.5618nm · center · not-applicable source —mm · A-identical-distances · analysis · not-applicable · seed — · field 0\tvalid\n\t29.299474272971516 mm\nfirst_order.bfl\tF2 · focus 800mm · 587.5618nm · cen"
+  },
+  {
+    "check": "Actual targeted pupil refinement",
+    "message": "Separate refinement profile saved. Previous unconverged; new quality {\"by\":{\"aperture\":{\"2\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":688,\"unconverged\":1,\"unsupported\":0,\"valid\":1},\"4\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":690,\"unconverged\":0,\"unsupported\":0,\"valid\":0},\"2.8\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":690,\"unconverged\":0,\"unsupported\":0,\"valid\":0}},\"category\":{\"aberrations\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":378,\"unconverged\":0,\"unsupported\":0,\"valid\":0},\"character\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":1404,\"unconverged\":0,\"unsupported\":0,\"valid\":0},\"firstOrder\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":72,\"unconverged\":0,\"unsupported\":0,\"valid\":0},\"illumination\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":108,\"unconverged\":0,\"unsupported\":0,\"valid\":0},\"mtf\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":106,\"unconverged\":1,\"unsupported\":0,\"valid\":1}},\"field\":{\"center\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":403,\"unconverged\":1,\"unsupported\":0,\"valid\":1},\"diagonal-0.25\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":333,\"unconverged\":0,\"unsupported\":0,\"valid\":0},\"diagonal-0.5\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":333,\"unconverged\":0,\"unsupported\":0,\"valid\":0},\"diagonal-0.75\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":333,\"unconverged\":0,\"unsupported\":0,\"valid\":0},\"diagonal-0.9\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":333,\"unconverged\":0,\"unsupported\":0,\"valid\":0},\"diagonal-1\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":333,\"unconverged\":0,\"unsupported\":0,\"valid\":0}},\"focus\":{\"800\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":2068,\"unconverged\":1,\"unsupported\":0,\"valid\":1}},\"wavelength\":{\"486.1\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":690,\"unconverged\":0,\"unsupported\":0,\"valid\":0},\"587.5618\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":688,\"unconverged\":1,\"unsupported\":0,\"valid\":1},\"656.3\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":690,\"unconverged\":0,\"unsupported\":0,\"valid\":0}}},\"calculation_failed\":0,\"cancelled\":0,\"completedMeasurements\":2,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"meaning\":\"Numerical result counts, not optical quality or match percentage\",\"not_evaluated\":2068,\"opticalResponseDescriptors\":{\"calculation_failed\":0,\"cancelled\":0,\"insufficient_sampling\":0,\"invalid_geometry\":0,\"not_evaluated\":0,\"unconverged\":0,\"unsupported\":0,\"valid\":0},\"plannedMeasurements\":2070,\"unconverged\":1,\"unsupported\":0,\"valid\":1}. Original profile remains open.",
+    "library": "Helios · Dashboard Demonstration · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · completeHelios · Dashboard Demonstration · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · partial"
+  },
+  {
+    "check": "Large Reference Character inspection",
+    "identity": "complete · 90 measurements · 36.7 × 25.54 mm · profile 958f64e72aaa0ba7b43bc1af37025a2fdb661ce215f51b3ea24d1c7caa405628 · source f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b · recipe d837f650dc98aa7eb1df3bc7b7cd7af0ae64bcf2b5be476dd4d5876a876ae47b · 2026-12-12T21:50:25.899Z",
+    "timings": "[\n  {\n    \"operation\": \"render-Overview\",\n    \"ms\": 737.5999999642372,\n    \"selected\": 2106,\n    \"charts\": 4\n  },\n  {\n    \"operation\": \"profile-load-index-render\",\n    \"ms\": 10804.5,\n    \"bytes\": 4408179\n  },\n  {\n    \"operation\": \"render-Measurement Quality\",\n    \"ms\": 9,\n    \"selected\": 2106,\n    \"charts\": 0\n  },\n  {\n    \"operation\": \"render-Measurement Quality\",\n    \"ms\": 8.100000023841858,\n    \"selected\": 702,\n    \"charts\": 0\n  },\n  {\n    \"operation\": \"render-Measurement Quality\",\n    \"ms\": 10,\n    \"selected\": 234,\n    \"charts\": 0\n  },\n  {\n    \"operation\": \"render-Measurement Quality\",\n    \"ms\": 12.5,\n    \"selected\": 2,\n    \"charts\": 0\n  },\n  {\n    \"operation\": \"profile-export\",\n    \"ms\": 317.5,\n    \"bytes\": 38388\n  },\n  {\n    \"operation\": \"render-Measurement Quality\",\n    \"ms\": 3.900000035762787,\n    \"selected\": 2106,\n    \"charts\": 0\n  },\n  {\n    \"operation\": \"render-Measurement Quality\",\n    \"ms\": 21.599999964237213,\n    \"selected\": 96,\n    \"charts\": 0\n  },\n  {\n    \"operation\": \"profile-load-index-render\",\n    \"ms\": 4405,\n    \"bytes\": 1607082\n  },\n  {\n    \"operation\": \"render-Bokeh\",\n    \"ms\": 9.5,\n    \"selected\": 96,\n    \"charts\": 0\n  }\n]"
+  },
+  {
+    "check": "Unmeasured condition combination",
+    "text": "Bokeh\n0 / 96 matching profile records · all categories\nThis exact condition selection has not been measured. No substitute conditions were used. Review generation recipe\nSensor-space response map\n\nActual measured sensor targets; no mirrored fields. Dashed 4σ moment ellipses are not intensity maps. Select a response to load its retained measured raster, when available. Up to 60 entries are shown; filter to isolate overlapping conditions.\n\nDisplay convention\nAbsolute · physical mm\nShape · one isotropic moment radius\nEnergy · unit optical contribution\nField aligned · radial / tangential\n\nNo optical response recorded in this selection.\n\nForeground and background · same profile\n\nPhysical source conjugates are displayed separately. Equal distance offsets are not equivalent defocus; only stored C solver evidence can establish a matched central response.\n\nBoth corresponding defocus directions were not measured under this selection.\nMeasured records and quality · page 1 / 1\nScientific limitations"
+  },
+  {
+    "check": "35 mm fixture",
+    "text": "Overview\n158 / 158 matching profile records · all categories\n● valid · 50\n△ unconverged · 39\n□ unsupported · 12\n○ not_evaluated · 4\n× insufficient_sampling · 45\n! calculation_failed · 8\nefl\n35 mm\nvalid · 1 matching record(s) · inspect\nf_number.nominal\n2 f/#\nvalid · 1 matching record(s) · inspect\nf_number.actual\n2.0263 f/#\nvalid · 1 matching record(s) · inspect\nentrance_pupil.diameter\n17.5 mm\nvalid · 1 matching record(s) · inspect\nbfl\n22.7434 mm\nvalid · 1 matching record(s) · inspect\nfield_of_view\nH 55.335 / V 40.09 / D 65.136 deg\nvalid · 1 matching record(s) · inspect\ntrack_length\n48.0806 mm\nvalid · 1 matching record(s) · inspect\nmagnification\n-0.0448979 1\nvalid · 1 matching record(s) · inspect\nOptical DNA Fingerprint\n\nIndependent small multiples; units and quality retained. No combined score. Recorded foreground/background series remain separate.\n\nExport fingerprint SVG\nRepresentative measured responses · first recorded center / outermost matching field\n\nExact conditions are shown bel"
+  },
+  {
+    "check": "35 mm protocol evidence",
+    "containsUnresolved": true,
+    "doesNotAssertGlobalImpossibility": true
+  },
+  {
+    "check": "85 mm fixture",
+    "text": "Overview\n158 / 158 matching profile records · all categories\n● valid · 57\n△ unconverged · 71\n□ unsupported · 12\n○ not_evaluated · 5\n× insufficient_sampling · 13\nefl\n85 mm\nvalid · 1 matching record(s) · inspect\nf_number.nominal\n2 f/#\nvalid · 1 matching record(s) · inspect\nf_number.actual\n2.0263 f/#\nvalid · 1 matching record(s) · inspect\nentrance_pupil.diameter\n42.5 mm\nvalid · 1 matching record(s) · inspect\nbfl\n55.2339 mm\nvalid · 1 matching record(s) · inspect\nfield_of_view\nH 24.364 / V 17.088 / D 29.472 deg\nvalid · 1 matching record(s) · inspect\ntrack_length\n122.58 mm\nvalid · 1 matching record(s) · inspect\nmagnification\n-0.113284 1\nvalid · 1 matching record(s) · inspect\nOptical DNA Fingerprint\n\nIndependent small multiples; units and quality retained. No combined score. Recorded foreground/background series remain separate.\n\nExport fingerprint SVG\nRepresentative measured responses · first recorded center / outermost matching field\n\nExact conditions are shown below. Available retained ras"
+  },
+  {
+    "check": "Inspection reference",
+    "text": "Compatible measured profile opened. No new optical calculation was run.",
+    "library": "Helios · Dashboard Demonstration · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · completeHelios · Dashboard Demonstration · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · partialreference Character DNA · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · completeTemporary 35 mm · dashboard validation fixture · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · completeTemporary 85 mm · dashboard validation fixture · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · complete85 mm · reviewed dashboard fixture · completeREFERENCE · 85 mm · reviewed dashboard fixture · complete"
+  },
+  {
+    "check": "Actual gzip file input import",
+    "profile": "reference Character DNA · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · complete · 90 scientific measurements · sensor 36.7 × 25.54mm. Inspection is independent of the current lens editor.",
+    "message": "Compatible measured profile opened. No new optical calculation was run."
+  },
+  {
+    "check": "Actual browser profile generation",
+    "quality": "COMPLETE · 28/28 measurements · 6 valid · 12 unconverged · 6 insufficient · 0 invalid geometry · 0 unsupported · 0 failed · 4 not evaluated · 0 cancelled",
+    "library": "Helios · Dashboard Demonstration · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · completeHelios · Dashboard Demonstration · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · partialreference Character DNA · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · completeTemporary 35 mm · dashboard validation fixture · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · completeTemporary 85 mm · dashboard validation fixture · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · complete85 mm · reviewed dashboard fixture · completeREFERENCE · 85 mm · reviewed dashboard fixture · completefast Character DNA · Timo’s Lens Lab sample 4-element f35 F3.5 · complete"
+  },
+  {
+    "check": "Existing Bokeh Simulator",
+    "statuses": [
+      "status: Complete · 1 sources · 0.23 s · estimated accumulation/buffer footprint 4.6 MiB (not whole browser memory). Geometric monochrome; independent accuracy validation pending."
+    ]
+  },
+  {
+    "check": "Existing Image Simulation",
+    "statuses": [
+      "status: 480 × 309 px · gate 28.250 × 18.170 mm · physical pixel 0.058854 × 0.058803 mm · pixel aspect 1.000877 · matched",
+      "status: Chart fitted using paraxial magnification at the specified distance. Distortion, tilt and offsets can affect edge framing. Lens prescription unchanged.",
+      "status: Geometric chart render complete. Monochrome; no diffraction. Accuracy is limited to the supported lens model."
+    ]
+  },
+  {
+    "check": "Second desktop viewport",
+    "viewport": {
+      "height": 1080,
+      "width": 1728
+    }
+  },
+  {
+    "check": "Actual browser performance diagnostics",
+    "data": {
+      "build": "20261213-dna3c",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "profile": "50cb181f4173a9c60ee5b88e29aadc5267f58e5ee7c089e5f7181556be35857a",
+      "conditions": "All recorded conditions; each distinct physical condition/method/seed remains a separate series.",
+      "operations": [
+        {
+          "operation": "render-Overview",
+          "ms": 737.5999999642372,
+          "selected": 2106,
+          "charts": 4
+        },
+        {
+          "operation": "profile-load-index-render",
+          "ms": 10804.5,
+          "bytes": 4408179
+        },
+        {
+          "operation": "render-Measurement Quality",
+          "ms": 9,
+          "selected": 2106,
+          "charts": 0
+        },
+        {
+          "operation": "render-Measurement Quality",
+          "ms": 8.100000023841858,
+          "selected": 702,
+          "charts": 0
+        },
+        {
+          "operation": "render-Measurement Quality",
+          "ms": 10,
+          "selected": 234,
+          "charts": 0
+        },
+        {
+          "operation": "render-Measurement Quality",
+          "ms": 12.5,
+          "selected": 2,
+          "charts": 0
+        },
+        {
+          "operation": "profile-export",
+          "ms": 317.5,
+          "bytes": 38388
+        },
+        {
+          "operation": "render-Measurement Quality",
+          "ms": 3.900000035762787,
+          "selected": 2106,
+          "charts": 0
+        },
+        {
+          "operation": "render-Measurement Quality",
+          "ms": 21.599999964237213,
+          "selected": 96,
+          "charts": 0
+        },
+        {
+          "operation": "profile-load-index-render",
+          "ms": 4405,
+          "bytes": 1607082
+        },
+        {
+          "operation": "render-Bokeh",
+          "ms": 9.5,
+          "selected": 96,
+          "charts": 0
+        },
+        {
+          "operation": "response-inspection",
+          "ms": 26,
+          "resolution": 128
+        },
+        {
+          "operation": "render-Bokeh",
+          "ms": 12.200000047683716,
+          "selected": 48,
+          "charts": 0
+        },
+        {
+          "operation": "render-Bokeh",
+          "ms": 11.399999976158142,
+          "selected": 0,
+          "charts": 0
+        },
+        {
+          "operation": "render-Bokeh",
+          "ms": 22.400000035762787,
+          "selected": 96,
+          "charts": 0
+        },
+        {
+          "operation": "render-Bokeh",
+          "ms": 16.399999976158142,
+          "selected": 158,
+          "charts": 0
+        },
+        {
+          "operation": "profile-load-index-render",
+          "ms": 464,
+          "bytes": 94776
+        },
+        {
+          "operation": "render-Overview",
+          "ms": 8.599999964237213,
+          "selected": 158,
+          "charts": 4
+        },
+        {
+          "operation": "render-Overview",
+          "ms": 21.69999998807907,
+          "selected": 158,
+          "charts": 4
+        },
+        {
+          "operation": "profile-load-index-render",
+          "ms": 450.19999998807907,
+          "bytes": 115906
+        },
+        {
+          "operation": "render-Overview",
+          "ms": 15.199999988079071,
+          "selected": 158,
+          "charts": 4
+        },
+        {
+          "operation": "render-Overview",
+          "ms": 10.5,
+          "selected": 158,
+          "charts": 4
+        },
+        {
+          "operation": "render-Sharpness",
+          "ms": 543.1000000238419,
+          "selected": 2106,
+          "charts": 4
+        },
+        {
+          "operation": "export-csv",
+          "ms": 1.0999999642372131
+        },
+        {
+          "operation": "export-svg",
+          "ms": 1
+        },
+        {
+          "operation": "export-png",
+          "ms": 16.899999976158142
+        },
+        {
+          "operation": "render-Sharpness",
+          "ms": 17.5,
+          "selected": 96,
+          "charts": 0
+        },
+        {
+          "operation": "profile-load-index-render",
+          "ms": 7832.299999952316,
+          "bytes": 1607082
+        },
+        {
+          "operation": "render-Sharpness",
+          "ms": 42.90000003576279,
+          "selected": 28,
+          "charts": 0
+        },
+        {
+          "operation": "render-Sharpness",
+          "ms": 25.5,
+          "selected": 2106,
+          "charts": 4
+        },
+        {
+          "operation": "render-Overview",
+          "ms": 756.8000000119209,
+          "selected": 2106,
+          "charts": 4
+        }
+      ],
+      "workerOperations": [
+        {
+          "operation": "index-profile",
+          "ms": 9.100000023841858,
+          "count": 2070
+        },
+        {
+          "operation": "section-Overview",
+          "ms": 210,
+          "count": 2106
+        },
+        {
+          "operation": "section-Measurement Quality",
+          "ms": 0.5,
+          "count": 2106
+        },
+        {
+          "operation": "section-Measurement Quality",
+          "ms": 1.5,
+          "count": 702
+        },
+        {
+          "operation": "section-Measurement Quality",
+          "ms": 1.5,
+          "count": 234
+        },
+        {
+          "operation": "index-profile",
+          "ms": 0.30000001192092896,
+          "count": 2
+        },
+        {
+          "operation": "section-Measurement Quality",
+          "ms": 0.20000004768371582,
+          "count": 2
+        },
+        {
+          "operation": "section-Measurement Quality",
+          "ms": 0,
+          "count": 2106
+        },
+        {
+          "operation": "index-profile",
+          "ms": 0.40000003576278687,
+          "count": 90
+        },
+        {
+          "operation": "section-Measurement Quality",
+          "ms": 0.10000002384185791,
+          "count": 96
+        },
+        {
+          "operation": "section-Bokeh",
+          "ms": 0.5,
+          "count": 96
+        },
+        {
+          "operation": "section-Bokeh",
+          "ms": 0.5999999642372131,
+          "count": 48
+        },
+        {
+          "operation": "section-Bokeh",
+          "ms": 0.09999996423721313,
+          "count": 0
+        },
+        {
+          "operation": "section-Bokeh",
+          "ms": 0.09999996423721313,
+          "count": 96
+        },
+        {
+          "operation": "index-profile",
+          "ms": 0.5,
+          "count": 158
+        },
+        {
+          "operation": "section-Bokeh",
+          "ms": 0.800000011920929,
+          "count": 158
+        },
+        {
+          "operation": "section-Overview",
+          "ms": 1.600000023841858,
+          "count": 158
+        },
+        {
+          "operation": "index-profile",
+          "ms": 0.5999999642372131,
+          "count": 158
+        },
+        {
+          "operation": "section-Overview",
+          "ms": 1.5,
+          "count": 158
+        },
+        {
+          "operation": "index-profile",
+          "ms": 0.5,
+          "count": 158
+        },
+        {
+          "operation": "section-Overview",
+          "ms": 1.100000023841858,
+          "count": 158
+        },
+        {
+          "operation": "index-profile",
+          "ms": 0.5,
+          "count": 158
+        },
+        {
+          "operation": "section-Overview",
+          "ms": 0.9000000357627869,
+          "count": 158
+        },
+        {
+          "operation": "section-Overview",
+          "ms": 165.0999999642372,
+          "count": 2106
+        },
+        {
+          "operation": "section-Sharpness",
+          "ms": 28.30000001192093,
+          "count": 2106
+        },
+        {
+          "operation": "index-profile",
+          "ms": 0.09999996423721313,
+          "count": 90
+        },
+        {
+          "operation": "section-Sharpness",
+          "ms": 0.3999999761581421,
+          "count": 96
+        },
+        {
+          "operation": "index-profile",
+          "ms": 0.19999998807907104,
+          "count": 28
+        },
+        {
+          "operation": "section-Sharpness",
+          "ms": 0.20000004768371582,
+          "count": 28
+        },
+        {
+          "operation": "section-Sharpness",
+          "ms": 0,
+          "count": 2106
+        },
+        {
+          "operation": "section-Overview",
+          "ms": 315.2999999523163,
+          "count": 2106
+        }
+      ],
+      "mainHeap": {
+        "usedJSHeapSize": 157121353,
+        "totalJSHeapSize": 169063029,
+        "jsHeapSizeLimit": 4395630592,
+        "scope": "Chromium main JavaScript isolate only; excludes measurement/coordinator workers and total browser RSS"
+      }
+    }
+  },
+  {
+    "check": "Final browser console",
+    "errors": []
+  }
+]

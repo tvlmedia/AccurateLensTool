@@ -205,3 +205,8 @@ The complete suite passes with two new response foundation/browser-parity script
 ## Phase 3B.2 update — 20261212-dna3b2
 
 Phase3B.2: all24 scripts passed (22 existing plus2character suites). Actual Chromium/Node new character numerical maximum difference5.684341886080802e−14. New synthetic and original Helios studies preserve separate physical/normalization/raster quality. See [current validation](BOKEH_CHARACTER_VALIDATION.md), [convergence](BOKEH_DESCRIPTOR_CONVERGENCE.md) and [benchmarks](BOKEH_OPTIMIZATION_READINESS.md). Historical results above retain their original scope.
+
+
+## Phase 3C update — 20261213-dna3c
+
+Phase3C adds two suites for profile-to-visualization/condition/units/quality/immutability/refinement/window mapping and actual Chromium/Node view-model parity. All26scripts pass. Actual2070-measurement Helios demonstration,35/85fixtures,21browser screenshots, native gzip input, lossless profile export, CSV/SVG/PNG exports, real MTF48→96targeted rerun, small28/28profile generation and existing Bokeh/Image Simulation were exercised. Unsupported/unconverged values remain explicit. See [dashboard report](PHASE_03C_IMPLEMENTATION.md) and [measured performance](DASHBOARD_PERFORMANCE.md).

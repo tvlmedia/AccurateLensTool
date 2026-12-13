@@ -1,0 +1,40 @@
+{
+  "actualBrowserExports": [
+    {
+      "file": "sagittal-absolute-MTF.csv",
+      "rows": 15,
+      "columns": [
+        "lens / selection",
+        "series",
+        "method",
+        "x",
+        "y",
+        "units",
+        "quality",
+        "flags",
+        "measurement id",
+        "field id",
+        "conditions"
+      ]
+    },
+    {
+      "file": "sagittal-absolute-MTF.png",
+      "dimensions": [
+        720,
+        545
+      ],
+      "kind": "actual browser display export, not raw linear data",
+      "chunkChecksumsValid": true
+    },
+    {
+      "file": "Bokeh-display-preview.png",
+      "dimensions": [
+        900,
+        650
+      ],
+      "kind": "actual browser display export, not raw linear data",
+      "chunkChecksumsValid": true
+    }
+  ],
+  "svgXmlParsed": true
+}

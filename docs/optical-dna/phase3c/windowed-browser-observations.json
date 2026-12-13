@@ -1,0 +1,111 @@
+{
+  "performance": {
+    "build": "20261213-dna3c",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+    "profile": "50cb181f4173a9c60ee5b88e29aadc5267f58e5ee7c089e5f7181556be35857a",
+    "conditions": "Aperture F/#=2 · Wavelength nm=587.5618",
+    "operations": [
+      {
+        "operation": "render-Overview",
+        "ms": 42.19999998807907,
+        "selected": 2106,
+        "charts": 4
+      },
+      {
+        "operation": "profile-load-index-render",
+        "ms": 10428.600000023842,
+        "bytes": 4408179
+      },
+      {
+        "operation": "render-Intensity Distribution",
+        "ms": 10.899999976158142,
+        "selected": 2106,
+        "charts": 4
+      },
+      {
+        "operation": "render-Intensity Distribution",
+        "ms": 16.80000001192093,
+        "selected": 2106,
+        "charts": 4
+      },
+      {
+        "operation": "render-Bokeh",
+        "ms": 25.100000023841858,
+        "selected": 2106,
+        "charts": 0
+      },
+      {
+        "operation": "render-Bokeh",
+        "ms": 7.800000011920929,
+        "selected": 702,
+        "charts": 0
+      },
+      {
+        "operation": "render-Bokeh",
+        "ms": 8.100000023841858,
+        "selected": 234,
+        "charts": 0
+      },
+      {
+        "operation": "response-inspection",
+        "ms": 12.599999964237213,
+        "resolution": 64
+      },
+      {
+        "operation": "render-Overview",
+        "ms": 11.800000011920929,
+        "selected": 234,
+        "charts": 4
+      }
+    ],
+    "workerOperations": [
+      {
+        "operation": "index-profile",
+        "ms": 11.600000023841858,
+        "count": 2070
+      },
+      {
+        "operation": "section-Overview",
+        "ms": 24,
+        "count": 2106
+      },
+      {
+        "operation": "section-Intensity Distribution",
+        "ms": 3.100000023841858,
+        "count": 2106
+      },
+      {
+        "operation": "section-Intensity Distribution",
+        "ms": 3.5,
+        "count": 2106
+      },
+      {
+        "operation": "section-Bokeh",
+        "ms": 14.5,
+        "count": 2106
+      },
+      {
+        "operation": "section-Bokeh",
+        "ms": 3.199999988079071,
+        "count": 702
+      },
+      {
+        "operation": "section-Bokeh",
+        "ms": 1.7000000476837158,
+        "count": 234
+      },
+      {
+        "operation": "section-Overview",
+        "ms": 1.7999999523162842,
+        "count": 234
+      }
+    ],
+    "mainHeap": {
+      "usedJSHeapSize": 37690267,
+      "totalJSHeapSize": 46087599,
+      "jsHeapSizeLimit": 4395630592,
+      "scope": "Chromium main JavaScript isolate only; excludes measurement/coordinator workers and total browser RSS"
+    }
+  },
+  "protocolSummary": "A-identical-distances\n\nPhysical measurement conditions recorded; no numerical solve required · Active recipe\n\nRequested iris: 2 F/# · focus 800mm · physical sources foreground 400mm, background 10000mm. Calculated optical F-number and physical stop are retained in each measurement.\n\nB-equivalent-framing\n\nSolved and verified · Historical solver evidence · not automatically applied\n\nReference subject mm\n800\nCandidate subject mm\n477.8239160817023\nReference source mm\n10000\nCandidate source mm\n5972.798951021279\nTarget magnification\n-0.07652432941769606\nAchieved magnification\n-0.07652438917060307\nResidual (mm for C; magnification for B)\n-5.975290701121239e-8\nFeasibility\nbracketed_on_sampled_branch\nC-matched-central-defocus\n\nUnresolved within investigated range; no global impossibility proof · Historical solver evidence · not automatically applied\n\nReference source mm\n10000\nCandidate source mm\nNot solved\nFocus mm\n800\nTarget central diameter mm\n2.1342550155969775\nAchieved central diameter mm\nNot solved\nEmpirical verification uncertainty mm\nNot solved\nBranch\nbackground\nFeasibility\noutside_observed_range_not_global_proof\nC-matched-central-defocus\n\nSolved and verified · Historical solver evidence · not automatically applied\n\nReference source mm\n400\nCandidate source mm\n209.2461613042029\nFocus mm\n800\nTarget central diameter mm\n1.9606389046511155\nAchieved central diameter mm\n1.9610063099007997\nResidual (mm for C; magnification for B)\n0.0003674052496842606\nEmpirical verification uncertainty mm\n0.000018989452625461922\nBranch\nforeground\nFeasibility\nbracketed_on_sampled_branch"
+}

@@ -1,0 +1,163 @@
+{
+  "identity": {
+    "engineVersion": "LLE/1.0.0",
+    "engineHash": "3e9c87cf5f3917055e7a242cc4ddb3e7b678ab8e15c5a5ca4136b14a3dcbf115",
+    "coreVersion": "optical-dna-core/1.0.0",
+    "coreHash": "92968a5d59c29edcf160379bde862c0aa6eaaccd31c266aba16cf415007ef800",
+    "applicationBuild": "20261213-dna3c",
+    "definitionHash": "d6c642ae64c273c444f8cb768d4fac69875d2824257e52abfcda92dba9f898ea",
+    "materialHash": "82d622582857487c0d729edf76a991a3af0e7f3b5204a38c4c2c3794da54dcee"
+  },
+  "rows": [
+    {
+      "metricId": "bokeh.second_moments",
+      "field": "center",
+      "value": {
+        "covarianceMm2": [
+          [
+            0.2849366617748053,
+            0.00015191943575612908
+          ],
+          [
+            0.00015191943575612908,
+            0.28448350053084936
+          ]
+        ],
+        "eigenvaluesMm2": [
+          0.28498287831779867,
+          0.28443728398785606
+        ]
+      },
+      "quality": {
+        "status": "unconverged",
+        "flags": [
+          "convergence_not_checked"
+        ]
+      },
+      "cacheIdentity": "e57654b3001ab81a37aae5e67de75066910852a4f3a0970ba96a38fa7b5db35c"
+    },
+    {
+      "metricId": "bokeh.relative_energy",
+      "field": "center",
+      "value": 0.000006621057650223177,
+      "quality": {
+        "status": "unconverged",
+        "flags": [
+          "convergence_not_checked"
+        ]
+      },
+      "cacheIdentity": "0fb68843e11afaf8fcb21ffc409219c386df68266551e977524da8f23cfa8225"
+    },
+    {
+      "metricId": "sharpness.mtf.curves",
+      "field": "center",
+      "value": {
+        "fieldFrame": "axisymmetric radial equivalent mapped to +Y",
+        "frequenciesLpMm": [
+          5,
+          10,
+          20,
+          40,
+          80
+        ],
+        "method": "complex-pupil autocorrelation; wavelength OTF sum; unit-amplitude physical pupil",
+        "sagittal": [
+          0.7394935645763654,
+          0.2593086548981555,
+          0.11403409990690448,
+          0.054994632774417795,
+          0.025657594250932784
+        ],
+        "tangential": [
+          0.7394935645763643,
+          0.2593086548981564,
+          0.11403409990690465,
+          0.05499463277441784,
+          0.025657594250932832
+        ]
+      },
+      "quality": {
+        "status": "unconverged",
+        "flags": [
+          "convergence_not_checked"
+        ]
+      },
+      "cacheIdentity": "ffe94f4b24114d0da060997d5595cd336d375b1934def4114ebea450fa9bcda7"
+    },
+    {
+      "metricId": "bokeh.second_moments",
+      "field": "diagonal-0.5",
+      "value": {
+        "covarianceMm2": [
+          [
+            0.18343369324243464,
+            -0.047589134999618726
+          ],
+          [
+            -0.047589134999618726,
+            0.21958865552065435
+          ]
+        ],
+        "eigenvaluesMm2": [
+          0.2524181591119998,
+          0.15060418965108918
+        ]
+      },
+      "quality": {
+        "status": "unconverged",
+        "flags": [
+          "convergence_not_checked"
+        ]
+      },
+      "cacheIdentity": "674dd0194622884fef5ae7162eb181f0919544f7aa974243dea90d217d9c2bd5"
+    },
+    {
+      "metricId": "bokeh.relative_energy",
+      "field": "diagonal-0.5",
+      "value": 0.000004748197393175835,
+      "quality": {
+        "status": "unconverged",
+        "flags": [
+          "convergence_not_checked"
+        ]
+      },
+      "cacheIdentity": "b18f3e5f60241257176065be6ad3bcdbd3eef859c72f5052cd32fc78461fabad"
+    },
+    {
+      "metricId": "sharpness.mtf.curves",
+      "field": "diagonal-0.5",
+      "value": {
+        "fieldFrame": "axisymmetric radial equivalent mapped to +Y",
+        "frequenciesLpMm": [
+          5,
+          10,
+          20,
+          40,
+          80
+        ],
+        "method": "complex-pupil autocorrelation; wavelength OTF sum; unit-amplitude physical pupil",
+        "sagittal": [
+          0.8326347352357132,
+          0.4766671483478633,
+          0.1207658654270834,
+          0.10208111550549892,
+          0.08009912577669376
+        ],
+        "tangential": [
+          0.7687355750237057,
+          0.5516093164972986,
+          0.3051079200712395,
+          0.03344128714272862,
+          0.04491190121189821
+        ]
+      },
+      "quality": {
+        "status": "unconverged",
+        "flags": [
+          "convergence_not_checked"
+        ]
+      },
+      "cacheIdentity": "eee5c0fddba1b8cc37fcbbf9c34437c9c4f477a4c064375163eaa16af3141047"
+    }
+  ]
+}

@@ -1,0 +1,695 @@
+{
+  "originalFileSha256": "6677b2666cab9821cfab491a58147aa960966f733ad186056187cc77d7764eb5",
+  "sourceHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+  "scope": "Simulated prescriptions only; scaled fixtures for display verification, not optimized designs or independent physical validation",
+  "rows": [
+    {
+      "focal": "helios",
+      "filename": "helios-dashboard.json.gz",
+      "prescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+      "profileId": "50cb181f4173a9c60ee5b88e29aadc5267f58e5ee7c089e5f7181556be35857a",
+      "profileHash": "d9c8f4bd917507e92037fb25b8e386049d324874a47934b1f1e07468cbeadcf3",
+      "measurements": 2070,
+      "runMs": 13816.636999999999,
+      "serializeMs": 1304.564624999999,
+      "compactBytes": 22246160,
+      "gzipBytes": 4408179,
+      "quality": {
+        "by": {
+          "aperture": {
+            "2": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 15,
+              "unconverged": 241,
+              "unsupported": 0,
+              "valid": 434
+            },
+            "4": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 108,
+              "invalid_geometry": 0,
+              "not_evaluated": 25,
+              "unconverged": 276,
+              "unsupported": 0,
+              "valid": 281
+            },
+            "2.8": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 18,
+              "unconverged": 297,
+              "unsupported": 0,
+              "valid": 375
+            }
+          },
+          "category": {
+            "aberrations": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 0,
+              "unsupported": 0,
+              "valid": 378
+            },
+            "character": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 108,
+              "invalid_geometry": 0,
+              "not_evaluated": 58,
+              "unconverged": 610,
+              "unsupported": 0,
+              "valid": 628
+            },
+            "firstOrder": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 0,
+              "unsupported": 0,
+              "valid": 72
+            },
+            "illumination": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 108,
+              "unsupported": 0,
+              "valid": 0
+            },
+            "mtf": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 96,
+              "unsupported": 0,
+              "valid": 12
+            }
+          },
+          "field": {
+            "center": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 18,
+              "invalid_geometry": 0,
+              "not_evaluated": 36,
+              "unconverged": 63,
+              "unsupported": 0,
+              "valid": 288
+            },
+            "diagonal-0.25": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 18,
+              "invalid_geometry": 0,
+              "not_evaluated": 15,
+              "unconverged": 132,
+              "unsupported": 0,
+              "valid": 168
+            },
+            "diagonal-0.5": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 18,
+              "invalid_geometry": 0,
+              "not_evaluated": 6,
+              "unconverged": 146,
+              "unsupported": 0,
+              "valid": 163
+            },
+            "diagonal-0.75": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 18,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 160,
+              "unsupported": 0,
+              "valid": 155
+            },
+            "diagonal-0.9": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 18,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 159,
+              "unsupported": 0,
+              "valid": 156
+            },
+            "diagonal-1": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 18,
+              "invalid_geometry": 0,
+              "not_evaluated": 1,
+              "unconverged": 154,
+              "unsupported": 0,
+              "valid": 160
+            }
+          },
+          "focus": {
+            "800": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 108,
+              "invalid_geometry": 0,
+              "not_evaluated": 58,
+              "unconverged": 814,
+              "unsupported": 0,
+              "valid": 1090
+            }
+          },
+          "wavelength": {
+            "486.1": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 36,
+              "invalid_geometry": 0,
+              "not_evaluated": 20,
+              "unconverged": 274,
+              "unsupported": 0,
+              "valid": 360
+            },
+            "587.5618": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 36,
+              "invalid_geometry": 0,
+              "not_evaluated": 19,
+              "unconverged": 265,
+              "unsupported": 0,
+              "valid": 370
+            },
+            "656.3": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 36,
+              "invalid_geometry": 0,
+              "not_evaluated": 19,
+              "unconverged": 275,
+              "unsupported": 0,
+              "valid": 360
+            }
+          }
+        },
+        "calculation_failed": 0,
+        "cancelled": 0,
+        "completedMeasurements": 2070,
+        "insufficient_sampling": 108,
+        "invalid_geometry": 0,
+        "meaning": "Numerical result counts, not optical quality or match percentage",
+        "not_evaluated": 58,
+        "opticalResponseDescriptors": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 0,
+          "unsupported": 0,
+          "valid": 0
+        },
+        "plannedMeasurements": 2070,
+        "unconverged": 814,
+        "unsupported": 0,
+        "valid": 1090
+      },
+      "work": {
+        "acceptedRays": 3412216,
+        "cachedRayLookups": 4104,
+        "executedRayAttempts": 17694720,
+        "knownAcceptedLowerBound": 3412216,
+        "knownExecutedLowerBound": 17694720,
+        "knownRejectedLowerBound": 14282504,
+        "method": {
+          "batchSize": 1024,
+          "minAccepted": 1024,
+          "psfMaxN": 512,
+          "pupilGrid": 48,
+          "rays": 65536,
+          "seed": 42
+        },
+        "rejectedRays": 14282504,
+        "requestedRayAttempts": 17694720,
+        "scope": "Primary bokeh Monte Carlo attempts only; aiming/bounds/MTF/PSF/illumination internal ray counts not exposed",
+        "skippedOrUnexecutedRayAttempts": 0,
+        "unknownWorkUnits": []
+      },
+      "memory": {
+        "rss": 1281294336,
+        "heapTotal": 401997824,
+        "heapUsed": 185731824,
+        "external": 64198324,
+        "arrayBuffers": 62186997
+      },
+      "sourceUnchanged": true
+    },
+    {
+      "focal": 35,
+      "filename": "35-dashboard.json.gz",
+      "prescriptionHash": "8618793f29d048af7866b0c21250afa24a15340b50225c86b5addeda0807445d",
+      "profileId": "9c3e79ef6ff30af5a33d4e3fef0a4a1d0ffc99a21cdcf88be8c0d9406968ce92",
+      "profileHash": "087399d6d6fddcb1598be57b9f94384799dfdfe768e2642b3135cefcd3cab039",
+      "measurements": 158,
+      "runMs": 520.1392909999995,
+      "serializeMs": 39.96616699999868,
+      "compactBytes": 470380,
+      "gzipBytes": 94776,
+      "quality": {
+        "by": {
+          "aperture": {
+            "2": {
+              "calculation_failed": 8,
+              "cancelled": 0,
+              "insufficient_sampling": 45,
+              "invalid_geometry": 0,
+              "not_evaluated": 4,
+              "unconverged": 39,
+              "unsupported": 12,
+              "valid": 50
+            }
+          },
+          "category": {
+            "aberrations": {
+              "calculation_failed": 4,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 0,
+              "unsupported": 12,
+              "valid": 26
+            },
+            "character": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 45,
+              "invalid_geometry": 0,
+              "not_evaluated": 4,
+              "unconverged": 20,
+              "unsupported": 0,
+              "valid": 15
+            },
+            "firstOrder": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 0,
+              "unsupported": 0,
+              "valid": 8
+            },
+            "illumination": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 12,
+              "unsupported": 0,
+              "valid": 0
+            },
+            "mtf": {
+              "calculation_failed": 4,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 7,
+              "unsupported": 0,
+              "valid": 1
+            }
+          },
+          "field": {
+            "center": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 2,
+              "invalid_geometry": 0,
+              "not_evaluated": 4,
+              "unconverged": 4,
+              "unsupported": 2,
+              "valid": 21
+            },
+            "diagonal-0.25": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 2,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 10,
+              "unsupported": 2,
+              "valid": 11
+            },
+            "diagonal-0.5": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 4,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 12,
+              "unsupported": 2,
+              "valid": 7
+            },
+            "diagonal-0.75": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 9,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 9,
+              "unsupported": 2,
+              "valid": 5
+            },
+            "diagonal-0.9": {
+              "calculation_failed": 4,
+              "cancelled": 0,
+              "insufficient_sampling": 14,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 2,
+              "unsupported": 2,
+              "valid": 3
+            },
+            "diagonal-1": {
+              "calculation_failed": 4,
+              "cancelled": 0,
+              "insufficient_sampling": 14,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 2,
+              "unsupported": 2,
+              "valid": 3
+            }
+          },
+          "focus": {
+            "800": {
+              "calculation_failed": 8,
+              "cancelled": 0,
+              "insufficient_sampling": 45,
+              "invalid_geometry": 0,
+              "not_evaluated": 4,
+              "unconverged": 39,
+              "unsupported": 12,
+              "valid": 50
+            }
+          },
+          "wavelength": {
+            "587.5618": {
+              "calculation_failed": 8,
+              "cancelled": 0,
+              "insufficient_sampling": 45,
+              "invalid_geometry": 0,
+              "not_evaluated": 4,
+              "unconverged": 39,
+              "unsupported": 12,
+              "valid": 50
+            }
+          }
+        },
+        "calculation_failed": 8,
+        "cancelled": 0,
+        "completedMeasurements": 158,
+        "insufficient_sampling": 45,
+        "invalid_geometry": 0,
+        "meaning": "Numerical result counts, not optical quality or match percentage",
+        "not_evaluated": 4,
+        "opticalResponseDescriptors": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 0,
+          "unsupported": 0,
+          "valid": 0
+        },
+        "plannedMeasurements": 158,
+        "unconverged": 39,
+        "unsupported": 12,
+        "valid": 50
+      },
+      "work": {
+        "acceptedRays": 42470,
+        "cachedRayLookups": 228,
+        "executedRayAttempts": 245760,
+        "knownAcceptedLowerBound": 42470,
+        "knownExecutedLowerBound": 245760,
+        "knownRejectedLowerBound": 203290,
+        "method": {
+          "batchSize": 1024,
+          "minAccepted": 1024,
+          "psfMaxN": 512,
+          "pupilGrid": 48,
+          "rays": 16384,
+          "seed": 42
+        },
+        "rejectedRays": 203290,
+        "requestedRayAttempts": 245760,
+        "scope": "Primary bokeh Monte Carlo attempts only; aiming/bounds/MTF/PSF/illumination internal ray counts not exposed",
+        "skippedOrUnexecutedRayAttempts": 0,
+        "unknownWorkUnits": []
+      },
+      "memory": {
+        "rss": 1327464448,
+        "heapTotal": 404701184,
+        "heapUsed": 220953232,
+        "external": 30320906,
+        "arrayBuffers": 2705619
+      },
+      "sourceUnchanged": true
+    },
+    {
+      "focal": 85,
+      "filename": "85-dashboard.json.gz",
+      "prescriptionHash": "3b738ad601e3f104329b3051b1bea6f5e8adce1dd31d3991ab1c670435039a4e",
+      "profileId": "7cc2b98fb524a48695e3716e6d14eb2048edbfa4f4cd06437015ef6e79169f98",
+      "profileHash": "f89379015f9b35d5a97a851d92bedb795a748625b2a8e13b74fdf826895d6f4f",
+      "measurements": 158,
+      "runMs": 554.1803749999999,
+      "serializeMs": 45.753083999999944,
+      "compactBytes": 555931,
+      "gzipBytes": 115906,
+      "quality": {
+        "by": {
+          "aperture": {
+            "2": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 13,
+              "invalid_geometry": 0,
+              "not_evaluated": 5,
+              "unconverged": 71,
+              "unsupported": 12,
+              "valid": 57
+            }
+          },
+          "category": {
+            "aberrations": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 0,
+              "unsupported": 12,
+              "valid": 30
+            },
+            "character": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 13,
+              "invalid_geometry": 0,
+              "not_evaluated": 5,
+              "unconverged": 48,
+              "unsupported": 0,
+              "valid": 18
+            },
+            "firstOrder": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 0,
+              "unsupported": 0,
+              "valid": 8
+            },
+            "illumination": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 12,
+              "unsupported": 0,
+              "valid": 0
+            },
+            "mtf": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 0,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 11,
+              "unsupported": 0,
+              "valid": 1
+            }
+          },
+          "field": {
+            "center": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 2,
+              "invalid_geometry": 0,
+              "not_evaluated": 4,
+              "unconverged": 7,
+              "unsupported": 2,
+              "valid": 18
+            },
+            "diagonal-0.25": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 2,
+              "invalid_geometry": 0,
+              "not_evaluated": 1,
+              "unconverged": 11,
+              "unsupported": 2,
+              "valid": 9
+            },
+            "diagonal-0.5": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 2,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 12,
+              "unsupported": 2,
+              "valid": 9
+            },
+            "diagonal-0.75": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 2,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 12,
+              "unsupported": 2,
+              "valid": 9
+            },
+            "diagonal-0.9": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 2,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 16,
+              "unsupported": 2,
+              "valid": 5
+            },
+            "diagonal-1": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 3,
+              "invalid_geometry": 0,
+              "not_evaluated": 0,
+              "unconverged": 13,
+              "unsupported": 2,
+              "valid": 7
+            }
+          },
+          "focus": {
+            "800": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 13,
+              "invalid_geometry": 0,
+              "not_evaluated": 5,
+              "unconverged": 71,
+              "unsupported": 12,
+              "valid": 57
+            }
+          },
+          "wavelength": {
+            "587.5618": {
+              "calculation_failed": 0,
+              "cancelled": 0,
+              "insufficient_sampling": 13,
+              "invalid_geometry": 0,
+              "not_evaluated": 5,
+              "unconverged": 71,
+              "unsupported": 12,
+              "valid": 57
+            }
+          }
+        },
+        "calculation_failed": 0,
+        "cancelled": 0,
+        "completedMeasurements": 158,
+        "insufficient_sampling": 13,
+        "invalid_geometry": 0,
+        "meaning": "Numerical result counts, not optical quality or match percentage",
+        "not_evaluated": 5,
+        "opticalResponseDescriptors": {
+          "calculation_failed": 0,
+          "cancelled": 0,
+          "insufficient_sampling": 0,
+          "invalid_geometry": 0,
+          "not_evaluated": 0,
+          "unconverged": 0,
+          "unsupported": 0,
+          "valid": 0
+        },
+        "plannedMeasurements": 158,
+        "unconverged": 71,
+        "unsupported": 12,
+        "valid": 57
+      },
+      "work": {
+        "acceptedRays": 80414,
+        "cachedRayLookups": 228,
+        "executedRayAttempts": 245760,
+        "knownAcceptedLowerBound": 80414,
+        "knownExecutedLowerBound": 245760,
+        "knownRejectedLowerBound": 165346,
+        "method": {
+          "batchSize": 1024,
+          "minAccepted": 1024,
+          "psfMaxN": 512,
+          "pupilGrid": 48,
+          "rays": 16384,
+          "seed": 42
+        },
+        "rejectedRays": 165346,
+        "requestedRayAttempts": 245760,
+        "scope": "Primary bokeh Monte Carlo attempts only; aiming/bounds/MTF/PSF/illumination internal ray counts not exposed",
+        "skippedOrUnexecutedRayAttempts": 0,
+        "unknownWorkUnits": []
+      },
+      "memory": {
+        "rss": 1262960640,
+        "heapTotal": 230981632,
+        "heapUsed": 82867496,
+        "external": 43352700,
+        "arrayBuffers": 15737413
+      },
+      "sourceUnchanged": true
+    }
+  ]
+}

@@ -65,3 +65,8 @@ Phase3A remains complete. Phase3B.1 numerical response-map foundation and bounde
 ## Phase 3B.2 update — 20261212-dna3b2
 
 Phase3B.2 is implemented and validated under this explicit authorization. This supersedes historical statements above that advanced descriptors are unimplemented. Basic measurement previews and protocol controls are included, not a full3C dashboard or4Comparator. [Readiness](BOKEH_OPTIMIZATION_READINESS.md): proceed with3C only after approval;4has mathematical primitives but no artistic weighting/combined score. Contour/peak and global feasibility limitations remain. Stop after3B.2.
+
+
+## Phase 3C update — 20261213-dna3c
+
+Phase3C is implemented and validated under explicit authorization: one-profile Optical DNA dashboard, bounded data windows, physical response inspection, measured focus transitions, quality/history, targeted ray/pupil refinement and scientific exports. See [implementation](PHASE_03C_IMPLEMENTATION.md) and [Phase4 architecture/acceptance recommendations](DASHBOARD_ARCHITECTURE.md). Historical statements above remain scoped to their original delivery. Stop after3C; Comparator/targets/merit/optimization require separate approval.

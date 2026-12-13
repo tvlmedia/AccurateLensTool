@@ -1,0 +1,344 @@
+{
+  "build": "20261213-dna3c",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+  "profile": "50cb181f4173a9c60ee5b88e29aadc5267f58e5ee7c089e5f7181556be35857a",
+  "conditions": "All recorded conditions; each distinct physical condition/method/seed remains a separate series.",
+  "operations": [
+    {
+      "operation": "render-Overview",
+      "ms": 737.5999999642372,
+      "selected": 2106,
+      "charts": 4
+    },
+    {
+      "operation": "profile-load-index-render",
+      "ms": 10804.5,
+      "bytes": 4408179
+    },
+    {
+      "operation": "render-Measurement Quality",
+      "ms": 9,
+      "selected": 2106,
+      "charts": 0
+    },
+    {
+      "operation": "render-Measurement Quality",
+      "ms": 8.100000023841858,
+      "selected": 702,
+      "charts": 0
+    },
+    {
+      "operation": "render-Measurement Quality",
+      "ms": 10,
+      "selected": 234,
+      "charts": 0
+    },
+    {
+      "operation": "render-Measurement Quality",
+      "ms": 12.5,
+      "selected": 2,
+      "charts": 0
+    },
+    {
+      "operation": "profile-export",
+      "ms": 317.5,
+      "bytes": 38388
+    },
+    {
+      "operation": "render-Measurement Quality",
+      "ms": 3.900000035762787,
+      "selected": 2106,
+      "charts": 0
+    },
+    {
+      "operation": "render-Measurement Quality",
+      "ms": 21.599999964237213,
+      "selected": 96,
+      "charts": 0
+    },
+    {
+      "operation": "profile-load-index-render",
+      "ms": 4405,
+      "bytes": 1607082
+    },
+    {
+      "operation": "render-Bokeh",
+      "ms": 9.5,
+      "selected": 96,
+      "charts": 0
+    },
+    {
+      "operation": "response-inspection",
+      "ms": 26,
+      "resolution": 128
+    },
+    {
+      "operation": "render-Bokeh",
+      "ms": 12.200000047683716,
+      "selected": 48,
+      "charts": 0
+    },
+    {
+      "operation": "render-Bokeh",
+      "ms": 11.399999976158142,
+      "selected": 0,
+      "charts": 0
+    },
+    {
+      "operation": "render-Bokeh",
+      "ms": 22.400000035762787,
+      "selected": 96,
+      "charts": 0
+    },
+    {
+      "operation": "render-Bokeh",
+      "ms": 16.399999976158142,
+      "selected": 158,
+      "charts": 0
+    },
+    {
+      "operation": "profile-load-index-render",
+      "ms": 464,
+      "bytes": 94776
+    },
+    {
+      "operation": "render-Overview",
+      "ms": 8.599999964237213,
+      "selected": 158,
+      "charts": 4
+    },
+    {
+      "operation": "render-Overview",
+      "ms": 21.69999998807907,
+      "selected": 158,
+      "charts": 4
+    },
+    {
+      "operation": "profile-load-index-render",
+      "ms": 450.19999998807907,
+      "bytes": 115906
+    },
+    {
+      "operation": "render-Overview",
+      "ms": 15.199999988079071,
+      "selected": 158,
+      "charts": 4
+    },
+    {
+      "operation": "render-Overview",
+      "ms": 10.5,
+      "selected": 158,
+      "charts": 4
+    },
+    {
+      "operation": "render-Sharpness",
+      "ms": 543.1000000238419,
+      "selected": 2106,
+      "charts": 4
+    },
+    {
+      "operation": "export-csv",
+      "ms": 1.0999999642372131
+    },
+    {
+      "operation": "export-svg",
+      "ms": 1
+    },
+    {
+      "operation": "export-png",
+      "ms": 16.899999976158142
+    },
+    {
+      "operation": "render-Sharpness",
+      "ms": 17.5,
+      "selected": 96,
+      "charts": 0
+    },
+    {
+      "operation": "profile-load-index-render",
+      "ms": 7832.299999952316,
+      "bytes": 1607082
+    },
+    {
+      "operation": "render-Sharpness",
+      "ms": 42.90000003576279,
+      "selected": 28,
+      "charts": 0
+    },
+    {
+      "operation": "render-Sharpness",
+      "ms": 25.5,
+      "selected": 2106,
+      "charts": 4
+    },
+    {
+      "operation": "render-Overview",
+      "ms": 756.8000000119209,
+      "selected": 2106,
+      "charts": 4
+    }
+  ],
+  "workerOperations": [
+    {
+      "operation": "index-profile",
+      "ms": 9.100000023841858,
+      "count": 2070
+    },
+    {
+      "operation": "section-Overview",
+      "ms": 210,
+      "count": 2106
+    },
+    {
+      "operation": "section-Measurement Quality",
+      "ms": 0.5,
+      "count": 2106
+    },
+    {
+      "operation": "section-Measurement Quality",
+      "ms": 1.5,
+      "count": 702
+    },
+    {
+      "operation": "section-Measurement Quality",
+      "ms": 1.5,
+      "count": 234
+    },
+    {
+      "operation": "index-profile",
+      "ms": 0.30000001192092896,
+      "count": 2
+    },
+    {
+      "operation": "section-Measurement Quality",
+      "ms": 0.20000004768371582,
+      "count": 2
+    },
+    {
+      "operation": "section-Measurement Quality",
+      "ms": 0,
+      "count": 2106
+    },
+    {
+      "operation": "index-profile",
+      "ms": 0.40000003576278687,
+      "count": 90
+    },
+    {
+      "operation": "section-Measurement Quality",
+      "ms": 0.10000002384185791,
+      "count": 96
+    },
+    {
+      "operation": "section-Bokeh",
+      "ms": 0.5,
+      "count": 96
+    },
+    {
+      "operation": "section-Bokeh",
+      "ms": 0.5999999642372131,
+      "count": 48
+    },
+    {
+      "operation": "section-Bokeh",
+      "ms": 0.09999996423721313,
+      "count": 0
+    },
+    {
+      "operation": "section-Bokeh",
+      "ms": 0.09999996423721313,
+      "count": 96
+    },
+    {
+      "operation": "index-profile",
+      "ms": 0.5,
+      "count": 158
+    },
+    {
+      "operation": "section-Bokeh",
+      "ms": 0.800000011920929,
+      "count": 158
+    },
+    {
+      "operation": "section-Overview",
+      "ms": 1.600000023841858,
+      "count": 158
+    },
+    {
+      "operation": "index-profile",
+      "ms": 0.5999999642372131,
+      "count": 158
+    },
+    {
+      "operation": "section-Overview",
+      "ms": 1.5,
+      "count": 158
+    },
+    {
+      "operation": "index-profile",
+      "ms": 0.5,
+      "count": 158
+    },
+    {
+      "operation": "section-Overview",
+      "ms": 1.100000023841858,
+      "count": 158
+    },
+    {
+      "operation": "index-profile",
+      "ms": 0.5,
+      "count": 158
+    },
+    {
+      "operation": "section-Overview",
+      "ms": 0.9000000357627869,
+      "count": 158
+    },
+    {
+      "operation": "section-Overview",
+      "ms": 165.0999999642372,
+      "count": 2106
+    },
+    {
+      "operation": "section-Sharpness",
+      "ms": 28.30000001192093,
+      "count": 2106
+    },
+    {
+      "operation": "index-profile",
+      "ms": 0.09999996423721313,
+      "count": 90
+    },
+    {
+      "operation": "section-Sharpness",
+      "ms": 0.3999999761581421,
+      "count": 96
+    },
+    {
+      "operation": "index-profile",
+      "ms": 0.19999998807907104,
+      "count": 28
+    },
+    {
+      "operation": "section-Sharpness",
+      "ms": 0.20000004768371582,
+      "count": 28
+    },
+    {
+      "operation": "section-Sharpness",
+      "ms": 0,
+      "count": 2106
+    },
+    {
+      "operation": "section-Overview",
+      "ms": 315.2999999523163,
+      "count": 2106
+    }
+  ],
+  "mainHeap": {
+    "usedJSHeapSize": 157121353,
+    "totalJSHeapSize": 169063029,
+    "jsHeapSizeLimit": 4395630592,
+    "scope": "Chromium main JavaScript isolate only; excludes measurement/coordinator workers and total browser RSS"
+  }
+}

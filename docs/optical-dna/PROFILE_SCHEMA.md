@@ -78,3 +78,8 @@ Existing scientific schemas1/2 and storage envelope3 are unchanged. Response def
 ## Phase 3B.2 update — 20261212-dna3b2
 
 Scientific schema2/compact envelope3 remain unchanged. New character recipe1.2 requires level,bins,maxRho,mapWidth,retainMaps,seeds,mapPositions,protocolSolution. Every optional map is validated as a linear response. Historic exact legacy registry sets and their matching definition hashes are accepted alongside exact current sets; arbitrary registry subsets or modified definitions remain rejected. Candidate solver hash and solved recipe conditions must match. See [metrics](BOKEH_CHARACTER_METRICS.md).
+
+
+## Phase 3C update — 20261213-dna3c
+
+Scientific schema2 and compact envelope3 are unchanged. Dashboard profile revisions remain sealed/validated and preserve identities. Optional diagnostic sweep/history/reference metadata lives in extensions; inspection reference designation is separate from masterReference eligibility. Display filters/normalization/exposure never change scientific measurements. Historic schema1 profiles remain read-only. See [dashboard ownership](DASHBOARD_ARCHITECTURE.md).

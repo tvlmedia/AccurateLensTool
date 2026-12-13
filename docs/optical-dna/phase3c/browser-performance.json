@@ -1,0 +1,108 @@
+{
+  "build": "20261213-dna3c",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+  "profile": "50cb181f4173a9c60ee5b88e29aadc5267f58e5ee7c089e5f7181556be35857a",
+  "conditions": "Aperture F/#=2 · Wavelength nm=587.5618",
+  "operations": [
+    {
+      "operation": "render-Overview",
+      "ms": 42.19999998807907,
+      "selected": 2106,
+      "charts": 4
+    },
+    {
+      "operation": "profile-load-index-render",
+      "ms": 10428.600000023842,
+      "bytes": 4408179
+    },
+    {
+      "operation": "render-Intensity Distribution",
+      "ms": 10.899999976158142,
+      "selected": 2106,
+      "charts": 4
+    },
+    {
+      "operation": "render-Intensity Distribution",
+      "ms": 16.80000001192093,
+      "selected": 2106,
+      "charts": 4
+    },
+    {
+      "operation": "render-Bokeh",
+      "ms": 25.100000023841858,
+      "selected": 2106,
+      "charts": 0
+    },
+    {
+      "operation": "render-Bokeh",
+      "ms": 7.800000011920929,
+      "selected": 702,
+      "charts": 0
+    },
+    {
+      "operation": "render-Bokeh",
+      "ms": 8.100000023841858,
+      "selected": 234,
+      "charts": 0
+    },
+    {
+      "operation": "response-inspection",
+      "ms": 12.599999964237213,
+      "resolution": 64
+    },
+    {
+      "operation": "render-Overview",
+      "ms": 11.800000011920929,
+      "selected": 234,
+      "charts": 4
+    }
+  ],
+  "workerOperations": [
+    {
+      "operation": "index-profile",
+      "ms": 11.600000023841858,
+      "count": 2070
+    },
+    {
+      "operation": "section-Overview",
+      "ms": 24,
+      "count": 2106
+    },
+    {
+      "operation": "section-Intensity Distribution",
+      "ms": 3.100000023841858,
+      "count": 2106
+    },
+    {
+      "operation": "section-Intensity Distribution",
+      "ms": 3.5,
+      "count": 2106
+    },
+    {
+      "operation": "section-Bokeh",
+      "ms": 14.5,
+      "count": 2106
+    },
+    {
+      "operation": "section-Bokeh",
+      "ms": 3.199999988079071,
+      "count": 702
+    },
+    {
+      "operation": "section-Bokeh",
+      "ms": 1.7000000476837158,
+      "count": 234
+    },
+    {
+      "operation": "section-Overview",
+      "ms": 1.7999999523162842,
+      "count": 234
+    }
+  ],
+  "mainHeap": {
+    "usedJSHeapSize": 37690267,
+    "totalJSHeapSize": 46087599,
+    "jsHeapSizeLimit": 4395630592,
+    "scope": "Chromium main JavaScript isolate only; excludes measurement/coordinator workers and total browser RSS"
+  }
+}

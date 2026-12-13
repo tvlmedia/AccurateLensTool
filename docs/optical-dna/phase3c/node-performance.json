@@ -1,0 +1,467 @@
+{
+  "environment": {
+    "node": "v24.16.0",
+    "platform": "darwin",
+    "arch": "arm64"
+  },
+  "scope": "Sequential whole process; RSS includes retained caches, multiple profile parses and prior-case garbage; not per map and not browser memory. SVG generation excludes browser layout/paint.",
+  "peakRssBytes": 1651146752,
+  "rows": [
+    {
+      "file": "docs/optical-dna/phase3b2/browser-quick.json.gz",
+      "measurements": 101,
+      "inspectionRecords": 161,
+      "gzipBytes": 58231,
+      "compactBytes": 308522,
+      "readAndDecompressMs": 0.899124999999998,
+      "loadAndValidateMs": 48.034417,
+      "indexMs": 0.42629200000000367,
+      "filterMs": 0.21666700000000105,
+      "responseMs": 0.0002080000000006521,
+      "responseResolution": null,
+      "exportMs": 35.54095799999999,
+      "exportBytes": 308491,
+      "sections": [
+        {
+          "name": "Overview",
+          "prepareMs": 0.8896249999999952,
+          "cachedPrepareMs": 0.010417000000003895,
+          "svgGenerationMs": 0.2154999999999916,
+          "chartCount": 2,
+          "renderedCharts": 2,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 161,
+          "points": 6
+        },
+        {
+          "name": "Sharpness",
+          "prepareMs": 0.2652089999999987,
+          "cachedPrepareMs": 0.003583000000006109,
+          "svgGenerationMs": 0.12345899999999688,
+          "chartCount": 4,
+          "renderedCharts": 4,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 161,
+          "points": 36
+        },
+        {
+          "name": "Bokeh",
+          "prepareMs": 0.08295800000000497,
+          "cachedPrepareMs": 0.002208999999993466,
+          "svgGenerationMs": 0.0004579999999947404,
+          "chartCount": 0,
+          "renderedCharts": 0,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 161,
+          "points": 0
+        },
+        {
+          "name": "Swirl and Cat-eye",
+          "prepareMs": 0.102958000000001,
+          "cachedPrepareMs": 0.002375000000000682,
+          "svgGenerationMs": 0.0002920000000017353,
+          "chartCount": 0,
+          "renderedCharts": 0,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 161,
+          "points": 0
+        },
+        {
+          "name": "Intensity Distribution",
+          "prepareMs": 0.054916999999989,
+          "cachedPrepareMs": 0.0025830000000013342,
+          "svgGenerationMs": 0.00025000000000829914,
+          "chartCount": 0,
+          "renderedCharts": 0,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 161,
+          "points": 0
+        },
+        {
+          "name": "Focus Transition",
+          "prepareMs": 0.055124999999989654,
+          "cachedPrepareMs": 0.0027500000000060254,
+          "svgGenerationMs": 0.0002910000000042601,
+          "chartCount": 0,
+          "renderedCharts": 0,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 161,
+          "points": 0
+        },
+        {
+          "name": "Illumination",
+          "prepareMs": 0.07758399999998744,
+          "cachedPrepareMs": 0.002332999999993035,
+          "svgGenerationMs": 0.039790999999993915,
+          "chartCount": 3,
+          "renderedCharts": 3,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 161,
+          "points": 10
+        },
+        {
+          "name": "Aberrations",
+          "prepareMs": 0.10633399999998971,
+          "cachedPrepareMs": 0.0024590000000017653,
+          "svgGenerationMs": 0.04654100000000483,
+          "chartCount": 4,
+          "renderedCharts": 4,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 161,
+          "points": 12
+        },
+        {
+          "name": "Chromatic Behavior",
+          "prepareMs": 0.0844589999999954,
+          "cachedPrepareMs": 0.00304199999999355,
+          "svgGenerationMs": 0.024084000000001993,
+          "chartCount": 2,
+          "renderedCharts": 2,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 161,
+          "points": 4
+        },
+        {
+          "name": "Aperture Behavior",
+          "prepareMs": 0.15116700000000094,
+          "cachedPrepareMs": 0.001999999999995339,
+          "svgGenerationMs": 0.03795900000000074,
+          "chartCount": 4,
+          "renderedCharts": 4,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 161,
+          "points": 12
+        },
+        {
+          "name": "Measurement Quality",
+          "prepareMs": 0.03437500000001137,
+          "cachedPrepareMs": 0.0027910000000019863,
+          "svgGenerationMs": 0.00025000000000829914,
+          "chartCount": 0,
+          "renderedCharts": 0,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 161,
+          "points": 0
+        }
+      ],
+      "memoryBefore": {
+        "rss": 59719680,
+        "heapTotal": 13615104,
+        "heapUsed": 8556016,
+        "external": 1788060,
+        "arrayBuffers": 30975
+      },
+      "memoryAfter": {
+        "rss": 126779392,
+        "heapTotal": 65601536,
+        "heapUsed": 44788880,
+        "external": 1906801,
+        "arrayBuffers": 89170
+      }
+    },
+    {
+      "file": "docs/optical-dna/phase3b2/character-reference.json.gz",
+      "measurements": 90,
+      "inspectionRecords": 96,
+      "gzipBytes": 1607082,
+      "compactBytes": 9658035,
+      "readAndDecompressMs": 11.14583300000001,
+      "loadAndValidateMs": 701.3000420000001,
+      "indexMs": 0.24900000000002365,
+      "filterMs": 0.3089999999999691,
+      "responseMs": 1.0689579999999523,
+      "responseResolution": 128,
+      "exportMs": 828.161042,
+      "exportBytes": 9657875,
+      "sections": [
+        {
+          "name": "Overview",
+          "prepareMs": 2.9600829999999405,
+          "cachedPrepareMs": 0.01087500000005548,
+          "svgGenerationMs": 1.3652080000000524,
+          "chartCount": 4,
+          "renderedCharts": 4,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 96,
+          "points": 1545
+        },
+        {
+          "name": "Sharpness",
+          "prepareMs": 0.04800000000000182,
+          "cachedPrepareMs": 0.0026669999999739957,
+          "svgGenerationMs": 0.00041699999997035775,
+          "chartCount": 0,
+          "renderedCharts": 0,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 96,
+          "points": 0
+        },
+        {
+          "name": "Bokeh",
+          "prepareMs": 0.07566699999995308,
+          "cachedPrepareMs": 0.010125000000016371,
+          "svgGenerationMs": 0.0003329999999550637,
+          "chartCount": 0,
+          "renderedCharts": 0,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 96,
+          "points": 0
+        },
+        {
+          "name": "Swirl and Cat-eye",
+          "prepareMs": 0.09462499999995089,
+          "cachedPrepareMs": 0.002082999999970525,
+          "svgGenerationMs": 0.016124999999988177,
+          "chartCount": 4,
+          "renderedCharts": 4,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 96,
+          "points": 12
+        },
+        {
+          "name": "Intensity Distribution",
+          "prepareMs": 0.07595900000001166,
+          "cachedPrepareMs": 0.0028329999998959465,
+          "svgGenerationMs": 0.030082999999990534,
+          "chartCount": 4,
+          "renderedCharts": 4,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 96,
+          "points": 12
+        },
+        {
+          "name": "Focus Transition",
+          "prepareMs": 0.02008299999999963,
+          "cachedPrepareMs": 0.002375000000029104,
+          "svgGenerationMs": 0.0003329999999550637,
+          "chartCount": 0,
+          "renderedCharts": 0,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 96,
+          "points": 0
+        },
+        {
+          "name": "Illumination",
+          "prepareMs": 0.04229200000008859,
+          "cachedPrepareMs": 0.002166999999985819,
+          "svgGenerationMs": 0.012167000000090411,
+          "chartCount": 2,
+          "renderedCharts": 2,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 96,
+          "points": 6
+        },
+        {
+          "name": "Aberrations",
+          "prepareMs": 0.01850000000001728,
+          "cachedPrepareMs": 0.0015829999999823485,
+          "svgGenerationMs": 0.00020899999992707308,
+          "chartCount": 0,
+          "renderedCharts": 0,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 96,
+          "points": 0
+        },
+        {
+          "name": "Chromatic Behavior",
+          "prepareMs": 0.03587500000003274,
+          "cachedPrepareMs": 0.0017919999999094216,
+          "svgGenerationMs": 0.006250000000022737,
+          "chartCount": 1,
+          "renderedCharts": 1,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 96,
+          "points": 3
+        },
+        {
+          "name": "Aperture Behavior",
+          "prepareMs": 0.0588750000000573,
+          "cachedPrepareMs": 0.0017500000000154614,
+          "svgGenerationMs": 0.014874999999960892,
+          "chartCount": 4,
+          "renderedCharts": 4,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 96,
+          "points": 12
+        },
+        {
+          "name": "Measurement Quality",
+          "prepareMs": 0.012958000000026004,
+          "cachedPrepareMs": 0.0016249999999899956,
+          "svgGenerationMs": 0.00020800000004328467,
+          "chartCount": 0,
+          "renderedCharts": 0,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 96,
+          "points": 0
+        }
+      ],
+      "memoryBefore": {
+        "rss": 127107072,
+        "heapTotal": 65601536,
+        "heapUsed": 45033096,
+        "external": 1986937,
+        "arrayBuffers": 89170
+      },
+      "memoryAfter": {
+        "rss": 1059553280,
+        "heapTotal": 895729664,
+        "heapUsed": 764184584,
+        "external": 22851538,
+        "arrayBuffers": 1638021
+      }
+    },
+    {
+      "file": "docs/optical-dna/phase3c/helios-dashboard.json.gz",
+      "measurements": 2070,
+      "inspectionRecords": 2106,
+      "gzipBytes": 4408179,
+      "compactBytes": 22246160,
+      "readAndDecompressMs": 43.82691600000021,
+      "loadAndValidateMs": 1297.545625,
+      "indexMs": 3.069833000000017,
+      "filterMs": 0.2622080000001006,
+      "responseMs": 2.983249999999771,
+      "responseResolution": 64,
+      "exportMs": 1474.508625,
+      "exportBytes": 22243713,
+      "sections": [
+        {
+          "name": "Overview",
+          "prepareMs": 3.9462499999999636,
+          "cachedPrepareMs": 0.006499999999959982,
+          "svgGenerationMs": 0.08162499999980355,
+          "chartCount": 4,
+          "renderedCharts": 4,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 2106,
+          "points": 28
+        },
+        {
+          "name": "Sharpness",
+          "prepareMs": 0.43708299999980227,
+          "cachedPrepareMs": 0.003000000000156433,
+          "svgGenerationMs": 0.10120800000004238,
+          "chartCount": 4,
+          "renderedCharts": 4,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 2106,
+          "points": 44
+        },
+        {
+          "name": "Bokeh",
+          "prepareMs": 2.7705000000000837,
+          "cachedPrepareMs": 0.0028750000001309672,
+          "svgGenerationMs": 0.000416000000313943,
+          "chartCount": 0,
+          "renderedCharts": 0,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 2106,
+          "points": 0
+        },
+        {
+          "name": "Swirl and Cat-eye",
+          "prepareMs": 3.485541000000012,
+          "cachedPrepareMs": 0.007708000000093307,
+          "svgGenerationMs": 0.06295799999998053,
+          "chartCount": 4,
+          "renderedCharts": 4,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 2106,
+          "points": 28
+        },
+        {
+          "name": "Intensity Distribution",
+          "prepareMs": 0.7254170000001068,
+          "cachedPrepareMs": 0.014874999999847205,
+          "svgGenerationMs": 0.052958000000217,
+          "chartCount": 4,
+          "renderedCharts": 4,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 2106,
+          "points": 28
+        },
+        {
+          "name": "Focus Transition",
+          "prepareMs": 0.39116699999976845,
+          "cachedPrepareMs": 0.003541999999924883,
+          "svgGenerationMs": 0.0005420000002231973,
+          "chartCount": 0,
+          "renderedCharts": 0,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 2106,
+          "points": 0
+        },
+        {
+          "name": "Illumination",
+          "prepareMs": 0.5856669999998303,
+          "cachedPrepareMs": 0.0028750000001309672,
+          "svgGenerationMs": 0.060165999999753694,
+          "chartCount": 4,
+          "renderedCharts": 4,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 2106,
+          "points": 28
+        },
+        {
+          "name": "Aberrations",
+          "prepareMs": 0.40374999999994543,
+          "cachedPrepareMs": 0.00233299999990777,
+          "svgGenerationMs": 0.06570899999996982,
+          "chartCount": 4,
+          "renderedCharts": 4,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 2106,
+          "points": 28
+        },
+        {
+          "name": "Chromatic Behavior",
+          "prepareMs": 0.6182499999999891,
+          "cachedPrepareMs": 0.003333999999995285,
+          "svgGenerationMs": 0.08266600000024482,
+          "chartCount": 4,
+          "renderedCharts": 4,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 2106,
+          "points": 36
+        },
+        {
+          "name": "Aperture Behavior",
+          "prepareMs": 0.5830840000003263,
+          "cachedPrepareMs": 0.0028750000001309672,
+          "svgGenerationMs": 0.05904199999986304,
+          "chartCount": 4,
+          "renderedCharts": 4,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 2106,
+          "points": 36
+        },
+        {
+          "name": "Measurement Quality",
+          "prepareMs": 0.07808299999987867,
+          "cachedPrepareMs": 0.0007080000000314612,
+          "svgGenerationMs": 0.001291999999921245,
+          "chartCount": 0,
+          "renderedCharts": 0,
+          "renderedSeriesPerChart": 3,
+          "matchingRecords": 2106,
+          "points": 0
+        }
+      ],
+      "memoryBefore": {
+        "rss": 1059553280,
+        "heapTotal": 895729664,
+        "heapUsed": 764194064,
+        "external": 22851538,
+        "arrayBuffers": 1638021
+      },
+      "memoryAfter": {
+        "rss": 1460584448,
+        "heapTotal": 855621632,
+        "heapUsed": 699030248,
+        "external": 50823076,
+        "arrayBuffers": 4439118
+      }
+    }
+  ]
+}
