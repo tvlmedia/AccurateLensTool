@@ -210,3 +210,7 @@ Phase3B.2: all24 scripts passed (22 existing plus2character suites). Actual Chro
 ## Phase 3C update — 20261213-dna3c
 
 Phase3C adds two suites for profile-to-visualization/condition/units/quality/immutability/refinement/window mapping and actual Chromium/Node view-model parity. All26scripts pass. Actual2070-measurement Helios demonstration,35/85fixtures,21browser screenshots, native gzip input, lossless profile export, CSV/SVG/PNG exports, real MTF48→96targeted rerun, small28/28profile generation and existing Bokeh/Image Simulation were exercised. Unsupported/unconverged values remain explicit. See [dashboard report](PHASE_03C_IMPLEMENTATION.md) and [measured performance](DASHBOARD_PERFORMANCE.md).
+
+## Phase 4 Comparator — 20261214-dna4
+
+All 26 prerequisite suites and all 30 release suites passed. Actual self/independent-sampling/35/85/S1-radius perturbation, B/C solve/acquire, geometry and reviewed targeted rerun evidence is in [comparison validation](COMPARISON_VALIDATION.md). Current Chromium/Node parity covered 134640 numeric components (existing 1e-10 absolute/relative tolerance), maximum absolute difference 3.469446951953614e-18; source conditions/identities/eligibility and request keys agree exactly. Exact result hashes retain runtime and numerical provenance. Original Helios file/prescription hashes are unchanged. Unconverged native maps/sweep moments and unresolved 35mm C background remain explicit. No physical/manufacturing validation is claimed. [Evidence and complete test output](phase4/).

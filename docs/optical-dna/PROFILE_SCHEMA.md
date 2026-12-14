@@ -83,3 +83,7 @@ Scientific schema2/compact envelope3 remain unchanged. New character recipe1.2 r
 ## Phase 3C update — 20261213-dna3c
 
 Scientific schema2 and compact envelope3 are unchanged. Dashboard profile revisions remain sealed/validated and preserve identities. Optional diagnostic sweep/history/reference metadata lives in extensions; inspection reference designation is separate from masterReference eligibility. Display filters/normalization/exposure never change scientific measurements. Historic schema1 profiles remain read-only. See [dashboard ownership](DASHBOARD_ARCHITECTURE.md).
+
+## Phase 4 comparison result boundary
+
+Scientific profile schema 2.0.0 and lossless compact envelope 3 are unchanged. Comparison results are a separate strict schema 1.0.0 (`dna-comparator/1.0.0`), validated by `js/optical-dna-comparator/index.js`: pinned Reference/Candidate identities, exact configuration, compatibility/alignment, protocol, condition pairs, scalar/curve residuals, progressions/sweeps, coverage and limitations. `comparisonKey` hashes comparator version, source profile identities and exact configuration; `comparisonId` hashes the actual canonical result including calculation environment. Last-bit cross-runtime differences are retained, never rounded to manufacture identical hashes. Source profiles remain immutable. Reviewed acquisition history uses a separate partial-profile extension; no original prescription is overwritten. See [architecture](COMPARATOR_ARCHITECTURE.md).

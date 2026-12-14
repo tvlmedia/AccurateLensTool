@@ -1,0 +1,276 @@
+[
+  {
+    "check": "display-exposure-scientific-immutability",
+    "passed": true
+  },
+  {
+    "check": "actual-85mm-comparison",
+    "status": [
+      "238 requested recorded pairs · 0 qualified · 326.1 ms including worker transfer / UI"
+    ]
+  },
+  {
+    "check": "responsive-760x900",
+    "dimensions": {
+      "documentWidth": 1728,
+      "viewport": 1728
+    }
+  },
+  {
+    "check": "existing-bokeh-regression",
+    "statuses": [
+      "",
+      "8 automatic apertures locked at full precision. Existing explicit shapes and current stop preserved. Undo available.",
+      "Complete · 1 sources · 0.30 s · estimated accumulation/buffer footprint 4.6 MiB (not whole browser memory). Geometric monochrome; independent accuracy validation pending."
+    ]
+  },
+  {
+    "check": "C35-background-current",
+    "result": {
+      "protocol": "C-matched-central-defocus",
+      "definition": "all-transmitted equivalent moment diameter; same fixed physical focus/sensor plane/apertures/source-size convention, separate vergence branch",
+      "referenceIdentity": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+      "candidateIdentity": "8618793f29d048af7866b0c21250afa24a15340b50225c86b5addeda0807445d",
+      "referenceSourceMm": 10000,
+      "focusDistanceMm": 800,
+      "branch": "background",
+      "targetDiameterMm": 2.134255015596978,
+      "solverRays": 16384,
+      "verificationRays": 262144,
+      "toleranceMm": 0.001,
+      "maximumRequestedRayAttempts": 2113536,
+      "search": {
+        "status": "unresolved",
+        "feasibility": "outside_observed_range_not_global_proof",
+        "certificate": null,
+        "sampledRange": [
+          0.046848531922341084,
+          0.7715753598013168
+        ],
+        "samples": [
+          {
+            "x": 1e-10,
+            "y": null
+          },
+          {
+            "x": 0.0000781243125,
+            "y": 0.7715753598013168
+          },
+          {
+            "x": 0.00015624852500000002,
+            "y": 0.7225342465215153
+          },
+          {
+            "x": 0.0002343727375,
+            "y": 0.6735410828273812
+          },
+          {
+            "x": 0.00031249695,
+            "y": 0.6246701559281734
+          },
+          {
+            "x": 0.0003906211625,
+            "y": 0.5758249610285445
+          },
+          {
+            "x": 0.000468745375,
+            "y": 0.5268669942378957
+          },
+          {
+            "x": 0.0005468695875000001,
+            "y": 0.47807989307869125
+          },
+          {
+            "x": 0.0006249938000000001,
+            "y": 0.4294355094440025
+          },
+          {
+            "x": 0.0007031180125,
+            "y": 0.38091835998642665
+          },
+          {
+            "x": 0.0007812422250000001,
+            "y": 0.33254070727838353
+          },
+          {
+            "x": 0.0008593664375000001,
+            "y": 0.2843480610778824
+          },
+          {
+            "x": 0.00093749065,
+            "y": 0.23631352879322226
+          },
+          {
+            "x": 0.0010156148625,
+            "y": 0.18844588001728138
+          },
+          {
+            "x": 0.0010937390750000002,
+            "y": 0.14079126934834238
+          },
+          {
+            "x": 0.0011718632875000001,
+            "y": 0.09343149426850941
+          },
+          {
+            "x": 0.0012499875,
+            "y": 0.046848531922341084
+          }
+        ],
+        "brackets": [],
+        "iterations": 0,
+        "solution": null
+      },
+      "solverEvaluations": [
+        {
+          "sourceMm": 10000000000,
+          "vergencePerMm": 1e-10,
+          "diameterMm": null,
+          "attempted": 16384,
+          "accepted": 0
+        },
+        {
+          "sourceMm": 12800.112640991241,
+          "vergencePerMm": 0.0000781243125,
+          "diameterMm": 0.7715753598013168,
+          "attempted": 16384,
+          "accepted": 7267
+        },
+        {
+          "sourceMm": 6400.060416570332,
+          "vergencePerMm": 0.00015624852500000002,
+          "diameterMm": 0.7225342465215153,
+          "attempted": 16384,
+          "accepted": 7254
+        },
+        {
+          "sourceMm": 4266.707854619824,
+          "vergencePerMm": 0.0002343727375,
+          "diameterMm": 0.6735410828273812,
+          "attempted": 16384,
+          "accepted": 7240
+        },
+        {
+          "sourceMm": 3200.0312323048274,
+          "vergencePerMm": 0.00031249695,
+          "diameterMm": 0.6246701559281734,
+          "attempted": 16384,
+          "accepted": 7227
+        },
+        {
+          "sourceMm": 2560.0251496870706,
+          "vergencePerMm": 0.0003906211625,
+          "diameterMm": 0.5758249610285445,
+          "attempted": 16384,
+          "accepted": 7212
+        },
+        {
+          "sourceMm": 2133.3543824299068,
+          "vergencePerMm": 0.000468745375,
+          "diameterMm": 0.5268669942378957,
+          "attempted": 16384,
+          "accepted": 7189
+        },
+        {
+          "sourceMm": 1828.5895263831978,
+          "vergencePerMm": 0.0005468695875000001,
+          "diameterMm": 0.47807989307869125,
+          "attempted": 16384,
+          "accepted": 7167
+        },
+        {
+          "sourceMm": 1600.0158721574517,
+          "vergencePerMm": 0.0006249938000000001,
+          "diameterMm": 0.4294355094440025,
+          "attempted": 16384,
+          "accepted": 7145
+        },
+        {
+          "sourceMm": 1422.2363560910765,
+          "vergencePerMm": 0.0007031180125,
+          "diameterMm": 0.38091835998642665,
+          "attempted": 16384,
+          "accepted": 7122
+        },
+        {
+          "sourceMm": 1280.0127386867753,
+          "vergencePerMm": 0.0007812422250000001,
+          "diameterMm": 0.33254070727838353,
+          "attempted": 16384,
+          "accepted": 7098
+        },
+        {
+          "sourceMm": 1163.6479578014703,
+          "vergencePerMm": 0.0008593664375000001,
+          "diameterMm": 0.2843480610778824,
+          "attempted": 16384,
+          "accepted": 7076
+        },
+        {
+          "sourceMm": 1066.6773049949884,
+          "vergencePerMm": 0.00093749065,
+          "diameterMm": 0.23631352879322226,
+          "attempted": 16384,
+          "accepted": 7054
+        },
+        {
+          "sourceMm": 984.6252126898153,
+          "vergencePerMm": 0.0010156148625,
+          "diameterMm": 0.18844588001728138,
+          "attempted": 16384,
+          "accepted": 7031
+        },
+        {
+          "sourceMm": 914.294846785098,
+          "vergencePerMm": 0.0010937390750000002,
+          "diameterMm": 0.14079126934834238,
+          "attempted": 16384,
+          "accepted": 7010
+        },
+        {
+          "sourceMm": 853.3418622007987,
+          "vergencePerMm": 0.0011718632875000001,
+          "diameterMm": 0.09343149426850941,
+          "attempted": 16384,
+          "accepted": 6987
+        },
+        {
+          "sourceMm": 800.0080000800008,
+          "vergencePerMm": 0.0012499875,
+          "diameterMm": 0.046848531922341084,
+          "attempted": 16384,
+          "accepted": 6965
+        }
+      ],
+      "executedRayAttempts": 540672,
+      "status": "unresolved",
+      "feasibility": "outside_observed_range_not_global_proof",
+      "candidateSourceMm": null,
+      "achievedDiameterMm": null,
+      "uncertaintyMm": null,
+      "acquisitionBinding": {
+        "reference": {
+          "prescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+          "physicalStopDiameterMm": 19.15,
+          "nominalFNumber": 2
+        },
+        "candidate": {
+          "prescriptionHash": "8618793f29d048af7866b0c21250afa24a15340b50225c86b5addeda0807445d",
+          "physicalStopDiameterMm": 11.437918540031607,
+          "nominalFNumber": 2
+        },
+        "meaning": "Physical iris on original solver prescription; focus/source changes do not replace this iris. Compared acquired records must preserve it."
+      }
+    }
+  },
+  {
+    "check": "existing-image-simulation-regression",
+    "statuses": [
+      "",
+      "8 automatic apertures locked at full precision. Existing explicit shapes and current stop preserved. Undo available.",
+      "480 × 309 px · gate 28.250 × 18.170 mm · physical pixel 0.058854 × 0.058803 mm · pixel aspect 1.000877 · matched",
+      "Chart fitted using paraxial magnification at the specified distance. Distortion, tilt and offsets can affect edge framing. Lens prescription unchanged.",
+      "Geometric chart render complete. Monochrome; no diffraction. Accuracy is limited to the supported lens model."
+    ]
+  }
+]

@@ -70,3 +70,7 @@ Phase3B.2 is implemented and validated under this explicit authorization. This s
 ## Phase 3C update — 20261213-dna3c
 
 Phase3C is implemented and validated under explicit authorization: one-profile Optical DNA dashboard, bounded data windows, physical response inspection, measured focus transitions, quality/history, targeted ray/pupil refinement and scientific exports. See [implementation](PHASE_03C_IMPLEMENTATION.md) and [Phase4 architecture/acceptance recommendations](DASHBOARD_ARCHITECTURE.md). Historical statements above remain scoped to their original delivery. Stop after3C; Comparator/targets/merit/optimization require separate approval.
+
+## Phase 4 update — 20261214-dna4
+
+Phase 4 Comparator is implemented under explicit authorization, superseding historical approval gates above for this phase. See [delivery](PHASE_04_IMPLEMENTATION.md), [mathematical definitions](COMPARISON_METRIC_DEFINITIONS.md) and [actual validation](COMPARISON_VALIDATION.md). Explicit independent roles, strict compatibility, deterministic alignment, scalar/curve/map residuals, protocol B/C acquisition checks, quality/completeness and reviewed task execution are available. Temporary scaling/perturbations are validation fixtures only. No user Lens Scaling Tool, target editor, merit function, weights, optimizer or manufacturing system was added. Future phases still require separate approval; Phase 5 preparation can consume qualified pinned residuals but must preserve missing/uncertain components. Stop after Phase 4.

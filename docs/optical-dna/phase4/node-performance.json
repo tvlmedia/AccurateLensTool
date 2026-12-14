@@ -1,0 +1,52 @@
+{
+  "rows": [
+    {
+      "file": "docs/optical-dna/phase4/helios.json.gz",
+      "measurements": 238,
+      "loadMs": 117.16774999999998,
+      "indexMs": 0.4555000000000007,
+      "compatibilityMs": 0.09487500000000182,
+      "alignmentMs": 3.6702080000000024,
+      "scalarCurveComparisonMs": 76.824917,
+      "serializationMs": 67.18570899999997,
+      "serializedBytes": 5018545,
+      "boundedViewMs": 1.1267499999999586,
+      "boundedViewBytes": 412362,
+      "filteredComparisonMs": 12.115374999999972,
+      "mapComparisonMs": 6.0220410000000015,
+      "memory": {
+        "rss": 370786304,
+        "heapTotal": 282132480,
+        "heapUsed": 150559840,
+        "external": 1848530,
+        "arrayBuffers": 30939
+      },
+      "peakRssMiB": 353.609375,
+      "scope": "Sequential whole Node process, including strict load and serialization buffers, not isolated retained-map memory or browser RSS"
+    },
+    {
+      "file": "docs/optical-dna/phase3c/helios-dashboard.json.gz",
+      "measurements": 2070,
+      "loadMs": 1264.07375,
+      "indexMs": 1.178042000000005,
+      "compatibilityMs": 0.03304200000002311,
+      "alignmentMs": 45.54145799999992,
+      "scalarCurveComparisonMs": 1518.09575,
+      "serializationMs": 1430.9713750000005,
+      "serializedBytes": 72467167,
+      "boundedViewMs": 4.0300829999996495,
+      "boundedViewBytes": 1556213,
+      "filteredComparisonMs": 29.087000000000444,
+      "mapComparisonMs": 11.220541000000594,
+      "memory": {
+        "rss": 1094123520,
+        "heapTotal": 556826624,
+        "heapUsed": 253580112,
+        "external": 1847335,
+        "arrayBuffers": 30939
+      },
+      "peakRssMiB": 1913.59375,
+      "scope": "Sequential whole Node process, including strict load and serialization buffers, not isolated retained-map memory or browser RSS"
+    }
+  ]
+}

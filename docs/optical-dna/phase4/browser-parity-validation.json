@@ -1,0 +1,9 @@
+{
+  "maximumAbsoluteDifference": 3.469446951953614e-18,
+  "numericalComponents": 134640,
+  "absoluteTolerance": 1e-10,
+  "relativeTolerance": 1e-10,
+  "sourceIdentitiesConditionsAndQuality": "exact",
+  "configurationIdentity": "exact across runtimes",
+  "resultContentHashes": "individually verified; runtime and last-bit numeric differences retained, not rounded"
+}

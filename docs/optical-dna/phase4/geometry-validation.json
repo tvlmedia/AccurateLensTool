@@ -1,0 +1,309 @@
+{
+  "scope": "Coaxial spherical fixtures only. Sag-difference derivative has constant sign on each common circular clear domain, so minimum occurs at axis or edge. Includes iris-adjacent spaces. No mechanical housing/manufacturing tolerance certification.",
+  "rows": [
+    {
+      "name": "helios",
+      "minimumRecordedClearGapMm": 0.5,
+      "gaps": [
+        {
+          "surface": 1,
+          "commonClearRadiusMm": 14.75,
+          "axialGapMm": 4.81,
+          "edgeGapMm": 2.636540990212585,
+          "minimumGapMm": 2.636540990212585
+        },
+        {
+          "surface": 2,
+          "commonClearRadiusMm": 13.2,
+          "axialGapMm": 2.26,
+          "edgeGapMm": 5.330906337967088,
+          "minimumGapMm": 2.26
+        },
+        {
+          "surface": 3,
+          "commonClearRadiusMm": 11.6,
+          "axialGapMm": 9.07,
+          "edgeGapMm": 5.714962619150249,
+          "minimumGapMm": 5.714962619150249
+        },
+        {
+          "surface": 4,
+          "commonClearRadiusMm": 9.75,
+          "axialGapMm": 1.31,
+          "edgeGapMm": 5.008405565812627,
+          "minimumGapMm": 1.31
+        },
+        {
+          "surface": 5,
+          "commonClearRadiusMm": 9.575,
+          "axialGapMm": 4.7,
+          "edgeGapMm": 1.5174704877708889,
+          "minimumGapMm": 1.5174704877708889
+        },
+        {
+          "surface": 6,
+          "commonClearRadiusMm": 9.35,
+          "axialGapMm": 4.63,
+          "edgeGapMm": 1.7505203686032216,
+          "minimumGapMm": 1.7505203686032216
+        },
+        {
+          "surface": 7,
+          "commonClearRadiusMm": 9.35,
+          "axialGapMm": 1.32,
+          "edgeGapMm": 4.864263145970805,
+          "minimumGapMm": 1.32
+        },
+        {
+          "surface": 8,
+          "commonClearRadiusMm": 10.2,
+          "axialGapMm": 6.25,
+          "edgeGapMm": 2.9773572484309625,
+          "minimumGapMm": 2.9773572484309625
+        },
+        {
+          "surface": 9,
+          "commonClearRadiusMm": 10.6,
+          "axialGapMm": 0.5,
+          "edgeGapMm": 3.486254835609035,
+          "minimumGapMm": 0.5
+        },
+        {
+          "surface": 10,
+          "commonClearRadiusMm": 12.35,
+          "axialGapMm": 4.94,
+          "edgeGapMm": 3.07463798608035,
+          "minimumGapMm": 3.07463798608035
+        }
+      ]
+    },
+    {
+      "name": "perturbed",
+      "minimumRecordedClearGapMm": 0.5,
+      "gaps": [
+        {
+          "surface": 1,
+          "commonClearRadiusMm": 14.75,
+          "axialGapMm": 4.81,
+          "edgeGapMm": 2.6397628050763275,
+          "minimumGapMm": 2.6397628050763275
+        },
+        {
+          "surface": 2,
+          "commonClearRadiusMm": 13.2,
+          "axialGapMm": 2.26,
+          "edgeGapMm": 5.330906337967088,
+          "minimumGapMm": 2.26
+        },
+        {
+          "surface": 3,
+          "commonClearRadiusMm": 11.6,
+          "axialGapMm": 9.07,
+          "edgeGapMm": 5.714962619150249,
+          "minimumGapMm": 5.714962619150249
+        },
+        {
+          "surface": 4,
+          "commonClearRadiusMm": 9.75,
+          "axialGapMm": 1.31,
+          "edgeGapMm": 5.008405565812627,
+          "minimumGapMm": 1.31
+        },
+        {
+          "surface": 5,
+          "commonClearRadiusMm": 9.575,
+          "axialGapMm": 4.7,
+          "edgeGapMm": 1.5174704877708889,
+          "minimumGapMm": 1.5174704877708889
+        },
+        {
+          "surface": 6,
+          "commonClearRadiusMm": 9.35,
+          "axialGapMm": 4.63,
+          "edgeGapMm": 1.7505203686032216,
+          "minimumGapMm": 1.7505203686032216
+        },
+        {
+          "surface": 7,
+          "commonClearRadiusMm": 9.35,
+          "axialGapMm": 1.32,
+          "edgeGapMm": 4.864263145970805,
+          "minimumGapMm": 1.32
+        },
+        {
+          "surface": 8,
+          "commonClearRadiusMm": 10.2,
+          "axialGapMm": 6.25,
+          "edgeGapMm": 2.9773572484309625,
+          "minimumGapMm": 2.9773572484309625
+        },
+        {
+          "surface": 9,
+          "commonClearRadiusMm": 10.6,
+          "axialGapMm": 0.5,
+          "edgeGapMm": 3.486254835609035,
+          "minimumGapMm": 0.5
+        },
+        {
+          "surface": 10,
+          "commonClearRadiusMm": 12.35,
+          "axialGapMm": 4.94,
+          "edgeGapMm": 3.07463798608035,
+          "minimumGapMm": 3.07463798608035
+        }
+      ]
+    },
+    {
+      "name": "35",
+      "minimumRecordedClearGapMm": 0.2986401707580054,
+      "gaps": [
+        {
+          "surface": 1,
+          "commonClearRadiusMm": 8.809885037361159,
+          "axialGapMm": 2.872918442692012,
+          "edgeGapMm": 1.574754103055135,
+          "minimumGapMm": 1.574754103055135
+        },
+        {
+          "surface": 2,
+          "commonClearRadiusMm": 7.884100508011342,
+          "axialGapMm": 1.3498535718261844,
+          "edgeGapMm": 3.1840455581308422,
+          "minimumGapMm": 1.3498535718261844
+        },
+        {
+          "surface": 3,
+          "commonClearRadiusMm": 6.928451961585726,
+          "axialGapMm": 5.4173326975502185,
+          "edgeGapMm": 3.4134348249172977,
+          "minimumGapMm": 3.4134348249172977
+        },
+        {
+          "surface": 4,
+          "commonClearRadiusMm": 5.823483329781106,
+          "axialGapMm": 0.7824372473859742,
+          "edgeGapMm": 2.9914221867992565,
+          "minimumGapMm": 0.7824372473859742
+        },
+        {
+          "surface": 5,
+          "commonClearRadiusMm": 5.718959270015803,
+          "axialGapMm": 2.807217605125251,
+          "edgeGapMm": 0.906355291176264,
+          "minimumGapMm": 0.906355291176264
+        },
+        {
+          "surface": 6,
+          "commonClearRadiusMm": 5.5845711931747015,
+          "axialGapMm": 2.76540798121913,
+          "edgeGapMm": 1.0455514035900655,
+          "minimumGapMm": 1.0455514035900655
+        },
+        {
+          "surface": 7,
+          "commonClearRadiusMm": 5.5845711931747015,
+          "axialGapMm": 0.7884100508011344,
+          "edgeGapMm": 2.9053287530491896,
+          "minimumGapMm": 0.7884100508011344
+        },
+        {
+          "surface": 8,
+          "commonClearRadiusMm": 6.09225948346331,
+          "axialGapMm": 3.733002134475068,
+          "edgeGapMm": 1.7783169541580217,
+          "minimumGapMm": 1.7783169541580217
+        },
+        {
+          "surface": 9,
+          "commonClearRadiusMm": 6.331171620069715,
+          "axialGapMm": 0.2986401707580054,
+          "edgeGapMm": 2.0822714788244148,
+          "minimumGapMm": 0.2986401707580054
+        },
+        {
+          "surface": 10,
+          "commonClearRadiusMm": 7.376412217722733,
+          "axialGapMm": 2.9505648870890937,
+          "edgeGapMm": 1.8364208263641686,
+          "minimumGapMm": 1.8364208263641686
+        }
+      ]
+    },
+    {
+      "name": "85",
+      "minimumRecordedClearGapMm": 0.7252689861265845,
+      "gaps": [
+        {
+          "surface": 1,
+          "commonClearRadiusMm": 21.395435090734242,
+          "axialGapMm": 6.9770876465377425,
+          "edgeGapMm": 3.8244028217053163,
+          "minimumGapMm": 3.8244028217053163
+        },
+        {
+          "surface": 2,
+          "commonClearRadiusMm": 19.14710123374183,
+          "axialGapMm": 3.278215817292162,
+          "edgeGapMm": 7.732682069746337,
+          "minimumGapMm": 3.278215817292162
+        },
+        {
+          "surface": 3,
+          "commonClearRadiusMm": 16.82624047813676,
+          "axialGapMm": 13.156379408336244,
+          "edgeGapMm": 8.289770289084872,
+          "minimumGapMm": 8.289770289084872
+        },
+        {
+          "surface": 4,
+          "commonClearRadiusMm": 14.142745229468398,
+          "axialGapMm": 1.9002047436516516,
+          "edgeGapMm": 7.264882453655345,
+          "minimumGapMm": 1.9002047436516516
+        },
+        {
+          "surface": 5,
+          "commonClearRadiusMm": 13.888901084324093,
+          "axialGapMm": 6.817528469589895,
+          "edgeGapMm": 2.2011485642852158,
+          "minimumGapMm": 2.2011485642852158
+        },
+        {
+          "surface": 6,
+          "commonClearRadiusMm": 13.56253004056713,
+          "axialGapMm": 6.715990811532173,
+          "edgeGapMm": 2.5391962658615874,
+          "minimumGapMm": 2.5391962658615874
+        },
+        {
+          "surface": 7,
+          "commonClearRadiusMm": 13.56253004056713,
+          "axialGapMm": 1.9147101233741832,
+          "edgeGapMm": 7.05579840026232,
+          "minimumGapMm": 1.9147101233741832
+        },
+        {
+          "surface": 8,
+          "commonClearRadiusMm": 14.795487316982323,
+          "axialGapMm": 9.065862326582307,
+          "edgeGapMm": 4.318769745812331,
+          "minimumGapMm": 4.318769745812331
+        },
+        {
+          "surface": 9,
+          "commonClearRadiusMm": 15.375702505883591,
+          "axialGapMm": 0.7252689861265845,
+          "edgeGapMm": 5.056945020002127,
+          "minimumGapMm": 0.7252689861265845
+        },
+        {
+          "surface": 10,
+          "commonClearRadiusMm": 17.914143957326637,
+          "axialGapMm": 7.165657582930655,
+          "edgeGapMm": 4.459879149741574,
+          "minimumGapMm": 4.459879149741574
+        }
+      ]
+    }
+  ]
+}

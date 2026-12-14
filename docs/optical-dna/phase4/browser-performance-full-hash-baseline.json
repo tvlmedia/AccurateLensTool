@@ -1,0 +1,34 @@
+{
+  "scope": "Earlier actual browser full-JavaScript hash baseline, not a controlled isolated causal experiment",
+  "times": [
+    {
+      "operation": "reference-load",
+      "ms": 1237.2000000476837
+    },
+    {
+      "operation": "self-comparison-view",
+      "ms": 692.3000000715256
+    },
+    {
+      "operation": "cross-comparison-view",
+      "ms": 150.20000004768372
+    },
+    {
+      "operation": "conservative-map",
+      "ms": 18.5
+    },
+    {
+      "operation": "large-2070-profile-load",
+      "ms": 10236.700000047684
+    },
+    {
+      "operation": "large-2070-comparison-bounded-view",
+      "ms": 13988.299999952316
+    },
+    {
+      "operation": "large-exact-filter-change",
+      "ms": 271.60000002384186
+    }
+  ],
+  "mainJSHeap": 107987657
+}

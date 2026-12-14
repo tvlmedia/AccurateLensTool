@@ -1,0 +1,41 @@
+{
+  "response-display.png": {
+    "dimensions": [
+      900,
+      390
+    ],
+    "crcChunksVerified": 40
+  },
+  "shown-charts.png": {
+    "dimensions": [
+      720,
+      2180
+    ],
+    "crcChunksVerified": 41
+  },
+  "shown-charts.svg": {
+    "parsed": true,
+    "charts": 6
+  },
+  "differences.csv": {
+    "rows": 1488,
+    "columns": [
+      "comparisonId",
+      "referenceProfileHash",
+      "candidateProfileHash",
+      "metric",
+      "component",
+      "referenceConditions",
+      "candidateConditions",
+      "reference",
+      "candidate",
+      "signedDifference",
+      "absoluteDifference",
+      "relativeFraction",
+      "units",
+      "eligibility",
+      "compatibility",
+      "uncertainty"
+    ]
+  }
+}
