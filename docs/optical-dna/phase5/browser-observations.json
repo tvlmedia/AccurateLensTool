@@ -1,0 +1,220 @@
+[
+  {
+    "check": "85-preview",
+    "text": "Preview permits independent candidate creation\n\nScale 1.45050633 \u00b7 EFL error -5.68434189e-14 mm \u00b7 reference 589.3 nm\n\nQuantity\tOriginal\tScaled\neflMm\t58.6002270\t85.0000000\nnominalFNumber\t2.00000000\t2.00000000\ncalculatedParaxialFNumber\t2.02642721\t2.02642721\nnominalEntrancePupilDiameterMm\t29.3001135\t42.5000000\nphysicalStopEquivalentEntrancePupilDiameterMm\t28.9180024\t41.9457455\nstopRadiusMm\t9.57500000\t13.8885981\nbflMm\t38.0794965\t55.2345506\ntrackMm\t77.8694965\t112.950197\nmaxOpticalDiameterMm\t29.5000000\t42.7899366\n\nGeometry: valid_mechanically_unverified \u00b7 mount: unverified \u00b7 coverage: not_measured. Other optical apertures were not enlarged. Paraxial on-axis clipping limitations: 2; physical-stop-equivalent F/# does not establish an unobstructed real-ray aperture.\n\nImage-plane movement after scaling: 0.00000000 mm. Sensor 36.7000000 \u00d7 25.5400000 mm."
+  },
+  {
+    "check": "configured-edge-failure",
+    "createEnabled": false,
+    "summary": "Candidate blocked \u00b7 inspect validation\n\nScale 0.597267311 \u00b7 EFL error -2.84217094e-14 mm \u00b7 reference 589.3 nm\n\nQuantity\tOriginal\tScaled\neflMm\t58.6002270\t35.0000000\nnominalFNumber\t2.00000000\t2.00000000\ncalculatedParaxialFNumber\t2.02642721\t2.00000000\nnominalEntrancePupilDiameterMm\t29.3001135\t17.5000000\nphysicalStopEquivalentEntrancePupilDiameterMm\t28.9180024\t17.5000000\nstopRadiusMm\t9.57500000\t5.79440093\nbflMm\t38.0794965\t22.7436385\ntrackMm\t77.8694965\t46.5089048\nmaxOpticalDiameterMm\t29.5000000\t17.6193857\n\nGeometry: guardrail_failure \u00b7 mount: unverified \u00b7 coverage: not_measured. Other optical apertures were not enlarged. Paraxial on-axis clipping limitations: 2; physical-stop-equivalent F/# does not establish an unobstructed real-ray aperture.\n\nImage-plane movement after scaling: 0.00000000 mm. Sensor 36.7000000 \u00d7 25.5400000 mm."
+  },
+  {
+    "check": "similarity-sensor",
+    "text": "Preview permits independent candidate creation\n\nScale 0.597267311 \u00b7 EFL error -2.84217094e-14 mm \u00b7 reference 589.3 nm\n\nQuantity\tOriginal\tScaled\neflMm\t58.6002270\t35.0000000\nnominalFNumber\t2.00000000\t2.00000000\ncalculatedParaxialFNumber\t2.02642721\t2.02642721\nnominalEntrancePupilDiameterMm\t29.3001135\t17.5000000\nphysicalStopEquivalentEntrancePupilDiameterMm\t28.9180024\t17.2717775\nstopRadiusMm\t9.57500000\t5.71883450\nbflMm\t38.0794965\t22.7436385\ntrackMm\t77.8694965\t46.5089048\nmaxOpticalDiameterMm\t29.5000000\t17.6193857\n\nGeometry: valid_mechanically_unverified \u00b7 mount: unverified \u00b7 coverage: not_measured. Other optical apertures were not enlarged. Paraxial on-axis clipping limitations: 2; physical-stop-equivalent F/# does not establish an unobstructed real-ray aperture.\n\nImage-plane movement after scaling: 0.00000000 mm. Sensor 21.9197103 \u00d7 15.2542071 mm."
+  },
+  {
+    "check": "existing-bokeh-regression",
+    "text": "Complete \u00b7 1 sources \u00b7 0.10 s \u00b7 estimated accumulation/buffer footprint 4.6 MiB (not whole browser memory). Geometric monochrome; independent accuracy validation pending."
+  },
+  {
+    "check": "existing-image-regression",
+    "text": [
+      "480 \u00d7 309 px \u00b7 gate 28.250 \u00d7 18.170 mm \u00b7 physical pixel 0.058854 \u00d7 0.058803 mm \u00b7 pixel aspect 1.000877 \u00b7 matched",
+      "Chart fitted using paraxial magnification at the specified distance. Distortion, tilt and offsets can affect edge framing. Lens prescription unchanged.",
+      "Geometric chart render complete. Monochrome; no diffraction. Accuracy is limited to the supported lens model."
+    ]
+  },
+  {
+    "check": "explicit-editor-replacement",
+    "title": "OMIT 85 mm F2 \u00b7 starting prescription"
+  },
+  {
+    "check": "explicit-bc-ui-plan",
+    "status": "Review exact workload. No optical measurements started.",
+    "plan": {
+      "planId": "9195992ada0f3a36c925bd39efb2c18c4c0fb84338bc22d8254f139bdd97820f",
+      "candidateId": "3178ac528ba7be00e446e7e0b87dbc51402246a134032cdbc94ba30bf1edef52",
+      "role": "candidate",
+      "convention": "protocol-bc",
+      "recipe": {
+        "recipeId": "timos.dna.character.fast",
+        "recipeVersion": "1.2.0",
+        "name": "OMIT 85 mm F2 \u00b7 starting prescription \u00b7 fast Character DNA",
+        "description": "All-transmitted optical character; descriptor-specific quality, not an OMIT Master",
+        "sensor": {
+          "height": 25.54,
+          "name": "ARRI ALEXA Mini LF \u00b7 Open Gate",
+          "width": 36.7
+        },
+        "fields": {
+          "axes": [
+            "diagonal"
+          ],
+          "positions": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            0.9,
+            1
+          ]
+        },
+        "apertures": [
+          2
+        ],
+        "focusDistancesMm": [
+          800
+        ],
+        "wavelengthsNm": [
+          587.5618
+        ],
+        "referenceWavelengthNm": 587.5618,
+        "metrics": {
+          "character": [
+            "bokeh.character.moments",
+            "bokeh.character.directional",
+            "bokeh.character.anisotropy",
+            "bokeh.character.orientation",
+            "bokeh.character.higher_moments",
+            "bokeh.character.normalization",
+            "bokeh.character.acceptance"
+          ]
+        },
+        "matrix": {
+          "strategy": "aperture-and-focus-sweeps",
+          "anchorFocusMm": 800,
+          "anchorAperture": 2
+        },
+        "sampling": {
+          "rays": 16384,
+          "pupilGrid": 48,
+          "psfMaxN": 512,
+          "seed": 42,
+          "minAccepted": 1024,
+          "batchSize": 1024
+        },
+        "convergence": {
+          "bokehLevels": [
+            4096,
+            16384
+          ],
+          "mtfLevels": [
+            24,
+            48
+          ],
+          "psfLevels": [
+            256,
+            512
+          ]
+        },
+        "defocus": {
+          "protocol": "A-identical-distances",
+          "sources": [
+            {
+              "id": "foreground",
+              "kind": "foreground",
+              "distanceMm": 400
+            },
+            {
+              "id": "background",
+              "kind": "background",
+              "distanceMm": 10000
+            }
+          ],
+          "diameterMm": 0,
+          "intensity": 1
+        },
+        "responseModes": [
+          "unclipped-optical"
+        ],
+        "transmission": {
+          "model": "none",
+          "absorption": false
+        },
+        "physicalApertures": {
+          "policy": "reject_auto",
+          "stopAdjustment": "reduce-iris-only"
+        },
+        "quality": {
+          "requireConvergence": true,
+          "requireValidForMaster": true
+        },
+        "execution": {
+          "workers": 2,
+          "maxTasks": 50000,
+          "retention": "moments",
+          "adaptive": false
+        },
+        "character": {
+          "level": "fast",
+          "bins": 128,
+          "maxRho": 4,
+          "mapWidth": 0,
+          "retainMaps": false,
+          "seeds": [
+            42
+          ],
+          "mapPositions": [
+            0,
+            1
+          ],
+          "protocolSolution": null
+        }
+      },
+      "workload": {
+        "contexts": 2,
+        "tasks": 12,
+        "measurements": 84,
+        "rayAttempts": 245760,
+        "rayBudgetScope": "Primary bokeh Monte Carlo attempts only; aiming/bounds/MTF/PSF/illumination internal ray counts not exposed",
+        "estimatedMemoryBytes": 101503296,
+        "memoryEstimateMethod": "Conservative planning allowance 32MiB/worker + 64 bytes/maximum FFT cell + 10KB/measurement; not measured process RSS",
+        "categories": {
+          "firstOrder": {
+            "tasks": 0,
+            "measurements": 0,
+            "rayAttempts": 0
+          },
+          "mtf": {
+            "tasks": 0,
+            "measurements": 0,
+            "rayAttempts": 0
+          },
+          "illumination": {
+            "tasks": 0,
+            "measurements": 0,
+            "rayAttempts": 0
+          },
+          "aberrations": {
+            "tasks": 0,
+            "measurements": 0,
+            "rayAttempts": 0
+          },
+          "bokeh": {
+            "tasks": 0,
+            "measurements": 0,
+            "rayAttempts": 0
+          },
+          "psf": {
+            "tasks": 0,
+            "measurements": 0,
+            "rayAttempts": 0
+          },
+          "character": {
+            "tasks": 12,
+            "measurements": 84,
+            "rayAttempts": 245760
+          }
+        }
+      },
+      "limitations": [
+        "Explicit recipe focus is paraxial sensor-plane; candidate prescription image plane remains unchanged. Recipe conditions, not preview display, define these DNA measurements.",
+        "Original nominal aperture is used; existing Maker may reduce iris for larger requested F/# but never silently enlarges other apertures."
+      ]
+    }
+  },
+  {
+    "check": "browser-reconnected",
+    "status": "Retained actual regression screenshots recovered and saved"
+  }
+]

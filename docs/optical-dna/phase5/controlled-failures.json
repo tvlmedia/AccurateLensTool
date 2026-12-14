@@ -1,0 +1,122 @@
+[
+  {
+    "name": "insufficient edge thickness",
+    "status": "guardrail_failure",
+    "issues": [
+      {
+        "status": "guardrail_failure",
+        "code": "minEdgeMm",
+        "surface": 1,
+        "detail": "Below explicit configured minimum"
+      }
+    ],
+    "mechanical": "unverified"
+  },
+  {
+    "name": "intersecting surfaces",
+    "status": "intersecting_geometry",
+    "issues": [
+      {
+        "status": "intersecting_geometry",
+        "code": "surface_intersection",
+        "surface": 1,
+        "detail": "Nonpositive material thickness / colliding surfaces in common domain"
+      }
+    ],
+    "mechanical": "unverified"
+  },
+  {
+    "name": "invalid spherical sag",
+    "status": "invalid_geometry",
+    "issues": [
+      {
+        "status": "invalid_geometry",
+        "code": "invalid_sag",
+        "surface": 1,
+        "detail": "Sag invalid within declared optical/edge radius"
+      },
+      {
+        "status": "invalid_geometry",
+        "code": "gap_sag_invalid",
+        "surface": 1,
+        "detail": "Undefined adjacent sag within common domain"
+      }
+    ],
+    "mechanical": "unverified"
+  },
+  {
+    "name": "invalid airgap",
+    "status": "invalid_geometry",
+    "issues": [
+      {
+        "status": "invalid_geometry",
+        "code": "invalid_spacing",
+        "surface": 2,
+        "detail": "Glass thickness must be positive; air spacing cannot be negative"
+      },
+      {
+        "status": "intersecting_geometry",
+        "code": "surface_intersection",
+        "surface": 2,
+        "detail": "Nonpositive material thickness / colliding surfaces in common domain"
+      },
+      {
+        "status": "intersecting_geometry",
+        "code": "airgap_or_stop_contact",
+        "surface": 2,
+        "detail": "No positive air clearance across common domain"
+      }
+    ],
+    "mechanical": "unverified"
+  },
+  {
+    "name": "contacting nonidentical air surfaces",
+    "status": "intersecting_geometry",
+    "issues": [
+      {
+        "status": "intersecting_geometry",
+        "code": "airgap_or_stop_contact",
+        "surface": 2,
+        "detail": "No positive air clearance across common domain"
+      }
+    ],
+    "mechanical": "unverified"
+  },
+  {
+    "name": "mechanical diameter conflict",
+    "status": "intersecting_geometry",
+    "issues": [
+      {
+        "status": "intersecting_geometry",
+        "code": "mechanical_diameter_conflict",
+        "surface": 1,
+        "detail": "Declared edge cannot contain clear aperture and its offset"
+      }
+    ],
+    "mechanical": "unverified"
+  },
+  {
+    "name": "unsupported coefficient",
+    "status": "explicit_error",
+    "reason": "The pupil size could not be computed from the pupil specification."
+  },
+  {
+    "name": "rear interference",
+    "status": "valid_mechanically_unverified",
+    "issues": [],
+    "mechanical": "interference"
+  },
+  {
+    "name": "stop inside glass",
+    "status": "intersecting_geometry",
+    "issues": [
+      {
+        "status": "intersecting_geometry",
+        "code": "stop_inside_glass",
+        "surface": 6,
+        "detail": "Iris must be in an air space"
+      }
+    ],
+    "mechanical": "unverified"
+  }
+]

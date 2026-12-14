@@ -214,3 +214,7 @@ Phase3C adds two suites for profile-to-visualization/condition/units/quality/imm
 ## Phase 4 Comparator — 20261214-dna4
 
 All 26 prerequisite suites and all 30 release suites passed. Actual self/independent-sampling/35/85/S1-radius perturbation, B/C solve/acquire, geometry and reviewed targeted rerun evidence is in [comparison validation](COMPARISON_VALIDATION.md). Current Chromium/Node parity covered 134640 numeric components (existing 1e-10 absolute/relative tolerance), maximum absolute difference 3.469446951953614e-18; source conditions/identities/eligibility and request keys agree exactly. Exact result hashes retain runtime and numerical provenance. Original Helios file/prescription hashes are unchanged. Unconverged native maps/sweep moments and unresolved 35mm C background remain explicit. No physical/manufacturing validation is claimed. [Evidence and complete test output](phase4/).
+
+## Phase 5 scaling — 20261214-scaling5
+
+All30 existing suites passed before implementation. New actual35/85 preserve/target-F2 candidates, six geometric factors, native/external roundtrips,101-position radial sag test, controlled geometry failures and Maker/Comparator integration are recorded in [scaling validation](SCALING_VALIDATION_RESULTS.md). Real Chromium parity and measurements are stored under phase5. Fixed-gate35mm corner limitations and unresolved background matching are preserved; passing spherical geometry does not establish manufacturing or camera-envelope compatibility. Original source hashes remain unchanged.

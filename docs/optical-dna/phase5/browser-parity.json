@@ -1,0 +1,9 @@
+{
+  "sourceAndPrescriptionHashes": "exact",
+  "checkedComponents": 1044,
+  "maximumAbsoluteDifference": 0,
+  "absoluteTolerance": 1e-10,
+  "relativeTolerance": 1e-10,
+  "actualCandidateMeasurements": 101,
+  "actualPrimaryRayAttempts": 36864
+}

@@ -1,0 +1,7 @@
+# Scaling mechanical camera interfaces
+
+Optical distances use an S1-centered +Z frame. The report separately gives optical BFL, rear surface vertex, sampled furthest optical extent, selected sensor plane and mount flange plane. Flange position = selected sensor plane − flange focal distance. Rear intrusion is max(0, furthest declared optical extent − flange position). User axial clearance = allowed camera rear depth − intrusion. The extent uses 257 radial sag samples per declared optical/edge surface; complex extrema between samples are not certified.
+
+PL flange focal distance stays 52 mm and LPL stays 44 mm, independent of s. Source: [ARRI LPL Mount specifications](https://www.arri.com/en/cine-systems/cine-camera-components/lens-mounts-and-adapters/lpl-mount). A custom mount requires explicit physical dimensions. Flange distance is not optical BFL; no radius/gap is forced to make them equal. A rear group may extend behind the flange if an actual camera envelope permits it.
+
+No Mini LF camera-side radial housing/filter/adapter envelope is supplied. Therefore default mechanical compatibility is unverified. A supplied axial envelope can detect interference or pass only that declared axial screen; it does not certify mount compatibility. Selecting a rear clearance limit without an envelope blocks candidate creation as unverified. Glass geometrical clearance and unverified mechanical packaging are separate statuses. Neither a PL/LPL name nor a positive BFL establishes production readiness.

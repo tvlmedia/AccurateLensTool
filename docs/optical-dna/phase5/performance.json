@@ -1,0 +1,69 @@
+{
+  "runtime": "v24.16.0",
+  "rows": [
+    {
+      "operation": "spherical prescription transformation",
+      "runs": 30,
+      "medianMs": 0.12737500000000068,
+      "p95Ms": 0.22837499999999977,
+      "minMs": 0.0992079999999973,
+      "maxMs": 0.3604580000000013
+    },
+    {
+      "operation": "even asphere coefficient transformation",
+      "runs": 30,
+      "medianMs": 0.12412499999999937,
+      "p95Ms": 0.19841699999999918,
+      "minMs": 0.11654200000000259,
+      "maxMs": 0.20641599999999727
+    },
+    {
+      "operation": "geometry validation",
+      "runs": 30,
+      "medianMs": 0.22416700000000134,
+      "p95Ms": 0.4461250000000021,
+      "minMs": 0.19437500000000085,
+      "maxMs": 1.5941669999999988
+    },
+    {
+      "operation": "optical first-order + aperture/axial envelope",
+      "runs": 30,
+      "medianMs": 0.19920799999999872,
+      "p95Ms": 0.2938749999999999,
+      "minMs": 0.1703329999999994,
+      "maxMs": 0.3388749999999945
+    },
+    {
+      "operation": "complete preview + LLE layout preparation",
+      "runs": 30,
+      "medianMs": 2.3570419999999928,
+      "p95Ms": 3.449708000000001,
+      "minMs": 1.8703749999999957,
+      "maxMs": 3.566500000000005
+    },
+    {
+      "operation": "candidate creation + revalidation",
+      "runs": 30,
+      "medianMs": 2.1344580000000235,
+      "p95Ms": 2.6520000000000152,
+      "minMs": 2.0246659999999963,
+      "maxMs": 2.9297909999999945
+    },
+    {
+      "operation": "native strict serialize/deserialize",
+      "runs": 30,
+      "medianMs": 3.145249999999976,
+      "p95Ms": 3.2732079999999826,
+      "minMs": 3.047708,
+      "maxMs": 3.276290999999958
+    }
+  ],
+  "memory": {
+    "rss": 156696576,
+    "heapTotal": 85966848,
+    "heapUsed": 31631560,
+    "external": 1814755,
+    "arrayBuffers": 28959
+  },
+  "scope": "Sequential Node process; source parsing before timed loops. Preview prepares existing LLE layout but excludes browser painting. Actual DNA and browser timings are separately recorded, no automatic tracing on settings edits."
+}
