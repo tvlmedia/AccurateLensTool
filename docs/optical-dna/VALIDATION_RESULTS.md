@@ -218,3 +218,8 @@ All 26 prerequisite suites and all 30 release suites passed. Actual self/indepen
 ## Phase 5 scaling — 20261214-scaling5
 
 All30 existing suites passed before implementation. New actual35/85 preserve/target-F2 candidates, six geometric factors, native/external roundtrips,101-position radial sag test, controlled geometry failures and Maker/Comparator integration are recorded in [scaling validation](SCALING_VALIDATION_RESULTS.md). Real Chromium parity and measurements are stored under phase5. Fixed-gate35mm corner limitations and unresolved background matching are preserved; passing spherical geometry does not establish manufacturing or camera-envelope compatibility. Original source hashes remain unchanged.
+
+
+## Phase6 — Optical DNA Target Editor
+
+Build20261214-target6 adds independent desired-target schema1.0.0, immutable minimal reference dependencies, typed objectives/constraints, eligibility, focal overrides and individual previews. Scientific profile schemas and optical definitions remain unchanged. See [Phase6 implementation](PHASE_06_IMPLEMENTATION.md) and [target validation](TARGET_EDITOR_VALIDATION.md). Phase7 merit/optimization remains unimplemented and requires separate approval.

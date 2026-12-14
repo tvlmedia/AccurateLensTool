@@ -78,3 +78,8 @@ Phase 4 Comparator is implemented under explicit authorization, superseding hist
 ## Phase 5 update — 20261214-scaling5
 
 Phase5 Optical Lens Scaling is implemented under explicit authorization. Headless dimensional registry, supported even-asphere transformation, fixed/full-similarity modes, target EFL/physical iris, focus/geometry/mechanical screens, immutable candidates and reviewed DNA/Comparator integration are delivered. See [implementation](PHASE_05_IMPLEMENTATION.md) and [actual validation](SCALING_VALIDATION_RESULTS.md).35/85 candidates are starting prescriptions, not optimized or production-certified. Original reference is unchanged. No target editor, merit/weights/optimizer or complete manufacturing/family system is implemented. Phase6 should pin independent target/condition/quality definitions to immutable candidate/profile IDs and requires separate approval. Stop after Phase5.
+
+
+## Phase6 — Optical DNA Target Editor
+
+Build20261214-target6 adds independent desired-target schema1.0.0, immutable minimal reference dependencies, typed objectives/constraints, eligibility, focal overrides and individual previews. Scientific profile schemas and optical definitions remain unchanged. See [Phase6 implementation](PHASE_06_IMPLEMENTATION.md) and [target validation](TARGET_EDITOR_VALIDATION.md). Phase7 merit/optimization remains unimplemented and requires separate approval.

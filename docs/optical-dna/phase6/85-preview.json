@@ -1,0 +1,3584 @@
+{
+  "version": "dna-targets/1.0.0",
+  "targetId": "4eb29c7f82ed147cfdd4d5ddaea77fe08d76fb1e79827fcf1377e7af438b100e",
+  "targetConfigurationHash": "d1c809b87427c4408932ad4367aee45d470512ac462097ffc59d361f38186c2a",
+  "focalConfigurationId": "omit-85",
+  "candidate": {
+    "profileId": "f6729d34a19e9546d9c02b6a544f12e0d2020ad8005cc9bcd703ebfbbc66f337",
+    "profileHash": "1a3b54fceb15d8b32f79425872b533c67e7eb20c8be1bb9750dca99cf27a2a7b",
+    "prescriptionHash": "bff60a1097313b2e909482db549fe109c05a021163f4b4a4ef0f82f321398596",
+    "name": "Phase5 representative character + Quick optical metrics · OMIT 85 mm F2 · target · starting prescription"
+  },
+  "rows": [
+    {
+      "objectiveId": "3b89d538b40b1002f05d",
+      "metricId": "bokeh.character.anisotropy",
+      "component": "",
+      "recordId": "46",
+      "status": "unconverged",
+      "compatibility": {
+        "status": "comparable_with_limitations",
+        "reasons": [],
+        "limitations": [
+          "Equal requested nominal F/# has different calculated paraxial F/#; not exact real-ray aperture equivalence"
+        ],
+        "sourceEligibility": [
+          "valid",
+          "unconverged"
+        ]
+      },
+      "eligibility": {
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [
+          "Requested optical tolerance is smaller than observed budget change; source uncertainty is not silently relaxed"
+        ],
+        "sourceUncertainty": [
+          0.0033585792745383647
+        ],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "tolerance": {
+        "mode": "none"
+      },
+      "referenceUncertainty": {
+        "comparison": {
+          "checked": true,
+          "comparisons": [
+            {
+              "absoluteTolerance": 0.005,
+              "from": 4096,
+              "maxAbsoluteDifference": 0.0033585792745383647,
+              "maxRelativeDifference": 0.03368519595583118,
+              "nearZeroFloor": 1e-8,
+              "passed": true,
+              "relativeTolerance": 0,
+              "to": 16384
+            }
+          ],
+          "passed": true,
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        },
+        "empiricalBudgetChange": 0.0033585792745383647,
+        "interpretation": "Observed refinement changes, not a population confidence interval or solver tolerance"
+      },
+      "candidateUncertainty": {
+        "checked": true,
+        "passed": false,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 16384,
+            "passed": false,
+            "maxAbsoluteDifference": 0.005778416146079268,
+            "maxRelativeDifference": 0.08966741250335651,
+            "absoluteTolerance": 0.005,
+            "relativeTolerance": 0,
+            "nearZeroFloor": 1e-8
+          }
+        ],
+        "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+      },
+      "reference": {
+        "value": 0.09970490535195974
+      },
+      "desired": {
+        "value": 0.09970490535195974
+      },
+      "candidateQuality": {
+        "flags": [
+          "refinement_tolerance_not_met"
+        ],
+        "status": "unconverged"
+      },
+      "conditions": {
+        "recordId": "46",
+        "taskId": "f1c45d60d24586d142172466d0eaf036e1bfc95fbd432f762f03306a4d126394",
+        "metricId": "bokeh.character.anisotropy",
+        "aperture": 2,
+        "calculatedParaxialFNumber": 1.9999999999999998,
+        "physicalStopDiameterMm": 28.14423306769766,
+        "focus": 800,
+        "sourceMm": 400,
+        "wavelength": 589.3,
+        "field": "diagonal-0.5",
+        "position": 0.5,
+        "direction": "diagonal",
+        "sensorMm": [
+          9.175,
+          6.385
+        ],
+        "normalizedSensor": [
+          0.5,
+          0.5
+        ],
+        "defocus": "foreground",
+        "mode": "unclipped-optical",
+        "protocol": "A-identical-distances",
+        "seed": 42,
+        "quality": {
+          "flags": [
+            "refinement_tolerance_not_met"
+          ],
+          "status": "unconverged"
+        },
+        "sampling": {
+          "accepted": 5216,
+          "attempted": 16384,
+          "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+          "characterOptions": {
+            "bins": 128,
+            "externalAxisDeg": null,
+            "level": "fast",
+            "mapWidth": 0,
+            "maxRho": 4,
+            "retainMaps": false
+          },
+          "chiefSensorMm": [
+            9.174999999999493,
+            6.384999999999681
+          ],
+          "effectiveSamples": 5215.999999999139,
+          "executedNewRayAttempts": 0,
+          "inSensor": 5216,
+          "method": "shifted-Halton",
+          "passes": 1,
+          "physicalRejections": {
+            "accepted": 5216,
+            "attempted": 16384,
+            "inSensor": 5216,
+            "miss": 813,
+            "other": 0,
+            "physicalClip": {
+              "1": 8326,
+              "3": 533,
+              "4": 207,
+              "5": 341,
+              "6": 116,
+              "7": 347,
+              "8": 310,
+              "9": 175
+            },
+            "rejected": 11168,
+            "tir": 0
+          },
+          "physicalStopDiameterMm": 28.14423306769766,
+          "runtime": {
+            "descriptorMs": 1.1831439999943996,
+            "traceMs": 15.268903999992517
+          },
+          "seed": 42,
+          "sensorPlanePositionMm": 122.57935426670596,
+          "source": {
+            "diameter": 0,
+            "distance": 400,
+            "id": 1,
+            "intensity": 1,
+            "x": -42.307255950897876,
+            "y": -29.442161225774882
+          },
+          "sourceAiming": {
+            "classification": "verified_legacy_root",
+            "definitionVersion": "source-aiming/1.0.0",
+            "fallback": null,
+            "fieldAngleDeg": 6.719402145308818,
+            "finalResidualMm": 5.998098438168723e-13,
+            "finalStopResidualMm": 2.808666774861361e-15,
+            "initialParameters": {
+              "incomingAx": null,
+              "incomingAy": null,
+              "xo": -37.81452455978411,
+              "yo": -26.31561191435657
+            },
+            "legacy": {
+              "available": true,
+              "iterationCount": null,
+              "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100",
+              "residualMm": 5.998098438168723e-13
+            },
+            "method": "existing LLE RI aiming",
+            "physicalChief": {
+              "accepted": true,
+              "firstRejection": null
+            },
+            "physicallyMeaningfulSolution": "unclipped chief mapping verified; physical clipping evaluated separately",
+            "targetSensorMm": [
+              9.175,
+              6.385
+            ],
+            "toleranceMm": 1e-8
+          },
+          "sourceFieldAngleDeg": 6.719402145308818,
+          "window": "all transmitted optical intersections; no sensor or numerical raster crop"
+        },
+        "convergence": {
+          "checked": true,
+          "passed": false,
+          "comparisons": [
+            {
+              "from": 4096,
+              "to": 16384,
+              "passed": false,
+              "maxAbsoluteDifference": 0.005778416146079268,
+              "maxRelativeDifference": 0.08966741250335651,
+              "absoluteTolerance": 0.005,
+              "relativeTolerance": 0,
+              "nearZeroFloor": 1e-8
+            }
+          ],
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        }
+      },
+      "units": "1",
+      "candidate": 0.05866435057101503,
+      "target": 0.09970490535195974,
+      "signedDeviation": -0.041040554780944705,
+      "absoluteDeviation": 0.041040554780944705,
+      "decision": {
+        "status": "outside_tolerance",
+        "interval": [
+          0.09970490535195974,
+          0.09970490535195974
+        ]
+      },
+      "numericalDecisionQualified": false
+    },
+    {
+      "objectiveId": "30938c8c600b9d08e0d8",
+      "metricId": "bokeh.character.anisotropy",
+      "component": "",
+      "recordId": "53",
+      "status": "provisional",
+      "compatibility": {
+        "status": "comparable_with_limitations",
+        "reasons": [],
+        "limitations": [
+          "Equal requested nominal F/# has different calculated paraxial F/#; not exact real-ray aperture equivalence"
+        ],
+        "sourceEligibility": [
+          "valid",
+          "valid"
+        ]
+      },
+      "eligibility": {
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [
+          "Requested optical tolerance is smaller than observed budget change; source uncertainty is not silently relaxed"
+        ],
+        "sourceUncertainty": [
+          0.00015954013937025113
+        ],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "tolerance": {
+        "mode": "none"
+      },
+      "referenceUncertainty": {
+        "comparison": {
+          "checked": true,
+          "comparisons": [
+            {
+              "absoluteTolerance": 0.005,
+              "from": 4096,
+              "maxAbsoluteDifference": 0.00015954013937025113,
+              "maxRelativeDifference": 0.0006315353648112374,
+              "nearZeroFloor": 1e-8,
+              "passed": true,
+              "relativeTolerance": 0,
+              "to": 16384
+            }
+          ],
+          "passed": true,
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        },
+        "empiricalBudgetChange": 0.00015954013937025113,
+        "interpretation": "Observed refinement changes, not a population confidence interval or solver tolerance"
+      },
+      "candidateUncertainty": {
+        "checked": true,
+        "passed": true,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 16384,
+            "passed": true,
+            "maxAbsoluteDifference": 0.0001768875348101273,
+            "maxRelativeDifference": 0.0012279622349505004,
+            "absoluteTolerance": 0.005,
+            "relativeTolerance": 0,
+            "nearZeroFloor": 1e-8
+          }
+        ],
+        "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+      },
+      "reference": {
+        "value": 0.25246311293713136
+      },
+      "desired": {
+        "value": 0.21459364599656164
+      },
+      "candidateQuality": {
+        "flags": [],
+        "status": "valid"
+      },
+      "conditions": {
+        "recordId": "53",
+        "taskId": "51ff589591c2349680aebcedd51fb611c9a85909cda8fa1b04ad80a9d8277b63",
+        "metricId": "bokeh.character.anisotropy",
+        "aperture": 2,
+        "calculatedParaxialFNumber": 1.9999999999999998,
+        "physicalStopDiameterMm": 28.14423306769766,
+        "focus": 800,
+        "sourceMm": 10000,
+        "wavelength": 589.3,
+        "field": "diagonal-0.5",
+        "position": 0.5,
+        "direction": "diagonal",
+        "sensorMm": [
+          9.175,
+          6.385
+        ],
+        "normalizedSensor": [
+          0.5,
+          0.5
+        ],
+        "defocus": "background",
+        "mode": "unclipped-optical",
+        "protocol": "A-identical-distances",
+        "seed": 42,
+        "quality": {
+          "flags": [],
+          "status": "valid"
+        },
+        "sampling": {
+          "accepted": 6075,
+          "attempted": 16384,
+          "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+          "characterOptions": {
+            "bins": 128,
+            "externalAxisDeg": null,
+            "level": "fast",
+            "mapWidth": 0,
+            "maxRho": 4,
+            "retainMaps": false
+          },
+          "chiefSensorMm": [
+            9.17499999999982,
+            6.384999999999882
+          ],
+          "effectiveSamples": 6074.999999998988,
+          "executedNewRayAttempts": 0,
+          "inSensor": 6075,
+          "method": "shifted-Halton",
+          "passes": 1,
+          "physicalRejections": {
+            "accepted": 6075,
+            "attempted": 16384,
+            "inSensor": 6075,
+            "miss": 819,
+            "other": 0,
+            "physicalClip": {
+              "1": 8138,
+              "3": 357,
+              "4": 113,
+              "5": 244,
+              "6": 41,
+              "7": 269,
+              "8": 206,
+              "9": 122
+            },
+            "rejected": 10309,
+            "tir": 0
+          },
+          "physicalStopDiameterMm": 28.14423306769766,
+          "runtime": {
+            "descriptorMs": 1.1665749999963282,
+            "traceMs": 16.16130199999475
+          },
+          "seed": 42,
+          "sensorPlanePositionMm": 122.57935426670596,
+          "source": {
+            "diameter": 0,
+            "distance": 10000,
+            "id": 1,
+            "intensity": 1,
+            "x": -970.6676960038028,
+            "y": -675.500080543246
+          },
+          "sourceAiming": {
+            "classification": "verified_legacy_root",
+            "definitionVersion": "source-aiming/1.0.0",
+            "fallback": null,
+            "fieldAngleDeg": 6.719402145310558,
+            "finalResidualMm": 2.1629469707815795e-13,
+            "finalStopResidualMm": 1.2093855654105806e-13,
+            "initialParameters": {
+              "incomingAx": null,
+              "incomingAy": null,
+              "xo": -1074.0498186774314,
+              "yo": -747.4450236790625
+            },
+            "legacy": {
+              "available": true,
+              "iterationCount": null,
+              "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100",
+              "residualMm": 2.1629469707815795e-13
+            },
+            "method": "existing LLE RI aiming",
+            "physicalChief": {
+              "accepted": true,
+              "firstRejection": null
+            },
+            "physicallyMeaningfulSolution": "unclipped chief mapping verified; physical clipping evaluated separately",
+            "targetSensorMm": [
+              9.175,
+              6.385
+            ],
+            "toleranceMm": 1e-8
+          },
+          "sourceFieldAngleDeg": 6.719402145310558,
+          "window": "all transmitted optical intersections; no sensor or numerical raster crop"
+        },
+        "convergence": {
+          "checked": true,
+          "passed": true,
+          "comparisons": [
+            {
+              "from": 4096,
+              "to": 16384,
+              "passed": true,
+              "maxAbsoluteDifference": 0.0001768875348101273,
+              "maxRelativeDifference": 0.0012279622349505004,
+              "absoluteTolerance": 0.005,
+              "relativeTolerance": 0,
+              "nearZeroFloor": 1e-8
+            }
+          ],
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        }
+      },
+      "units": "1",
+      "candidate": 0.14387276625381612,
+      "target": 0.21459364599656164,
+      "signedDeviation": -0.07072087974274552,
+      "absoluteDeviation": 0.07072087974274552,
+      "decision": {
+        "status": "outside_tolerance",
+        "interval": [
+          0.21459364599656164,
+          0.21459364599656164
+        ]
+      },
+      "numericalDecisionQualified": false
+    },
+    {
+      "objectiveId": "e21dd3fe2e1b17166b6e",
+      "metricId": "bokeh.character.moments",
+      "component": "aspectRatio",
+      "recordId": "26",
+      "status": "unconverged",
+      "compatibility": {
+        "status": "comparable_with_limitations",
+        "reasons": [],
+        "limitations": [
+          "Equal requested nominal F/# has different calculated paraxial F/#; not exact real-ray aperture equivalence"
+        ],
+        "sourceEligibility": [
+          "valid",
+          "unconverged"
+        ]
+      },
+      "eligibility": {
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [
+          "Requested optical tolerance is smaller than observed budget change; source uncertainty is not silently relaxed"
+        ],
+        "sourceUncertainty": [
+          0.000001090382543367241
+        ],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "tolerance": {
+        "mode": "none"
+      },
+      "referenceUncertainty": {
+        "comparison": {
+          "checked": true,
+          "comparisons": [
+            {
+              "absoluteTolerance": 0.001,
+              "from": 4096,
+              "maxAbsoluteDifference": 0.00083771274465699,
+              "maxRelativeDifference": 0.7820594456270652,
+              "nearZeroFloor": 1e-8,
+              "passed": true,
+              "relativeTolerance": 0,
+              "to": 16384
+            }
+          ],
+          "passed": true,
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        },
+        "empiricalBudgetChange": 0.000001090382543367241,
+        "interpretation": "Observed refinement changes, not a population confidence interval or solver tolerance"
+      },
+      "candidateUncertainty": {
+        "checked": true,
+        "passed": false,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 16384,
+            "passed": false,
+            "maxAbsoluteDifference": 0.002425701402548164,
+            "maxRelativeDifference": 1.4527999460387178,
+            "absoluteTolerance": 0.001,
+            "relativeTolerance": 0,
+            "nearZeroFloor": 1e-8
+          }
+        ],
+        "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+      },
+      "reference": {
+        "value": 1.0009575508794493
+      },
+      "desired": {
+        "value": 1.0009575508794493
+      },
+      "candidateQuality": {
+        "flags": [
+          "refinement_tolerance_not_met"
+        ],
+        "status": "unconverged"
+      },
+      "conditions": {
+        "recordId": "26",
+        "taskId": "9dc1a4e558354e79c8759524d947c6af28044ebd381c2068436e81c7d8dea299",
+        "metricId": "bokeh.character.moments",
+        "aperture": 2,
+        "calculatedParaxialFNumber": 1.9999999999999998,
+        "physicalStopDiameterMm": 28.14423306769766,
+        "focus": 800,
+        "sourceMm": 10000,
+        "wavelength": 589.3,
+        "field": "center",
+        "position": 0,
+        "direction": "center",
+        "sensorMm": [
+          0,
+          0
+        ],
+        "normalizedSensor": [
+          0,
+          0
+        ],
+        "defocus": "background",
+        "mode": "unclipped-optical",
+        "protocol": "A-identical-distances",
+        "seed": 42,
+        "quality": {
+          "flags": [
+            "refinement_tolerance_not_met"
+          ],
+          "status": "unconverged"
+        },
+        "sampling": {
+          "accepted": 7238,
+          "attempted": 16384,
+          "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+          "characterOptions": {
+            "bins": 128,
+            "externalAxisDeg": null,
+            "level": "fast",
+            "mapWidth": 0,
+            "maxRho": 4,
+            "retainMaps": false
+          },
+          "chiefSensorMm": [
+            0,
+            0
+          ],
+          "effectiveSamples": 7238.000000000516,
+          "executedNewRayAttempts": 20480,
+          "inSensor": 7238,
+          "method": "shifted-Halton",
+          "passes": 1,
+          "physicalRejections": {
+            "accepted": 7238,
+            "attempted": 16384,
+            "inSensor": 7238,
+            "miss": 818,
+            "other": 0,
+            "physicalClip": {
+              "1": 8087,
+              "3": 185,
+              "5": 56
+            },
+            "rejected": 9146,
+            "tir": 0
+          },
+          "physicalStopDiameterMm": 28.14423306769766,
+          "runtime": {
+            "descriptorMs": 4.527231000000029,
+            "traceMs": 20.34159899999463
+          },
+          "seed": 42,
+          "sensorPlanePositionMm": 122.57935426670596,
+          "source": {
+            "diameter": 0,
+            "distance": 10000,
+            "id": 0,
+            "intensity": 1,
+            "x": 0,
+            "y": 0
+          },
+          "sourceAiming": {
+            "classification": "verified_legacy_root",
+            "definitionVersion": "source-aiming/1.0.0",
+            "fallback": null,
+            "fieldAngleDeg": 0,
+            "finalResidualMm": 0,
+            "finalStopResidualMm": 0,
+            "initialParameters": {
+              "incomingAx": null,
+              "incomingAy": null,
+              "xo": 0,
+              "yo": 0
+            },
+            "legacy": {
+              "available": true,
+              "iterationCount": null,
+              "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100",
+              "residualMm": 0
+            },
+            "method": "existing LLE RI aiming",
+            "physicalChief": {
+              "accepted": true,
+              "firstRejection": null
+            },
+            "physicallyMeaningfulSolution": "unclipped chief mapping verified; physical clipping evaluated separately",
+            "targetSensorMm": [
+              0,
+              0
+            ],
+            "toleranceMm": 1e-8
+          },
+          "sourceFieldAngleDeg": 0,
+          "window": "all transmitted optical intersections; no sensor or numerical raster crop"
+        },
+        "convergence": {
+          "checked": true,
+          "passed": false,
+          "comparisons": [
+            {
+              "from": 4096,
+              "to": 16384,
+              "passed": false,
+              "maxAbsoluteDifference": 0.002425701402548164,
+              "maxRelativeDifference": 1.4527999460387178,
+              "absoluteTolerance": 0.001,
+              "relativeTolerance": 0,
+              "nearZeroFloor": 1e-8
+            }
+          ],
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        }
+      },
+      "units": "ratio",
+      "candidate": 1.000670943842622,
+      "target": 1.0009575508794493,
+      "signedDeviation": -0.00028660703682725774,
+      "absoluteDeviation": 0.00028660703682725774,
+      "decision": {
+        "status": "outside_tolerance",
+        "interval": [
+          1.0009575508794493,
+          1.0009575508794493
+        ]
+      },
+      "numericalDecisionQualified": false
+    },
+    {
+      "objectiveId": "0d185a40d08ae5738288",
+      "metricId": "bokeh.character.acceptance",
+      "component": "proposalAcceptance",
+      "recordId": "50",
+      "status": "provisional",
+      "compatibility": {
+        "status": "comparable_with_limitations",
+        "reasons": [],
+        "limitations": [
+          "Equal requested nominal F/# has different calculated paraxial F/#; not exact real-ray aperture equivalence"
+        ],
+        "sourceEligibility": [
+          "valid",
+          "valid"
+        ]
+      },
+      "eligibility": {
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "tolerance": {
+        "mode": "none"
+      },
+      "referenceUncertainty": {
+        "comparison": {
+          "checked": true,
+          "comparisons": [
+            {
+              "absoluteTolerance": null,
+              "from": 4096,
+              "maxAbsoluteDifference": null,
+              "maxRelativeDifference": null,
+              "nearZeroFloor": null,
+              "passed": true,
+              "relativeTolerance": null,
+              "to": 16384
+            }
+          ],
+          "passed": true,
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        },
+        "empiricalBudgetChange": null,
+        "interpretation": "Observed refinement changes, not a population confidence interval or solver tolerance"
+      },
+      "candidateUncertainty": {
+        "checked": true,
+        "passed": true,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 16384,
+            "passed": true,
+            "maxAbsoluteDifference": null,
+            "maxRelativeDifference": null,
+            "absoluteTolerance": null,
+            "relativeTolerance": null,
+            "nearZeroFloor": null
+          }
+        ],
+        "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+      },
+      "reference": {
+        "value": 0.29510498046875
+      },
+      "desired": {
+        "value": 0.29510498046875
+      },
+      "candidateQuality": {
+        "flags": [],
+        "status": "valid"
+      },
+      "conditions": {
+        "recordId": "50",
+        "taskId": "f1c45d60d24586d142172466d0eaf036e1bfc95fbd432f762f03306a4d126394",
+        "metricId": "bokeh.character.acceptance",
+        "aperture": 2,
+        "calculatedParaxialFNumber": 1.9999999999999998,
+        "physicalStopDiameterMm": 28.14423306769766,
+        "focus": 800,
+        "sourceMm": 400,
+        "wavelength": 589.3,
+        "field": "diagonal-0.5",
+        "position": 0.5,
+        "direction": "diagonal",
+        "sensorMm": [
+          9.175,
+          6.385
+        ],
+        "normalizedSensor": [
+          0.5,
+          0.5
+        ],
+        "defocus": "foreground",
+        "mode": "unclipped-optical",
+        "protocol": "A-identical-distances",
+        "seed": 42,
+        "quality": {
+          "flags": [],
+          "status": "valid"
+        },
+        "sampling": {
+          "accepted": 5216,
+          "attempted": 16384,
+          "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+          "characterOptions": {
+            "bins": 128,
+            "externalAxisDeg": null,
+            "level": "fast",
+            "mapWidth": 0,
+            "maxRho": 4,
+            "retainMaps": false
+          },
+          "chiefSensorMm": [
+            9.174999999999493,
+            6.384999999999681
+          ],
+          "effectiveSamples": 5215.999999999139,
+          "executedNewRayAttempts": 0,
+          "inSensor": 5216,
+          "method": "shifted-Halton",
+          "passes": 1,
+          "physicalRejections": {
+            "accepted": 5216,
+            "attempted": 16384,
+            "inSensor": 5216,
+            "miss": 813,
+            "other": 0,
+            "physicalClip": {
+              "1": 8326,
+              "3": 533,
+              "4": 207,
+              "5": 341,
+              "6": 116,
+              "7": 347,
+              "8": 310,
+              "9": 175
+            },
+            "rejected": 11168,
+            "tir": 0
+          },
+          "physicalStopDiameterMm": 28.14423306769766,
+          "runtime": {
+            "descriptorMs": 1.1831439999943996,
+            "traceMs": 15.268903999992517
+          },
+          "seed": 42,
+          "sensorPlanePositionMm": 122.57935426670596,
+          "source": {
+            "diameter": 0,
+            "distance": 400,
+            "id": 1,
+            "intensity": 1,
+            "x": -42.307255950897876,
+            "y": -29.442161225774882
+          },
+          "sourceAiming": {
+            "classification": "verified_legacy_root",
+            "definitionVersion": "source-aiming/1.0.0",
+            "fallback": null,
+            "fieldAngleDeg": 6.719402145308818,
+            "finalResidualMm": 5.998098438168723e-13,
+            "finalStopResidualMm": 2.808666774861361e-15,
+            "initialParameters": {
+              "incomingAx": null,
+              "incomingAy": null,
+              "xo": -37.81452455978411,
+              "yo": -26.31561191435657
+            },
+            "legacy": {
+              "available": true,
+              "iterationCount": null,
+              "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100",
+              "residualMm": 5.998098438168723e-13
+            },
+            "method": "existing LLE RI aiming",
+            "physicalChief": {
+              "accepted": true,
+              "firstRejection": null
+            },
+            "physicallyMeaningfulSolution": "unclipped chief mapping verified; physical clipping evaluated separately",
+            "targetSensorMm": [
+              9.175,
+              6.385
+            ],
+            "toleranceMm": 1e-8
+          },
+          "sourceFieldAngleDeg": 6.719402145308818,
+          "window": "all transmitted optical intersections; no sensor or numerical raster crop"
+        },
+        "convergence": {
+          "checked": true,
+          "passed": true,
+          "comparisons": [
+            {
+              "from": 4096,
+              "to": 16384,
+              "passed": true,
+              "maxAbsoluteDifference": null,
+              "maxRelativeDifference": null,
+              "absoluteTolerance": null,
+              "relativeTolerance": null,
+              "nearZeroFloor": null
+            }
+          ],
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        }
+      },
+      "units": "fraction",
+      "candidate": 0.318359375,
+      "target": 0.29510498046875,
+      "signedDeviation": 0.02325439453125,
+      "absoluteDeviation": 0.02325439453125,
+      "decision": {
+        "status": "outside_tolerance",
+        "interval": [
+          0.29510498046875,
+          0.29510498046875
+        ]
+      },
+      "numericalDecisionQualified": false
+    },
+    {
+      "objectiveId": "0d6d32c83e4bf4730867",
+      "metricId": "bokeh.character.acceptance",
+      "component": "proposalAcceptance",
+      "recordId": "57",
+      "status": "provisional",
+      "compatibility": {
+        "status": "comparable_with_limitations",
+        "reasons": [],
+        "limitations": [
+          "Equal requested nominal F/# has different calculated paraxial F/#; not exact real-ray aperture equivalence"
+        ],
+        "sourceEligibility": [
+          "valid",
+          "valid"
+        ]
+      },
+      "eligibility": {
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "tolerance": {
+        "mode": "none"
+      },
+      "referenceUncertainty": {
+        "comparison": {
+          "checked": true,
+          "comparisons": [
+            {
+              "absoluteTolerance": null,
+              "from": 4096,
+              "maxAbsoluteDifference": null,
+              "maxRelativeDifference": null,
+              "nearZeroFloor": null,
+              "passed": true,
+              "relativeTolerance": null,
+              "to": 16384
+            }
+          ],
+          "passed": true,
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        },
+        "empiricalBudgetChange": null,
+        "interpretation": "Observed refinement changes, not a population confidence interval or solver tolerance"
+      },
+      "candidateUncertainty": {
+        "checked": true,
+        "passed": true,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 16384,
+            "passed": true,
+            "maxAbsoluteDifference": null,
+            "maxRelativeDifference": null,
+            "absoluteTolerance": null,
+            "relativeTolerance": null,
+            "nearZeroFloor": null
+          }
+        ],
+        "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+      },
+      "reference": {
+        "value": 0.32757568359375
+      },
+      "desired": {
+        "value": 0.32757568359375
+      },
+      "candidateQuality": {
+        "flags": [],
+        "status": "valid"
+      },
+      "conditions": {
+        "recordId": "57",
+        "taskId": "51ff589591c2349680aebcedd51fb611c9a85909cda8fa1b04ad80a9d8277b63",
+        "metricId": "bokeh.character.acceptance",
+        "aperture": 2,
+        "calculatedParaxialFNumber": 1.9999999999999998,
+        "physicalStopDiameterMm": 28.14423306769766,
+        "focus": 800,
+        "sourceMm": 10000,
+        "wavelength": 589.3,
+        "field": "diagonal-0.5",
+        "position": 0.5,
+        "direction": "diagonal",
+        "sensorMm": [
+          9.175,
+          6.385
+        ],
+        "normalizedSensor": [
+          0.5,
+          0.5
+        ],
+        "defocus": "background",
+        "mode": "unclipped-optical",
+        "protocol": "A-identical-distances",
+        "seed": 42,
+        "quality": {
+          "flags": [],
+          "status": "valid"
+        },
+        "sampling": {
+          "accepted": 6075,
+          "attempted": 16384,
+          "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+          "characterOptions": {
+            "bins": 128,
+            "externalAxisDeg": null,
+            "level": "fast",
+            "mapWidth": 0,
+            "maxRho": 4,
+            "retainMaps": false
+          },
+          "chiefSensorMm": [
+            9.17499999999982,
+            6.384999999999882
+          ],
+          "effectiveSamples": 6074.999999998988,
+          "executedNewRayAttempts": 0,
+          "inSensor": 6075,
+          "method": "shifted-Halton",
+          "passes": 1,
+          "physicalRejections": {
+            "accepted": 6075,
+            "attempted": 16384,
+            "inSensor": 6075,
+            "miss": 819,
+            "other": 0,
+            "physicalClip": {
+              "1": 8138,
+              "3": 357,
+              "4": 113,
+              "5": 244,
+              "6": 41,
+              "7": 269,
+              "8": 206,
+              "9": 122
+            },
+            "rejected": 10309,
+            "tir": 0
+          },
+          "physicalStopDiameterMm": 28.14423306769766,
+          "runtime": {
+            "descriptorMs": 1.1665749999963282,
+            "traceMs": 16.16130199999475
+          },
+          "seed": 42,
+          "sensorPlanePositionMm": 122.57935426670596,
+          "source": {
+            "diameter": 0,
+            "distance": 10000,
+            "id": 1,
+            "intensity": 1,
+            "x": -970.6676960038028,
+            "y": -675.500080543246
+          },
+          "sourceAiming": {
+            "classification": "verified_legacy_root",
+            "definitionVersion": "source-aiming/1.0.0",
+            "fallback": null,
+            "fieldAngleDeg": 6.719402145310558,
+            "finalResidualMm": 2.1629469707815795e-13,
+            "finalStopResidualMm": 1.2093855654105806e-13,
+            "initialParameters": {
+              "incomingAx": null,
+              "incomingAy": null,
+              "xo": -1074.0498186774314,
+              "yo": -747.4450236790625
+            },
+            "legacy": {
+              "available": true,
+              "iterationCount": null,
+              "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100",
+              "residualMm": 2.1629469707815795e-13
+            },
+            "method": "existing LLE RI aiming",
+            "physicalChief": {
+              "accepted": true,
+              "firstRejection": null
+            },
+            "physicallyMeaningfulSolution": "unclipped chief mapping verified; physical clipping evaluated separately",
+            "targetSensorMm": [
+              9.175,
+              6.385
+            ],
+            "toleranceMm": 1e-8
+          },
+          "sourceFieldAngleDeg": 6.719402145310558,
+          "window": "all transmitted optical intersections; no sensor or numerical raster crop"
+        },
+        "convergence": {
+          "checked": true,
+          "passed": true,
+          "comparisons": [
+            {
+              "from": 4096,
+              "to": 16384,
+              "passed": true,
+              "maxAbsoluteDifference": null,
+              "maxRelativeDifference": null,
+              "absoluteTolerance": null,
+              "relativeTolerance": null,
+              "nearZeroFloor": null
+            }
+          ],
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        }
+      },
+      "units": "fraction",
+      "candidate": 0.37078857421875,
+      "target": 0.32757568359375,
+      "signedDeviation": 0.043212890625,
+      "absoluteDeviation": 0.043212890625,
+      "decision": {
+        "status": "outside_tolerance",
+        "interval": [
+          0.32757568359375,
+          0.32757568359375
+        ]
+      },
+      "numericalDecisionQualified": false
+    },
+    {
+      "objectiveId": "cb223689a7a1a3e8ea20",
+      "status": "missing_measurement",
+      "eligibility": {
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [
+          "Requested optical tolerance is smaller than observed budget change; source uncertainty is not silently relaxed"
+        ],
+        "sourceUncertainty": [
+          0.0033626254423922974
+        ],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "tolerance": {
+        "mode": "none"
+      },
+      "desired": {
+        "coordinate": {
+          "domain": "spatial-frequency-lp-mm",
+          "value": 20
+        },
+        "value": 0.8460343487589049
+      },
+      "candidate": null,
+      "reason": "No actual compatible-condition record; no nearest-field/other-aperture substitution"
+    },
+    {
+      "objectiveId": "bed1abdee397fb7ca56f",
+      "status": "missing_measurement",
+      "eligibility": {
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "tolerance": {
+        "mode": "none"
+      },
+      "desired": {
+        "value": 0.4189811077025232
+      },
+      "candidate": null,
+      "reason": "No actual compatible-condition record; no nearest-field/other-aperture substitution"
+    },
+    {
+      "objectiveId": "3e73f4be5b44c6b16658",
+      "status": "missing_measurement",
+      "eligibility": {
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "tolerance": {
+        "mode": "none"
+      },
+      "desired": {
+        "value": 1.0339709105400736
+      },
+      "candidate": null,
+      "reason": "No actual compatible-condition record; no nearest-field/other-aperture substitution"
+    },
+    {
+      "objectiveId": "3ec611a3bf0096384c4b",
+      "status": "missing_measurement",
+      "eligibility": {
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [
+          0.0068040622032886425
+        ],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "tolerance": {
+        "mode": "none"
+      },
+      "desired": {
+        "distribution": {
+          "domain": "circular-rho",
+          "edges": [
+            0,
+            0.015625,
+            0.03125,
+            0.046875,
+            0.0625,
+            0.078125,
+            0.09375,
+            0.109375,
+            0.125,
+            0.140625,
+            0.15625,
+            0.171875,
+            0.1875,
+            0.203125,
+            0.21875,
+            0.234375,
+            0.25,
+            0.265625,
+            0.28125,
+            0.296875,
+            0.3125,
+            0.328125,
+            0.34375,
+            0.359375,
+            0.375,
+            0.390625,
+            0.40625,
+            0.421875,
+            0.4375,
+            0.453125,
+            0.46875,
+            0.484375,
+            0.5,
+            0.515625,
+            0.53125,
+            0.546875,
+            0.5625,
+            0.578125,
+            0.59375,
+            0.609375,
+            0.625,
+            0.640625,
+            0.65625,
+            0.671875,
+            0.6875,
+            0.703125,
+            0.71875,
+            0.734375,
+            0.75,
+            0.765625,
+            0.78125,
+            0.796875,
+            0.8125,
+            0.828125,
+            0.84375,
+            0.859375,
+            0.875,
+            0.890625,
+            0.90625,
+            0.921875,
+            0.9375,
+            0.953125,
+            0.96875,
+            0.984375,
+            1,
+            1.015625,
+            1.03125,
+            1.046875,
+            1.0625,
+            1.078125,
+            1.09375,
+            1.109375,
+            1.125,
+            1.140625,
+            1.15625,
+            1.171875,
+            1.1875,
+            1.203125,
+            1.21875,
+            1.234375,
+            1.25,
+            1.265625,
+            1.28125,
+            1.296875,
+            1.3125,
+            1.328125,
+            1.34375,
+            1.359375,
+            1.375,
+            1.390625,
+            1.40625,
+            1.421875,
+            1.4375,
+            1.453125,
+            1.46875,
+            1.484375,
+            1.5,
+            1.515625,
+            1.53125,
+            1.546875,
+            1.5625,
+            1.578125,
+            1.59375,
+            1.609375,
+            1.625,
+            1.640625,
+            1.65625,
+            1.671875,
+            1.6875,
+            1.703125,
+            1.71875,
+            1.734375,
+            1.75,
+            1.765625,
+            1.78125,
+            1.796875,
+            1.8125,
+            1.828125,
+            1.84375,
+            1.859375,
+            1.875,
+            1.890625,
+            1.90625,
+            1.921875,
+            1.9375,
+            1.953125,
+            1.96875,
+            1.984375,
+            2,
+            2.015625,
+            2.03125,
+            2.046875,
+            2.0625,
+            2.078125,
+            2.09375,
+            2.109375,
+            2.125,
+            2.140625,
+            2.15625,
+            2.171875,
+            2.1875,
+            2.203125,
+            2.21875,
+            2.234375,
+            2.25,
+            2.265625,
+            2.28125,
+            2.296875,
+            2.3125,
+            2.328125,
+            2.34375,
+            2.359375,
+            2.375,
+            2.390625,
+            2.40625,
+            2.421875,
+            2.4375,
+            2.453125,
+            2.46875,
+            2.484375,
+            2.5,
+            2.515625,
+            2.53125,
+            2.546875,
+            2.5625,
+            2.578125,
+            2.59375,
+            2.609375,
+            2.625,
+            2.640625,
+            2.65625,
+            2.671875,
+            2.6875,
+            2.703125,
+            2.71875,
+            2.734375,
+            2.75,
+            2.765625,
+            2.78125,
+            2.796875,
+            2.8125,
+            2.828125,
+            2.84375,
+            2.859375,
+            2.875,
+            2.890625,
+            2.90625,
+            2.921875,
+            2.9375,
+            2.953125,
+            2.96875,
+            2.984375,
+            3,
+            3.015625,
+            3.03125,
+            3.046875,
+            3.0625,
+            3.078125,
+            3.09375,
+            3.109375,
+            3.125,
+            3.140625,
+            3.15625,
+            3.171875,
+            3.1875,
+            3.203125,
+            3.21875,
+            3.234375,
+            3.25,
+            3.265625,
+            3.28125,
+            3.296875,
+            3.3125,
+            3.328125,
+            3.34375,
+            3.359375,
+            3.375,
+            3.390625,
+            3.40625,
+            3.421875,
+            3.4375,
+            3.453125,
+            3.46875,
+            3.484375,
+            3.5,
+            3.515625,
+            3.53125,
+            3.546875,
+            3.5625,
+            3.578125,
+            3.59375,
+            3.609375,
+            3.625,
+            3.640625,
+            3.65625,
+            3.671875,
+            3.6875,
+            3.703125,
+            3.71875,
+            3.734375,
+            3.75,
+            3.765625,
+            3.78125,
+            3.796875,
+            3.8125,
+            3.828125,
+            3.84375,
+            3.859375,
+            3.875,
+            3.890625,
+            3.90625,
+            3.921875,
+            3.9375,
+            3.953125,
+            3.96875,
+            3.984375,
+            4
+          ],
+          "mass": [
+            0.00016111491521327562,
+            0.0006847383896564214,
+            0.001168083135296249,
+            0.0015305916945261198,
+            0.001973657711362628,
+            0.002537559914609093,
+            0.0029000684738389637,
+            0.0034639706770854288,
+            0.0038264792363152996,
+            0.0043098239819551265,
+            0.004793168727594948,
+            0.00527651347323477,
+            0.005759858218874593,
+            0.006243202964514413,
+            0.006565432794940961,
+            0.007290449913400694,
+            0.007532122286220605,
+            0.008297418133483656,
+            0.008619647963910203,
+            0.009183550167156662,
+            0.009666894912796485,
+            0.010150239658436306,
+            0.010714141861682765,
+            0.011278044064929223,
+            0.011801667539372363,
+            0.012325291013815503,
+            0.012848914488258645,
+            0.013412816691505102,
+            0.013855882708341606,
+            0.014580899826801337,
+            0.01506424457244116,
+            0.01586981914850753,
+            0.016192048978934077,
+            0.016876787368590492,
+            0.017400410843033638,
+            0.017924034317476804,
+            0.01860877270713325,
+            0.019132396181576417,
+            0.01973657711362622,
+            0.020219921859266066,
+            0.02078382406251255,
+            0.021388004994562358,
+            0.021871349740202203,
+            0.022394973214645366,
+            0.02283803923148189,
+            0.023240826519515097,
+            0.0238450074515649,
+            0.024167237281991466,
+            0.024529745841221348,
+            0.02477141821404127,
+            0.025214484230877795,
+            0.025456156603697717,
+            0.025738107705320958,
+            0.025738107705320958,
+            0.026020058806944205,
+            0.026221452450960806,
+            0.026261731179764124,
+            0.02618117372215748,
+            0.026140894993354164,
+            0.02618117372215748,
+            0.026100616264550843,
+            0.02589922262053424,
+            0.0258186651629276,
+            0.02565755024771432,
+            0.017762919402263523,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "originalCapturedSum": 1.0000000000005622,
+        "outsideFraction": null
+      },
+      "candidate": null,
+      "reason": "No actual compatible-condition record; no nearest-field/other-aperture substitution"
+    },
+    {
+      "objectiveId": "d60c5e8b8d092491933b",
+      "metricId": "illumination.center_normalized",
+      "component": "",
+      "recordId": "61",
+      "status": "unconverged",
+      "compatibility": {
+        "status": "comparable_with_limitations",
+        "reasons": [],
+        "limitations": [
+          "Equal requested nominal F/# has different calculated paraxial F/#; not exact real-ray aperture equivalence"
+        ],
+        "sourceEligibility": [
+          "unconverged",
+          "unconverged"
+        ]
+      },
+      "eligibility": {
+        "status": "unconverged_reference",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": true,
+        "eligibleForPhase7": false,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "tolerance": {
+        "mode": "none"
+      },
+      "referenceUncertainty": {
+        "comparison": null,
+        "empiricalBudgetChange": null,
+        "interpretation": "Observed refinement changes, not a population confidence interval or solver tolerance"
+      },
+      "candidateUncertainty": null,
+      "reference": {
+        "value": 0.3306071055199255
+      },
+      "desired": {
+        "value": 0.4979553291399441
+      },
+      "candidateQuality": {
+        "flags": [
+          "engine_boundary_sampling_not_refined"
+        ],
+        "status": "unconverged"
+      },
+      "conditions": {
+        "recordId": "61",
+        "taskId": "443e744da6d141d2627aafc4b27bcf74d762fa7963b3ba78b8a485e0214f4848",
+        "metricId": "illumination.center_normalized",
+        "aperture": 2,
+        "calculatedParaxialFNumber": 1.9999999999999998,
+        "physicalStopDiameterMm": 28.14423306769766,
+        "focus": 800,
+        "sourceMm": null,
+        "wavelength": 589.3,
+        "field": "diagonal-1",
+        "position": 1,
+        "direction": "diagonal",
+        "sensorMm": [
+          18.35,
+          12.77
+        ],
+        "normalizedSensor": [
+          1,
+          1
+        ],
+        "defocus": "not-applicable",
+        "mode": "analysis",
+        "protocol": "A-identical-distances",
+        "seed": null,
+        "quality": {
+          "flags": [
+            "engine_boundary_sampling_not_refined"
+          ],
+          "status": "unconverged"
+        },
+        "sampling": {
+          "accepted": null,
+          "angularSpokes": 120,
+          "attempted": null,
+          "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+          "bisectionSteps": 24,
+          "countAvailability": "not exposed by engine API; not the configured Monte Carlo budget",
+          "executedNewRayAttempts": 0,
+          "method": "existing beamOmega boundary quadrature; no transmission weighting",
+          "radialStep": 0.08,
+          "searchRadius": 4
+        },
+        "convergence": null
+      },
+      "units": "ratio",
+      "candidate": 0.6030982425640627,
+      "target": 0.4979553291399441,
+      "signedDeviation": 0.10514291342411863,
+      "absoluteDeviation": 0.10514291342411863,
+      "decision": {
+        "status": "outside_tolerance",
+        "interval": [
+          0.4979553291399441,
+          0.4979553291399441
+        ]
+      },
+      "numericalDecisionQualified": false
+    },
+    {
+      "objectiveId": "23b8502b74b3faaffe87",
+      "status": "missing_measurement",
+      "eligibility": {
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "tolerance": {
+        "mode": "none"
+      },
+      "desired": {
+        "value": 0.8992427839627063
+      },
+      "candidate": null,
+      "reason": "No actual compatible-condition record; no nearest-field/other-aperture substitution"
+    },
+    {
+      "objectiveId": "564c9293cba9ffa1e90c",
+      "metricId": "bokeh.character.anisotropy",
+      "component": "",
+      "recordId": "28",
+      "status": "not_evaluated",
+      "compatibility": {
+        "status": "comparable_with_limitations",
+        "reasons": [],
+        "limitations": [
+          "Equal requested nominal F/# has different calculated paraxial F/#; not exact real-ray aperture equivalence"
+        ],
+        "sourceEligibility": [
+          "not_evaluated",
+          "not_evaluated"
+        ]
+      },
+      "eligibility": {
+        "status": "provisional_target",
+        "reasons": [
+          "Explicit source dependency not embedded/resolved"
+        ],
+        "warnings": [],
+        "sourceUncertainty": [
+          0.00015954013937025113,
+          0.004574508413321077
+        ],
+        "active": true,
+        "eligibleForPhase7": false,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "tolerance": {
+        "mode": "none"
+      },
+      "referenceUncertainty": {
+        "comparison": {
+          "checked": true,
+          "comparisons": [
+            {
+              "absoluteTolerance": null,
+              "from": 4096,
+              "maxAbsoluteDifference": null,
+              "maxRelativeDifference": null,
+              "nearZeroFloor": null,
+              "passed": false,
+              "relativeTolerance": null,
+              "to": 16384
+            }
+          ],
+          "passed": false,
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        },
+        "empiricalBudgetChange": null,
+        "interpretation": "Observed refinement changes, not a population confidence interval or solver tolerance"
+      },
+      "candidateUncertainty": {
+        "checked": true,
+        "passed": false,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 16384,
+            "passed": false,
+            "maxAbsoluteDifference": null,
+            "maxRelativeDifference": null,
+            "absoluteTolerance": null,
+            "relativeTolerance": null,
+            "nearZeroFloor": null
+          }
+        ],
+        "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+      },
+      "reference": {
+        "value": null
+      },
+      "desired": {
+        "curve": {
+          "domain": "normalized-sensor-position",
+          "envelope": null,
+          "x": [
+            0,
+            0.5,
+            1
+          ],
+          "y": [
+            null,
+            0.25246311293713136,
+            0.5523827446787162
+          ]
+        }
+      },
+      "candidateQuality": {
+        "flags": [
+          "radial_direction_undefined_at_center"
+        ],
+        "status": "not_evaluated"
+      },
+      "conditions": {
+        "recordId": "28",
+        "taskId": "9dc1a4e558354e79c8759524d947c6af28044ebd381c2068436e81c7d8dea299",
+        "metricId": "bokeh.character.anisotropy",
+        "aperture": 2,
+        "calculatedParaxialFNumber": 1.9999999999999998,
+        "physicalStopDiameterMm": 28.14423306769766,
+        "focus": 800,
+        "sourceMm": 10000,
+        "wavelength": 589.3,
+        "field": "center",
+        "position": 0,
+        "direction": "center",
+        "sensorMm": [
+          0,
+          0
+        ],
+        "normalizedSensor": [
+          0,
+          0
+        ],
+        "defocus": "background",
+        "mode": "unclipped-optical",
+        "protocol": "A-identical-distances",
+        "seed": 42,
+        "quality": {
+          "flags": [
+            "radial_direction_undefined_at_center"
+          ],
+          "status": "not_evaluated"
+        },
+        "sampling": {
+          "accepted": 7238,
+          "attempted": 16384,
+          "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+          "characterOptions": {
+            "bins": 128,
+            "externalAxisDeg": null,
+            "level": "fast",
+            "mapWidth": 0,
+            "maxRho": 4,
+            "retainMaps": false
+          },
+          "chiefSensorMm": [
+            0,
+            0
+          ],
+          "effectiveSamples": 7238.000000000516,
+          "executedNewRayAttempts": 0,
+          "inSensor": 7238,
+          "method": "shifted-Halton",
+          "passes": 1,
+          "physicalRejections": {
+            "accepted": 7238,
+            "attempted": 16384,
+            "inSensor": 7238,
+            "miss": 818,
+            "other": 0,
+            "physicalClip": {
+              "1": 8087,
+              "3": 185,
+              "5": 56
+            },
+            "rejected": 9146,
+            "tir": 0
+          },
+          "physicalStopDiameterMm": 28.14423306769766,
+          "runtime": {
+            "descriptorMs": 4.527231000000029,
+            "traceMs": 20.34159899999463
+          },
+          "seed": 42,
+          "sensorPlanePositionMm": 122.57935426670596,
+          "source": {
+            "diameter": 0,
+            "distance": 10000,
+            "id": 0,
+            "intensity": 1,
+            "x": 0,
+            "y": 0
+          },
+          "sourceAiming": {
+            "classification": "verified_legacy_root",
+            "definitionVersion": "source-aiming/1.0.0",
+            "fallback": null,
+            "fieldAngleDeg": 0,
+            "finalResidualMm": 0,
+            "finalStopResidualMm": 0,
+            "initialParameters": {
+              "incomingAx": null,
+              "incomingAy": null,
+              "xo": 0,
+              "yo": 0
+            },
+            "legacy": {
+              "available": true,
+              "iterationCount": null,
+              "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100",
+              "residualMm": 0
+            },
+            "method": "existing LLE RI aiming",
+            "physicalChief": {
+              "accepted": true,
+              "firstRejection": null
+            },
+            "physicallyMeaningfulSolution": "unclipped chief mapping verified; physical clipping evaluated separately",
+            "targetSensorMm": [
+              0,
+              0
+            ],
+            "toleranceMm": 1e-8
+          },
+          "sourceFieldAngleDeg": 0,
+          "window": "all transmitted optical intersections; no sensor or numerical raster crop"
+        },
+        "convergence": {
+          "checked": true,
+          "passed": false,
+          "comparisons": [
+            {
+              "from": 4096,
+              "to": 16384,
+              "passed": false,
+              "maxAbsoluteDifference": null,
+              "maxRelativeDifference": null,
+              "absoluteTolerance": null,
+              "relativeTolerance": null,
+              "nearZeroFloor": null
+            }
+          ],
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        }
+      },
+      "units": "1",
+      "candidate": null,
+      "target": null,
+      "signedDeviation": null,
+      "targetInterpolation": "undefined_target_knot",
+      "decision": {
+        "status": "undefined_measurement"
+      }
+    },
+    {
+      "objectiveId": "564c9293cba9ffa1e90c",
+      "metricId": "bokeh.character.anisotropy",
+      "component": "",
+      "recordId": "53",
+      "status": "provisional",
+      "compatibility": {
+        "status": "comparable_with_limitations",
+        "reasons": [],
+        "limitations": [
+          "Equal requested nominal F/# has different calculated paraxial F/#; not exact real-ray aperture equivalence"
+        ],
+        "sourceEligibility": [
+          "valid",
+          "valid"
+        ]
+      },
+      "eligibility": {
+        "status": "provisional_target",
+        "reasons": [
+          "Explicit source dependency not embedded/resolved"
+        ],
+        "warnings": [],
+        "sourceUncertainty": [
+          0.00015954013937025113,
+          0.004574508413321077
+        ],
+        "active": true,
+        "eligibleForPhase7": false,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "tolerance": {
+        "mode": "none"
+      },
+      "referenceUncertainty": {
+        "comparison": {
+          "checked": true,
+          "comparisons": [
+            {
+              "absoluteTolerance": 0.005,
+              "from": 4096,
+              "maxAbsoluteDifference": 0.00015954013937025113,
+              "maxRelativeDifference": 0.0006315353648112374,
+              "nearZeroFloor": 1e-8,
+              "passed": true,
+              "relativeTolerance": 0,
+              "to": 16384
+            }
+          ],
+          "passed": true,
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        },
+        "empiricalBudgetChange": 0.00015954013937025113,
+        "interpretation": "Observed refinement changes, not a population confidence interval or solver tolerance"
+      },
+      "candidateUncertainty": {
+        "checked": true,
+        "passed": true,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 16384,
+            "passed": true,
+            "maxAbsoluteDifference": 0.0001768875348101273,
+            "maxRelativeDifference": 0.0012279622349505004,
+            "absoluteTolerance": 0.005,
+            "relativeTolerance": 0,
+            "nearZeroFloor": 1e-8
+          }
+        ],
+        "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+      },
+      "reference": {
+        "value": 0.25246311293713136
+      },
+      "desired": {
+        "curve": {
+          "domain": "normalized-sensor-position",
+          "envelope": null,
+          "x": [
+            0,
+            0.5,
+            1
+          ],
+          "y": [
+            null,
+            0.25246311293713136,
+            0.5523827446787162
+          ]
+        }
+      },
+      "candidateQuality": {
+        "flags": [],
+        "status": "valid"
+      },
+      "conditions": {
+        "recordId": "53",
+        "taskId": "51ff589591c2349680aebcedd51fb611c9a85909cda8fa1b04ad80a9d8277b63",
+        "metricId": "bokeh.character.anisotropy",
+        "aperture": 2,
+        "calculatedParaxialFNumber": 1.9999999999999998,
+        "physicalStopDiameterMm": 28.14423306769766,
+        "focus": 800,
+        "sourceMm": 10000,
+        "wavelength": 589.3,
+        "field": "diagonal-0.5",
+        "position": 0.5,
+        "direction": "diagonal",
+        "sensorMm": [
+          9.175,
+          6.385
+        ],
+        "normalizedSensor": [
+          0.5,
+          0.5
+        ],
+        "defocus": "background",
+        "mode": "unclipped-optical",
+        "protocol": "A-identical-distances",
+        "seed": 42,
+        "quality": {
+          "flags": [],
+          "status": "valid"
+        },
+        "sampling": {
+          "accepted": 6075,
+          "attempted": 16384,
+          "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+          "characterOptions": {
+            "bins": 128,
+            "externalAxisDeg": null,
+            "level": "fast",
+            "mapWidth": 0,
+            "maxRho": 4,
+            "retainMaps": false
+          },
+          "chiefSensorMm": [
+            9.17499999999982,
+            6.384999999999882
+          ],
+          "effectiveSamples": 6074.999999998988,
+          "executedNewRayAttempts": 0,
+          "inSensor": 6075,
+          "method": "shifted-Halton",
+          "passes": 1,
+          "physicalRejections": {
+            "accepted": 6075,
+            "attempted": 16384,
+            "inSensor": 6075,
+            "miss": 819,
+            "other": 0,
+            "physicalClip": {
+              "1": 8138,
+              "3": 357,
+              "4": 113,
+              "5": 244,
+              "6": 41,
+              "7": 269,
+              "8": 206,
+              "9": 122
+            },
+            "rejected": 10309,
+            "tir": 0
+          },
+          "physicalStopDiameterMm": 28.14423306769766,
+          "runtime": {
+            "descriptorMs": 1.1665749999963282,
+            "traceMs": 16.16130199999475
+          },
+          "seed": 42,
+          "sensorPlanePositionMm": 122.57935426670596,
+          "source": {
+            "diameter": 0,
+            "distance": 10000,
+            "id": 1,
+            "intensity": 1,
+            "x": -970.6676960038028,
+            "y": -675.500080543246
+          },
+          "sourceAiming": {
+            "classification": "verified_legacy_root",
+            "definitionVersion": "source-aiming/1.0.0",
+            "fallback": null,
+            "fieldAngleDeg": 6.719402145310558,
+            "finalResidualMm": 2.1629469707815795e-13,
+            "finalStopResidualMm": 1.2093855654105806e-13,
+            "initialParameters": {
+              "incomingAx": null,
+              "incomingAy": null,
+              "xo": -1074.0498186774314,
+              "yo": -747.4450236790625
+            },
+            "legacy": {
+              "available": true,
+              "iterationCount": null,
+              "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100",
+              "residualMm": 2.1629469707815795e-13
+            },
+            "method": "existing LLE RI aiming",
+            "physicalChief": {
+              "accepted": true,
+              "firstRejection": null
+            },
+            "physicallyMeaningfulSolution": "unclipped chief mapping verified; physical clipping evaluated separately",
+            "targetSensorMm": [
+              9.175,
+              6.385
+            ],
+            "toleranceMm": 1e-8
+          },
+          "sourceFieldAngleDeg": 6.719402145310558,
+          "window": "all transmitted optical intersections; no sensor or numerical raster crop"
+        },
+        "convergence": {
+          "checked": true,
+          "passed": true,
+          "comparisons": [
+            {
+              "from": 4096,
+              "to": 16384,
+              "passed": true,
+              "maxAbsoluteDifference": 0.0001768875348101273,
+              "maxRelativeDifference": 0.0012279622349505004,
+              "absoluteTolerance": 0.005,
+              "relativeTolerance": 0,
+              "nearZeroFloor": 1e-8
+            }
+          ],
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        }
+      },
+      "units": "1",
+      "candidate": 0.14387276625381612,
+      "target": 0.25246311293713136,
+      "signedDeviation": -0.10859034668331524,
+      "targetInterpolation": "target_control_point",
+      "decision": {
+        "status": "outside_tolerance",
+        "interval": [
+          0.25246311293713136,
+          0.25246311293713136
+        ]
+      }
+    },
+    {
+      "objectiveId": "564c9293cba9ffa1e90c",
+      "metricId": "bokeh.character.anisotropy",
+      "component": "",
+      "recordId": "78",
+      "status": "provisional",
+      "compatibility": {
+        "status": "comparable_with_limitations",
+        "reasons": [],
+        "limitations": [
+          "Equal requested nominal F/# has different calculated paraxial F/#; not exact real-ray aperture equivalence"
+        ],
+        "sourceEligibility": [
+          "valid",
+          "valid"
+        ]
+      },
+      "eligibility": {
+        "status": "provisional_target",
+        "reasons": [
+          "Explicit source dependency not embedded/resolved"
+        ],
+        "warnings": [],
+        "sourceUncertainty": [
+          0.00015954013937025113,
+          0.004574508413321077
+        ],
+        "active": true,
+        "eligibleForPhase7": false,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "tolerance": {
+        "mode": "none"
+      },
+      "referenceUncertainty": {
+        "comparison": {
+          "checked": true,
+          "comparisons": [
+            {
+              "absoluteTolerance": 0.005,
+              "from": 4096,
+              "maxAbsoluteDifference": 0.004574508413321077,
+              "maxRelativeDifference": 0.008281410774302445,
+              "nearZeroFloor": 1e-8,
+              "passed": true,
+              "relativeTolerance": 0,
+              "to": 16384
+            }
+          ],
+          "passed": true,
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        },
+        "empiricalBudgetChange": 0.004574508413321077,
+        "interpretation": "Observed refinement changes, not a population confidence interval or solver tolerance"
+      },
+      "candidateUncertainty": {
+        "checked": true,
+        "passed": true,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 16384,
+            "passed": true,
+            "maxAbsoluteDifference": 0.00484919790827415,
+            "maxRelativeDifference": 0.014881301033295604,
+            "absoluteTolerance": 0.005,
+            "relativeTolerance": 0,
+            "nearZeroFloor": 1e-8
+          }
+        ],
+        "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+      },
+      "reference": {
+        "value": 0.5523827446787162
+      },
+      "desired": {
+        "curve": {
+          "domain": "normalized-sensor-position",
+          "envelope": null,
+          "x": [
+            0,
+            0.5,
+            1
+          ],
+          "y": [
+            null,
+            0.25246311293713136,
+            0.5523827446787162
+          ]
+        }
+      },
+      "candidateQuality": {
+        "flags": [],
+        "status": "valid"
+      },
+      "conditions": {
+        "recordId": "78",
+        "taskId": "3ea138c597231cc5cfc3238b5c58eeafccaa83ee5353154c6bea47ed636a435a",
+        "metricId": "bokeh.character.anisotropy",
+        "aperture": 2,
+        "calculatedParaxialFNumber": 1.9999999999999998,
+        "physicalStopDiameterMm": 28.14423306769766,
+        "focus": 800,
+        "sourceMm": 10000,
+        "wavelength": 589.3,
+        "field": "diagonal-1",
+        "position": 1,
+        "direction": "diagonal",
+        "sensorMm": [
+          18.35,
+          12.77
+        ],
+        "normalizedSensor": [
+          1,
+          1
+        ],
+        "defocus": "background",
+        "mode": "unclipped-optical",
+        "protocol": "A-identical-distances",
+        "seed": 42,
+        "quality": {
+          "flags": [],
+          "status": "valid"
+        },
+        "sampling": {
+          "accepted": 4590,
+          "attempted": 16384,
+          "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+          "characterOptions": {
+            "bins": 128,
+            "externalAxisDeg": null,
+            "level": "fast",
+            "mapWidth": 0,
+            "maxRho": 4,
+            "retainMaps": false
+          },
+          "chiefSensorMm": [
+            18.349999999996697,
+            12.769999999997232
+          ],
+          "effectiveSamples": 4590.000000000314,
+          "executedNewRayAttempts": 0,
+          "inSensor": 1120,
+          "method": "shifted-Halton",
+          "passes": 1,
+          "physicalRejections": {
+            "accepted": 4590,
+            "attempted": 16384,
+            "inSensor": 1120,
+            "miss": 820,
+            "other": 0,
+            "physicalClip": {
+              "1": 8290,
+              "3": 554,
+              "4": 234,
+              "5": 409,
+              "6": 214,
+              "7": 461,
+              "8": 528,
+              "9": 284
+            },
+            "rejected": 11794,
+            "tir": 0
+          },
+          "physicalStopDiameterMm": 28.14423306769766,
+          "runtime": {
+            "descriptorMs": 0.5898050000048443,
+            "traceMs": 13.545354999990195
+          },
+          "seed": 42,
+          "sensorPlanePositionMm": 122.57935426670596,
+          "source": {
+            "diameter": 0,
+            "distance": 10000,
+            "id": 2,
+            "intensity": 1,
+            "x": -1940.2013915546943,
+            "y": -1350.2109956486893
+          },
+          "sourceAiming": {
+            "classification": "verified_legacy_root",
+            "definitionVersion": "source-aiming/1.0.0",
+            "fallback": null,
+            "fieldAngleDeg": 13.250429957358701,
+            "finalResidualMm": 4.30998642691297e-12,
+            "finalStopResidualMm": 2.7670859667922406e-11,
+            "initialParameters": {
+              "incomingAx": null,
+              "incomingAy": null,
+              "xo": -2148.099637354863,
+              "yo": -1494.890047358125
+            },
+            "legacy": {
+              "available": true,
+              "iterationCount": null,
+              "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100",
+              "residualMm": 4.30998642691297e-12
+            },
+            "method": "existing LLE RI aiming",
+            "physicalChief": {
+              "accepted": true,
+              "firstRejection": null
+            },
+            "physicallyMeaningfulSolution": "unclipped chief mapping verified; physical clipping evaluated separately",
+            "targetSensorMm": [
+              18.35,
+              12.77
+            ],
+            "toleranceMm": 1e-8
+          },
+          "sourceFieldAngleDeg": 13.250429957358701,
+          "window": "all transmitted optical intersections; no sensor or numerical raster crop"
+        },
+        "convergence": {
+          "checked": true,
+          "passed": true,
+          "comparisons": [
+            {
+              "from": 4096,
+              "to": 16384,
+              "passed": true,
+              "maxAbsoluteDifference": 0.00484919790827415,
+              "maxRelativeDifference": 0.014881301033295604,
+              "absoluteTolerance": 0.005,
+              "relativeTolerance": 0,
+              "nearZeroFloor": 1e-8
+            }
+          ],
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        }
+      },
+      "units": "1",
+      "candidate": 0.32585846475550057,
+      "target": 0.5523827446787162,
+      "signedDeviation": -0.2265242799232156,
+      "targetInterpolation": "target_control_point",
+      "decision": {
+        "status": "outside_tolerance",
+        "interval": [
+          0.5523827446787162,
+          0.5523827446787162
+        ]
+      }
+    },
+    {
+      "objectiveId": "185f481f311563ef3131",
+      "status": "missing_measurement",
+      "eligibility": {
+        "status": "unconverged_reference",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": true,
+        "eligibleForPhase7": false,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "reason": "Actual measured focus sweep absent"
+    },
+    {
+      "objectiveId": "d7e7367eaac7a6a45d36",
+      "status": "missing_measurement",
+      "eligibility": {
+        "status": "unconverged_reference",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": true,
+        "eligibleForPhase7": false,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "reason": "Actual measured focus sweep absent"
+    },
+    {
+      "objectiveId": "6e5e227649546faaa1a4",
+      "status": "inactive",
+      "eligibility": {
+        "status": "unsupported_target",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": false,
+        "eligibleForPhase7": false,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "tolerance": {
+        "mode": "none"
+      }
+    },
+    {
+      "objectiveId": "b9ea10d565e1d1cda599",
+      "metricId": "bokeh.character.anisotropy",
+      "component": "",
+      "recordId": "53",
+      "status": "unresolved_protocol",
+      "compatibility": {
+        "status": "incompatible",
+        "reasons": [
+          "Unresolved protocol: No matching verified reference/candidate solver evidence; historical unrelated solutions are not applied"
+        ],
+        "limitations": [
+          "One solved central source per branch retained across fields; no off-axis rematching",
+          "Equal requested nominal F/# has different calculated paraxial F/#; not exact real-ray aperture equivalence"
+        ],
+        "sourceEligibility": [
+          "valid",
+          "valid"
+        ]
+      },
+      "eligibility": {
+        "status": "unresolved_protocol_target",
+        "reasons": [
+          "B/C candidate/reference acquisition must be verified before eligibility"
+        ],
+        "warnings": [
+          "Requested optical tolerance is smaller than observed budget change; source uncertainty is not silently relaxed"
+        ],
+        "sourceUncertainty": [
+          0.00015954013937025113
+        ],
+        "active": true,
+        "eligibleForPhase7": false,
+        "physicalFeasibility": "unknown"
+      },
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "tolerance": {
+        "mode": "none"
+      },
+      "referenceUncertainty": {
+        "comparison": {
+          "checked": true,
+          "comparisons": [
+            {
+              "absoluteTolerance": 0.005,
+              "from": 4096,
+              "maxAbsoluteDifference": 0.00015954013937025113,
+              "maxRelativeDifference": 0.0006315353648112374,
+              "nearZeroFloor": 1e-8,
+              "passed": true,
+              "relativeTolerance": 0,
+              "to": 16384
+            }
+          ],
+          "passed": true,
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        },
+        "empiricalBudgetChange": 0.00015954013937025113,
+        "interpretation": "Observed refinement changes, not a population confidence interval or solver tolerance"
+      },
+      "candidateUncertainty": {
+        "checked": true,
+        "passed": true,
+        "comparisons": [
+          {
+            "from": 4096,
+            "to": 16384,
+            "passed": true,
+            "maxAbsoluteDifference": 0.0001768875348101273,
+            "maxRelativeDifference": 0.0012279622349505004,
+            "absoluteTolerance": 0.005,
+            "relativeTolerance": 0,
+            "nearZeroFloor": 1e-8
+          }
+        ],
+        "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+      },
+      "reference": {
+        "value": 0.25246311293713136
+      },
+      "desired": {
+        "value": 0.25246311293713136
+      },
+      "candidateQuality": {
+        "flags": [],
+        "status": "valid"
+      },
+      "conditions": {
+        "recordId": "53",
+        "taskId": "51ff589591c2349680aebcedd51fb611c9a85909cda8fa1b04ad80a9d8277b63",
+        "metricId": "bokeh.character.anisotropy",
+        "aperture": 2,
+        "calculatedParaxialFNumber": 1.9999999999999998,
+        "physicalStopDiameterMm": 28.14423306769766,
+        "focus": 800,
+        "sourceMm": 10000,
+        "wavelength": 589.3,
+        "field": "diagonal-0.5",
+        "position": 0.5,
+        "direction": "diagonal",
+        "sensorMm": [
+          9.175,
+          6.385
+        ],
+        "normalizedSensor": [
+          0.5,
+          0.5
+        ],
+        "defocus": "background",
+        "mode": "unclipped-optical",
+        "protocol": "A-identical-distances",
+        "seed": 42,
+        "quality": {
+          "flags": [],
+          "status": "valid"
+        },
+        "sampling": {
+          "accepted": 6075,
+          "attempted": 16384,
+          "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+          "characterOptions": {
+            "bins": 128,
+            "externalAxisDeg": null,
+            "level": "fast",
+            "mapWidth": 0,
+            "maxRho": 4,
+            "retainMaps": false
+          },
+          "chiefSensorMm": [
+            9.17499999999982,
+            6.384999999999882
+          ],
+          "effectiveSamples": 6074.999999998988,
+          "executedNewRayAttempts": 0,
+          "inSensor": 6075,
+          "method": "shifted-Halton",
+          "passes": 1,
+          "physicalRejections": {
+            "accepted": 6075,
+            "attempted": 16384,
+            "inSensor": 6075,
+            "miss": 819,
+            "other": 0,
+            "physicalClip": {
+              "1": 8138,
+              "3": 357,
+              "4": 113,
+              "5": 244,
+              "6": 41,
+              "7": 269,
+              "8": 206,
+              "9": 122
+            },
+            "rejected": 10309,
+            "tir": 0
+          },
+          "physicalStopDiameterMm": 28.14423306769766,
+          "runtime": {
+            "descriptorMs": 1.1665749999963282,
+            "traceMs": 16.16130199999475
+          },
+          "seed": 42,
+          "sensorPlanePositionMm": 122.57935426670596,
+          "source": {
+            "diameter": 0,
+            "distance": 10000,
+            "id": 1,
+            "intensity": 1,
+            "x": -970.6676960038028,
+            "y": -675.500080543246
+          },
+          "sourceAiming": {
+            "classification": "verified_legacy_root",
+            "definitionVersion": "source-aiming/1.0.0",
+            "fallback": null,
+            "fieldAngleDeg": 6.719402145310558,
+            "finalResidualMm": 2.1629469707815795e-13,
+            "finalStopResidualMm": 1.2093855654105806e-13,
+            "initialParameters": {
+              "incomingAx": null,
+              "incomingAy": null,
+              "xo": -1074.0498186774314,
+              "yo": -747.4450236790625
+            },
+            "legacy": {
+              "available": true,
+              "iterationCount": null,
+              "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100",
+              "residualMm": 2.1629469707815795e-13
+            },
+            "method": "existing LLE RI aiming",
+            "physicalChief": {
+              "accepted": true,
+              "firstRejection": null
+            },
+            "physicallyMeaningfulSolution": "unclipped chief mapping verified; physical clipping evaluated separately",
+            "targetSensorMm": [
+              9.175,
+              6.385
+            ],
+            "toleranceMm": 1e-8
+          },
+          "sourceFieldAngleDeg": 6.719402145310558,
+          "window": "all transmitted optical intersections; no sensor or numerical raster crop"
+        },
+        "convergence": {
+          "checked": true,
+          "passed": true,
+          "comparisons": [
+            {
+              "from": 4096,
+              "to": 16384,
+              "passed": true,
+              "maxAbsoluteDifference": 0.0001768875348101273,
+              "maxRelativeDifference": 0.0012279622349505004,
+              "absoluteTolerance": 0.005,
+              "relativeTolerance": 0,
+              "nearZeroFloor": 1e-8
+            }
+          ],
+          "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+        }
+      },
+      "units": "1",
+      "signedDeviation": null
+    }
+  ],
+  "constraints": [
+    {
+      "id": "sensor",
+      "kind": "sensor",
+      "status": "pass",
+      "value": {
+        "height": 25.54,
+        "name": "ARRI ALEXA Mini LF Open Gate",
+        "width": 36.7
+      }
+    },
+    {
+      "id": "corners",
+      "kind": "required_fields",
+      "status": "missing_measurement",
+      "rows": [
+        {
+          "normalizedSensor": [
+            1,
+            1
+          ],
+          "recordId": "61",
+          "status": "unconverged",
+          "value": 0.6030982425640627,
+          "quality": {
+            "flags": [
+              "engine_boundary_sampling_not_refined"
+            ],
+            "status": "unconverged"
+          },
+          "conditions": {
+            "recordId": "61",
+            "taskId": "443e744da6d141d2627aafc4b27bcf74d762fa7963b3ba78b8a485e0214f4848",
+            "metricId": "illumination.center_normalized",
+            "aperture": 2,
+            "calculatedParaxialFNumber": 1.9999999999999998,
+            "physicalStopDiameterMm": 28.14423306769766,
+            "focus": 800,
+            "sourceMm": null,
+            "wavelength": 589.3,
+            "field": "diagonal-1",
+            "position": 1,
+            "direction": "diagonal",
+            "sensorMm": [
+              18.35,
+              12.77
+            ],
+            "normalizedSensor": [
+              1,
+              1
+            ],
+            "defocus": "not-applicable",
+            "mode": "analysis",
+            "protocol": "A-identical-distances",
+            "seed": null,
+            "quality": {
+              "flags": [
+                "engine_boundary_sampling_not_refined"
+              ],
+              "status": "unconverged"
+            },
+            "sampling": {
+              "accepted": null,
+              "angularSpokes": 120,
+              "attempted": null,
+              "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+              "bisectionSteps": 24,
+              "countAvailability": "not exposed by engine API; not the configured Monte Carlo budget",
+              "executedNewRayAttempts": 0,
+              "method": "existing beamOmega boundary quadrature; no transmission weighting",
+              "radialStep": 0.08,
+              "searchRadius": 4
+            },
+            "convergence": null
+          },
+          "meaning": "Qualified numerical throughput requirement only; a chief ray alone is not coverage"
+        },
+        {
+          "normalizedSensor": [
+            -1,
+            1
+          ],
+          "status": "missing_measurement",
+          "value": null
+        },
+        {
+          "normalizedSensor": [
+            1,
+            -1
+          ],
+          "status": "missing_measurement",
+          "value": null
+        },
+        {
+          "normalizedSensor": [
+            -1,
+            -1
+          ],
+          "status": "missing_measurement",
+          "value": null
+        }
+      ]
+    },
+    {
+      "id": "illum",
+      "kind": "relative_illumination",
+      "status": "missing_measurement",
+      "rows": [
+        {
+          "normalizedSensor": [
+            1,
+            1
+          ],
+          "recordId": "61",
+          "status": "unconverged",
+          "value": 0.6030982425640627,
+          "quality": {
+            "flags": [
+              "engine_boundary_sampling_not_refined"
+            ],
+            "status": "unconverged"
+          },
+          "conditions": {
+            "recordId": "61",
+            "taskId": "443e744da6d141d2627aafc4b27bcf74d762fa7963b3ba78b8a485e0214f4848",
+            "metricId": "illumination.center_normalized",
+            "aperture": 2,
+            "calculatedParaxialFNumber": 1.9999999999999998,
+            "physicalStopDiameterMm": 28.14423306769766,
+            "focus": 800,
+            "sourceMm": null,
+            "wavelength": 589.3,
+            "field": "diagonal-1",
+            "position": 1,
+            "direction": "diagonal",
+            "sensorMm": [
+              18.35,
+              12.77
+            ],
+            "normalizedSensor": [
+              1,
+              1
+            ],
+            "defocus": "not-applicable",
+            "mode": "analysis",
+            "protocol": "A-identical-distances",
+            "seed": null,
+            "quality": {
+              "flags": [
+                "engine_boundary_sampling_not_refined"
+              ],
+              "status": "unconverged"
+            },
+            "sampling": {
+              "accepted": null,
+              "angularSpokes": 120,
+              "attempted": null,
+              "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+              "bisectionSteps": 24,
+              "countAvailability": "not exposed by engine API; not the configured Monte Carlo budget",
+              "executedNewRayAttempts": 0,
+              "method": "existing beamOmega boundary quadrature; no transmission weighting",
+              "radialStep": 0.08,
+              "searchRadius": 4
+            },
+            "convergence": null
+          },
+          "meaning": "Qualified numerical throughput requirement only; a chief ray alone is not coverage"
+        },
+        {
+          "normalizedSensor": [
+            -1,
+            1
+          ],
+          "status": "missing_measurement",
+          "value": null
+        },
+        {
+          "normalizedSensor": [
+            1,
+            -1
+          ],
+          "status": "missing_measurement",
+          "value": null
+        },
+        {
+          "normalizedSensor": [
+            -1,
+            -1
+          ],
+          "status": "missing_measurement",
+          "value": null
+        }
+      ]
+    },
+    {
+      "id": "geometry",
+      "kind": "valid_geometry",
+      "status": "pass",
+      "value": "valid_mechanically_unverified",
+      "limitations": [
+        "Only declared coaxial optical/edge domains checked; unseen mount/housing and radial domains outside their common extent remain unverified.",
+        "Complex polynomial gaps use radial numerical screening, not a proof between samples. No geometry repair."
+      ],
+      "meaning": "Declared optical-domain geometry only; no production readiness"
+    },
+    {
+      "id": "intersections",
+      "kind": "no_intersections",
+      "status": "pass",
+      "value": "valid_mechanically_unverified",
+      "limitations": [
+        "Only declared coaxial optical/edge domains checked; unseen mount/housing and radial domains outside their common extent remain unverified.",
+        "Complex polynomial gaps use radial numerical screening, not a proof between samples. No geometry repair."
+      ],
+      "meaning": "Declared optical-domain geometry only; no production readiness"
+    },
+    {
+      "id": "mount",
+      "kind": "mount",
+      "status": "unverified",
+      "value": {
+        "axialClearanceMm": null,
+        "flangePositionMm": 68.95019736383435,
+        "imagePlaneMm": 112.95019736383435,
+        "intrusionBehindFlangeMm": 0,
+        "limitations": [
+          "Axial envelope includes 257 radial sag samples on each declared optical/edge domain; complex intersample extrema, radial housing, filter stack, adapters and full camera envelope remain unverified. BFL is not flange focal distance."
+        ],
+        "mount": {
+          "allowedRearDepthMm": null,
+          "flangeMm": 44,
+          "type": "LPL"
+        },
+        "rearOpticalExtentMm": 57.715646746784515,
+        "rearOpticalSurfaceMm": 57.715646746784515,
+        "status": "unverified"
+      },
+      "reason": "Camera-side mechanical envelope is not certified"
+    },
+    {
+      "id": "efl",
+      "kind": "efl",
+      "status": "pass",
+      "rows": [
+        {
+          "status": "pass",
+          "value": 84.99999999999994,
+          "units": "mm",
+          "interval": [
+            84.9,
+            85.1
+          ],
+          "meaning": "Individual numerical constraint only; not production or whole-target feasibility",
+          "quality": {
+            "flags": [],
+            "status": "valid"
+          },
+          "recordId": "0",
+          "conditions": {
+            "recordId": "0",
+            "taskId": "ac08e73e21069806dd6ec5f2e7bd3dd55c4a70145c6f49c726906f7f18f8782b",
+            "metricId": "first_order.efl",
+            "aperture": 2,
+            "calculatedParaxialFNumber": 1.9999999999999998,
+            "physicalStopDiameterMm": 28.14423306769766,
+            "focus": 800,
+            "sourceMm": null,
+            "wavelength": 589.3,
+            "field": "center",
+            "position": 0,
+            "direction": "center",
+            "sensorMm": [
+              0,
+              0
+            ],
+            "normalizedSensor": [
+              0,
+              0
+            ],
+            "defocus": "not-applicable",
+            "mode": "analysis",
+            "protocol": "A-identical-distances",
+            "seed": null,
+            "quality": {
+              "flags": [],
+              "status": "valid"
+            },
+            "sampling": {
+              "accepted": null,
+              "attempted": null,
+              "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+              "countAvailability": "engine call does not expose exact trace count; no Monte Carlo budget applied",
+              "executedNewRayAttempts": 0,
+              "method": "deterministic LLE firstOrder calculation"
+            },
+            "convergence": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "kind": "paraxial_f_number",
+      "status": "pass",
+      "rows": [
+        {
+          "status": "pass",
+          "value": 1.9999999999999998,
+          "units": "f/#",
+          "interval": [
+            1.99,
+            2.01
+          ],
+          "meaning": "Individual numerical constraint only; not production or whole-target feasibility",
+          "quality": {
+            "flags": [],
+            "status": "valid"
+          },
+          "recordId": "2",
+          "conditions": {
+            "recordId": "2",
+            "taskId": "ac08e73e21069806dd6ec5f2e7bd3dd55c4a70145c6f49c726906f7f18f8782b",
+            "metricId": "first_order.f_number.actual",
+            "aperture": 2,
+            "calculatedParaxialFNumber": 1.9999999999999998,
+            "physicalStopDiameterMm": 28.14423306769766,
+            "focus": 800,
+            "sourceMm": null,
+            "wavelength": 589.3,
+            "field": "center",
+            "position": 0,
+            "direction": "center",
+            "sensorMm": [
+              0,
+              0
+            ],
+            "normalizedSensor": [
+              0,
+              0
+            ],
+            "defocus": "not-applicable",
+            "mode": "analysis",
+            "protocol": "A-identical-distances",
+            "seed": null,
+            "quality": {
+              "flags": [],
+              "status": "valid"
+            },
+            "sampling": {
+              "accepted": null,
+              "attempted": null,
+              "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+              "countAvailability": "engine call does not expose exact trace count; no Monte Carlo budget applied",
+              "executedNewRayAttempts": 0,
+              "method": "deterministic LLE firstOrder calculation"
+            },
+            "convergence": null
+          }
+        }
+      ]
+    }
+  ],
+  "targetInspection": {
+    "version": "dna-targets/1.0.0",
+    "targetId": "4eb29c7f82ed147cfdd4d5ddaea77fe08d76fb1e79827fcf1377e7af438b100e",
+    "configurationHash": "d1c809b87427c4408932ad4367aee45d470512ac462097ffc59d361f38186c2a",
+    "objectives": [
+      {
+        "id": "3b89d538b40b1002f05d",
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [
+          "Requested optical tolerance is smaller than observed budget change; source uncertainty is not silently relaxed"
+        ],
+        "sourceUncertainty": [
+          0.0033585792745383647
+        ],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      {
+        "id": "30938c8c600b9d08e0d8",
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [
+          "Requested optical tolerance is smaller than observed budget change; source uncertainty is not silently relaxed"
+        ],
+        "sourceUncertainty": [
+          0.00015954013937025113
+        ],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      {
+        "id": "e21dd3fe2e1b17166b6e",
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [
+          "Requested optical tolerance is smaller than observed budget change; source uncertainty is not silently relaxed"
+        ],
+        "sourceUncertainty": [
+          0.000001090382543367241
+        ],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      {
+        "id": "0d185a40d08ae5738288",
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      {
+        "id": "0d6d32c83e4bf4730867",
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      {
+        "id": "cb223689a7a1a3e8ea20",
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [
+          "Requested optical tolerance is smaller than observed budget change; source uncertainty is not silently relaxed"
+        ],
+        "sourceUncertainty": [
+          0.0033626254423922974
+        ],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      {
+        "id": "bed1abdee397fb7ca56f",
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      {
+        "id": "3e73f4be5b44c6b16658",
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      {
+        "id": "3ec611a3bf0096384c4b",
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [
+          0.0068040622032886425
+        ],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      {
+        "id": "d60c5e8b8d092491933b",
+        "status": "unconverged_reference",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": true,
+        "eligibleForPhase7": false,
+        "physicalFeasibility": "unknown"
+      },
+      {
+        "id": "23b8502b74b3faaffe87",
+        "status": "qualified_reference_derived",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": true,
+        "eligibleForPhase7": true,
+        "physicalFeasibility": "unknown"
+      },
+      {
+        "id": "564c9293cba9ffa1e90c",
+        "status": "provisional_target",
+        "reasons": [
+          "Explicit source dependency not embedded/resolved"
+        ],
+        "warnings": [],
+        "sourceUncertainty": [
+          0.00015954013937025113,
+          0.004574508413321077
+        ],
+        "active": true,
+        "eligibleForPhase7": false,
+        "physicalFeasibility": "unknown"
+      },
+      {
+        "id": "185f481f311563ef3131",
+        "status": "unconverged_reference",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": true,
+        "eligibleForPhase7": false,
+        "physicalFeasibility": "unknown"
+      },
+      {
+        "id": "d7e7367eaac7a6a45d36",
+        "status": "unconverged_reference",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": true,
+        "eligibleForPhase7": false,
+        "physicalFeasibility": "unknown"
+      },
+      {
+        "id": "6e5e227649546faaa1a4",
+        "status": "unsupported_target",
+        "reasons": [],
+        "warnings": [],
+        "sourceUncertainty": [],
+        "active": false,
+        "eligibleForPhase7": false,
+        "physicalFeasibility": "unknown"
+      },
+      {
+        "id": "b9ea10d565e1d1cda599",
+        "status": "unresolved_protocol_target",
+        "reasons": [
+          "B/C candidate/reference acquisition must be verified before eligibility"
+        ],
+        "warnings": [
+          "Requested optical tolerance is smaller than observed budget change; source uncertainty is not silently relaxed"
+        ],
+        "sourceUncertainty": [
+          0.00015954013937025113
+        ],
+        "active": true,
+        "eligibleForPhase7": false,
+        "physicalFeasibility": "unknown"
+      }
+    ],
+    "counts": {
+      "qualified_reference_derived": 10,
+      "unconverged_reference": 3,
+      "provisional_target": 1,
+      "unsupported_target": 1,
+      "unresolved_protocol_target": 1
+    },
+    "activeSoftObjectives": 15,
+    "activeHardConstraints": 8,
+    "dependencyWarnings": [
+      {
+        "group": "covariance-and-moment-family",
+        "objectiveIds": [
+          "3b89d538b40b1002f05d",
+          "30938c8c600b9d08e0d8",
+          "e21dd3fe2e1b17166b6e",
+          "23b8502b74b3faaffe87",
+          "564c9293cba9ffa1e90c",
+          "185f481f311563ef3131",
+          "d7e7367eaac7a6a45d36",
+          "b9ea10d565e1d1cda599"
+        ],
+        "warning": "Related or derived optical information; Phase7 must prevent silent duplicate influence. No objectives removed."
+      },
+      {
+        "group": "pupil-and-illumination-related-but-not-equivalent",
+        "objectiveIds": [
+          "0d185a40d08ae5738288",
+          "0d6d32c83e4bf4730867",
+          "d60c5e8b8d092491933b"
+        ],
+        "warning": "Related or derived optical information; Phase7 must prevent silent duplicate influence. No objectives removed."
+      },
+      {
+        "group": "radial-energy-and-containment-family",
+        "objectiveIds": [
+          "bed1abdee397fb7ca56f",
+          "3e73f4be5b44c6b16658",
+          "3ec611a3bf0096384c4b"
+        ],
+        "warning": "Related or derived optical information; Phase7 must prevent silent duplicate influence. No objectives removed."
+      }
+    ],
+    "mathematicalIssues": [],
+    "physicalFeasibility": "unknown; a virtual combination is not a lens realization",
+    "aggregation": "none"
+  },
+  "aggregation": "none; priorities are shown only; no merit or ranking",
+  "limitations": [
+    "Unqualified numerical deviations are exploratory and do not establish constraint satisfaction.",
+    "Geometry/mechanics use matching recorded Phase5 reports, without modifying candidate or tracing on edits."
+  ]
+}

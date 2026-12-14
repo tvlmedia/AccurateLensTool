@@ -1,0 +1,11 @@
+# Reference mixer and virtual identities
+
+Each explicitly selected objective may come from a different loaded measured profile. A target records profile/prescription hashes, metric definition version, raw selected component, units/normalization, actual field/aperture/focus/wavelength/source/branch/response mode, sampling/qualification and transformation history. Selecting a source does not convert its entire measurement set into objectives.
+
+Compatible blending uses explicit nonnegative weights summing to one (within 1e-10), same metric/component/representation/version/units/protocol/sensor/field, identical physical measurement conditions and qualified source status. Existing Comparator compatibility verifies engine/material identities, focus and response models, transmission/source conditions and protocol evidence. Actual calculated aperture must also match for blends. Different optical definitions or missing measurements are rejected; different numerical budget/seed limitations remain recorded and are not optical equivalence claims.
+
+Scalar blends use convex arithmetic, axial orientations use doubled angles, curve blends require identical recorded knots/domains and retain gaps, distribution blends require identical bins/unit captured normalization. No interpolation is inserted to make reference blends appear compatible. A desired virtual blend is not a physically traced mixture and gives no proof of lens realizability.
+
+The real demonstration mixes available Phase5, Phase3C and Phase4 Helios source snapshots. Rich historical intensity/MTF/sweep snapshots have their own distinct prescription hashes. This provenance is intentional and explicit; they are not silently relabeled as the current Phase5 source. 589.3 nm candidates cannot satisfy a 486.1/587.5618/656.3 nm objective by borrowing a nearby wavelength. Missing compatible values are displayed as missing. Foreground and background are never pooled.
+
+Validation uses actual duplicate compatible record selections for scalar/curve/distribution mechanics and actual incompatible foreground/background, units/version/protocol conditions. The axial wrap fixture is explicitly synthetic and tests only arithmetic; no invented lens data appears in demonstrations. Source profiles remain byte/hash unchanged.

@@ -91,3 +91,8 @@ Scientific profile schema 2.0.0 and lossless compact envelope 3 are unchanged. C
 ## Phase 5 independent scaling candidates
 
 Candidate schema1.0.0 (lens-scaling/1.0.0) is independent of scientific profile2 and compact3. Native candidate JSON stores a lossless dna-tree prescription snapshot/hash, parent source hash, unique content-hashed candidate ID including creation metadata, scaling configuration/factor, verified first-order values, sensor/measurement conventions, geometry/mechanical results and creation build. Exact native import/export validates snapshot and content hashes. Scheduler output retains the candidate prescription hash and extensions.scalingCandidate provenance (candidateId, parent and candidate hashes, measurement role/version). Creating source-reference DNA does not overwrite the original reference or candidate. See [user guide](LENS_SCALING_USER_GUIDE.md).
+
+
+## Phase6 — Optical DNA Target Editor
+
+Build20261214-target6 adds independent desired-target schema1.0.0, immutable minimal reference dependencies, typed objectives/constraints, eligibility, focal overrides and individual previews. Scientific profile schemas and optical definitions remain unchanged. See [Phase6 implementation](PHASE_06_IMPLEMENTATION.md) and [target validation](TARGET_EDITOR_VALIDATION.md). Phase7 merit/optimization remains unimplemented and requires separate approval.

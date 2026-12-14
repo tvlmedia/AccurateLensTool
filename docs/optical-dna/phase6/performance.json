@@ -1,0 +1,82 @@
+{
+  "build": "20261214-target6",
+  "environment": "v24.16.0",
+  "kind": "Measured Node wall-clock performance; no optical tracing on target edits",
+  "profileMeasurements": 2070,
+  "sourceExpandedBytes": 22246160,
+  "targetPortableBytes": 179723,
+  "results": [
+    {
+      "operation": "empty-target-creation",
+      "iterations": 20,
+      "medianMs": 0.03579100000001745,
+      "p95Ms": 0.7180840000000899
+    },
+    {
+      "operation": "large-profile-index-2070-records",
+      "iterations": 20,
+      "medianMs": 0.44479200000000674,
+      "p95Ms": 2.566834000000199
+    },
+    {
+      "operation": "indexed-reference-lookup",
+      "iterations": 1000,
+      "medianMs": 0.00008299999990413198,
+      "p95Ms": 0.00012500000002546585
+    },
+    {
+      "operation": "metric-selection",
+      "iterations": 20,
+      "medianMs": 0.07395799999994779,
+      "p95Ms": 1.979415999999901
+    },
+    {
+      "operation": "reference-target-creation",
+      "iterations": 20,
+      "medianMs": 1.0047079999999369,
+      "p95Ms": 1.7855830000000878
+    },
+    {
+      "operation": "strict-target-validation",
+      "iterations": 20,
+      "medianMs": 3.142041000000063,
+      "p95Ms": 3.8763340000000426
+    },
+    {
+      "operation": "curve-edit-validation",
+      "iterations": 20,
+      "medianMs": 13.23483299999998,
+      "p95Ms": 14.007166999999981
+    },
+    {
+      "operation": "compatible-reference-blending",
+      "iterations": 20,
+      "medianMs": 1.2630420000000413,
+      "p95Ms": 1.8787919999999758
+    },
+    {
+      "operation": "dependency-inspection",
+      "iterations": 20,
+      "medianMs": 3.5694589999998243,
+      "p95Ms": 4.861249999999927
+    },
+    {
+      "operation": "candidate-individual-preview-large-profile",
+      "iterations": 20,
+      "medianMs": 6.444958000000042,
+      "p95Ms": 11.07637499999987
+    },
+    {
+      "operation": "portable-serialization",
+      "iterations": 20,
+      "medianMs": 4.257249999999885,
+      "p95Ms": 4.665790999999899
+    },
+    {
+      "operation": "strict-portable-import",
+      "iterations": 20,
+      "medianMs": 3.687249999999949,
+      "p95Ms": 4.361499999999978
+    }
+  ]
+}

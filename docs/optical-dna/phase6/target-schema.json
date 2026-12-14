@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tvlmedia.github.io/AccurateLensTool/docs/optical-dna/phase6/target-schema.json",
+  "title": "Optical DNA Target 1.0.0 outer transport contract; semantic validator required",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "capsules",
+    "configurationHash",
+    "contentHash",
+    "createdAt",
+    "dependencies",
+    "description",
+    "evaluationConfiguration",
+    "family",
+    "hardConstraints",
+    "history",
+    "knownLimitations",
+    "measurementConditions",
+    "name",
+    "objectives",
+    "provenance",
+    "references",
+    "revision",
+    "schemaVersion",
+    "sensor",
+    "targetId",
+    "unsupportedDefinitions",
+    "version"
+  ],
+  "properties": {
+    "capsules": {
+      "type": "object"
+    },
+    "configurationHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "contentHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "createdAt": {
+      "type": "string"
+    },
+    "dependencies": {
+      "type": "array"
+    },
+    "description": {
+      "type": "string"
+    },
+    "evaluationConfiguration": {
+      "type": "object"
+    },
+    "family": {
+      "type": "object"
+    },
+    "hardConstraints": {
+      "type": "array"
+    },
+    "history": {
+      "type": "array"
+    },
+    "knownLimitations": {
+      "type": "array"
+    },
+    "measurementConditions": {
+      "type": "object"
+    },
+    "name": {
+      "type": "string"
+    },
+    "objectives": {
+      "type": "array"
+    },
+    "provenance": {
+      "type": "object"
+    },
+    "references": {
+      "type": "object"
+    },
+    "revision": {
+      "type": "integer"
+    },
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "sensor": {
+      "type": "object"
+    },
+    "targetId": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "unsupportedDefinitions": {
+      "type": "array"
+    },
+    "version": {
+      "const": "dna-targets/1.0.0"
+    }
+  }
+}
