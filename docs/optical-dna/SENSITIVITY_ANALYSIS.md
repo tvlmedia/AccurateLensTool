@@ -1,0 +1,11 @@
+# Local finite sensitivity
+
+Studies evaluate an explicit fixed list of perturbations around a defined working point/baseline frame. Central difference is[f(p+h)−f(p−h)]/(2h). Near a bound use the available one-sided pair with its ACTUAL span; no silent step shrink or extrapolation. Multiple absolute steps are explicit; relative examples convert to parameter-specific physical steps. Center points are shared, results remain in deterministic input order.
+
+Derivatives require valid geometry, compatible merit configuration, supported solved compensators and qualified selected measurements. Incomplete unrelated objectives do not fabricate derivatives: individually qualified scalar columns may remain available, but failed/invalid/cancelled or incompatible evaluations cannot produce qualified columns. A null full Character Merit has no qualified full-merit derivative.
+
+Columns retain raw metric-value and raw residual change per physical parameter unit; normalized residual derivative per physical parameter unit; change per normalized parameter coordinate; signed/magnitude values, physical units, source refinement evidence and qualification. Constraint derivatives use individually evaluated numerical quantities, retaining violated/satisfied status separately; unverified/missing constraint values remain absent. Do not rank raw mm, curvature, gap and aspheric coefficients together.
+
+Observed component refinement and explicit noise floor protect differences below numerical resolution. Unknown stochastic scalar uncertainty yields provisional_noise_unquantified rather than a confident derivative. The explicit two-run stability study reports measured seed/budget variation, not a population confidence interval. Numerically small effects below that observed variation remain unresolved. Clipping, geometry boundaries and compensator failures are not assumed differentiable.
+
+Compensated and uncompensated studies are separate, labeled configurations. Compensated rows retain every changed compensator and residual. Character Impact Analysis lists largest QUALIFIED local normalized changes among selected goals, grouped by the existing metric categories. It does not claim a surface universally controls photographic swirl/cat-eye or artistic identity.

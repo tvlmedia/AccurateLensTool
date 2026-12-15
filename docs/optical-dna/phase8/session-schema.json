@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tvlmedia.github.io/AccurateLensTool/docs/optical-dna/phase8/session-schema.json",
+  "title": "Manual optimization session1.0.0; semantic validator required",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "dependencies",
+    "profiles",
+    "session",
+    "storageHash",
+    "storageVersion"
+  ],
+  "properties": {
+    "storageVersion": {
+      "const": "manual-session/1.0.0"
+    },
+    "session": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "baselineEvaluation",
+        "baselineHistory",
+        "baselineSnapshot",
+        "build",
+        "candidates",
+        "compensators",
+        "configurationHash",
+        "contentHash",
+        "createdAt",
+        "currentCandidateId",
+        "dependencies",
+        "evaluations",
+        "geometryLimits",
+        "knownLimitations",
+        "locks",
+        "measurementDependencies",
+        "mechanicalSensorFixed",
+        "meritConfiguration",
+        "mount",
+        "name",
+        "originalSnapshot",
+        "parameters",
+        "recipe",
+        "redo",
+        "revision",
+        "schemaVersion",
+        "sensitivityStudies",
+        "sessionId",
+        "settings",
+        "sourceIdentity",
+        "sweeps",
+        "target",
+        "undo",
+        "version",
+        "workingValues"
+      ],
+      "properties": {
+        "baselineEvaluation": {
+          "type": "object"
+        },
+        "baselineHistory": {
+          "type": "array"
+        },
+        "baselineSnapshot": {
+          "type": "object"
+        },
+        "build": {
+          "type": "string"
+        },
+        "candidates": {
+          "type": "array"
+        },
+        "compensators": {
+          "type": "array"
+        },
+        "configurationHash": {
+          "type": "string"
+        },
+        "contentHash": {
+          "type": "string"
+        },
+        "createdAt": {
+          "type": "string"
+        },
+        "currentCandidateId": {
+          "type": "string"
+        },
+        "dependencies": {
+          "type": "array"
+        },
+        "evaluations": {
+          "type": "object"
+        },
+        "geometryLimits": {
+          "type": "object"
+        },
+        "knownLimitations": {
+          "type": "array"
+        },
+        "locks": {
+          "type": "array"
+        },
+        "measurementDependencies": {
+          "type": "array"
+        },
+        "mechanicalSensorFixed": {
+          "type": "boolean"
+        },
+        "meritConfiguration": {
+          "type": "object"
+        },
+        "mount": {
+          "type": "object"
+        },
+        "name": {
+          "type": "string"
+        },
+        "originalSnapshot": {
+          "type": "object"
+        },
+        "parameters": {
+          "type": "array"
+        },
+        "recipe": {
+          "type": "object"
+        },
+        "redo": {
+          "type": "array"
+        },
+        "revision": {
+          "type": "number"
+        },
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "sensitivityStudies": {
+          "type": "array"
+        },
+        "sessionId": {
+          "type": "string"
+        },
+        "settings": {
+          "type": "object"
+        },
+        "sourceIdentity": {
+          "type": "object"
+        },
+        "sweeps": {
+          "type": "array"
+        },
+        "target": {
+          "type": "object"
+        },
+        "undo": {
+          "type": "array"
+        },
+        "version": {
+          "const": "manual-optimizer/1.0.0"
+        },
+        "workingValues": {
+          "type": "object"
+        }
+      }
+    },
+    "profiles": {
+      "type": "object"
+    },
+    "dependencies": {
+      "type": "array"
+    },
+    "storageHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "build": "20261215-manual8",
+  "environment": "v24.16.0",
+  "times": [
+    {
+      "operation": "parameter-transform",
+      "iterations": 1000,
+      "medianMs": 0.07945899999998574,
+      "p95Ms": 0.08354099999996834
+    },
+    {
+      "operation": "candidate-generation-cached-screen",
+      "iterations": 20,
+      "medianMs": 3.168957999999975,
+      "p95Ms": 7.069457999999997
+    },
+    {
+      "operation": "geometry-screen-direct",
+      "iterations": 20,
+      "medianMs": 0.6369169999999826,
+      "p95Ms": 1.0356250000000387
+    },
+    {
+      "operation": "first-order-native",
+      "iterations": 20,
+      "medianMs": 0.349790999999982,
+      "p95Ms": 0.8427499999999668
+    },
+    {
+      "operation": "normalized-parameter-roundtrip",
+      "iterations": 1000,
+      "medianMs": 0.00020799999998644125,
+      "p95Ms": 0.0003330000000119071
+    },
+    {
+      "operation": "bounded-focus-compensator",
+      "iterations": 5,
+      "medianMs": 19.289707999999905,
+      "p95Ms": 63.466999999999985
+    },
+    {
+      "operation": "session-external-serialization",
+      "iterations": 20,
+      "medianMs": 87.80312500000002,
+      "p95Ms": 92.28104200000007
+    },
+    {
+      "operation": "session-import-validation",
+      "iterations": 5,
+      "medianMs": 81.09262500000023,
+      "p95Ms": 82.70237499999985
+    }
+  ],
+  "explicitOpticalEvaluations": {
+    "fast": {
+      "totalMs": 236.06808300000012,
+      "opticalMs": 104.34291699999994,
+      "requested": 20480,
+      "executed": 20480,
+      "quality": "qualified"
+    },
+    "repeat": {
+      "totalMs": 140.05774999999994,
+      "opticalMs": 4.425666999999976,
+      "executedNewAttempts": 0,
+      "cacheHit": true
+    },
+    "refined": {
+      "totalMs": 284.2019580000001,
+      "opticalMs": 156.03875000000016,
+      "requested": 81920,
+      "executed": 81920,
+      "quality": "qualified"
+    }
+  },
+  "actualStudies": [
+    {
+      "focal": 85,
+      "kind": "sensitivity",
+      "rows": 17,
+      "elapsedMs": 8147.92075
+    },
+    {
+      "focal": 85,
+      "kind": "sweep",
+      "rows": 5,
+      "elapsedMs": 2982.817541999999
+    },
+    {
+      "focal": 85,
+      "kind": "grid",
+      "rows": 9,
+      "elapsedMs": 5336.158666999998
+    }
+  ],
+  "memory": {
+    "before": {
+      "rss": 272777216,
+      "heapTotal": 198508544,
+      "heapUsed": 71718728,
+      "external": 1814719,
+      "arrayBuffers": 28923
+    },
+    "after": {
+      "rss": 423919616,
+      "heapTotal": 318717952,
+      "heapUsed": 248735328,
+      "external": 2168847,
+      "arrayBuffers": 323201
+    },
+    "processPeakMaxRSS": 413984,
+    "processPeakUnits": "Node resourceUsage maxRSS, KiB",
+    "limitation": "Actual process snapshots, not guaranteed peak RSS or browser memory; input profiles/validation code included"
+  },
+  "serializedExternalBytes": 1117995,
+  "sourcePortableBytes": 1986340,
+  "cache": {
+    "geometry": {
+      "geometryHits": 150,
+      "geometryMisses": 32
+    },
+    "optical": {
+      "hits": 1,
+      "misses": 2
+    }
+  },
+  "limits": [
+    "Optical time includes existing scheduler/worker/profile construction; direct geometry/first-order reported separately.",
+    "No unsupported optimizer-throughput extrapolation; candidate concurrency capped at2, measurement workers1 each."
+  ]
+}

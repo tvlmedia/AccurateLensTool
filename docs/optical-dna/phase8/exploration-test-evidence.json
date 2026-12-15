@@ -1,0 +1,45 @@
+{
+  "sequential": [
+    {
+      "hash": "23d4f10efa9ab6da99ad3fe7a6fc6247afc2e530cde1f3dc1c18c6dfcac74fff",
+      "merit": 0.0011650400281655584,
+      "status": "qualified"
+    },
+    {
+      "hash": "bdf500651d44ccc0f7277d8fead04696c21eca341d359b92282643b30b415cbf",
+      "merit": 0.0008782120162993457,
+      "status": "qualified"
+    },
+    {
+      "hash": "13798525f484cd0245c3ce3ff8f1e10124a2b406bccf8526bed246ca913412c6",
+      "merit": 0.0011023358358840049,
+      "status": "qualified"
+    }
+  ],
+  "parallel": [
+    {
+      "hash": "23d4f10efa9ab6da99ad3fe7a6fc6247afc2e530cde1f3dc1c18c6dfcac74fff",
+      "merit": 0.0011650400281655584,
+      "status": "qualified"
+    },
+    {
+      "hash": "bdf500651d44ccc0f7277d8fead04696c21eca341d359b92282643b30b415cbf",
+      "merit": 0.0008782120162993457,
+      "status": "qualified"
+    },
+    {
+      "hash": "13798525f484cd0245c3ce3ff8f1e10124a2b406bccf8526bed246ca913412c6",
+      "merit": 0.0011023358358840049,
+      "status": "qualified"
+    }
+  ],
+  "cancellation": [
+    "not_evaluated_after_cancellation",
+    "not_evaluated_after_cancellation",
+    "not_evaluated_after_cancellation"
+  ],
+  "cache": {
+    "hits": 3,
+    "misses": 3
+  }
+}

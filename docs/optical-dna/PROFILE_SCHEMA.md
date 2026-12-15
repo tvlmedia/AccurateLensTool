@@ -101,3 +101,8 @@ Build20261214-target6 adds independent desired-target schema1.0.0, immutable min
 ## Phase7 — Character Merit
 
 Build20261215-merit7 adds independent merit contract/result schema1.0.0, fixed hierarchical normalized losses, separate hard constraints and explicit numerical completeness. Optical engine, metric definitions, measured profiles and Phase5 prescriptions remain unchanged. See [Phase7 implementation](PHASE_07_IMPLEMENTATION.md), [actual validation](MERIT_VALIDATION_RESULTS.md) and [Phase8 readiness](OPTIMIZER_API_REQUIREMENTS.md). No optimizer/search or manual parameter workspace is implemented.
+
+
+## Phase8 — Manual Optical Optimizer
+
+Build20261215-manual8 adds independent session1.0.0, typed bounded variables/locks/dependencies, explicit compensators, screened manual candidate evaluation and finite studies. Scientific metric definitions and original prescriptions remain unchanged. The optional hashed recipe.evaluationConvention explicitly preserves the prescribed plane/iris; existing missing-field recipe behavior is retained. See [Phase8](PHASE_08_IMPLEMENTATION.md), [actual validation](SENSITIVITY_VALIDATION.md) and [Phase9 readiness](AUTOMATIC_OPTIMIZER_READINESS.md). No autonomous optimizer or search is implemented.

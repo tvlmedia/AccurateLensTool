@@ -1,0 +1,9 @@
+# Dependencies, locks and topology
+
+Linear relationships declare a dependent parameter, offset in its units and terms(parameter,coefficient). Drivers/dependents must be registered with matching units. Examples include linked radii/curvatures, constant element/group/track length via a balancing gap, fixed relative spacing, and group translations. Existing cemented/zero interfaces are not exposed as new separations. Independent, dependent, locked and compensator roles are explicitly distinguished.
+
+Dependency cycles, duplicate drivers, locked dependents, unknown units, out-of-bounds dependent results and physically conflicting transformations are rejected. Dependencies are resolved deterministically before generating a prescription; actual generated physical values are checked afterwards. No nonlinear dependency solver, automatic repair or silent bound clipping is supplied. Removing a dependency is explicit.
+
+Locks are anchored to the current physical value when activated, not silently reset to an older baseline. Radius/curvature aliases cannot bypass each other’s physical lock. Whole surface/element/group locks preserve affected physical fields and axial positions. Glass/type/topology are always immutable. Undo/redo stores parameter/configuration and candidate references; candidate evaluation history is retained. Reset conflicting with locks/dependencies is rejected until the user explicitly releases the conflict.
+
+Compensators can override a locked parameter only when explicitly declared with allowLocked. Generic dependency-coupled compensators are intentionally rejected in this release: silently changing a driver after solving its dependents would violate the declared graph. Use separately reviewed stages until a qualified coupled solver exists. Multiple independent compensators may execute sequentially, with every earlier goal verified again afterwards.

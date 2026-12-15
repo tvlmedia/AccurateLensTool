@@ -1,0 +1,11 @@
+# Finite sweeps, grids and interaction inspection
+
+One-dimensional sweeps require an unlocked independent variable, bounded interval, sample count and linear or supported positive-log spacing. Two-dimensional grids require two explicitly selected axes and counts. All requested points are generated/evaluated independently from the same baseline/working frame; invalid, unresolved, failed, cancelled and incomplete points remain visible. No range expansion, adaptive promotion, iterative candidate search or interpolated optimum exists.
+
+Plan first: fixed candidate count, geometry/compensator trial-screen upper bound, optical evaluations, unresolved protocol requirements, exact requested primary MC budget, worker/memory allowance and cache policy. There is no invented precise runtime forecast. Default cap225, explicit API cap1000; each axis2–100 samples. Plans bind the numerical session configuration and actual point set; stale plans are rejected. Execution requires the reviewed plan ID. Headless callers can explicitly plan/evaluate existing candidate batches too.
+
+Candidate concurrency is capped at1or2; each candidate uses one existing measurement worker to avoid uncontrolled nested parallelism. Rows are returned in requested index order. Failure of one point does not discard independent completed points. Cancellation preserves completed/partial profiles and marks remaining points not evaluated. Studies restore the pre-study working copy; history remains inspectable. No sampled winner is automatically applied.
+
+One-dimensional plots connect only available evaluated samples; missing points break the path. Two-dimensional displays use evaluated rectangular cells with quality/constraint/geometry overlays; no smoothing across invalid geometry. Baseline/current/best-qualified coordinate markers are labeled physical markers, not additional evaluated grid points. Clicking selects history, not an automatic prescription change. Partial diagnostics are explicitly non-rankable.
+
+The optional interaction API requires four actual qualified compatible rectangular corner evaluations and reports a finite mixed difference. It is not a reliable global Hessian, response surrogate or automatic optimization model. Current85mm full-target grids remain incomplete, so no qualified global merit surface or optimum is claimed.
