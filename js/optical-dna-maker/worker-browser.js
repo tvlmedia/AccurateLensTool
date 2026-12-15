@@ -1,3 +1,3 @@
 'use strict';
-importScripts('browser-host.js?v=20261214-target6');let token;
+importScripts('browser-host.js?v=20261215-merit7');let token;
 self.onmessage=async({data:m})=>{if(m.action==='cancel'){if(token)token.aborted=true;return;}token={aborted:false};try{const {evaluate}=await self.loadDNAMaker,i=m.input,value=await evaluate.executeUnit(i.prescription,i.unit,i.tasks,i.recipe,{signal:token,onPrepared:value=>postMessage({id:m.id,event:'prepared',value}),onCheckpoint:value=>postMessage({id:m.id,event:'checkpoint',value}),onTask:value=>postMessage({id:m.id,event:'task',value}),onProgress:value=>postMessage({id:m.id,event:'progress',value})});postMessage({id:m.id,value});}catch(e){postMessage({id:m.id,error:e.message});}};

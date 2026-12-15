@@ -1,0 +1,11 @@
+# Dimensionless residual normalization
+
+Supported methods: explicit engineering scale; documented metric-specific reference scale with justification; optical target tolerance; registered finite physical range; or auto, which first tries positive optical tolerance and then a registered finite range. No arbitrary epsilon or target magnitude is used as an engineering denominator. Missing/zero/invalid scales block qualified objective evaluation and reviewed acquisition until corrected.
+
+Symmetric absolute tolerance supplies the same scale on both sides. Asymmetric tolerance supplies below/above scales separately. Relative tolerance uses abs(desired)×fraction, rejecting zero/undefined desired values. Interval tolerance uses distances from desired to each boundary, requiring positive distances. Condition-specific target tolerance overrides remain supported; ambiguous target definitions are not silently resolved. Curve relative normalization is evaluated pointwise, not replaced by a single average target.
+
+The source unit contract distinguishes absolute MTF fractions, center-normalized ratios, mm, variances, density, integrated mass and axial degrees. Distribution distance normalization has its own mathematical range/coordinate semantics; it is not raw physical irradiance normalization.
+
+Desired optical value, acceptable optical deviation, normalization scale, measurement refinement change, convergence tolerance and protocol-solver tolerance remain distinct fields. Requested tolerances are preserved even below observed refinement change. Scalar source/candidate component refinement above the requested optical tolerance marks insufficiently_resolved and recommends targeted refinement. Unavailable uncertainty is null, not zero; descriptor convergence/quality gates remain mandatory. Curve/distribution qualification also retains descriptor-wide convergence and source quality; no statistical confidence bound is inferred from refinement summaries.
+
+Changing normalization creates a new evaluation identity. Candidate-specific noise never inflates its scale. The illustrative global scale1 in demonstrations is a declared engineering choice, not a calibrated artistic weighting rule; dimensional technical examples explicitly use1mm and0.1f/# scales. Production artistic scales still require user approval.

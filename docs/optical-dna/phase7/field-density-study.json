@@ -1,0 +1,381 @@
+{
+  "rows": [
+    {
+      "positions": [
+        0.25,
+        0.75
+      ],
+      "actualRecordedPoints": [
+        {
+          "position": 0.25,
+          "value": 0.1055451413254046,
+          "status": "valid"
+        },
+        {
+          "position": 0.75,
+          "value": 0.400890114662724,
+          "status": "valid"
+        }
+      ],
+      "characterMerit": null,
+      "partialDiagnosticMerit": 0,
+      "quality": {
+        "constraintStatusSeparate": true,
+        "physicalValidation": "not independently validated; numerical contracts only",
+        "status": "incomplete"
+      },
+      "curve": {
+        "candidateCurve": {
+          "domain": "normalized-sensor-position",
+          "x": [
+            0.25,
+            0.75
+          ],
+          "y": [
+            0.1055451413254046,
+            0.400890114662724
+          ]
+        },
+        "complete": false,
+        "coveredWidth": 0,
+        "diagnosticLoss": null,
+        "domain": "normalized-sensor-position",
+        "integrationDifference": 0,
+        "interpolation": "exact-knots",
+        "loss": null,
+        "points": [
+          {
+            "absoluteResidual": 0.09445485867459541,
+            "candidateValue": 0.1055451413254046,
+            "interval": null,
+            "loss": 0.008921720327237792,
+            "lossConfiguration": {
+              "type": "squared"
+            },
+            "normalization": {
+              "above": 1,
+              "below": 1,
+              "justification": null,
+              "method": "explicit",
+              "units": "1"
+            },
+            "normalizedResidual": -0.09445485867459541,
+            "rawResidual": -0.09445485867459541,
+            "semantics": "candidate minus desired",
+            "status": "evaluated",
+            "targetValue": 0.2,
+            "units": "1",
+            "x": 0.25
+          },
+          {
+            "rawResidual": null,
+            "status": "missing_candidate_point",
+            "x": 0.5
+          },
+          {
+            "absoluteResidual": 0.200890114662724,
+            "candidateValue": 0.400890114662724,
+            "interval": null,
+            "loss": 0.040356838169202394,
+            "lossConfiguration": {
+              "type": "squared"
+            },
+            "normalization": {
+              "above": 1,
+              "below": 1,
+              "justification": null,
+              "method": "explicit",
+              "units": "1"
+            },
+            "normalizedResidual": 0.200890114662724,
+            "rawResidual": 0.200890114662724,
+            "semantics": "candidate minus desired",
+            "status": "evaluated",
+            "targetValue": 0.2,
+            "units": "1",
+            "x": 0.75
+          }
+        ],
+        "quadrature": "Pointwise residual/loss on piecewise-linear target/candidate segments; split at sign/deadband crossings; deterministic Gauss8 with Gauss4 refinement check1e-10 in dimensionless loss. No optical samples invented or extrapolated; fixed requested domain denominator",
+        "referenceCurve": null,
+        "requestedWidth": 0.5,
+        "residualQuadratureKnots": [],
+        "shape": "curve",
+        "targetCurve": {
+          "domain": "normalized-sensor-position",
+          "x": [
+            0.25,
+            0.5,
+            0.75
+          ],
+          "y": [
+            0.2,
+            0.2,
+            0.2
+          ]
+        }
+      },
+      "acquisition": {
+        "acquisitionId": "eb2046b462da5634b360273806e0e6e35954a1a3e19f90765b6c4e7966ee2b77",
+        "cacheHit": false,
+        "requestedPrimaryRayAttempts": 40960,
+        "executedNewPrimaryAttempts": 40960,
+        "opticalMs": 141.508916,
+        "profileSampling": {
+          "acceptedRays": 13293,
+          "cachedRayLookups": 2,
+          "executedRayAttempts": 40960,
+          "knownAcceptedLowerBound": 13293,
+          "knownExecutedLowerBound": 40960,
+          "knownRejectedLowerBound": 27667,
+          "method": {
+            "batchSize": 1024,
+            "minAccepted": 1024,
+            "psfMaxN": 512,
+            "pupilGrid": 48,
+            "rays": 16384,
+            "seed": 42
+          },
+          "rejectedRays": 27667,
+          "requestedRayAttempts": 40960,
+          "scope": "Primary bokeh Monte Carlo attempts only; aiming/bounds/MTF/PSF/illumination internal ray counts not exposed",
+          "skippedOrUnexecutedRayAttempts": 0,
+          "unknownWorkUnits": []
+        },
+        "workerExecution": {
+          "adaptiveRefinement": false,
+          "cachePolicy": "One private context per unit retained for all compatible tasks, then released; exact per-field/refinement component caches",
+          "cancelled": false,
+          "contextConstructionMs": 18.645500000000013,
+          "determinism": "Task order canonical; worker timings excluded from numerical comparisons",
+          "elapsedMs": 117.93129099999999,
+          "estimatedMemoryBytes": 100683296,
+          "executedUnits": 1,
+          "maximumRayAttempts": 40960,
+          "memoryEstimateMethod": "Conservative planning allowance 32MiB/worker + 64 bytes/maximum FFT cell + 10KB/measurement; not measured process RSS",
+          "opticalAndContractMs": 65.586208,
+          "planningMs": 4.299291999999994,
+          "scheduledRequestedRayAttempts": 40960,
+          "workerFailures": [],
+          "workerStartupMs": 1.2859169999999978,
+          "workers": 1
+        }
+      }
+    },
+    {
+      "positions": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "actualRecordedPoints": [
+        {
+          "position": 0.25,
+          "value": 0.1055451413254046,
+          "status": "valid"
+        },
+        {
+          "position": 0.5,
+          "value": 0.25246311293713136,
+          "status": "valid"
+        },
+        {
+          "position": 0.75,
+          "value": 0.3994790109290623,
+          "status": "unconverged"
+        }
+      ],
+      "characterMerit": null,
+      "partialDiagnosticMerit": 0.009954707754572622,
+      "quality": {
+        "constraintStatusSeparate": true,
+        "physicalValidation": "not independently validated; numerical contracts only",
+        "status": "incomplete"
+      },
+      "curve": {
+        "candidateCurve": {
+          "domain": "normalized-sensor-position",
+          "x": [
+            0.25,
+            0.5,
+            0.75
+          ],
+          "y": [
+            0.1055451413254046,
+            0.25246311293713136,
+            0.3994790109290623
+          ]
+        },
+        "complete": true,
+        "coveredWidth": 0.5,
+        "diagnosticLoss": 0.009954707754572622,
+        "domain": "normalized-sensor-position",
+        "integrationDifference": 9.75781955236954e-19,
+        "interpolation": "exact-knots",
+        "loss": 0.009954707754572622,
+        "points": [
+          {
+            "absoluteResidual": 0.09445485867459541,
+            "candidateValue": 0.1055451413254046,
+            "interval": null,
+            "loss": 0.008921720327237792,
+            "lossConfiguration": {
+              "type": "squared"
+            },
+            "normalization": {
+              "above": 1,
+              "below": 1,
+              "justification": null,
+              "method": "explicit",
+              "units": "1"
+            },
+            "normalizedResidual": -0.09445485867459541,
+            "rawResidual": -0.09445485867459541,
+            "semantics": "candidate minus desired",
+            "status": "evaluated",
+            "targetValue": 0.2,
+            "units": "1",
+            "x": 0.25
+          },
+          {
+            "absoluteResidual": 0.05246311293713135,
+            "candidateValue": 0.25246311293713136,
+            "interval": null,
+            "loss": 0.002752378219054199,
+            "lossConfiguration": {
+              "type": "squared"
+            },
+            "normalization": {
+              "above": 1,
+              "below": 1,
+              "justification": null,
+              "method": "explicit",
+              "units": "1"
+            },
+            "normalizedResidual": 0.05246311293713135,
+            "rawResidual": 0.05246311293713135,
+            "semantics": "candidate minus desired",
+            "status": "evaluated",
+            "targetValue": 0.2,
+            "units": "1",
+            "x": 0.5
+          },
+          {
+            "absoluteResidual": 0.19947901092906228,
+            "candidateValue": 0.3994790109290623,
+            "interval": null,
+            "loss": 0.03979187580123695,
+            "lossConfiguration": {
+              "type": "squared"
+            },
+            "normalization": {
+              "above": 1,
+              "below": 1,
+              "justification": null,
+              "method": "explicit",
+              "units": "1"
+            },
+            "normalizedResidual": 0.19947901092906228,
+            "rawResidual": 0.19947901092906228,
+            "semantics": "candidate minus desired",
+            "status": "evaluated",
+            "targetValue": 0.2,
+            "units": "1",
+            "x": 0.75
+          }
+        ],
+        "quadrature": "Pointwise residual/loss on piecewise-linear target/candidate segments; split at sign/deadband crossings; deterministic Gauss8 with Gauss4 refinement check1e-10 in dimensionless loss. No optical samples invented or extrapolated; fixed requested domain denominator",
+        "referenceCurve": null,
+        "requestedWidth": 0.5,
+        "residualQuadratureKnots": [
+          {
+            "kind": "Numerical residual quadrature breakpoint, not a measured optical sample",
+            "rawResidual": -0.09445485867459541,
+            "x": 0.25
+          },
+          {
+            "kind": "Numerical residual quadrature breakpoint, not a measured optical sample",
+            "rawResidual": 0,
+            "x": 0.4107272031433631
+          },
+          {
+            "kind": "Numerical residual quadrature breakpoint, not a measured optical sample",
+            "rawResidual": 0.05246311293713135,
+            "x": 0.5
+          },
+          {
+            "kind": "Numerical residual quadrature breakpoint, not a measured optical sample",
+            "rawResidual": 0.05246311293713135,
+            "x": 0.5
+          },
+          {
+            "kind": "Numerical residual quadrature breakpoint, not a measured optical sample",
+            "rawResidual": 0.19947901092906228,
+            "x": 0.75
+          }
+        ],
+        "shape": "curve",
+        "targetCurve": {
+          "domain": "normalized-sensor-position",
+          "x": [
+            0.25,
+            0.5,
+            0.75
+          ],
+          "y": [
+            0.2,
+            0.2,
+            0.2
+          ]
+        }
+      },
+      "acquisition": {
+        "acquisitionId": "e01832639e658fc793e7972eb93eb823a5a56bfa68314a5e7a84d7ed4d289ab4",
+        "cacheHit": false,
+        "requestedPrimaryRayAttempts": 61440,
+        "executedNewPrimaryAttempts": 61440,
+        "opticalMs": 152.6365,
+        "profileSampling": {
+          "acceptedRays": 19980,
+          "cachedRayLookups": 3,
+          "executedRayAttempts": 61440,
+          "knownAcceptedLowerBound": 19980,
+          "knownExecutedLowerBound": 61440,
+          "knownRejectedLowerBound": 41460,
+          "method": {
+            "batchSize": 1024,
+            "minAccepted": 1024,
+            "psfMaxN": 512,
+            "pupilGrid": 48,
+            "rays": 16384,
+            "seed": 42
+          },
+          "rejectedRays": 41460,
+          "requestedRayAttempts": 61440,
+          "scope": "Primary bokeh Monte Carlo attempts only; aiming/bounds/MTF/PSF/illumination internal ray counts not exposed",
+          "skippedOrUnexecutedRayAttempts": 0,
+          "unknownWorkUnits": []
+        },
+        "workerExecution": {
+          "adaptiveRefinement": false,
+          "cachePolicy": "One private context per unit retained for all compatible tasks, then released; exact per-field/refinement component caches",
+          "cancelled": false,
+          "contextConstructionMs": 18.049374999999998,
+          "determinism": "Task order canonical; worker timings excluded from numerical comparisons",
+          "elapsedMs": 132.949125,
+          "estimatedMemoryBytes": 100693296,
+          "executedUnits": 1,
+          "maximumRayAttempts": 61440,
+          "memoryEstimateMethod": "Conservative planning allowance 32MiB/worker + 64 bytes/maximum FFT cell + 10KB/measurement; not measured process RSS",
+          "opticalAndContractMs": 88.27116699999999,
+          "planningMs": 3.3202920000000233,
+          "scheduledRequestedRayAttempts": 61440,
+          "workerFailures": [],
+          "workerStartupMs": 0.2520419999999888,
+          "workers": 1
+        }
+      }
+    }
+  ],
+  "policy": "Fixed required target knots. Missing midpoint does not improve qualified merit; exact-knots default does not fabricate it."
+}

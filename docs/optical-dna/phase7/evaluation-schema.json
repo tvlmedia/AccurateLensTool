@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tvlmedia.github.io/AccurateLensTool/docs/optical-dna/phase7/evaluation-schema.json",
+  "title": "Character Merit1.0.0 outer transport schema; semantic validator required",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "build",
+    "categoryContributions",
+    "characterMerit",
+    "comparisonKey",
+    "completeness",
+    "constraints",
+    "contentHash",
+    "contract",
+    "coverageProtection",
+    "dependencyWarnings",
+    "diagnosticMeaning",
+    "evaluationId",
+    "knownLimitations",
+    "meritEngineVersion",
+    "metricVersions",
+    "missingMeasurements",
+    "objectives",
+    "partialDiagnosticMerit",
+    "planId",
+    "protocolMetadata",
+    "quality",
+    "referenceDependencies",
+    "runtime",
+    "samplingMetadata",
+    "schemaVersion",
+    "sensor",
+    "unsupportedObjectives"
+  ],
+  "properties": {
+    "build": {
+      "type": "string"
+    },
+    "categoryContributions": {
+      "type": "array"
+    },
+    "characterMerit": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "comparisonKey": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "completeness": {
+      "type": "object"
+    },
+    "constraints": {
+      "type": "object"
+    },
+    "contentHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "contract": {
+      "type": "object"
+    },
+    "coverageProtection": {
+      "type": "object"
+    },
+    "dependencyWarnings": {
+      "type": "array"
+    },
+    "diagnosticMeaning": {
+      "type": "string"
+    },
+    "evaluationId": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "knownLimitations": {
+      "type": "array"
+    },
+    "meritEngineVersion": {
+      "const": "character-merit/1.0.0"
+    },
+    "metricVersions": {
+      "type": "object"
+    },
+    "missingMeasurements": {
+      "type": "array"
+    },
+    "objectives": {
+      "type": "array"
+    },
+    "partialDiagnosticMerit": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "planId": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "protocolMetadata": {
+      "type": "array"
+    },
+    "quality": {
+      "type": "object"
+    },
+    "referenceDependencies": {
+      "type": "array"
+    },
+    "runtime": {
+      "type": "object"
+    },
+    "samplingMetadata": {
+      "type": "object"
+    },
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "sensor": {
+      "type": "object"
+    },
+    "unsupportedObjectives": {
+      "type": "array"
+    }
+  }
+}

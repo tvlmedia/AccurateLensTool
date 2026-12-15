@@ -1,0 +1,209 @@
+{
+  "build": "20261215-merit7",
+  "self": {
+    "merit": 0,
+    "quality": {
+      "constraintStatusSeparate": true,
+      "physicalValidation": "not independently validated; numerical contracts only",
+      "status": "qualified"
+    },
+    "completeness": {
+      "complete": true,
+      "missingWeight": 0,
+      "qualifiedObjectives": 4,
+      "qualifiedWeight": 1,
+      "requestedWeight": 1,
+      "requiredObjectives": 4
+    }
+  },
+  "candidates": [
+    {
+      "focal": 35,
+      "characterMerit": null,
+      "partialDiagnosticMerit": 0.08469177218690815,
+      "constraints": "unverified",
+      "quality": {
+        "constraintStatusSeparate": true,
+        "physicalValidation": "not independently validated; numerical contracts only",
+        "status": "incomplete"
+      },
+      "completeness": {
+        "complete": false,
+        "missingWeight": 0.9999999999999996,
+        "qualifiedObjectives": 0,
+        "qualifiedWeight": 0,
+        "requestedWeight": 0.9999999999999996,
+        "requiredObjectives": 15
+      },
+      "categories": [
+        {
+          "category": "Bokeh Character",
+          "qualifiedObjectives": 0,
+          "qualifiedWeight": 0,
+          "requestedWeight": 0.3333333333333332,
+          "requiredObjectives": 13,
+          "weightedContribution": null
+        },
+        {
+          "category": "Sharpness",
+          "qualifiedObjectives": 0,
+          "qualifiedWeight": 0,
+          "requestedWeight": 0.33333333333333326,
+          "requiredObjectives": 1,
+          "weightedContribution": null
+        },
+        {
+          "category": "Illumination",
+          "qualifiedObjectives": 0,
+          "qualifiedWeight": 0,
+          "requestedWeight": 0.33333333333333326,
+          "requiredObjectives": 1,
+          "weightedContribution": null
+        }
+      ],
+      "largestContributions": [
+        {
+          "name": "Corner illumination · unconverged source retained",
+          "status": "unconverged_reference",
+          "diagnosticLoss": 0.24795950981887008,
+          "weight": 0.33333333333333326
+        },
+        {
+          "name": "Background tangential anisotropy",
+          "status": "incomplete_or_unqualified",
+          "diagnosticLoss": 0.09009198973492856,
+          "weight": 0.007936507936507934
+        },
+        {
+          "name": "Background pupil acceptance",
+          "status": "incomplete_or_unqualified",
+          "diagnosticLoss": 0.010905865579843521,
+          "weight": 0.055555555555555546
+        },
+        {
+          "name": "Foreground pupil acceptance",
+          "status": "incomplete_or_unqualified",
+          "diagnosticLoss": 0.007703319191932678,
+          "weight": 0.055555555555555546
+        },
+        {
+          "name": "Foreground tangential anisotropy",
+          "status": "incomplete_or_unqualified",
+          "diagnosticLoss": 0.018253783185146713,
+          "weight": 0.01587301587301587
+        },
+        {
+          "name": "Background aspect ratio",
+          "status": "incomplete_or_unqualified",
+          "diagnosticLoss": 1.682511292385352e-8,
+          "weight": 0.01587301587301587
+        }
+      ],
+      "protocol": [
+        {
+          "branch": "background",
+          "objectiveId": "b9ea10d565e1d1cda599",
+          "protocol": "C",
+          "status": "requires verified acquisition; no fallback"
+        }
+      ]
+    },
+    {
+      "focal": 85,
+      "characterMerit": null,
+      "partialDiagnosticMerit": 0.004349265367703659,
+      "constraints": "unverified",
+      "quality": {
+        "constraintStatusSeparate": true,
+        "physicalValidation": "not independently validated; numerical contracts only",
+        "status": "incomplete"
+      },
+      "completeness": {
+        "complete": false,
+        "missingWeight": 0.9999999999999996,
+        "qualifiedObjectives": 0,
+        "qualifiedWeight": 0,
+        "requestedWeight": 0.9999999999999996,
+        "requiredObjectives": 15
+      },
+      "categories": [
+        {
+          "category": "Bokeh Character",
+          "qualifiedObjectives": 0,
+          "qualifiedWeight": 0,
+          "requestedWeight": 0.3333333333333332,
+          "requiredObjectives": 13,
+          "weightedContribution": null
+        },
+        {
+          "category": "Sharpness",
+          "qualifiedObjectives": 0,
+          "qualifiedWeight": 0,
+          "requestedWeight": 0.33333333333333326,
+          "requiredObjectives": 1,
+          "weightedContribution": null
+        },
+        {
+          "category": "Illumination",
+          "qualifiedObjectives": 0,
+          "qualifiedWeight": 0,
+          "requestedWeight": 0.33333333333333326,
+          "requiredObjectives": 1,
+          "weightedContribution": null
+        }
+      ],
+      "largestContributions": [
+        {
+          "name": "Corner illumination · unconverged source retained",
+          "status": "unconverged_reference",
+          "diagnosticLoss": 0.011055032243311707,
+          "weight": 0.33333333333333326
+        },
+        {
+          "name": "Background anisotropy field progression",
+          "status": "provisional_target",
+          "diagnosticLoss": 0.029234487625528098,
+          "weight": 0.01587301587301587
+        },
+        {
+          "name": "Background pupil acceptance",
+          "status": "incomplete_or_unqualified",
+          "diagnosticLoss": 0.0018673539161682129,
+          "weight": 0.055555555555555546
+        },
+        {
+          "name": "Background tangential anisotropy",
+          "status": "incomplete_or_unqualified",
+          "diagnosticLoss": 0.005001442831587873,
+          "weight": 0.007936507936507934
+        },
+        {
+          "name": "Foreground pupil acceptance",
+          "status": "incomplete_or_unqualified",
+          "diagnosticLoss": 0.0005407668650150299,
+          "weight": 0.055555555555555546
+        },
+        {
+          "name": "Foreground tangential anisotropy",
+          "status": "incomplete_or_unqualified",
+          "diagnosticLoss": 0.0016843271367277233,
+          "weight": 0.01587301587301587
+        },
+        {
+          "name": "Background aspect ratio",
+          "status": "incomplete_or_unqualified",
+          "diagnosticLoss": 8.214359355890108e-8,
+          "weight": 0.01587301587301587
+        }
+      ],
+      "protocol": [
+        {
+          "branch": "background",
+          "objectiveId": "b9ea10d565e1d1cda599",
+          "protocol": "C",
+          "status": "requires verified acquisition; no fallback"
+        }
+      ]
+    }
+  ]
+}

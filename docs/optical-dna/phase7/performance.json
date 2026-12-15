@@ -1,0 +1,169 @@
+{
+  "build": "20261215-merit7",
+  "environment": "v24.16.0",
+  "times": [
+    {
+      "operation": "target-compilation",
+      "iterations": 30,
+      "medianMs": 1.8773340000000047,
+      "p95Ms": 2.3106249999999875
+    },
+    {
+      "operation": "evaluation-workload-planning",
+      "iterations": 10,
+      "medianMs": 7.95554199999998,
+      "p95Ms": 11.890582999999992
+    },
+    {
+      "operation": "scalar-residual",
+      "iterations": 1000,
+      "medianMs": 0.0006250000000136424,
+      "p95Ms": 0.000916999999986956
+    },
+    {
+      "operation": "curve-residual",
+      "iterations": 1000,
+      "medianMs": 0.009665999999981523,
+      "p95Ms": 0.022041999999999007
+    },
+    {
+      "operation": "distribution-residual",
+      "iterations": 1000,
+      "medianMs": 0.0012499999999988631,
+      "p95Ms": 0.0038749999999936335
+    },
+    {
+      "operation": "constraint-evaluation",
+      "iterations": 30,
+      "medianMs": 0.032583999999985735,
+      "p95Ms": 0.052917000000007874
+    },
+    {
+      "operation": "profile-validation-alignment-and-merit",
+      "iterations": 30,
+      "medianMs": 22.226375000000075,
+      "p95Ms": 25.151250000000005
+    },
+    {
+      "operation": "merit-aggregation",
+      "iterations": 1000,
+      "medianMs": 0.0007500000000391083,
+      "p95Ms": 0.001125000000001819
+    },
+    {
+      "operation": "result-serialization",
+      "iterations": 30,
+      "medianMs": 0.47383300000001327,
+      "p95Ms": 0.6808340000000044
+    },
+    {
+      "operation": "result-import",
+      "iterations": 30,
+      "medianMs": 0.3885840000000371,
+      "p95Ms": 0.4478749999999536
+    },
+    {
+      "operation": "cached-result-lookup",
+      "iterations": 1000,
+      "medianMs": 0.0015829999999823485,
+      "p95Ms": 0.002124999999978172
+    }
+  ],
+  "storageBytes": 33019,
+  "memory": {
+    "before": {
+      "rss": 62341120,
+      "heapTotal": 13615104,
+      "heapUsed": 9577440,
+      "external": 1788060,
+      "arrayBuffers": 30975
+    },
+    "after": {
+      "rss": 245792768,
+      "heapTotal": 173211648,
+      "heapUsed": 95955360,
+      "external": 2196526,
+      "arrayBuffers": 378895
+    },
+    "interpretation": "Actual Node process RSS/heap snapshots, includes source/profile and validation code; not isolated browser memory"
+  },
+  "opticalAcquisition": [
+    {
+      "name": "baseline",
+      "ms": 121.83208299999998,
+      "requested": 20480,
+      "executed": 20480,
+      "workerStartupMs": 0.7792500000000047
+    },
+    {
+      "name": "surface-radius",
+      "ms": 111.29170900000003,
+      "requested": 20480,
+      "executed": 20480,
+      "workerStartupMs": 0.42662500000000136
+    },
+    {
+      "name": "glass-thickness",
+      "ms": 112.37291600000003,
+      "requested": 20480,
+      "executed": 20480,
+      "workerStartupMs": 0.2947080000000142
+    },
+    {
+      "name": "airgap",
+      "ms": 111.11741700000005,
+      "requested": 20480,
+      "executed": 20480,
+      "workerStartupMs": 0.21391600000004019
+    },
+    {
+      "name": "physical-stop",
+      "ms": 103.52224999999999,
+      "requested": 20480,
+      "executed": 20480,
+      "workerStartupMs": 0.24725000000000819
+    },
+    {
+      "name": "optical-semidiameter",
+      "ms": 113.41133300000001,
+      "requested": 20480,
+      "executed": 20480,
+      "workerStartupMs": 0.1934999999999718
+    }
+  ],
+  "multiFidelity": [
+    {
+      "level": "seed7",
+      "opticalMs": 109.47508399999992,
+      "workerStartupMs": 0.2352090000000544,
+      "requested": 20480,
+      "executed": 20480
+    },
+    {
+      "level": "refined",
+      "opticalMs": 166.57337500000017,
+      "workerStartupMs": 0.2304589999998825,
+      "requested": 81920,
+      "executed": 81920
+    },
+    {
+      "level": "reference-budget-262144",
+      "opticalMs": 386.683166,
+      "workerStartupMs": 0.19004100000006474,
+      "requested": 344064,
+      "executed": 344064
+    },
+    {
+      "level": "dense-fields",
+      "opticalMs": 111.55404099999987,
+      "workerStartupMs": 0.18891600000006292,
+      "requested": 20480,
+      "executed": 20480
+    }
+  ],
+  "cache": {
+    "hits": 1000,
+    "misses": 1
+  },
+  "limitation": "Actual measured runs only; no automatic optimizer throughput prediction"
+}

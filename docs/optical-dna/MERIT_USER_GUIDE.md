@@ -1,0 +1,15 @@
+# Character Merit workspace
+
+Open **Character Merit**, then **Load measured Helios / OMIT evaluations**. The first example evaluates four qualified original Helios components against themselves: merit0, qualified4/4. The example uses explicit dimensionless engineering scale1. Other numerical scales are design choices, not calibrated artistic values.
+
+Select **OMIT Experimental DNA v0.1**, the actual35/85 measured candidate and matching focal configuration. Click **Evaluate stored measurements**. Character Merit, Constraint Status and Evaluation Quality are deliberately separate. The actual35/85 examples show Not qualified and missing weights; partial diagnostics are not ranking scores. Constraint failures or unknown camera envelopes remain visible.
+
+Inspect objective tables with desired/reference/candidate values, raw units, normalized residual, loss, priority→effective weight, qualified contribution and status. Sort normalized contributions, never raw mm versus MTF fractions. Select an objective to inspect exact conditions, sampling, uncertainty and provenance. Curves show original reference/target/candidate and numerical residuals; unqualified curves use hollow markers. Missing data is not drawn as a measured value.
+
+Change squared/absolute/Huber loss, delta, exact-versus-deadband semantics, normalization, category priorities or per-objective options, then reevaluate. Example per-objective JSON: `{"OBJECTIVE_ID":{"priority":80,"normalization":{"method":"explicit","scale":0.02},"loss":{"type":"huber","delta":1}}}`. Minimize/maximize needs an explicit aspiration. Target optical tolerance itself is edited in DNA Target Editor; refresh libraries/select the revised target afterwards. New preferences/scales/tolerances create a new evaluation identity. Stored optical measurements are reused without retracing.
+
+A level selects required budgets/planning defaults, not a quality label for old data. Fast/Refined/Reference comparisons are not automatically equivalent. Explicit sampling override JSON sets rays/pupilGrid/seed. To acquire new data, **Review optical acquisition workload**, inspect exact selected tasks, primary attempts, memory allowance, physical recipe and deferred protocols, then explicitly **Run reviewed optical acquisition**. Progress and cancellation use the existing scheduler/worker; partial profiles preserve missing/unqualified tasks. No automatic budget escalation or prescription change.
+
+Targeted refinement uses the original active DNA/Dashboard profile and an explicit record/budget, with reviewed workload before running. Original data/tolerances remain unchanged. Protocol B/C solving remains available in the existing Optical DNA controls; unresolved matches are not silently replaced. Geometry/mount envelopes require matching native reports. Export merit JSON for persistence and import it to inspect a saved result. Full reference/candidate target and profile exports remain their own artifacts.
+
+There is no optimization search, best-prescription selection, parameter-edit workspace, glass substitution, automatic repair, production certification or universal similarity percentage in this phase.

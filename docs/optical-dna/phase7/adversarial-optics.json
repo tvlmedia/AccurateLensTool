@@ -1,0 +1,846 @@
+{
+  "cases": [
+    {
+      "name": "negative-glass",
+      "parameter": "t",
+      "surface": 1,
+      "before": 4.81,
+      "after": -1,
+      "prescriptionHash": "efcb6d9e9805037226cca67c6686ffac91cd9804974618e54f36dde0a3e1a6ae",
+      "status": "blocked_before_optical_acquisition",
+      "geometry": {
+        "status": "invalid_geometry",
+        "issues": [
+          {
+            "status": "invalid_geometry",
+            "code": "invalid_spacing",
+            "surface": 1,
+            "detail": "Glass thickness must be positive; air spacing cannot be negative"
+          },
+          {
+            "status": "intersecting_geometry",
+            "code": "surface_intersection",
+            "surface": 1,
+            "detail": "Nonpositive material thickness / colliding surfaces in common domain"
+          }
+        ],
+        "surfaces": [
+          {
+            "surface": 1,
+            "type": "spherical/plane",
+            "clearRadiusMm": 14.75,
+            "edgeRadiusMm": 14.75,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 2,
+            "type": "spherical/plane",
+            "clearRadiusMm": 14.75,
+            "edgeRadiusMm": 14.75,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 3,
+            "type": "spherical/plane",
+            "clearRadiusMm": 13.2,
+            "edgeRadiusMm": 13.2,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 4,
+            "type": "spherical/plane",
+            "clearRadiusMm": 11.6,
+            "edgeRadiusMm": 11.6,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 5,
+            "type": "spherical/plane",
+            "clearRadiusMm": 9.75,
+            "edgeRadiusMm": 9.75,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 6,
+            "type": "spherical/plane",
+            "clearRadiusMm": 9.575,
+            "edgeRadiusMm": 9.575,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 7,
+            "type": "spherical/plane",
+            "clearRadiusMm": 9.35,
+            "edgeRadiusMm": 9.35,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 8,
+            "type": "spherical/plane",
+            "clearRadiusMm": 10.2,
+            "edgeRadiusMm": 10.2,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 9,
+            "type": "spherical/plane",
+            "clearRadiusMm": 10.6,
+            "edgeRadiusMm": 10.6,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 10,
+            "type": "spherical/plane",
+            "clearRadiusMm": 12.35,
+            "edgeRadiusMm": 12.35,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 11,
+            "type": "spherical/plane",
+            "clearRadiusMm": 12.35,
+            "edgeRadiusMm": 12.35,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          }
+        ],
+        "gaps": [
+          {
+            "afterSurface": 1,
+            "material": "glass",
+            "centerMm": -1,
+            "minimumMm": -3.1734590097874222,
+            "radialPositionMm": 14.75,
+            "commonDomainRadiusMm": 14.75,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": false
+          },
+          {
+            "afterSurface": 2,
+            "material": "air",
+            "centerMm": 2.26,
+            "minimumMm": 2.26,
+            "radialPositionMm": 0,
+            "commonDomainRadiusMm": 13.2,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": false
+          },
+          {
+            "afterSurface": 3,
+            "material": "glass",
+            "centerMm": 9.07,
+            "minimumMm": 5.714962619150253,
+            "radialPositionMm": 11.6,
+            "commonDomainRadiusMm": 11.6,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": true
+          },
+          {
+            "afterSurface": 4,
+            "material": "glass",
+            "centerMm": 1.31,
+            "minimumMm": 1.31,
+            "radialPositionMm": 0,
+            "commonDomainRadiusMm": 9.75,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": false
+          },
+          {
+            "afterSurface": 5,
+            "material": "air",
+            "centerMm": 4.7,
+            "minimumMm": 1.5174704877708889,
+            "radialPositionMm": 9.575,
+            "commonDomainRadiusMm": 9.575,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": false
+          },
+          {
+            "afterSurface": 6,
+            "material": "air",
+            "centerMm": 4.63,
+            "minimumMm": 1.7505203686032211,
+            "radialPositionMm": 9.35,
+            "commonDomainRadiusMm": 9.35,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": false
+          },
+          {
+            "afterSurface": 7,
+            "material": "glass",
+            "centerMm": 1.32,
+            "minimumMm": 1.32,
+            "radialPositionMm": 0,
+            "commonDomainRadiusMm": 9.35,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": true
+          },
+          {
+            "afterSurface": 8,
+            "material": "glass",
+            "centerMm": 6.25,
+            "minimumMm": 2.977357248430968,
+            "radialPositionMm": 10.2,
+            "commonDomainRadiusMm": 10.2,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": false
+          },
+          {
+            "afterSurface": 9,
+            "material": "air",
+            "centerMm": 0.5,
+            "minimumMm": 0.5,
+            "radialPositionMm": 0,
+            "commonDomainRadiusMm": 10.6,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": false
+          },
+          {
+            "afterSurface": 10,
+            "material": "glass",
+            "centerMm": 4.94,
+            "minimumMm": 3.0746379860803486,
+            "radialPositionMm": 12.35,
+            "commonDomainRadiusMm": 12.35,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": false
+          }
+        ],
+        "trackMm": 72.0594965132199,
+        "limitations": [
+          "Only declared coaxial optical/edge domains checked; unseen mount/housing and radial domains outside their common extent remain unverified.",
+          "Complex polynomial gaps use radial numerical screening, not a proof between samples. No geometry repair."
+        ]
+      }
+    },
+    {
+      "name": "stop-overlap",
+      "parameter": "t",
+      "surface": 5,
+      "before": 4.7,
+      "after": -1,
+      "prescriptionHash": "d8c180143b92a5958f80d53bafd0c31af346b933e23c2e42c4464fff59739ba5",
+      "status": "blocked_before_optical_acquisition",
+      "geometry": {
+        "status": "invalid_geometry",
+        "issues": [
+          {
+            "status": "invalid_geometry",
+            "code": "invalid_spacing",
+            "surface": 5,
+            "detail": "Glass thickness must be positive; air spacing cannot be negative"
+          },
+          {
+            "status": "intersecting_geometry",
+            "code": "surface_intersection",
+            "surface": 5,
+            "detail": "Nonpositive material thickness / colliding surfaces in common domain"
+          },
+          {
+            "status": "intersecting_geometry",
+            "code": "airgap_or_stop_contact",
+            "surface": 5,
+            "detail": "No positive air clearance across common domain"
+          }
+        ],
+        "surfaces": [
+          {
+            "surface": 1,
+            "type": "spherical/plane",
+            "clearRadiusMm": 14.75,
+            "edgeRadiusMm": 14.75,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 2,
+            "type": "spherical/plane",
+            "clearRadiusMm": 14.75,
+            "edgeRadiusMm": 14.75,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 3,
+            "type": "spherical/plane",
+            "clearRadiusMm": 13.2,
+            "edgeRadiusMm": 13.2,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 4,
+            "type": "spherical/plane",
+            "clearRadiusMm": 11.6,
+            "edgeRadiusMm": 11.6,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 5,
+            "type": "spherical/plane",
+            "clearRadiusMm": 9.75,
+            "edgeRadiusMm": 9.75,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 6,
+            "type": "spherical/plane",
+            "clearRadiusMm": 9.575,
+            "edgeRadiusMm": 9.575,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 7,
+            "type": "spherical/plane",
+            "clearRadiusMm": 9.35,
+            "edgeRadiusMm": 9.35,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 8,
+            "type": "spherical/plane",
+            "clearRadiusMm": 10.2,
+            "edgeRadiusMm": 10.2,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 9,
+            "type": "spherical/plane",
+            "clearRadiusMm": 10.6,
+            "edgeRadiusMm": 10.6,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 10,
+            "type": "spherical/plane",
+            "clearRadiusMm": 12.35,
+            "edgeRadiusMm": 12.35,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          },
+          {
+            "surface": 11,
+            "type": "spherical/plane",
+            "clearRadiusMm": 12.35,
+            "edgeRadiusMm": 12.35,
+            "sagValid": true,
+            "mechanicalEdgeExplicit": false
+          }
+        ],
+        "gaps": [
+          {
+            "afterSurface": 1,
+            "material": "glass",
+            "centerMm": 4.81,
+            "minimumMm": 2.6365409902125774,
+            "radialPositionMm": 14.75,
+            "commonDomainRadiusMm": 14.75,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": false
+          },
+          {
+            "afterSurface": 2,
+            "material": "air",
+            "centerMm": 2.26,
+            "minimumMm": 2.26,
+            "radialPositionMm": 0,
+            "commonDomainRadiusMm": 13.2,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": false
+          },
+          {
+            "afterSurface": 3,
+            "material": "glass",
+            "centerMm": 9.07,
+            "minimumMm": 5.714962619150253,
+            "radialPositionMm": 11.6,
+            "commonDomainRadiusMm": 11.6,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": true
+          },
+          {
+            "afterSurface": 4,
+            "material": "glass",
+            "centerMm": 1.31,
+            "minimumMm": 1.31,
+            "radialPositionMm": 0,
+            "commonDomainRadiusMm": 9.75,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": false
+          },
+          {
+            "afterSurface": 5,
+            "material": "air",
+            "centerMm": -1,
+            "minimumMm": -4.182529512229111,
+            "radialPositionMm": 9.575,
+            "commonDomainRadiusMm": 9.575,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": false
+          },
+          {
+            "afterSurface": 6,
+            "material": "air",
+            "centerMm": 4.63,
+            "minimumMm": 1.7505203686032211,
+            "radialPositionMm": 9.35,
+            "commonDomainRadiusMm": 9.35,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": false
+          },
+          {
+            "afterSurface": 7,
+            "material": "glass",
+            "centerMm": 1.32,
+            "minimumMm": 1.32,
+            "radialPositionMm": 0,
+            "commonDomainRadiusMm": 9.35,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": true
+          },
+          {
+            "afterSurface": 8,
+            "material": "glass",
+            "centerMm": 6.25,
+            "minimumMm": 2.977357248430968,
+            "radialPositionMm": 10.2,
+            "commonDomainRadiusMm": 10.2,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": false
+          },
+          {
+            "afterSurface": 9,
+            "material": "air",
+            "centerMm": 0.5,
+            "minimumMm": 0.5,
+            "radialPositionMm": 0,
+            "commonDomainRadiusMm": 10.6,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": false
+          },
+          {
+            "afterSurface": 10,
+            "material": "glass",
+            "centerMm": 4.94,
+            "minimumMm": 3.0746379860803486,
+            "radialPositionMm": 12.35,
+            "commonDomainRadiusMm": 12.35,
+            "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+            "cementedBoundary": false
+          }
+        ],
+        "trackMm": 72.16949651321991,
+        "limitations": [
+          "Only declared coaxial optical/edge domains checked; unseen mount/housing and radial domains outside their common extent remain unverified.",
+          "Complex polynomial gaps use radial numerical screening, not a proof between samples. No geometry repair."
+        ]
+      }
+    },
+    {
+      "name": "actual-35-thickness-and-acceptance-guard",
+      "constraints": {
+        "required": 2,
+        "rows": [
+          {
+            "constraint": {
+              "conditions": {},
+              "enabled": true,
+              "id": "250518ff4113ff95ac57",
+              "kind": "min_center",
+              "provenance": "Explicit adversarial test threshold, not a manufacturing default",
+              "type": "lower",
+              "units": "mm",
+              "value": 100
+            },
+            "id": "250518ff4113ff95ac57",
+            "interval": [
+              100,
+              null
+            ],
+            "kind": "min_center",
+            "meaning": "Individual numerical constraint only; not production or whole-target feasibility",
+            "sourceStatus": "fail",
+            "status": "violated",
+            "units": "mm",
+            "value": 0.782420177502497,
+            "violations": [
+              {
+                "magnitude": 99.2175798224975,
+                "normalization": "No engineering scale specified for constraints; physical units retained",
+                "normalizedViolation": null,
+                "signedViolation": -99.2175798224975,
+                "units": "mm",
+                "value": 0.782420177502497
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "conditions": {},
+              "enabled": true,
+              "id": "a08130cda6c53a8a5207",
+              "kind": "pupil_acceptance",
+              "provenance": "Explicit adversarial acceptance test threshold",
+              "type": "lower",
+              "units": "fraction",
+              "value": 0.99
+            },
+            "id": "a08130cda6c53a8a5207",
+            "kind": "pupil_acceptance",
+            "rows": [
+              {
+                "conditions": {
+                  "aperture": 2,
+                  "calculatedParaxialFNumber": 2.0000000000000004,
+                  "convergence": {
+                    "checked": true,
+                    "comparisons": [
+                      {
+                        "absoluteTolerance": null,
+                        "from": 4096,
+                        "maxAbsoluteDifference": null,
+                        "maxRelativeDifference": null,
+                        "nearZeroFloor": null,
+                        "passed": false,
+                        "relativeTolerance": null,
+                        "to": 16384
+                      }
+                    ],
+                    "passed": false,
+                    "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+                  },
+                  "defocus": "foreground",
+                  "direction": "diagonal",
+                  "field": "diagonal-1",
+                  "focus": 800,
+                  "metricId": "bokeh.character.acceptance",
+                  "mode": "unclipped-optical",
+                  "normalizedSensor": [
+                    1,
+                    1
+                  ],
+                  "physicalStopDiameterMm": 11.588801851404915,
+                  "position": 1,
+                  "protocol": "A-identical-distances",
+                  "quality": {
+                    "flags": [
+                      "no_positive_optical_contribution"
+                    ],
+                    "status": "insufficient_sampling"
+                  },
+                  "recordId": "75",
+                  "sampling": {
+                    "accepted": 0,
+                    "attempted": 16384,
+                    "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+                    "characterOptions": {
+                      "bins": 128,
+                      "externalAxisDeg": null,
+                      "level": "fast",
+                      "mapWidth": 0,
+                      "maxRho": 4,
+                      "retainMaps": false
+                    },
+                    "chiefSensorMm": [
+                      18.349999999998914,
+                      12.7699999999993
+                    ],
+                    "effectiveSamples": 0,
+                    "executedNewRayAttempts": 0,
+                    "inSensor": 0,
+                    "method": "shifted-Halton",
+                    "passes": 1,
+                    "physicalRejections": {
+                      "accepted": 0,
+                      "attempted": 16384,
+                      "inSensor": 0,
+                      "miss": 2043,
+                      "other": 0,
+                      "physicalClip": {
+                        "1": 8070,
+                        "2": 66,
+                        "3": 1007,
+                        "4": 405,
+                        "5": 868,
+                        "6": 732,
+                        "7": 864,
+                        "8": 918,
+                        "9": 43
+                      },
+                      "rejected": 16384,
+                      "tir": 1368
+                    },
+                    "physicalStopDiameterMm": 11.588801851404915,
+                    "runtime": {
+                      "descriptorMs": 0,
+                      "traceMs": 12.754801999995152
+                    },
+                    "seed": 42,
+                    "sensorPlanePositionMm": 48.080332853403576,
+                    "source": {
+                      "diameter": 0,
+                      "distance": 400,
+                      "id": 2,
+                      "intensity": 1,
+                      "x": -211.43197407279882,
+                      "y": -147.13821846919123
+                    },
+                    "sourceAiming": {
+                      "classification": "verified_legacy_root",
+                      "definitionVersion": "source-aiming/1.0.0",
+                      "fallback": null,
+                      "fieldAngleDeg": 31.558916214818044,
+                      "finalResidualMm": 1.2929388699671578e-12,
+                      "finalStopResidualMm": 3.353437605208236e-12,
+                      "initialParameters": {
+                        "incomingAx": null,
+                        "incomingAy": null,
+                        "xo": -198.99039365738335,
+                        "yo": -138.47996332451146
+                      },
+                      "legacy": {
+                        "available": true,
+                        "iterationCount": null,
+                        "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100",
+                        "residualMm": 1.2929388699671578e-12
+                      },
+                      "method": "existing LLE RI aiming",
+                      "physicalChief": {
+                        "accepted": false,
+                        "firstRejection": {
+                          "reason": "clip",
+                          "surface": 1
+                        }
+                      },
+                      "physicallyMeaningfulSolution": "unclipped chief mapping verified; physical clipping evaluated separately",
+                      "targetSensorMm": [
+                        18.35,
+                        12.77
+                      ],
+                      "toleranceMm": 1e-8
+                    },
+                    "sourceFieldAngleDeg": 31.558916214818044,
+                    "window": "all transmitted optical intersections; no sensor or numerical raster crop"
+                  },
+                  "seed": 42,
+                  "sensorMm": [
+                    18.35,
+                    12.77
+                  ],
+                  "sourceMm": 400,
+                  "taskId": "f081d4f2f98a06cccdf413bfe89e5995f129f8facf341c2d127e11319be2c177",
+                  "wavelength": 589.3
+                },
+                "meaning": "Qualified numerical throughput requirement only; a chief ray alone is not coverage",
+                "normalizedSensor": [
+                  1,
+                  1
+                ],
+                "quality": {
+                  "flags": [
+                    "no_positive_optical_contribution"
+                  ],
+                  "status": "insufficient_sampling"
+                },
+                "recordId": "75",
+                "status": "insufficient_sampling",
+                "value": null
+              },
+              {
+                "conditions": {
+                  "aperture": 2,
+                  "calculatedParaxialFNumber": 2.0000000000000004,
+                  "convergence": {
+                    "checked": true,
+                    "comparisons": [
+                      {
+                        "absoluteTolerance": null,
+                        "from": 4096,
+                        "maxAbsoluteDifference": null,
+                        "maxRelativeDifference": null,
+                        "nearZeroFloor": null,
+                        "passed": false,
+                        "relativeTolerance": null,
+                        "to": 16384
+                      }
+                    ],
+                    "passed": false,
+                    "source": "Full convergence/component evidence retained in source profile / measurement reference; not confidence intervals"
+                  },
+                  "defocus": "background",
+                  "direction": "diagonal",
+                  "field": "diagonal-1",
+                  "focus": 800,
+                  "metricId": "bokeh.character.acceptance",
+                  "mode": "unclipped-optical",
+                  "normalizedSensor": [
+                    1,
+                    1
+                  ],
+                  "physicalStopDiameterMm": 11.588801851404915,
+                  "position": 1,
+                  "protocol": "A-identical-distances",
+                  "quality": {
+                    "flags": [
+                      "no_positive_optical_contribution"
+                    ],
+                    "status": "insufficient_sampling"
+                  },
+                  "recordId": "82",
+                  "sampling": {
+                    "accepted": 0,
+                    "attempted": 16384,
+                    "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+                    "characterOptions": {
+                      "bins": 128,
+                      "externalAxisDeg": null,
+                      "level": "fast",
+                      "mapWidth": 0,
+                      "maxRho": 4,
+                      "retainMaps": false
+                    },
+                    "chiefSensorMm": [
+                      18.350000000000556,
+                      12.770000000000358
+                    ],
+                    "effectiveSamples": 0,
+                    "executedNewRayAttempts": 0,
+                    "inSensor": 0,
+                    "method": "shifted-Halton",
+                    "passes": 1,
+                    "physicalRejections": {
+                      "accepted": 0,
+                      "attempted": 16384,
+                      "inSensor": 0,
+                      "miss": 1564,
+                      "other": 0,
+                      "physicalClip": {
+                        "1": 8449,
+                        "2": 52,
+                        "3": 968,
+                        "4": 416,
+                        "5": 843,
+                        "6": 803,
+                        "7": 954,
+                        "8": 1072,
+                        "9": 82
+                      },
+                      "rejected": 16384,
+                      "tir": 1181
+                    },
+                    "physicalStopDiameterMm": 11.588801851404915,
+                    "runtime": {
+                      "descriptorMs": 0,
+                      "traceMs": 12.739129999997658
+                    },
+                    "seed": 42,
+                    "sensorPlanePositionMm": 48.080332853403576,
+                    "source": {
+                      "diameter": 0,
+                      "distance": 10000,
+                      "id": 2,
+                      "intensity": 1,
+                      "x": -5051.287256509476,
+                      "y": -3515.255491314769
+                    },
+                    "sourceAiming": {
+                      "classification": "verified_legacy_root",
+                      "definitionVersion": "source-aiming/1.0.0",
+                      "fallback": null,
+                      "fieldAngleDeg": 31.55891621514671,
+                      "finalResidualMm": 6.602410357876049e-13,
+                      "finalStopResidualMm": 1.6424352744015426e-11,
+                      "initialParameters": {
+                        "incomingAx": null,
+                        "incomingAy": null,
+                        "xo": -5232.133250800244,
+                        "yo": -3641.1085347530848
+                      },
+                      "legacy": {
+                        "available": true,
+                        "iterationCount": null,
+                        "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100",
+                        "residualMm": 6.602410357876049e-13
+                      },
+                      "method": "existing LLE RI aiming",
+                      "physicalChief": {
+                        "accepted": false,
+                        "firstRejection": {
+                          "reason": "clip",
+                          "surface": 1
+                        }
+                      },
+                      "physicallyMeaningfulSolution": "unclipped chief mapping verified; physical clipping evaluated separately",
+                      "targetSensorMm": [
+                        18.35,
+                        12.77
+                      ],
+                      "toleranceMm": 1e-8
+                    },
+                    "sourceFieldAngleDeg": 31.55891621514671,
+                    "window": "all transmitted optical intersections; no sensor or numerical raster crop"
+                  },
+                  "seed": 42,
+                  "sensorMm": [
+                    18.35,
+                    12.77
+                  ],
+                  "sourceMm": 10000,
+                  "taskId": "3ea138c597231cc5cfc3238b5c58eeafccaa83ee5353154c6bea47ed636a435a",
+                  "wavelength": 589.3
+                },
+                "meaning": "Qualified numerical throughput requirement only; a chief ray alone is not coverage",
+                "normalizedSensor": [
+                  1,
+                  1
+                ],
+                "quality": {
+                  "flags": [
+                    "no_positive_optical_contribution"
+                  ],
+                  "status": "insufficient_sampling"
+                },
+                "recordId": "82",
+                "status": "insufficient_sampling",
+                "value": null
+              }
+            ],
+            "sourceStatus": "insufficient_sampling",
+            "status": "unverified",
+            "violations": []
+          }
+        ],
+        "satisfied": 0,
+        "status": "violated",
+        "unverified": 1,
+        "violated": 1
+      },
+      "merit": null,
+      "completeness": {
+        "complete": false,
+        "missingWeight": 1,
+        "qualifiedObjectives": 0,
+        "qualifiedWeight": 0,
+        "requestedWeight": 1,
+        "requiredObjectives": 4
+      }
+    }
+  ],
+  "scope": "Actual geometry screening on temporary prescriptions and actual existing candidate measurements; no invalid optical response invented or original modified"
+}
