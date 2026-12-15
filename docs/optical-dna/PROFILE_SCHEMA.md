@@ -106,3 +106,7 @@ Build20261215-merit7 adds independent merit contract/result schema1.0.0, fixed h
 ## Phase8 — Manual Optical Optimizer
 
 Build20261215-manual8 adds independent session1.0.0, typed bounded variables/locks/dependencies, explicit compensators, screened manual candidate evaluation and finite studies. Scientific metric definitions and original prescriptions remain unchanged. The optional hashed recipe.evaluationConvention explicitly preserves the prescribed plane/iris; existing missing-field recipe behavior is retained. See [Phase8](PHASE_08_IMPLEMENTATION.md), [actual validation](SENSITIVITY_VALIDATION.md) and [Phase9 readiness](AUTOMATIC_OPTIMIZER_READINESS.md). No autonomous optimizer or search is implemented.
+
+## Automatic run/checkpoint schema
+
+Build20261215-auto9 adds bounded coordinate/pattern/multi-start search with immutable targets/parameters, explicit budgets, geometry/constraints/qualification, paired fidelity verification and resumable settled checkpoints. Scientific profile schema2/compact3 remains unchanged. See [Phase9](PHASE_09_IMPLEMENTATION.md), [actual validation](OPTIMIZATION_VALIDATION_RESULTS.md) and [checkpoint contract](OPTIMIZATION_CHECKPOINT_SCHEMA.md). Full OMIT85/35 qualification and independent four-goal Helios verification remain unestablished. Phase10 manufacturing is recommendation only.

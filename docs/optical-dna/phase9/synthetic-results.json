@@ -1,0 +1,134 @@
+{
+  "syntheticOnly": true,
+  "groups": 19,
+  "results": [
+    {
+      "name": "quadratic1",
+      "kind": "coordinate",
+      "best": 9.765624999999584e-8,
+      "evaluations": 21,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "quadratic1",
+      "kind": "pattern",
+      "best": 9.765624999999584e-8,
+      "evaluations": 21,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "quadratic2",
+      "kind": "coordinate",
+      "best": 7.703719777548943e-34,
+      "evaluations": 46,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "quadratic2",
+      "kind": "pattern",
+      "best": 7.703719777548943e-34,
+      "evaluations": 82,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "rotated",
+      "kind": "coordinate",
+      "best": 0,
+      "evaluations": 40,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "rotated",
+      "kind": "pattern",
+      "best": 0,
+      "evaluations": 76,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "bounded",
+      "kind": "coordinate",
+      "best": 0.04000000000000003,
+      "evaluations": 14,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "bounded",
+      "kind": "pattern",
+      "best": 0.04000000000000003,
+      "evaluations": 14,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "discontinuous",
+      "kind": "coordinate",
+      "best": 0,
+      "evaluations": 20,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "discontinuous",
+      "kind": "pattern",
+      "best": 0,
+      "evaluations": 20,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "noisy_deterministic",
+      "kind": "coordinate",
+      "best": -0.000007169984353227305,
+      "evaluations": 21,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "noisy_deterministic",
+      "kind": "pattern",
+      "best": -0.000007169984353227305,
+      "evaluations": 21,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "multiple_minima",
+      "kind": "coordinate",
+      "best": 7.703719777548943e-34,
+      "evaluations": 20,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "multiple_minima",
+      "kind": "pattern",
+      "best": 7.703719777548943e-34,
+      "evaluations": 20,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "invalid_region",
+      "kind": "coordinate",
+      "best": 0.0625,
+      "evaluations": 19,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "invalid_region",
+      "kind": "pattern",
+      "best": 0.0625,
+      "evaluations": 19,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "missing_region",
+      "kind": "coordinate",
+      "best": 0.0625,
+      "evaluations": 19,
+      "stop": "minimum_search_step_reached"
+    },
+    {
+      "name": "missing_region",
+      "kind": "pattern",
+      "best": 0.0625,
+      "evaluations": 19,
+      "stop": "minimum_search_step_reached"
+    }
+  ],
+  "checkpointReplay": "identical vectors/merits/acceptance",
+  "parallelReplay": "identical deterministic ordering"
+}

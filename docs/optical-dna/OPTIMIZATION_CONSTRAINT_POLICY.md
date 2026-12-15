@@ -1,0 +1,11 @@
+# Constraint-first acceptance and restoration
+
+Candidate geometry, hard constraint rows/status, normalized violation vector, Character Merit, completeness and measurement qualification are separate. A failed geometry or compensator never enters optical merit ranking. Qualified feasible means complete qualified fixed objectives AND satisfied mandatory constraints AND finite Character Merit. Comparison requires identical comparisonKey; fidelities/seeds/target subsets are never silently mixed.
+
+A qualified feasible candidate outranks an infeasible/incomplete point. Between feasible comparable points accept only M_old−M_new > max(absoluteThreshold, relativeThreshold*max(|M_old|,|M_new|), noiseMultiplier*fixedDemonstratedVariation). Tiny positive reductions are retained as uncertain, not accepted as meaningful. No candidate-dependent uncertainty inflation is used.
+
+Restoration uses explicit engineering scales s_j>0. For a numeric interval [l,h], v_j=max(0,l−q_j,q_j−h)/s_j, omitting unbounded sides. The engine reuses actual Phase7 physical violation magnitudes and units. It never gives a numerical magnitude to an unknown/unsupported/categorical condition. Individual constraints and values remain exported.
+
+Acceptance is componentwise: no formerly satisfied constraint may become unsatisfied; no previously violated normalized component may increase beyond the fixed violation tolerance; at least one must decrease meaningfully. A scalar sum cannot hide a severe worsening. Unknown-condition identities must remain identical. A qualified predecessor cannot lose measurement qualification. Limited experimental restoration can move within an unchanged unknown condition set, but remains explicitly unverified and never becomes the feasible best.
+
+Missing corners, unresolved aiming/ProtocolB/C, insufficient sampling/convergence, sensor clipping, optical clipping, truncation and genuine physical zero retain existing statuses. A partial diagnostic uses the fixed denominator, is stored separately and never competes with qualified merit. Throughput/aperture/coverage constraints remain mandatory. Required-field tracing alone does not establish coverage. Maintaining calculated F2 is not unchanged throughput or equivalent real-ray aperture.

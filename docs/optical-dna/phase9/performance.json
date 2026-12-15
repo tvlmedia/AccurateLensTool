@@ -1,0 +1,1498 @@
+{
+  "build": "20261215-auto9",
+  "environment": "v24.16.0",
+  "times": [
+    {
+      "operation": "decode-physical-coordinates",
+      "iterations": 1000,
+      "medianMs": 0.001209000000017113,
+      "p95Ms": 0.002000000000066393
+    },
+    {
+      "operation": "geometry-cached-candidate-generation",
+      "iterations": 20,
+      "medianMs": 3.270665999999892,
+      "p95Ms": 10.592083000000002
+    },
+    {
+      "operation": "geometry-screen-direct",
+      "iterations": 20,
+      "medianMs": 2.6319590000000517,
+      "p95Ms": 3.1714580000000296
+    },
+    {
+      "operation": "first-order-screen",
+      "iterations": 20,
+      "medianMs": 0.002416999999923064,
+      "p95Ms": 0.1769170000000031
+    },
+    {
+      "operation": "existing-bounded-focus-compensator",
+      "iterations": 5,
+      "medianMs": 20.092333000000053,
+      "p95Ms": 70.44541700000002
+    },
+    {
+      "operation": "search-poll-overhead",
+      "iterations": 1000,
+      "medianMs": 0.004292000000077678,
+      "p95Ms": 0.0061670000000049185
+    },
+    {
+      "operation": "acceptance-overhead",
+      "iterations": 1000,
+      "medianMs": 0.00016699999991942605,
+      "p95Ms": 0.0002500000000509317
+    },
+    {
+      "operation": "checkpoint-portable-serialization",
+      "iterations": 5,
+      "medianMs": 485.83120800000006,
+      "p95Ms": 511.2220829999999
+    },
+    {
+      "operation": "checkpoint-semantic-resume-validation",
+      "iterations": 5,
+      "medianMs": 475.2161249999999,
+      "p95Ms": 480.06316700000025
+    }
+  ],
+  "actualRuns": [
+    {
+      "name": "helios-coordinate",
+      "workers": 1,
+      "proposals": 39,
+      "opticalEvaluations": 36,
+      "primaryAttempts": 1122304,
+      "searchElapsedMs": 11704.506041,
+      "candidatesPerSecond": 3.075738512492088,
+      "primaryAttemptsPerSecond": 95886.48987566445,
+      "cacheHits": 3,
+      "cacheMisses": 36,
+      "individualEvaluationTimes": [
+        {
+          "fidelity": "fast",
+          "purpose": "baseline",
+          "totalMs": 154.90995800000002,
+          "opticalMs": 108.779541,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 169.848166,
+          "opticalMs": 114.61854100000005,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 167.9877499999999,
+          "opticalMs": 108.09499999999991,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 175.54429200000004,
+          "opticalMs": 106.5915,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 187.8697920000002,
+          "opticalMs": 111.54045799999994,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 196.24516700000004,
+          "opticalMs": 109.11516699999993,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 214.4107079999999,
+          "opticalMs": 116.46558299999992,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 218.409625,
+          "opticalMs": 113.01375000000007,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 216.94020899999987,
+          "opticalMs": 104.58120800000029,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 229.48658299999988,
+          "opticalMs": 112.1304170000003,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 232.7007910000002,
+          "opticalMs": 107.92799999999988,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 239.97895900000003,
+          "opticalMs": 106.18020800000022,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 245.01929100000007,
+          "opticalMs": 106.17237499999965,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 267.27558299999964,
+          "opticalMs": 116.24012499999981,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 283.23550000000023,
+          "opticalMs": 112.75408299999981,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 296.08666600000015,
+          "opticalMs": 111.62416699999994,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 305.03741699999955,
+          "opticalMs": 119.89195800000016,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 303.1558329999998,
+          "opticalMs": 106.36650000000009,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 325.32670899999994,
+          "opticalMs": 118.43016699999953,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 321.7580420000004,
+          "opticalMs": 112.51233299999967,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 328.53008299999965,
+          "opticalMs": 110.25858299999982,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 352.5473750000001,
+          "opticalMs": 116.29741600000034,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 362.5407089999999,
+          "opticalMs": 112.97470799999974,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 368.2600419999999,
+          "opticalMs": 115.10316599999987,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 385.7076669999997,
+          "opticalMs": 114.67529200000081,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 385.0212499999998,
+          "opticalMs": 119.25029200000063,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 380.48141699999996,
+          "opticalMs": 114.86308399999962,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 395.40145799999937,
+          "opticalMs": 114.04341699999986,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 404.5338329999995,
+          "opticalMs": 114.69241699999839,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 420.2079159999994,
+          "opticalMs": 118.22199999999975,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "refined",
+          "purpose": "promotion-baseline",
+          "totalMs": 461.7240409999995,
+          "opticalMs": 172.04966699999932,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "refined",
+          "purpose": "promotion",
+          "totalMs": 465.8272500000003,
+          "opticalMs": 166.13162499999999,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 497.96733400000085,
+          "opticalMs": 176.45658299999923,
+          "attempts": 86016
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 489.74854199999936,
+          "opticalMs": 173.37012499999946,
+          "attempts": 86016
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 505.60662500000035,
+          "opticalMs": 174.64137500000106,
+          "attempts": 86016
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 529.7041250000002,
+          "opticalMs": 172.69583399999829,
+          "attempts": 86016
+        }
+      ]
+    },
+    {
+      "name": "helios-pattern",
+      "workers": 1,
+      "proposals": 71,
+      "opticalEvaluations": 60,
+      "primaryAttempts": 1613824,
+      "searchElapsedMs": 28468.326791999996,
+      "candidatesPerSecond": 2.107605425439364,
+      "primaryAttemptsPerSecond": 56688.40363507094,
+      "cacheHits": 11,
+      "cacheMisses": 60,
+      "individualEvaluationTimes": [
+        {
+          "fidelity": "fast",
+          "purpose": "baseline",
+          "totalMs": 162.18724999999904,
+          "opticalMs": 115.23504200000025,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 166.05862499999967,
+          "opticalMs": 111.2646249999998,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 175.19337499999892,
+          "opticalMs": 111.78970800000025,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 184.42625000000044,
+          "opticalMs": 114.19108299999971,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 190.8434589999997,
+          "opticalMs": 112.21600000000035,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 200.24470799999835,
+          "opticalMs": 115.9135839999999,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 207.85549999999967,
+          "opticalMs": 116.12795799999913,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 214.42512499999975,
+          "opticalMs": 113.18191699999988,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 227.90487500000017,
+          "opticalMs": 116.07083299999977,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 236.47737499999857,
+          "opticalMs": 113.15379199999916,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 261.8543329999993,
+          "opticalMs": 113.70879200000127,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 278.741,
+          "opticalMs": 113.11204200000066,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 295.3228340000005,
+          "opticalMs": 120.66499999999905,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 304.71283399999993,
+          "opticalMs": 117.12029200000143,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 320.90237499999967,
+          "opticalMs": 128.13237499999923,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 310.50795899999866,
+          "opticalMs": 114.73312499999884,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 313.8538750000007,
+          "opticalMs": 113.08920900000157,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 334.6168749999997,
+          "opticalMs": 119.53045900000143,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 331.63175000000047,
+          "opticalMs": 113.18499999999767,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 360.70970800000214,
+          "opticalMs": 123.4477079999997,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 380.5029579999973,
+          "opticalMs": 114.94666599999982,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 406.86066700000083,
+          "opticalMs": 118.88445800000045,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 421.9912499999991,
+          "opticalMs": 122.05179199999839,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 426.00895899999887,
+          "opticalMs": 117.25041599999895,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 431.0594999999994,
+          "opticalMs": 117.71870800000033,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 423.34929100000227,
+          "opticalMs": 116.47529199999917,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 428.8245420000021,
+          "opticalMs": 121.33991700000115,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 436.1991249999992,
+          "opticalMs": 109.62012499999764,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 450.0120829999978,
+          "opticalMs": 113.19620799999757,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 468.1095419999983,
+          "opticalMs": 117.62933399999747,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 454.8537920000017,
+          "opticalMs": 111.7354579999992,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 471.28949999999895,
+          "opticalMs": 112.1984999999986,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 481.7172079999982,
+          "opticalMs": 110.1996250000011,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 492.1893330000021,
+          "opticalMs": 110.42170799999803,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 507.4331659999989,
+          "opticalMs": 114.13779200000135,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 511.1073749999996,
+          "opticalMs": 111.9395829999994,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 541.7353750000002,
+          "opticalMs": 123.984375,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 536.7441660000004,
+          "opticalMs": 115.5379159999975,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 535.112165999999,
+          "opticalMs": 119.4385000000002,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 544.3658749999995,
+          "opticalMs": 109.06162499999846,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 557.0667499999981,
+          "opticalMs": 113.43704100000105,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 574.03125,
+          "opticalMs": 113.97962499999994,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 565.7255410000034,
+          "opticalMs": 112.90491699999984,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 573.5666659999988,
+          "opticalMs": 108.98112499999843,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 570.5221669999992,
+          "opticalMs": 111.86883299999681,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 583.0508329999975,
+          "opticalMs": 108.52962499999921,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 595.9465419999979,
+          "opticalMs": 116.87991599999805,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 603.1256250000006,
+          "opticalMs": 109.73083400000178,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 620.1888340000005,
+          "opticalMs": 112.87020800000028,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 629.5040840000001,
+          "opticalMs": 109.44266700000298,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 621.6129580000052,
+          "opticalMs": 109.9004169999971,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 633.2533330000006,
+          "opticalMs": 108.64179200000217,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 642.3778329999986,
+          "opticalMs": 109.84179199999926,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 678.8875410000037,
+          "opticalMs": 112.09658299999865,
+          "attempts": 20480
+        },
+        {
+          "fidelity": "refined",
+          "purpose": "promotion-baseline",
+          "totalMs": 729.9536250000019,
+          "opticalMs": 168.61758299999929,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "refined",
+          "purpose": "promotion",
+          "totalMs": 736.3086249999978,
+          "opticalMs": 169.97475000000122,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 736.1544160000049,
+          "opticalMs": 175.95687499999622,
+          "attempts": 86016
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 754.9839580000043,
+          "opticalMs": 175.7783750000017,
+          "attempts": 86016
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 765.8862909999953,
+          "opticalMs": 177.638208999997,
+          "attempts": 86016
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 762.994166000004,
+          "opticalMs": 175.69950000000244,
+          "attempts": 86016
+        }
+      ]
+    },
+    {
+      "name": "omit-85-coordinate",
+      "workers": 2,
+      "proposals": 31,
+      "opticalEvaluations": 31,
+      "primaryAttempts": 4079616,
+      "searchElapsedMs": 31889.225542000015,
+      "candidatesPerSecond": 0.9721151728558333,
+      "primaryAttemptsPerSecond": 127930.85848469107,
+      "cacheHits": 0,
+      "cacheMisses": 31,
+      "individualEvaluationTimes": [
+        {
+          "fidelity": "fast",
+          "purpose": "baseline",
+          "totalMs": 851.5844999999972,
+          "opticalMs": 264.34004200000345,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1139.8320410000015,
+          "opticalMs": 531.7810830000017,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1200.326291999998,
+          "opticalMs": 599.9301659999983,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1238.2772499999992,
+          "opticalMs": 566.3609579999975,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1301.9927499999976,
+          "opticalMs": 655.4162910000014,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1235.5684580000016,
+          "opticalMs": 566.0980839999975,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1308.8041250000024,
+          "opticalMs": 623.143124999995,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1299.0755840000056,
+          "opticalMs": 594.7515000000058,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1367.1429590000043,
+          "opticalMs": 658.6313329999975,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1325.3570420000033,
+          "opticalMs": 608.6688330000034,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1389.437625000006,
+          "opticalMs": 663.1762500000041,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1358.6825420000023,
+          "opticalMs": 619.8622079999986,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1441.5589580000014,
+          "opticalMs": 681.130541999999,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1371.595957999998,
+          "opticalMs": 616.7853749999995,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1442.361125000003,
+          "opticalMs": 683.4262080000044,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1409.0824579999971,
+          "opticalMs": 639.4342909999978,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1491.335374999995,
+          "opticalMs": 683.4662499999977,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1480.4180000000051,
+          "opticalMs": 647.6621250000026,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1554.1181250000081,
+          "opticalMs": 721.2721250000031,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1527.4657920000027,
+          "opticalMs": 657.8472920000058,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1599.0185829999973,
+          "opticalMs": 738.3832919999986,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1554.6987090000039,
+          "opticalMs": 674.8942919999972,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1645.1413750000065,
+          "opticalMs": 756.763666999992,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1587.992624999999,
+          "opticalMs": 681.3365420000046,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1671.1361250000045,
+          "opticalMs": 751.0768340000068,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "refined",
+          "purpose": "diagnostic-refined-baseline",
+          "totalMs": 1453.4190830000007,
+          "opticalMs": 530.050458999991,
+          "attempts": 327680
+        },
+        {
+          "fidelity": "refined",
+          "purpose": "diagnostic-refined-representative",
+          "totalMs": 1486.8710839999985,
+          "opticalMs": 529.9160840000113,
+          "attempts": 327680
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 1513.0000419999997,
+          "opticalMs": 560.2877919999883,
+          "attempts": 344064
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 1552.8997090000048,
+          "opticalMs": 554.9397909999971,
+          "attempts": 344064
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 1543.167042000001,
+          "opticalMs": 554.534083999999,
+          "attempts": 344064
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 1575.6628329999949,
+          "opticalMs": 550.9683749999967,
+          "attempts": 344064
+        }
+      ]
+    },
+    {
+      "name": "omit-85-pattern",
+      "workers": 2,
+      "proposals": 43,
+      "opticalEvaluations": 43,
+      "primaryAttempts": 5062656,
+      "searchElapsedMs": 45531.73370700001,
+      "candidatesPerSecond": 0.9443962814310587,
+      "primaryAttemptsPerSecond": 111189.61629220088,
+      "cacheHits": 0,
+      "cacheMisses": 43,
+      "individualEvaluationTimes": [
+        {
+          "fidelity": "fast",
+          "purpose": "baseline",
+          "totalMs": 857.1187910000008,
+          "opticalMs": 267.7024170000077,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1144.3542920000036,
+          "opticalMs": 540.0220839999965,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1210.125583000001,
+          "opticalMs": 603.3992500000022,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1198.42758399999,
+          "opticalMs": 564.4333330000081,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1275.111499999999,
+          "opticalMs": 619.3955419999984,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1233.260374999998,
+          "opticalMs": 558.635209,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1295.8013339999889,
+          "opticalMs": 632.4526250000054,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1251.204291999995,
+          "opticalMs": 562.2194170000002,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1317.2652910000033,
+          "opticalMs": 646.2747920000111,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1263.8438329999917,
+          "opticalMs": 587.4201250000042,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1333.7224169999972,
+          "opticalMs": 633.524207999988,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1308.602457999994,
+          "opticalMs": 595.2843329999887,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1372.650250000006,
+          "opticalMs": 649.8682499999995,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1368.161625000008,
+          "opticalMs": 610.2870830000029,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1451.4932090000075,
+          "opticalMs": 698.3747909999947,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1401.3727919999947,
+          "opticalMs": 635.4080830000021,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1493.9620839999989,
+          "opticalMs": 692.4786659999954,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1463.554833000002,
+          "opticalMs": 641.2464170000021,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1542.6868749999994,
+          "opticalMs": 714.6677499999932,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1494.4611670000013,
+          "opticalMs": 644.0229159999872,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1564.322291999997,
+          "opticalMs": 732.4847500000033,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1506.9750829999975,
+          "opticalMs": 650.9342500000057,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1581.7203749999899,
+          "opticalMs": 724.7455419999897,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1528.187208000003,
+          "opticalMs": 672.8147920000047,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1627.2126250000001,
+          "opticalMs": 731.7302500000078,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1559.092875000002,
+          "opticalMs": 681.426707999999,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1646.8929579999967,
+          "opticalMs": 743.9641670000128,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1600.2744169999933,
+          "opticalMs": 697.0137919999979,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1707.7300830000022,
+          "opticalMs": 764.3263749999896,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1613.5407089999935,
+          "opticalMs": 693.7415000000037,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1710.7520419999928,
+          "opticalMs": 765.2088749999966,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1682.0214160000032,
+          "opticalMs": 725.7632500000036,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1762.6576670000068,
+          "opticalMs": 784.3222499999974,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1737.8382500000007,
+          "opticalMs": 739.6249580000003,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1843.3483750000014,
+          "opticalMs": 825.2743340000015,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1775.179707999996,
+          "opticalMs": 751.6138749999955,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 1890.3274579999998,
+          "opticalMs": 828.081290999995,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "refined",
+          "purpose": "diagnostic-refined-baseline",
+          "totalMs": 1665.7459159999999,
+          "opticalMs": 542.838334,
+          "attempts": 327680
+        },
+        {
+          "fidelity": "refined",
+          "purpose": "diagnostic-refined-representative",
+          "totalMs": 1645.2632909999957,
+          "opticalMs": 536.6527079999942,
+          "attempts": 327680
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 1662.564584000007,
+          "opticalMs": 557.3040000000037,
+          "attempts": 344064
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 1652.6234579999873,
+          "opticalMs": 551.2481250000128,
+          "attempts": 344064
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 1665.5667919999978,
+          "opticalMs": 550.7588329999999,
+          "attempts": 344064
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 1672.3315000000002,
+          "opticalMs": 549.3492920000135,
+          "attempts": 344064
+        }
+      ]
+    },
+    {
+      "name": "omit-35-coordinate",
+      "workers": 2,
+      "proposals": 23,
+      "opticalEvaluations": 23,
+      "primaryAttempts": 3424256,
+      "searchElapsedMs": 12107.12412600001,
+      "candidatesPerSecond": 1.8997079538160162,
+      "primaryAttemptsPerSecond": 282829.8417000963,
+      "cacheHits": 0,
+      "cacheMisses": 23,
+      "individualEvaluationTimes": [
+        {
+          "fidelity": "fast",
+          "purpose": "baseline",
+          "totalMs": 406.5279579999915,
+          "opticalMs": 256.0991669999785,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 506.44208300000173,
+          "opticalMs": 339.3427499999816,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 530.8824169999862,
+          "opticalMs": 355.84170799999265,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 548.5421670000069,
+          "opticalMs": 355.9234169999836,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 573.6503329999978,
+          "opticalMs": 376.6700830000045,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 586.6456670000043,
+          "opticalMs": 371.0661250000121,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 617.9850000000151,
+          "opticalMs": 391.6714580000262,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 597.0597080000152,
+          "opticalMs": 361.77691600000253,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 620.8513749999984,
+          "opticalMs": 382.65245799999684,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 653.7097910000011,
+          "opticalMs": 382.94020799998543,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 682.7410420000087,
+          "opticalMs": 412.2415409999958,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 677.7013750000042,
+          "opticalMs": 387.353208000015,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 705.5114999999932,
+          "opticalMs": 418.7646250000107,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 720.653209000011,
+          "opticalMs": 402.83212500001537,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 754.0650840000017,
+          "opticalMs": 429.9604999999865,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 749.1082080000197,
+          "opticalMs": 419.04858400000376,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "fast",
+          "purpose": "search",
+          "totalMs": 797.1638329999987,
+          "opticalMs": 449.08158299999195,
+          "attempts": 81920
+        },
+        {
+          "fidelity": "refined",
+          "purpose": "diagnostic-refined-baseline",
+          "totalMs": 844.8883340000175,
+          "opticalMs": 479.25400000001537,
+          "attempts": 327680
+        },
+        {
+          "fidelity": "refined",
+          "purpose": "diagnostic-refined-representative",
+          "totalMs": 851.7058750000142,
+          "opticalMs": 485.0745829999796,
+          "attempts": 327680
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 889.21424999999,
+          "opticalMs": 503.0759170000092,
+          "attempts": 344064
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 880.0694999999832,
+          "opticalMs": 492.23937500000466,
+          "attempts": 344064
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 903.9282080000266,
+          "opticalMs": 500.2431670000078,
+          "attempts": 344064
+        },
+        {
+          "fidelity": "reference",
+          "purpose": "verification",
+          "totalMs": 902.828582999995,
+          "opticalMs": 490.79329199998756,
+          "attempts": 344064
+        }
+      ]
+    }
+  ],
+  "cache": {
+    "elapsedMs": 175.6401249999999,
+    "newOpticalEvaluations": 0,
+    "newRayAttempts": 0
+  },
+  "checkpointBytes": 4491825,
+  "memory": {
+    "rss": 855736320,
+    "heapTotal": 272007168,
+    "heapUsed": 120939160,
+    "external": 1846063,
+    "arrayBuffers": 30939
+  },
+  "maxRSSKiB": 1290784,
+  "scope": "Measured current Node process peak including loaded session/profile data. Estimated buffer caps do not enforce a process memory hard limit; primary attempts exclude hidden LLE work."
+}

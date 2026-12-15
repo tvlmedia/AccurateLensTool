@@ -1,0 +1,11 @@
+# Readiness gate and workload
+
+Classification distinguishes ready_qualified_optimization, ready_limited_experimental_optimization, requires_additional_baseline_measurements, blocked_target_configuration_changes, blocked_invalid_geometry, blocked_unresolved_required_conditions and blocked_unsupported_objectives. Unsupported/contradictory numerical configurations cannot start; full baseline acquisition is required before qualification.
+
+Inspect supported baseline topology/geometry, explicit finite independent bounds/locks/dependencies, compensator declarations and iteration budgets, compiled objective definitions/qualification, protocol feasibility/deferred work, all mandatory constraint status, fixed uncertainty settings, actual selected scheduler tasks/rays, one or two acquisition workers and estimated buffers. The preview is a budget estimate, not guaranteed runtime. Invalid geometry is rejected before optical work. Required source/protocol/measurement failures remain visible; no automatic removal or relaxed constraints.
+
+A labeled objective subset is a new hashed numerical configuration. The complete original target and its revision/hash remain in the run, all effective hard constraints remain required, and the same objective IDs/semantics must be used at every fidelity. Presets select explicitly visible IDs; Custom retains the user's target. Presets are experimental requirements, not final artistic OMIT specifications.
+
+Ordinary merit search requires a qualified feasible baseline. Known fully measured infeasibility can enter explicitly selected restoration. Limited experimental mode must be explicitly enabled to inspect incomplete/unverified neighborhoods; their partial merit is not a qualified ranking and cannot populate feasible best. The85/35 example retains all unknown coverage/camera/protocol conditions. A full-target preflight cannot silently become an experimental target.
+
+Source and parameter state remain frozen by configuration hash; changing target, constraints, sampling, geometry limits, bounds, locks or engine invalidates checkpoint compatibility. Source baselines with inconsistent anchored settings require an explicit new baseline. No camera/manufacturing envelope is invented.

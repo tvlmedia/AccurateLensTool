@@ -1,0 +1,59 @@
+{
+  "browser": "159.0.8154.59",
+  "build": "20261215-auto9",
+  "pageErrors": [],
+  "responsiveness": {
+    "frameIntervalsMs": [
+      14,
+      17.100000023841858,
+      16.59999990463257,
+      15.5,
+      17.800000071525574,
+      16.799999952316284,
+      16.600000023841858,
+      16.600000023841858,
+      16.699999928474426,
+      16.700000047683716,
+      15.399999976158142,
+      17.600000023841858,
+      17,
+      15.299999952316284,
+      17.600000023841858,
+      17,
+      16.700000047683716,
+      17.600000023841858,
+      15.799999952316284,
+      16.799999952316284
+    ],
+    "maxFrameIntervalMs": 17.800000071525574,
+    "jsHeap": {
+      "usedJSHeapSize": 13060742,
+      "totalJSHeapSize": 16057686
+    },
+    "scope": "Main-page requestAnimationFrame intervals during actual autonomous Worker search; not whole-browser or worker peak memory"
+  },
+  "actualWorkerRun": {
+    "state": "budget_exhausted",
+    "history": 9,
+    "counters": {
+      "cacheHits": 1,
+      "cacheMisses": 8,
+      "compensatorFailures": 0,
+      "elapsedMs": 4641.5,
+      "executedRayAttempts": 163840,
+      "measurementFailures": 0,
+      "opticalEvaluations": 8,
+      "promotions": 0,
+      "proposals": 9,
+      "requestedRayAttempts": 163840,
+      "reservedEvaluations": 0,
+      "reservedRayAttempts": 0,
+      "verificationEvaluations": 0
+    }
+  },
+  "pause": "settled portable checkpoint",
+  "resume": "actual worker resumed",
+  "cancel": "partial results retained",
+  "priorWorkspaces": "all eight tabs operational",
+  "sampling": "actual unchanged Maker worker and shared optical modules"
+}

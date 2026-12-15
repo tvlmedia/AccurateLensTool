@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "automatic-checkpoint/1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "storageVersion",
+    "configurationHash",
+    "data",
+    "manual",
+    "cache",
+    "synthetic",
+    "storageHash"
+  ],
+  "properties": {
+    "storageVersion": {
+      "const": "automatic-checkpoint/1.0.0"
+    },
+    "configurationHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "storageHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "manual": {
+      "type": "string"
+    },
+    "cache": {
+      "type": "array"
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "data": {
+      "type": "object",
+      "required": [
+        "schemaVersion",
+        "version",
+        "build",
+        "runId",
+        "configuration",
+        "algorithm",
+        "history",
+        "counters",
+        "state",
+        "verification"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "version": {
+          "const": "automatic-optimizer/1.0.0"
+        },
+        "state": {
+          "enum": [
+            "created",
+            "validating",
+            "ready",
+            "running",
+            "pausing",
+            "paused",
+            "verifying",
+            "completed",
+            "budget_exhausted",
+            "cancelled",
+            "failed",
+            "blocked"
+          ]
+        }
+      }
+    }
+  }
+}
