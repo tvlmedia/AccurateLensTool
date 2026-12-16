@@ -15901,7 +15901,7 @@
         "cacheHit": false,
         "requestedPrimaryRayAttempts": 0,
         "executedNewPrimaryAttempts": 0,
-        "opticalMs": 172.61099999999988,
+        "opticalMs": 169.52675,
         "profileSampling": {
           "acceptedRays": 0,
           "cachedRayLookups": 0,
@@ -15927,22 +15927,22 @@
           "adaptiveRefinement": false,
           "cachePolicy": "One private context per unit retained for all compatible tasks, then released; exact per-field/refinement component caches",
           "cancelled": false,
-          "contextConstructionMs": 10.62350000000015,
+          "contextConstructionMs": 10.47870899999998,
           "determinism": "Task order canonical; worker timings excluded from numerical comparisons",
-          "elapsedMs": 145.52324999999973,
+          "elapsedMs": 142.16733299999987,
           "estimatedMemoryBytes": 100713296,
           "executedUnits": 1,
           "maximumRayAttempts": 0,
           "memoryEstimateMethod": "Conservative planning allowance 32MiB/worker + 64 bytes/maximum FFT cell + 10KB/measurement; not measured process RSS",
-          "opticalAndContractMs": 26.577499999999418,
-          "planningMs": 2.8910000000000764,
+          "opticalAndContractMs": 26.135290999999597,
+          "planningMs": 2.9126659999997173,
           "scheduledRequestedRayAttempts": 0,
           "workerFailures": [],
-          "workerStartupMs": 106.14258399999972,
+          "workerStartupMs": 103.28158299999996,
           "workers": 1
         }
       },
-      "profileHash": "444d87c4d52ab47d751762f5886f12054ed986536d2dec4701272821f0e46085",
+      "profileHash": "af096ef61d09877db5069381ad9790168571a5cdede4076a900674d2a310fae9",
       "constraints": {
         "required": 8,
         "rows": [
@@ -19350,7 +19350,7 @@
         "cacheHit": false,
         "requestedPrimaryRayAttempts": 0,
         "executedNewPrimaryAttempts": 0,
-        "opticalMs": 235.75970800000005,
+        "opticalMs": 231.16208400000005,
         "profileSampling": {
           "acceptedRays": 0,
           "cachedRayLookups": 0,
@@ -19376,22 +19376,22 @@
           "adaptiveRefinement": false,
           "cachePolicy": "One private context per unit retained for all compatible tasks, then released; exact per-field/refinement component caches",
           "cancelled": false,
-          "contextConstructionMs": 10.943874999999935,
+          "contextConstructionMs": 11.123000000000047,
           "determinism": "Task order canonical; worker timings excluded from numerical comparisons",
-          "elapsedMs": 208.69045800000004,
+          "elapsedMs": 203.84966699999995,
           "estimatedMemoryBytes": 100713296,
           "executedUnits": 1,
           "maximumRayAttempts": 0,
           "memoryEstimateMethod": "Conservative planning allowance 32MiB/worker + 64 bytes/maximum FFT cell + 10KB/measurement; not measured process RSS",
-          "opticalAndContractMs": 26.043041999999787,
-          "planningMs": 3.0607500000000982,
+          "opticalAndContractMs": 25.54758300000003,
+          "planningMs": 2.83133399999997,
           "scheduledRequestedRayAttempts": 0,
           "workerFailures": [],
-          "workerStartupMs": 0.19845900000018446,
+          "workerStartupMs": 0.18720799999982773,
           "workers": 1
         }
       },
-      "profileHash": "1ed8379ce0d9a9454379c91d46df9abe2b4b40e4b9efc0d37082d153579cb2d2",
+      "profileHash": "09c074d6fdb3f7c70f8684f8fc1623ccf9d0fdb9ad23155f7e09a1bbfc286dee",
       "constraints": {
         "required": 8,
         "rows": [
@@ -22799,7 +22799,7 @@
         "cacheHit": false,
         "requestedPrimaryRayAttempts": 0,
         "executedNewPrimaryAttempts": 0,
-        "opticalMs": 197.4546250000003,
+        "opticalMs": 197.21658300000036,
         "profileSampling": {
           "acceptedRays": 0,
           "cachedRayLookups": 0,
@@ -22825,22 +22825,22 @@
           "adaptiveRefinement": false,
           "cachePolicy": "One private context per unit retained for all compatible tasks, then released; exact per-field/refinement component caches",
           "cancelled": false,
-          "contextConstructionMs": 10.890707999999904,
+          "contextConstructionMs": 10.499708999999712,
           "determinism": "Task order canonical; worker timings excluded from numerical comparisons",
-          "elapsedMs": 170.83470800000032,
+          "elapsedMs": 170.40529200000037,
           "estimatedMemoryBytes": 100713296,
           "executedUnits": 1,
           "maximumRayAttempts": 0,
           "memoryEstimateMethod": "Conservative planning allowance 32MiB/worker + 64 bytes/maximum FFT cell + 10KB/measurement; not measured process RSS",
-          "opticalAndContractMs": 25.756042000000434,
-          "planningMs": 2.872457999999824,
+          "opticalAndContractMs": 24.96558300000015,
+          "planningMs": 2.892583000000286,
           "scheduledRequestedRayAttempts": 0,
           "workerFailures": [],
-          "workerStartupMs": 0.20337499999959618,
+          "workerStartupMs": 0.18558299999995143,
           "workers": 1
         }
       },
-      "profileHash": "7734860a728c4fdfb8993662fc80420723eb094af17a9ed59cac17a3a06e5bb5",
+      "profileHash": "6321a7026a3408dc5a93b940a376f74315aa6ca855981c261245b2e05940cced",
       "constraints": {
         "required": 8,
         "rows": [
@@ -26248,7 +26248,7 @@
         "cacheHit": false,
         "requestedPrimaryRayAttempts": 0,
         "executedNewPrimaryAttempts": 0,
-        "opticalMs": 201.42695900000035,
+        "opticalMs": 202.7132500000007,
         "profileSampling": {
           "acceptedRays": 0,
           "cachedRayLookups": 0,
@@ -26274,22 +26274,22 @@
           "adaptiveRefinement": false,
           "cachePolicy": "One private context per unit retained for all compatible tasks, then released; exact per-field/refinement component caches",
           "cancelled": false,
-          "contextConstructionMs": 10.437957999999526,
+          "contextConstructionMs": 9.969665999999961,
           "determinism": "Task order canonical; worker timings excluded from numerical comparisons",
-          "elapsedMs": 173.85483399999976,
+          "elapsedMs": 172.92149999999947,
           "estimatedMemoryBytes": 100713296,
           "executedUnits": 1,
           "maximumRayAttempts": 0,
           "memoryEstimateMethod": "Conservative planning allowance 32MiB/worker + 64 bytes/maximum FFT cell + 10KB/measurement; not measured process RSS",
-          "opticalAndContractMs": 25.29054200000064,
-          "planningMs": 2.879291000000194,
+          "opticalAndContractMs": 26.57704300000023,
+          "planningMs": 2.7315830000006827,
           "scheduledRequestedRayAttempts": 0,
           "workerFailures": [],
-          "workerStartupMs": 0.16516700000011042,
+          "workerStartupMs": 0.1630830000003698,
           "workers": 1
         }
       },
-      "profileHash": "dbea00fbbf1e14d541a2d1b6c1606b308f40d8bc36be58cc17354b5894f9b7dc",
+      "profileHash": "c1451ccf14fb3d303afb3d5b8917a4dc604b69830591fddf5e702a7b8066beb1",
       "constraints": {
         "required": 8,
         "rows": [
@@ -29697,7 +29697,7 @@
         "cacheHit": false,
         "requestedPrimaryRayAttempts": 0,
         "executedNewPrimaryAttempts": 0,
-        "opticalMs": 97.22954200000004,
+        "opticalMs": 104.52774999999929,
         "profileSampling": {
           "acceptedRays": 0,
           "cachedRayLookups": 0,
@@ -29723,22 +29723,22 @@
           "adaptiveRefinement": false,
           "cachePolicy": "One private context per unit retained for all compatible tasks, then released; exact per-field/refinement component caches",
           "cancelled": false,
-          "contextConstructionMs": 11.003832999999759,
+          "contextConstructionMs": 10.66754200000014,
           "determinism": "Task order canonical; worker timings excluded from numerical comparisons",
-          "elapsedMs": 69.88000000000011,
+          "elapsedMs": 77.68995900000027,
           "estimatedMemoryBytes": 100713296,
           "executedUnits": 1,
           "maximumRayAttempts": 0,
           "memoryEstimateMethod": "Conservative planning allowance 32MiB/worker + 64 bytes/maximum FFT cell + 10KB/measurement; not measured process RSS",
-          "opticalAndContractMs": 27.222000000000662,
-          "planningMs": 2.898417000000336,
+          "opticalAndContractMs": 26.239832999999635,
+          "planningMs": 2.672207999999955,
           "scheduledRequestedRayAttempts": 0,
           "workerFailures": [],
-          "workerStartupMs": 0.16583300000002055,
+          "workerStartupMs": 0.16033299999980954,
           "workers": 1
         }
       },
-      "profileHash": "a8067adc7baf018c688998835e412f74d300be77416c45c153c49491f75f0b8b",
+      "profileHash": "2e6a5c9b848c8fab27053f69a0d2b13dc640b1944d9fb26da4561710c40bfd3a",
       "constraints": {
         "required": 8,
         "rows": [
@@ -30261,7 +30261,7 @@
     "executedAttempts": 0,
     "cacheHits": 0
   },
-  "elapsedMs": 892.4220409999998,
+  "elapsedMs": 883.7255419999997,
   "cancelled": false,
   "budgetReason": null,
   "statistics": {
@@ -30308,7 +30308,7 @@
     "Physical errors are never redrawn after failure; all required sample slots remain in denominator."
   ],
   "studyId": "1505b0548f518677528a8e844ee9e96db450c7d0cdfd5edd212c472f8ed201cc",
-  "contentHash": "66ae92d93dfc86b967234efb56b580db7ba7b448fa5338948a1fb622f9ffe93d",
+  "contentHash": "c849c70f70f165f2f5c92c17b689e86bc3e5e95082a5ee5399f046f1cd3656ec",
   "kind": "deterministic-sensitivity",
   "stencils": [
     {

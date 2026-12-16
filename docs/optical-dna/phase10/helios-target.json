@@ -1,8 +1,8 @@
 {
   "capsules": {},
-  "configurationHash": "41d2ab30d8869331302e00348d51b866a836f0702d6ddc499e0a93228e1c72c8",
-  "contentHash": "5cd21d65489a77187b4b3a9669e39833d73172c27d4c02c1f967f5c10b279dbb",
-  "createdAt": "2026-12-16T01:55:25.834Z",
+  "configurationHash": "17def94503473418c91bf9b7746864cebad70c17ee7d3a16cf44ddedaf34e1ba",
+  "contentHash": "e3ea02c3516193a4d291b8a022cb9013917db03d3e860453ca1edef4d00deb34",
+  "createdAt": "2026-12-16T02:05:50.436Z",
   "dependencies": [],
   "description": "",
   "evaluationConfiguration": {
@@ -39,44 +39,44 @@
   ],
   "history": [
     {
-      "at": "2026-12-16T01:55:25.834Z",
+      "at": "2026-12-16T02:05:50.436Z",
       "configurationHash": "068245acd1c96beb716596590331c075fe313232b34e6c47294c09b4227b3c12",
-      "contentHash": "db23aea8938a5c9c19887d0665102c74ece7b5145086b6629155666ffd7828b1",
+      "contentHash": "4c74c54ce8a2170c30cd0a168f128d0e1c77d1b0205bdb14375517c22e968c3e",
       "description": "Added first_order.efl",
       "revision": 0
     },
     {
-      "at": "2026-12-16T01:55:25.834Z",
-      "configurationHash": "724b6cf955303b2d195de571f1d4fef88a2c8ca41cfce275c1d355c7c430599f",
-      "contentHash": "e14c875f07b8129ebefa59506dd4c4a4c3707677c4c324fe2f6b9e5e57b051f7",
+      "at": "2026-12-16T02:05:50.436Z",
+      "configurationHash": "9b27057ee5ba2b2aa73974d4b9d154ec015e4ba36e07ca70d76a20b6bbcbe3ea",
+      "contentHash": "4c8cca5b298d933a80dcf2cde20378d2bd7053364cc5985863bbae8bff897293",
       "description": "Added first_order.f_number.actual",
       "revision": 1
     },
     {
-      "at": "2026-12-16T01:55:25.835Z",
-      "configurationHash": "e999b57d938683014a19131e1cea64867f5ad4b8a20fd665fc29b07b42833d25",
-      "contentHash": "90ae634c16a40a220ea5b129b5fd03296de85e26dbcf87192af40e25efb068e2",
+      "at": "2026-12-16T02:05:50.437Z",
+      "configurationHash": "c482a0084e1d878c16d3eb1c05e6cdc433c95f8851c1faa0f594712cbe1b9cb1",
+      "contentHash": "496a978926b29f75577c95e05c19301bc51c3d48d73b5c56c04313e3e6baadee",
       "description": "Added bokeh.character.anisotropy",
       "revision": 2
     },
     {
-      "at": "2026-12-16T01:55:25.835Z",
-      "configurationHash": "a76660e5a30fc210f173814c451fa6e12100ed0ffb40e0932ea8dd6237fe759a",
-      "contentHash": "748bb56966a8699849ea3487ac6eaeb9f70e0b8f761ff08dcebae23b2dd6f449",
+      "at": "2026-12-16T02:05:50.437Z",
+      "configurationHash": "ac7bc959dc34780ae005f34a72e7cbce62bf276c5628e2a791dd062d32df95ca",
+      "contentHash": "7567314a1045a712308db52d7e60062834e4d293129b9e5f1a940327cec0e7b8",
       "description": "Added bokeh.character.acceptance",
       "revision": 3
     },
     {
-      "at": "2026-12-16T01:55:25.836Z",
-      "configurationHash": "7c6b8fb53d275dd05ef6f2a0a967c01f5bb9a916a97db3c4a4e1b90afed32278",
-      "contentHash": "8f8fa6c98aa4187c048118653bd11eb1399826fac7a00ce3b7d6643330115b83",
+      "at": "2026-12-16T02:05:50.438Z",
+      "configurationHash": "8025f655aba002a61409783f7ee8b96f1127b94f33a7ce6772c54fd4ec94f2dc",
+      "contentHash": "801313a1c0dc2f05c05232df0cb38c00dd2652edbeeb54864a4c3c366880082d",
       "description": "Added explicit hard constraint",
       "revision": 4
     },
     {
-      "at": "2026-12-16T01:55:25.836Z",
-      "configurationHash": "1cb49a4697af8e0e73a1b9f6c4ec816b4285783fe38063f6f2d81b8dd45de992",
-      "contentHash": "1171313010cbb8b1b9f96f13cb278144a5e93f1ac0dd909d034e4500d73212cc",
+      "at": "2026-12-16T02:05:50.438Z",
+      "configurationHash": "75a1c9ad3f22b125bf7309c3ae39bc5d0d6cecb0731576e0c2fbda9bf7083d71",
+      "contentHash": "e779b7a882ce1c35c87bb11cde5dff3a506a3cea5b7242962cd6b67e8a64be49",
       "description": "Added explicit hard constraint",
       "revision": 5
     }
@@ -104,7 +104,7 @@
         "value": 58.60022698590704
       },
       "enabled": true,
-      "id": "f918e4bb63214cfc378a",
+      "id": "c3100a6088175df9fce2",
       "limitations": [
         "Numerical descriptor goal; exact cross-prescription real-ray aperture equivalence is not asserted."
       ],
@@ -120,7 +120,7 @@
       "provenance": {
         "kind": "explicit-numerical-goal-from-actual-qualified-record",
         "sourcePrescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
-        "sourceProfileHash": "d6ffef82aa133763e0d7c5fdaaf977ac103be5621b078ea4db15de5c4db8a52d"
+        "sourceProfileHash": "351db9ac6495a50bcb08b585e5b041607989f42739a064eef5dc281ce4aa3a2d"
       },
       "qualityRequirements": {
         "allowProvisional": false,
@@ -148,7 +148,7 @@
         "value": 2.0264272107035546
       },
       "enabled": true,
-      "id": "091fd23ffba4c39cef2c",
+      "id": "9cb4cd9fd39d832c4046",
       "limitations": [
         "Numerical descriptor goal; exact cross-prescription real-ray aperture equivalence is not asserted."
       ],
@@ -164,7 +164,7 @@
       "provenance": {
         "kind": "explicit-numerical-goal-from-actual-qualified-record",
         "sourcePrescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
-        "sourceProfileHash": "d6ffef82aa133763e0d7c5fdaaf977ac103be5621b078ea4db15de5c4db8a52d"
+        "sourceProfileHash": "351db9ac6495a50bcb08b585e5b041607989f42739a064eef5dc281ce4aa3a2d"
       },
       "qualityRequirements": {
         "allowProvisional": false,
@@ -195,7 +195,7 @@
         "value": 0.2
       },
       "enabled": true,
-      "id": "c666955f2aab76980e26",
+      "id": "eab1e33f24049da3acfd",
       "limitations": [
         "Numerical descriptor goal; exact cross-prescription real-ray aperture equivalence is not asserted."
       ],
@@ -211,7 +211,7 @@
       "provenance": {
         "kind": "explicit-demonstration-aspiration-not-qualified-measured-reference",
         "sourcePrescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
-        "sourceProfileHash": "d6ffef82aa133763e0d7c5fdaaf977ac103be5621b078ea4db15de5c4db8a52d"
+        "sourceProfileHash": "351db9ac6495a50bcb08b585e5b041607989f42739a064eef5dc281ce4aa3a2d"
       },
       "qualityRequirements": {
         "allowProvisional": false,
@@ -242,7 +242,7 @@
         "value": 0.31683349609375
       },
       "enabled": true,
-      "id": "6f4bcced0eb9a78b34d2",
+      "id": "185a43cb64913dc52054",
       "limitations": [
         "Numerical descriptor goal; exact cross-prescription real-ray aperture equivalence is not asserted."
       ],
@@ -258,7 +258,7 @@
       "provenance": {
         "kind": "explicit-numerical-goal-from-actual-qualified-record",
         "sourcePrescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
-        "sourceProfileHash": "d6ffef82aa133763e0d7c5fdaaf977ac103be5621b078ea4db15de5c4db8a52d"
+        "sourceProfileHash": "351db9ac6495a50bcb08b585e5b041607989f42739a064eef5dc281ce4aa3a2d"
       },
       "qualityRequirements": {
         "allowProvisional": false,
@@ -287,7 +287,7 @@
     "name": "ARRI ALEXA Mini LF · Open Gate",
     "width": 36.7
   },
-  "targetId": "dd0b34ce0522eda5d390be63df659fa09a74ede16e9b748544dbbe72473cacdf",
+  "targetId": "be96cf161822aa95e4008cd863cc72c552169931004206e1752589009b7be88b",
   "unsupportedDefinitions": [],
   "version": "dna-targets/1.0.0"
 }

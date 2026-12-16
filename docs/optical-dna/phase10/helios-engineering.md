@@ -2,7 +2,7 @@
 
 Prescription f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b
 
-Target {"targetId":"dd0b34ce0522eda5d390be63df659fa09a74ede16e9b748544dbbe72473cacdf","revision":6,"configurationHash":"41d2ab30d8869331302e00348d51b866a836f0702d6ddc499e0a93228e1c72c8"}
+Target {"targetId":"be96cf161822aa95e4008cd863cc72c552169931004206e1752589009b7be88b","revision":6,"configurationHash":"17def94503473418c91bf9b7746864cebad70c17ee7d3a16cf44ddedaf34e1ba"}
 
 Profile Experimental Spherical Lens Manufacturing (a67c32bd62809e49b38a85dca133a7836c7cfaaa800ae930e74a61336bfd4fa2)
 
@@ -6198,7 +6198,7 @@ Separate fixed-target qualified optical evaluation required; this report is geom
   "candidateWorkers": 2,
   "compensatorBounds": {},
   "compensators": [],
-  "configurationHash": "965ddd9249c516246ba5af8e528ee2723d98157beb77608959ceae5d9a5e112d",
+  "configurationHash": "d7b5d728894dec9d7e25e8a0b2ba0b568d2c27ee44a11cd2625d68e1d6eae57d",
   "correlation": null,
   "correlationSemantics": "Independent errors except explicit deterministic biases",
   "count": 25,
@@ -6210,14 +6210,14 @@ Separate fixed-target qualified optical evaluation required; this report is geom
     }
   },
   "groups": [],
-  "manualConfigurationHash": "04b2791caf6df5a8d055fd44f9e676c7e837b741a0a7c7efc6c621efe002ef64",
+  "manualConfigurationHash": "c6ceab37a25e9276ca35286363f0a8b9602ff54cdb6f542565f2ea06cab7d364",
   "method": "iid-pseudorandom",
   "name": "Explicit provisional tolerance study",
   "profileHash": "ac0d33f34ce2bb71514b330c1d25933d2b37bdc7f628ab5b4f52e3299908fcf4",
   "schemaVersion": "1.0.0",
   "seed": 42,
   "sourceHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
-  "targetHash": "41d2ab30d8869331302e00348d51b866a836f0702d6ddc499e0a93228e1c72c8",
+  "targetHash": "17def94503473418c91bf9b7746864cebad70c17ee7d3a16cf44ddedaf34e1ba",
   "tolerances": [
     {
       "classification": "manufacturing",

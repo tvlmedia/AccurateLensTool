@@ -118,8 +118,3 @@ Real Chrome Worker / Node exact autonomous vector, prescription hash, merit, con
 Manufacturing: 12 profile/analytical/interior-extrema/physical-edge/cement/envelope/catalog/distribution/correlation/unknown-yield validation groups passed.
 Manufacturing tolerance: 9 actual optical distribution/sensitivity/budget/cancellation/unsupported/robust/source/serialization validation groups passed.
 Real Chrome Worker / Node matching tolerance identities/statuses, numerical metrics/quality/constraints/statistics within1e-10; actual cancellation/roundtrip/legacy workspaces passed.
-
-Final bounded-model/report validation rerun:
-Manufacturing: 12 profile/analytical/interior-extrema/physical-edge/cement/envelope/catalog/distribution/correlation/unknown-yield validation groups passed.
-Manufacturing tolerance: 9 actual optical distribution/sensitivity/budget/cancellation/unsupported/robust/source/serialization validation groups passed.
-Real Chrome Worker / Node matching tolerance identities/statuses, numerical metrics/quality/constraints/statistics within1e-10; actual cancellation/roundtrip/legacy workspaces passed.

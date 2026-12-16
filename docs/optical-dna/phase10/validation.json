@@ -243,14 +243,14 @@
           }
         },
         "groups": [],
-        "manualConfigurationHash": "04b2791caf6df5a8d055fd44f9e676c7e837b741a0a7c7efc6c621efe002ef64",
+        "manualConfigurationHash": "c6ceab37a25e9276ca35286363f0a8b9602ff54cdb6f542565f2ea06cab7d364",
         "method": "iid-pseudorandom",
         "name": "Explicit provisional tolerance study",
         "profileHash": "ac0d33f34ce2bb71514b330c1d25933d2b37bdc7f628ab5b4f52e3299908fcf4",
         "schemaVersion": "1.0.0",
         "seed": 42,
         "sourceHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
-        "targetHash": "41d2ab30d8869331302e00348d51b866a836f0702d6ddc499e0a93228e1c72c8",
+        "targetHash": "17def94503473418c91bf9b7746864cebad70c17ee7d3a16cf44ddedaf34e1ba",
         "tolerances": [
           {
             "classification": "manufacturing",
@@ -288,7 +288,7 @@
           }
         ],
         "version": "manufacturing/1.0.0",
-        "configurationHash": "965ddd9249c516246ba5af8e528ee2723d98157beb77608959ceae5d9a5e112d"
+        "configurationHash": "d7b5d728894dec9d7e25e8a0b2ba0b568d2c27ee44a11cd2625d68e1d6eae57d"
       },
       "nominal": {
         "index": 0,
@@ -301,7 +301,7 @@
           "feasible": false,
           "merit": null,
           "diagnostic": 0.09029689993156205,
-          "comparisonKey": "549575fc62282bce3e8f53985fdcc61c858e7f7b924c6c4312aa995160158703",
+          "comparisonKey": "613a062879aa6d8434cbc308201fba91ea8df4b84b534b4f591c7be15609d93c",
           "quality": "incomplete",
           "constraints": "satisfied",
           "violations": [
@@ -325,25 +325,25 @@
           "unknown": [],
           "objectives": [
             {
-              "id": "f918e4bb63214cfc378a",
+              "id": "c3100a6088175df9fce2",
               "qualified": true,
               "contribution": 0,
               "loss": 0
             },
             {
-              "id": "091fd23ffba4c39cef2c",
+              "id": "9cb4cd9fd39d832c4046",
               "qualified": true,
               "contribution": 0,
               "loss": 0
             },
             {
-              "id": "c666955f2aab76980e26",
+              "id": "eab1e33f24049da3acfd",
               "qualified": false,
               "contribution": null,
               "loss": null
             },
             {
-              "id": "6f4bcced0eb9a78b34d2",
+              "id": "185a43cb64913dc52054",
               "qualified": true,
               "contribution": 0,
               "loss": 0
@@ -3042,7 +3042,7 @@
           "cacheHit": false,
           "requestedPrimaryRayAttempts": 20480,
           "executedNewPrimaryAttempts": 20480,
-          "opticalMs": 98.42533300000002,
+          "opticalMs": 99.21925000000005,
           "profileSampling": {
             "acceptedRays": 6488,
             "cachedRayLookups": 4,
@@ -3068,22 +3068,22 @@
             "adaptiveRefinement": false,
             "cachePolicy": "One private context per unit retained for all compatible tasks, then released; exact per-field/refinement component caches",
             "cancelled": false,
-            "contextConstructionMs": 9.950832999999989,
+            "contextConstructionMs": 10.079917000000023,
             "determinism": "Task order canonical; worker timings excluded from numerical comparisons",
-            "elapsedMs": 80.619167,
+            "elapsedMs": 81.23062499999997,
             "estimatedMemoryBytes": 100803296,
             "executedUnits": 1,
             "maximumRayAttempts": 20480,
             "memoryEstimateMethod": "Conservative planning allowance 32MiB/worker + 64 bytes/maximum FFT cell + 10KB/measurement; not measured process RSS",
-            "opticalAndContractMs": 41.359167000000014,
-            "planningMs": 3.184791999999959,
+            "opticalAndContractMs": 42.107417,
+            "planningMs": 3.2017909999999574,
             "scheduledRequestedRayAttempts": 20480,
             "workerFailures": [],
-            "workerStartupMs": 0.23454199999997627,
+            "workerStartupMs": 0.23945800000001327,
             "workers": 1
           }
         },
-        "profileHash": "492e73ea7faf9f3ad3ba40c85d0110e2ce99b0f587700987fc4a86d67127217b",
+        "profileHash": "6296f0975b5fd6490b9137b2d23a581ce15d74ac290e04c8fccd22ff43a61341",
         "constraints": {
           "required": 2,
           "rows": [
@@ -3470,7 +3470,7 @@
         "executedAttempts": 512000,
         "cacheHits": 0
       },
-      "elapsedMs": 2112.659041,
+      "elapsedMs": 2104.420209,
       "engineeringProfileForStatistics": "Geometry Validation Only — conditional optical requirements; provisional physical-edge/supplier profile remains unverified"
     },
     {
@@ -6426,7 +6426,7 @@
           "cacheHit": false,
           "requestedPrimaryRayAttempts": 0,
           "executedNewPrimaryAttempts": 0,
-          "opticalMs": 88.58095800000001,
+          "opticalMs": 88.32133299999987,
           "profileSampling": {
             "acceptedRays": 0,
             "cachedRayLookups": 0,
@@ -6452,22 +6452,22 @@
             "adaptiveRefinement": false,
             "cachePolicy": "One private context per unit retained for all compatible tasks, then released; exact per-field/refinement component caches",
             "cancelled": false,
-            "contextConstructionMs": 9.623000000000047,
+            "contextConstructionMs": 9.85766700000022,
             "determinism": "Task order canonical; worker timings excluded from numerical comparisons",
-            "elapsedMs": 61.86774999999989,
+            "elapsedMs": 61.16979200000014,
             "estimatedMemoryBytes": 100713296,
             "executedUnits": 1,
             "maximumRayAttempts": 0,
             "memoryEstimateMethod": "Conservative planning allowance 32MiB/worker + 64 bytes/maximum FFT cell + 10KB/measurement; not measured process RSS",
-            "opticalAndContractMs": 25.077250000000276,
-            "planningMs": 3.6411659999998847,
+            "opticalAndContractMs": 24.841457999999875,
+            "planningMs": 2.8328340000002754,
             "scheduledRequestedRayAttempts": 0,
             "workerFailures": [],
-            "workerStartupMs": 0.2544590000002245,
+            "workerStartupMs": 0.1835839999998825,
             "workers": 1
           }
         },
-        "profileHash": "cdda8cb6c981a7581bfcfeb20de586944b88d0c9c97f7544615fa2fa34ad3dd7",
+        "profileHash": "867f165cc45a8c0f2f6024afb2a86ef4349530ea2b68ebc2535459ee739457ee",
         "constraints": {
           "required": 8,
           "rows": [
@@ -7050,7 +7050,7 @@
         "executedAttempts": 0,
         "cacheHits": 0
       },
-      "elapsedMs": 4429.228709000001,
+      "elapsedMs": 4386.3042909999995,
       "engineeringProfileForStatistics": "Geometry Validation Only — conditional optical requirements; provisional physical-edge/supplier profile remains unverified"
     },
     {
@@ -10006,7 +10006,7 @@
           "cacheHit": false,
           "requestedPrimaryRayAttempts": 0,
           "executedNewPrimaryAttempts": 0,
-          "opticalMs": 86.56745799999953,
+          "opticalMs": 83.58695799999987,
           "profileSampling": {
             "acceptedRays": 0,
             "cachedRayLookups": 0,
@@ -10032,22 +10032,22 @@
             "adaptiveRefinement": false,
             "cachePolicy": "One private context per unit retained for all compatible tasks, then released; exact per-field/refinement component caches",
             "cancelled": false,
-            "contextConstructionMs": 10.185084000000643,
+            "contextConstructionMs": 9.720208000000639,
             "determinism": "Task order canonical; worker timings excluded from numerical comparisons",
-            "elapsedMs": 60.38212500000009,
+            "elapsedMs": 57.87816700000076,
             "estimatedMemoryBytes": 100713296,
             "executedUnits": 1,
             "maximumRayAttempts": 0,
             "memoryEstimateMethod": "Conservative planning allowance 32MiB/worker + 64 bytes/maximum FFT cell + 10KB/measurement; not measured process RSS",
-            "opticalAndContractMs": 22.001915999999255,
-            "planningMs": 3.191499999998996,
+            "opticalAndContractMs": 20.64220899999782,
+            "planningMs": 2.8977500000000873,
             "scheduledRequestedRayAttempts": 0,
             "workerFailures": [],
-            "workerStartupMs": 0.1882919999989099,
+            "workerStartupMs": 0.18120900000030815,
             "workers": 1
           }
         },
-        "profileHash": "64384312f557ae04bf7c3077880b96a65363903245e242c86a201b434bb122b3",
+        "profileHash": "50625b72f52a9bbcdcf6fa6b775a5ae4068d1b09535fd101c4301485267aa61b",
         "constraints": {
           "required": 8,
           "rows": [
@@ -10630,7 +10630,7 @@
         "executedAttempts": 0,
         "cacheHits": 0
       },
-      "elapsedMs": 4484.296333,
+      "elapsedMs": 4372.101916,
       "engineeringProfileForStatistics": "Geometry Validation Only — conditional optical requirements; provisional physical-edge/supplier profile remains unverified"
     }
   ],
@@ -10722,7 +10722,7 @@
       "reservedEvaluations": 0,
       "cacheHits": 1,
       "cacheMisses": 12,
-      "elapsedMs": 1642.7667079999992,
+      "elapsedMs": 1597.043375000001,
       "compensatorFailures": 0,
       "measurementFailures": 0,
       "promotions": 0
@@ -10739,7 +10739,7 @@
       "reservedEvaluations": 0,
       "cacheHits": 1,
       "cacheMisses": 12,
-      "elapsedMs": 6108.97925,
+      "elapsedMs": 5814.586832999998,
       "compensatorFailures": 0,
       "measurementFailures": 0,
       "promotions": 0
@@ -10757,7 +10757,7 @@
           "feasible": true,
           "merit": 0.04166327669317208,
           "diagnostic": 0.04166327669317208,
-          "comparisonKey": "8d30fe12784f44e6a57a55444f8bfcb4d1ac688f6630f72b4648929d3f79ee71",
+          "comparisonKey": "7238aed53d0d553b5e368fa889bddaa84299e2d8357e04492633f114fff42d9a",
           "quality": "qualified",
           "constraints": "satisfied",
           "violations": [
@@ -10781,25 +10781,25 @@
           "unknown": [],
           "objectives": [
             {
-              "id": "f918e4bb63214cfc378a",
+              "id": "c3100a6088175df9fce2",
               "qualified": true,
               "contribution": 0.04152491770318395,
               "loss": 0.0830498354063679
             },
             {
-              "id": "091fd23ffba4c39cef2c",
+              "id": "9cb4cd9fd39d832c4046",
               "qualified": true,
               "contribution": 0.000138358989988133,
               "loss": 0.000276717979976266
             },
             {
-              "id": "c666955f2aab76980e26",
+              "id": "eab1e33f24049da3acfd",
               "qualified": false,
               "contribution": null,
               "loss": null
             },
             {
-              "id": "6f4bcced0eb9a78b34d2",
+              "id": "185a43cb64913dc52054",
               "qualified": false,
               "contribution": null,
               "loss": null
@@ -10887,6 +10887,7 @@
         },
         "robustness": {
           "qualified": true,
+          "compatible": true,
           "score": 0.04527585446549087,
           "nominalMerit": 0.04166327669317208,
           "meanMerit": 0.042527044842720386,
@@ -10917,7 +10918,7 @@
           "feasible": true,
           "merit": 0.000002413815607558689,
           "diagnostic": 0.000002413815607558689,
-          "comparisonKey": "8d30fe12784f44e6a57a55444f8bfcb4d1ac688f6630f72b4648929d3f79ee71",
+          "comparisonKey": "7238aed53d0d553b5e368fa889bddaa84299e2d8357e04492633f114fff42d9a",
           "quality": "qualified",
           "constraints": "satisfied",
           "violations": [
@@ -10941,25 +10942,25 @@
           "unknown": [],
           "objectives": [
             {
-              "id": "f918e4bb63214cfc378a",
+              "id": "c3100a6088175df9fce2",
               "qualified": true,
               "contribution": 0.0000024054346328726037,
               "loss": 0.0000048108692657452075
             },
             {
-              "id": "091fd23ffba4c39cef2c",
+              "id": "9cb4cd9fd39d832c4046",
               "qualified": true,
               "contribution": 8.380974686085318e-9,
               "loss": 1.6761949372170635e-8
             },
             {
-              "id": "c666955f2aab76980e26",
+              "id": "eab1e33f24049da3acfd",
               "qualified": false,
               "contribution": null,
               "loss": null
             },
             {
-              "id": "6f4bcced0eb9a78b34d2",
+              "id": "185a43cb64913dc52054",
               "qualified": false,
               "contribution": null,
               "loss": null
@@ -11047,6 +11048,7 @@
         },
         "robustness": {
           "qualified": true,
+          "compatible": true,
           "score": 0.00007966417729702734,
           "nominalMerit": 0.000002413815607558689,
           "meanMerit": 0.00004951973089317801,
@@ -11077,7 +11079,7 @@
           "feasible": true,
           "merit": 0.000002413815607558689,
           "diagnostic": 0.000002413815607558689,
-          "comparisonKey": "8d30fe12784f44e6a57a55444f8bfcb4d1ac688f6630f72b4648929d3f79ee71",
+          "comparisonKey": "7238aed53d0d553b5e368fa889bddaa84299e2d8357e04492633f114fff42d9a",
           "quality": "qualified",
           "constraints": "satisfied",
           "violations": [
@@ -11101,25 +11103,25 @@
           "unknown": [],
           "objectives": [
             {
-              "id": "f918e4bb63214cfc378a",
+              "id": "c3100a6088175df9fce2",
               "qualified": true,
               "contribution": 0.0000024054346328726037,
               "loss": 0.0000048108692657452075
             },
             {
-              "id": "091fd23ffba4c39cef2c",
+              "id": "9cb4cd9fd39d832c4046",
               "qualified": true,
               "contribution": 8.380974686085318e-9,
               "loss": 1.6761949372170635e-8
             },
             {
-              "id": "c666955f2aab76980e26",
+              "id": "eab1e33f24049da3acfd",
               "qualified": false,
               "contribution": null,
               "loss": null
             },
             {
-              "id": "6f4bcced0eb9a78b34d2",
+              "id": "185a43cb64913dc52054",
               "qualified": false,
               "contribution": null,
               "loss": null
@@ -11207,6 +11209,7 @@
         },
         "robustness": {
           "qualified": true,
+          "compatible": true,
           "score": 0.00007966417729702734,
           "nominalMerit": 0.000002413815607558689,
           "meanMerit": 0.00004951973089317801,
