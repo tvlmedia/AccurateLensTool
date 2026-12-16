@@ -1,0 +1,745 @@
+{
+  "groups": 7,
+  "stage": "13B",
+  "analyticBokeh": {
+    "momentDiameter": 3.9191834006951285,
+    "anisotropy": 0.38461530252943193
+  },
+  "sfr": {
+    "expectedMTF50": 0.156158854274398,
+    "actualMTF50": 0.1580417106637247,
+    "quality": {
+      "flags": [
+        "camera_system_only;chart_and_sensor_transfer_not_removed"
+      ],
+      "qualified": true,
+      "status": "valid"
+    }
+  },
+  "distortion": {
+    "centerMm": [
+      0,
+      0
+    ],
+    "coefficients": {
+      "k1": 0.030000000000000207,
+      "k2": -0.005000000000000301
+    },
+    "controlPoints": [
+      {
+        "chart": [
+          -3,
+          -2
+        ],
+        "displacementMm": [
+          -0.06322265624999979,
+          -0.04214843749999986
+        ],
+        "fieldRadiusMm": 3.6055512754639896,
+        "id": null,
+        "idealSensorMm": [
+          -3,
+          -2
+        ],
+        "measuredSensorMm": [
+          -3.06322265625,
+          -2.0421484375
+        ]
+      },
+      {
+        "chart": [
+          -2,
+          -2
+        ],
+        "displacementMm": [
+          -0.027499999999999858,
+          -0.027499999999999858
+        ],
+        "fieldRadiusMm": 2.8284271247461903,
+        "id": null,
+        "idealSensorMm": [
+          -2,
+          -2
+        ],
+        "measuredSensorMm": [
+          -2.0275,
+          -2.0275
+        ]
+      },
+      {
+        "chart": [
+          -1,
+          -2
+        ],
+        "displacementMm": [
+          -0.008886718749999911,
+          -0.017773437499999822
+        ],
+        "fieldRadiusMm": 2.23606797749979,
+        "id": null,
+        "idealSensorMm": [
+          -1,
+          -2
+        ],
+        "measuredSensorMm": [
+          -1.00888671875,
+          -2.0177734375
+        ]
+      },
+      {
+        "chart": [
+          0,
+          -2
+        ],
+        "displacementMm": [
+          0,
+          -0.014375000000000249
+        ],
+        "fieldRadiusMm": 2,
+        "id": null,
+        "idealSensorMm": [
+          0,
+          -2
+        ],
+        "measuredSensorMm": [
+          0,
+          -2.0143750000000002
+        ]
+      },
+      {
+        "chart": [
+          1,
+          -2
+        ],
+        "displacementMm": [
+          0.008886718749999911,
+          -0.017773437499999822
+        ],
+        "fieldRadiusMm": 2.23606797749979,
+        "id": null,
+        "idealSensorMm": [
+          1,
+          -2
+        ],
+        "measuredSensorMm": [
+          1.00888671875,
+          -2.0177734375
+        ]
+      },
+      {
+        "chart": [
+          2,
+          -2
+        ],
+        "displacementMm": [
+          0.027499999999999858,
+          -0.027499999999999858
+        ],
+        "fieldRadiusMm": 2.8284271247461903,
+        "id": null,
+        "idealSensorMm": [
+          2,
+          -2
+        ],
+        "measuredSensorMm": [
+          2.0275,
+          -2.0275
+        ]
+      },
+      {
+        "chart": [
+          3,
+          -2
+        ],
+        "displacementMm": [
+          0.06322265624999979,
+          -0.04214843749999986
+        ],
+        "fieldRadiusMm": 3.6055512754639896,
+        "id": null,
+        "idealSensorMm": [
+          3,
+          -2
+        ],
+        "measuredSensorMm": [
+          3.06322265625,
+          -2.0421484375
+        ]
+      },
+      {
+        "chart": [
+          -3,
+          -1
+        ],
+        "displacementMm": [
+          -0.050390625000000355,
+          -0.016796875000000044
+        ],
+        "fieldRadiusMm": 3.1622776601683795,
+        "id": null,
+        "idealSensorMm": [
+          -3,
+          -1
+        ],
+        "measuredSensorMm": [
+          -3.0503906250000004,
+          -1.016796875
+        ]
+      },
+      {
+        "chart": [
+          -2,
+          -1
+        ],
+        "displacementMm": [
+          -0.017773437499999822,
+          -0.008886718749999911
+        ],
+        "fieldRadiusMm": 2.23606797749979,
+        "id": null,
+        "idealSensorMm": [
+          -2,
+          -1
+        ],
+        "measuredSensorMm": [
+          -2.0177734375,
+          -1.00888671875
+        ]
+      },
+      {
+        "chart": [
+          -1,
+          -1
+        ],
+        "displacementMm": [
+          -0.003671874999999991,
+          -0.003671874999999991
+        ],
+        "fieldRadiusMm": 1.4142135623730951,
+        "id": null,
+        "idealSensorMm": [
+          -1,
+          -1
+        ],
+        "measuredSensorMm": [
+          -1.003671875,
+          -1.003671875
+        ]
+      },
+      {
+        "chart": [
+          0,
+          -1
+        ],
+        "displacementMm": [
+          0,
+          -0.0018554687500000888
+        ],
+        "fieldRadiusMm": 1,
+        "id": null,
+        "idealSensorMm": [
+          0,
+          -1
+        ],
+        "measuredSensorMm": [
+          0,
+          -1.00185546875
+        ]
+      },
+      {
+        "chart": [
+          1,
+          -1
+        ],
+        "displacementMm": [
+          0.003671874999999991,
+          -0.003671874999999991
+        ],
+        "fieldRadiusMm": 1.4142135623730951,
+        "id": null,
+        "idealSensorMm": [
+          1,
+          -1
+        ],
+        "measuredSensorMm": [
+          1.003671875,
+          -1.003671875
+        ]
+      },
+      {
+        "chart": [
+          2,
+          -1
+        ],
+        "displacementMm": [
+          0.017773437499999822,
+          -0.008886718749999911
+        ],
+        "fieldRadiusMm": 2.23606797749979,
+        "id": null,
+        "idealSensorMm": [
+          2,
+          -1
+        ],
+        "measuredSensorMm": [
+          2.0177734375,
+          -1.00888671875
+        ]
+      },
+      {
+        "chart": [
+          3,
+          -1
+        ],
+        "displacementMm": [
+          0.050390625000000355,
+          -0.016796875000000044
+        ],
+        "fieldRadiusMm": 3.1622776601683795,
+        "id": null,
+        "idealSensorMm": [
+          3,
+          -1
+        ],
+        "measuredSensorMm": [
+          3.0503906250000004,
+          -1.016796875
+        ]
+      },
+      {
+        "chart": [
+          -3,
+          0
+        ],
+        "displacementMm": [
+          -0.04587890625000046,
+          0
+        ],
+        "fieldRadiusMm": 3,
+        "id": null,
+        "idealSensorMm": [
+          -3,
+          0
+        ],
+        "measuredSensorMm": [
+          -3.0458789062500005,
+          0
+        ]
+      },
+      {
+        "chart": [
+          -2,
+          0
+        ],
+        "displacementMm": [
+          -0.014375000000000249,
+          0
+        ],
+        "fieldRadiusMm": 2,
+        "id": null,
+        "idealSensorMm": [
+          -2,
+          0
+        ],
+        "measuredSensorMm": [
+          -2.0143750000000002,
+          0
+        ]
+      },
+      {
+        "chart": [
+          -1,
+          0
+        ],
+        "displacementMm": [
+          -0.0018554687500000888,
+          0
+        ],
+        "fieldRadiusMm": 1,
+        "id": null,
+        "idealSensorMm": [
+          -1,
+          0
+        ],
+        "measuredSensorMm": [
+          -1.00185546875,
+          0
+        ]
+      },
+      {
+        "chart": [
+          0,
+          0
+        ],
+        "displacementMm": [
+          0,
+          0
+        ],
+        "fieldRadiusMm": 0,
+        "id": null,
+        "idealSensorMm": [
+          0,
+          0
+        ],
+        "measuredSensorMm": [
+          0,
+          0
+        ]
+      },
+      {
+        "chart": [
+          1,
+          0
+        ],
+        "displacementMm": [
+          0.0018554687500000888,
+          0
+        ],
+        "fieldRadiusMm": 1,
+        "id": null,
+        "idealSensorMm": [
+          1,
+          0
+        ],
+        "measuredSensorMm": [
+          1.00185546875,
+          0
+        ]
+      },
+      {
+        "chart": [
+          2,
+          0
+        ],
+        "displacementMm": [
+          0.014375000000000249,
+          0
+        ],
+        "fieldRadiusMm": 2,
+        "id": null,
+        "idealSensorMm": [
+          2,
+          0
+        ],
+        "measuredSensorMm": [
+          2.0143750000000002,
+          0
+        ]
+      },
+      {
+        "chart": [
+          3,
+          0
+        ],
+        "displacementMm": [
+          0.04587890625000046,
+          0
+        ],
+        "fieldRadiusMm": 3,
+        "id": null,
+        "idealSensorMm": [
+          3,
+          0
+        ],
+        "measuredSensorMm": [
+          3.0458789062500005,
+          0
+        ]
+      },
+      {
+        "chart": [
+          -3,
+          1
+        ],
+        "displacementMm": [
+          -0.050390625000000355,
+          0.016796875000000044
+        ],
+        "fieldRadiusMm": 3.1622776601683795,
+        "id": null,
+        "idealSensorMm": [
+          -3,
+          1
+        ],
+        "measuredSensorMm": [
+          -3.0503906250000004,
+          1.016796875
+        ]
+      },
+      {
+        "chart": [
+          -2,
+          1
+        ],
+        "displacementMm": [
+          -0.017773437499999822,
+          0.008886718749999911
+        ],
+        "fieldRadiusMm": 2.23606797749979,
+        "id": null,
+        "idealSensorMm": [
+          -2,
+          1
+        ],
+        "measuredSensorMm": [
+          -2.0177734375,
+          1.00888671875
+        ]
+      },
+      {
+        "chart": [
+          -1,
+          1
+        ],
+        "displacementMm": [
+          -0.003671874999999991,
+          0.003671874999999991
+        ],
+        "fieldRadiusMm": 1.4142135623730951,
+        "id": null,
+        "idealSensorMm": [
+          -1,
+          1
+        ],
+        "measuredSensorMm": [
+          -1.003671875,
+          1.003671875
+        ]
+      },
+      {
+        "chart": [
+          0,
+          1
+        ],
+        "displacementMm": [
+          0,
+          0.0018554687500000888
+        ],
+        "fieldRadiusMm": 1,
+        "id": null,
+        "idealSensorMm": [
+          0,
+          1
+        ],
+        "measuredSensorMm": [
+          0,
+          1.00185546875
+        ]
+      },
+      {
+        "chart": [
+          1,
+          1
+        ],
+        "displacementMm": [
+          0.003671874999999991,
+          0.003671874999999991
+        ],
+        "fieldRadiusMm": 1.4142135623730951,
+        "id": null,
+        "idealSensorMm": [
+          1,
+          1
+        ],
+        "measuredSensorMm": [
+          1.003671875,
+          1.003671875
+        ]
+      },
+      {
+        "chart": [
+          2,
+          1
+        ],
+        "displacementMm": [
+          0.017773437499999822,
+          0.008886718749999911
+        ],
+        "fieldRadiusMm": 2.23606797749979,
+        "id": null,
+        "idealSensorMm": [
+          2,
+          1
+        ],
+        "measuredSensorMm": [
+          2.0177734375,
+          1.00888671875
+        ]
+      },
+      {
+        "chart": [
+          3,
+          1
+        ],
+        "displacementMm": [
+          0.050390625000000355,
+          0.016796875000000044
+        ],
+        "fieldRadiusMm": 3.1622776601683795,
+        "id": null,
+        "idealSensorMm": [
+          3,
+          1
+        ],
+        "measuredSensorMm": [
+          3.0503906250000004,
+          1.016796875
+        ]
+      },
+      {
+        "chart": [
+          -3,
+          2
+        ],
+        "displacementMm": [
+          -0.06322265624999979,
+          0.04214843749999986
+        ],
+        "fieldRadiusMm": 3.6055512754639896,
+        "id": null,
+        "idealSensorMm": [
+          -3,
+          2
+        ],
+        "measuredSensorMm": [
+          -3.06322265625,
+          2.0421484375
+        ]
+      },
+      {
+        "chart": [
+          -2,
+          2
+        ],
+        "displacementMm": [
+          -0.027499999999999858,
+          0.027499999999999858
+        ],
+        "fieldRadiusMm": 2.8284271247461903,
+        "id": null,
+        "idealSensorMm": [
+          -2,
+          2
+        ],
+        "measuredSensorMm": [
+          -2.0275,
+          2.0275
+        ]
+      },
+      {
+        "chart": [
+          -1,
+          2
+        ],
+        "displacementMm": [
+          -0.008886718749999911,
+          0.017773437499999822
+        ],
+        "fieldRadiusMm": 2.23606797749979,
+        "id": null,
+        "idealSensorMm": [
+          -1,
+          2
+        ],
+        "measuredSensorMm": [
+          -1.00888671875,
+          2.0177734375
+        ]
+      },
+      {
+        "chart": [
+          0,
+          2
+        ],
+        "displacementMm": [
+          0,
+          0.014375000000000249
+        ],
+        "fieldRadiusMm": 2,
+        "id": null,
+        "idealSensorMm": [
+          0,
+          2
+        ],
+        "measuredSensorMm": [
+          0,
+          2.0143750000000002
+        ]
+      },
+      {
+        "chart": [
+          1,
+          2
+        ],
+        "displacementMm": [
+          0.008886718749999911,
+          0.017773437499999822
+        ],
+        "fieldRadiusMm": 2.23606797749979,
+        "id": null,
+        "idealSensorMm": [
+          1,
+          2
+        ],
+        "measuredSensorMm": [
+          1.00888671875,
+          2.0177734375
+        ]
+      },
+      {
+        "chart": [
+          2,
+          2
+        ],
+        "displacementMm": [
+          0.027499999999999858,
+          0.027499999999999858
+        ],
+        "fieldRadiusMm": 2.8284271247461903,
+        "id": null,
+        "idealSensorMm": [
+          2,
+          2
+        ],
+        "measuredSensorMm": [
+          2.0275,
+          2.0275
+        ]
+      },
+      {
+        "chart": [
+          3,
+          2
+        ],
+        "displacementMm": [
+          0.06322265624999979,
+          0.04214843749999986
+        ],
+        "fieldRadiusMm": 3.6055512754639896,
+        "id": null,
+        "idealSensorMm": [
+          3,
+          2
+        ],
+        "measuredSensorMm": [
+          3.06322265625,
+          2.0421484375
+        ]
+      }
+    ],
+    "normalizationMm": 4,
+    "pose": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "rmsMm": 1.6449677637255336e-16
+  },
+  "physicalMeasurements": 0,
+  "synthetic": true
+}

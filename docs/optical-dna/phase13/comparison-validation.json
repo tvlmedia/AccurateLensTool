@@ -1,0 +1,326 @@
+{
+  "groups": 4,
+  "stage": "13C",
+  "aperture": {
+    "beforeStrictEquality": false,
+    "reference": 2.0264272107035546,
+    "candidate": 2.0264272107035524,
+    "absoluteDifference": 2.220446049250313e-15,
+    "bound": "64*epsilon*max(1,abs(a),abs(b)); no physical aperture tolerance",
+    "actualDifference1e12Rejected": true
+  },
+  "compared": {
+    "agreement": "agreement-within-declared-uncertainty",
+    "combinedUncertainty": {
+      "components": [
+        {
+          "components": [],
+          "standard": 0.01,
+          "status": "declared",
+          "units": "1"
+        },
+        {
+          "components": [],
+          "standard": 0.005,
+          "status": "declared",
+          "units": "1"
+        }
+      ],
+      "standard": 0.011180339887498949,
+      "status": "declared",
+      "units": "1"
+    },
+    "compatibility": {
+      "checks": [
+        {
+          "compatible": true,
+          "details": {
+            "physical": "bokeh.character.anisotropy",
+            "simulation": "bokeh.character.anisotropy"
+          },
+          "name": "Metric definition"
+        },
+        {
+          "compatible": true,
+          "details": null,
+          "name": "Units"
+        },
+        {
+          "compatible": true,
+          "details": null,
+          "name": "Metric qualification"
+        },
+        {
+          "compatible": true,
+          "details": {
+            "physical": [
+              16,
+              16
+            ],
+            "simulation": [
+              16,
+              16
+            ]
+          },
+          "name": "Sensor dimensions"
+        },
+        {
+          "compatible": true,
+          "details": null,
+          "name": "Response observation scope"
+        },
+        {
+          "compatible": true,
+          "details": null,
+          "name": "Field coordinates"
+        },
+        {
+          "compatible": true,
+          "details": null,
+          "name": "Wavelength/source spectrum"
+        },
+        {
+          "compatible": true,
+          "details": null,
+          "name": "Detector response"
+        },
+        {
+          "compatible": true,
+          "details": null,
+          "name": "Actual source position"
+        },
+        {
+          "compatible": true,
+          "details": null,
+          "name": "Source extent"
+        },
+        {
+          "compatible": true,
+          "details": {
+            "markingIsNotMeasurement": true,
+            "physical": 2,
+            "requestedTolerance": 0,
+            "simulation": 2
+          },
+          "name": "Measured/model-compatible aperture"
+        },
+        {
+          "compatible": true,
+          "details": null,
+          "name": "Actual focus distances"
+        },
+        {
+          "compatible": true,
+          "details": null,
+          "name": "Actual source distances"
+        },
+        {
+          "compatible": true,
+          "details": null,
+          "name": "Distance reference plane"
+        },
+        {
+          "compatible": true,
+          "details": null,
+          "name": "Source/ghost distinction"
+        },
+        {
+          "compatible": true,
+          "details": {
+            "observation": {
+              "kind": "pixel-cell-integration"
+            },
+            "physicalPitch": [
+              0.1,
+              0.1
+            ],
+            "simulationPitch": [
+              0.1,
+              0.1
+            ]
+          },
+          "name": "Observation/sampling model"
+        },
+        {
+          "compatible": true,
+          "details": null,
+          "name": "Processing history"
+        }
+      ],
+      "compatible": true,
+      "contentHash": "d331c0f3f46cf6c665000df5fa1e03f7352a7a27173552fb1b18e6f5a00b124e",
+      "issues": [],
+      "kind": "physical-compatibility",
+      "mode": "physical-coordinate",
+      "physicalEvidence": false,
+      "prescriptionIdentity": {
+        "meaning": "Unknown prescription may still support a character comparison; no manufacturer prescription recovered",
+        "physical": null,
+        "simulation": null
+      },
+      "protocol": "A",
+      "schemaVersion": "1.0.0",
+      "scope": "Exact declared acquisitions/measurement definitions; compatibility does not constitute agreement or physical validation",
+      "version": "physical-optical-dna/1.0.0"
+    },
+    "coverageFactor": 2,
+    "kind": "physical-comparison",
+    "knownLimitations": [
+      "No universal physical accuracy/match percentage",
+      "Compatible conditions do not establish independently verified physical agreement"
+    ],
+    "normalizedResidual": -0.09999999999999981,
+    "physicalMeasurementId": "fixture-measurement",
+    "physicalValidation": "not-established",
+    "physicalValue": 0.2,
+    "scale": 0.1,
+    "schemaVersion": "1.0.0",
+    "signedResidual": -0.009999999999999981,
+    "simulationMeasurementId": "fixture-measurement",
+    "simulationValue": 0.21,
+    "units": "1",
+    "version": "physical-optical-dna/1.0.0",
+    "contentHash": "0ea8a1ab04460d2ff0f449f1605ead03924eac5135ccc79fb425766bd245dad6"
+  },
+  "comparisonFixture": {
+    "physical": {
+      "id": "fixture-measurement",
+      "metricId": "bokeh.character.anisotropy",
+      "definitionVersion": "1.0.0",
+      "units": "1",
+      "value": 0.2,
+      "quality": {
+        "status": "valid"
+      },
+      "uncertainty": {
+        "standard": 0.01,
+        "units": "1"
+      },
+      "conditions": {
+        "responseMode": "sensor-observed",
+        "sensorMm": [
+          16,
+          16
+        ],
+        "fieldSensorMm": [
+          2,
+          0
+        ],
+        "wavelengthsNm": [
+          550
+        ],
+        "sourceSpectrum": {
+          "type": "monochromatic",
+          "wavelengthNm": 550
+        },
+        "detectorResponse": {
+          "type": "monochrome550"
+        },
+        "sourceDimensionsMm": [
+          0,
+          0
+        ],
+        "measuredFNumber": 2,
+        "apertureEvidence": "synthetic calibrated aperture",
+        "focusDistanceMm": 800,
+        "sourceDistanceMm": 10000,
+        "sourcePositionMm": [
+          0,
+          0,
+          10000
+        ],
+        "distanceReference": "sensor-plane",
+        "pixelPitchMm": [
+          0.1,
+          0.1
+        ],
+        "observationModel": {
+          "kind": "pixel-cell-integration"
+        },
+        "processingKnown": true
+      },
+      "provenance": {
+        "kind": "synthetic",
+        "source": "Deterministic analytic image fixture; not a physical lens measurement"
+      }
+    },
+    "simulation": {
+      "id": "fixture-measurement",
+      "metricId": "bokeh.character.anisotropy",
+      "definitionVersion": "1.0.0",
+      "units": "1",
+      "value": 0.21,
+      "quality": {
+        "status": "valid"
+      },
+      "uncertainty": {
+        "standard": 0.005,
+        "units": "1"
+      },
+      "conditions": {
+        "responseMode": "sensor-observed",
+        "sensorMm": [
+          16,
+          16
+        ],
+        "fieldSensorMm": [
+          2,
+          0
+        ],
+        "wavelengthsNm": [
+          550
+        ],
+        "sourceSpectrum": {
+          "type": "monochromatic",
+          "wavelengthNm": 550
+        },
+        "detectorResponse": {
+          "type": "monochrome550"
+        },
+        "sourceDimensionsMm": [
+          0,
+          0
+        ],
+        "measuredFNumber": 2,
+        "apertureEvidence": "synthetic calibrated aperture",
+        "focusDistanceMm": 800,
+        "sourceDistanceMm": 10000,
+        "sourcePositionMm": [
+          0,
+          0,
+          10000
+        ],
+        "distanceReference": "sensor-plane",
+        "pixelPitchMm": [
+          0.1,
+          0.1
+        ],
+        "observationModel": {
+          "kind": "pixel-cell-integration"
+        },
+        "processingKnown": true
+      },
+      "provenance": {
+        "kind": "synthetic",
+        "source": "Deterministic analytic image fixture; not a physical lens measurement"
+      }
+    },
+    "options": {
+      "protocol": "A",
+      "scale": 0.1,
+      "metricId": "bokeh.character.anisotropy",
+      "observation": {
+        "kind": "pixel-cell-integration"
+      }
+    }
+  },
+  "calibration": {
+    "baseline": 0.5775000000000003,
+    "selected": 0,
+    "heldOutImproved": true,
+    "evaluations": 12,
+    "runtimeMs": 21.071208000000013,
+    "physicalEvidence": false
+  },
+  "physicalMeasurements": 0
+}

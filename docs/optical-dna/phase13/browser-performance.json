@@ -1,0 +1,25 @@
+{
+  "coldTwoWorkersStartupMs": 192.80000007152557,
+  "serialTwoImagesMs": 517.1000000238419,
+  "twoWorkersTwoImagesMs": 270.09999990463257,
+  "profileIds": [
+    "79a175bba554b35b939ebee721bcd413e6ad778254cf82bc2f26a9aeb3199a8c",
+    "79a175bba554b35b939ebee721bcd413e6ad778254cf82bc2f26a9aeb3199a8c",
+    "79a175bba554b35b939ebee721bcd413e6ad778254cf82bc2f26a9aeb3199a8c",
+    "79a175bba554b35b939ebee721bcd413e6ad778254cf82bc2f26a9aeb3199a8c"
+  ],
+  "workers": 2,
+  "fixture": "Two identical256x192 analytic images; full pipeline+descriptors/profile, independent workers, no optical ray tracing",
+  "interpretation": "Measured local small-workload wall times only; no large-family/large-image throughput extrapolation",
+  "mainRendererHeap": [
+    {
+      "name": "JSHeapUsedSize",
+      "value": 6306044
+    },
+    {
+      "name": "JSHeapTotalSize",
+      "value": 9699328
+    }
+  ],
+  "memoryScope": "Main renderer heap only; worker and whole-process peak memory not measured"
+}

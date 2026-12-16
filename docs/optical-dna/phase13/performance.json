@@ -1,0 +1,51 @@
+{
+  "fixture": "Measured software timings on synthetic images; no actual lens measurement",
+  "times": {
+    "largeFloatTIFFDecodeAndSHA256Ms": 43.359958000000006,
+    "largeLinearBufferProcessingMs": 193.46200000000002,
+    "largeIlluminationExtractionMs": 16.690916000000016,
+    "bokehDetectionMs": 1.9746250000000032,
+    "bokehDescriptorsAndResponseMapMs": 51.71275000000003,
+    "ghostDetectionAndExtractionMs": 46.74599999999998,
+    "slantedEdgeSFRMs": 2.6678750000000377,
+    "distortionFitMs": 0.631040999999982,
+    "physicalProfileGenerationMs": 67.86149999999998,
+    "profileSerializationMs": 12.334333000000015,
+    "profileImportMs": 10.449416999999926,
+    "projectSerializationMs": 13.920124999999985,
+    "structuredSimulationComparisonMs": 0.49824999999998454
+  },
+  "counts": {
+    "largePixels": 4194304,
+    "largeInputBytes": 16777350,
+    "decodedFloatBytes": 16777216,
+    "linearWorkingBytes": 25165824,
+    "detectedRegions": 1,
+    "profileBytes": 532646,
+    "responseMapPixels": 16384
+  },
+  "memoryBefore": {
+    "rss": 64978944,
+    "heapTotal": 13877248,
+    "heapUsed": 9639712,
+    "external": 1848566,
+    "arrayBuffers": 30975
+  },
+  "memoryAfter": {
+    "rss": 267239424,
+    "heapTotal": 95797248,
+    "heapUsed": 59306400,
+    "external": 78570543,
+    "arrayBuffers": 76675425
+  },
+  "memoryInterpretation": "Whole Node process snapshots; not peak RSS or a guarantee for32Mpixel images",
+  "calibrationEvaluation": {
+    "baseline": 0.5775000000000003,
+    "selected": 0,
+    "heldOutImproved": true,
+    "evaluations": 12,
+    "runtimeMs": 21.071208000000013,
+    "physicalEvidence": false
+  },
+  "workerPolicy": "Production analysis is isolated in one worker; multi-worker throughput measured separately in real Chrome. No nested ray tracing or unrestricted parallel allocations."
+}

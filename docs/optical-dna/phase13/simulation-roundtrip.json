@@ -1,0 +1,283 @@
+{
+  "type": "SIMULATION IMAGE EXTRACTION ROUND-TRIP — NOT PHYSICAL VALIDATION",
+  "prescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+  "rays": 16384,
+  "mapPitchMm": [
+    0.28671875,
+    0.19953125
+  ],
+  "originalDirectSensorMoments": {
+    "centroidMm": [
+      -0.0002746972194991497,
+      -0.00029050306293739873
+    ],
+    "covarianceMm2": [
+      [
+        0.28449829263884424,
+        0.00015971204210413052
+      ],
+      [
+        0.00015971204210413052,
+        0.2848996266345718
+      ]
+    ],
+    "eigenvaluesMm2": [
+      0.2849554263605236,
+      0.28444249291289236
+    ],
+    "majorMm": 2.135248655723351,
+    "minorMm": 2.1333260150774604,
+    "equivalentMomentDiameterMm": 2.134287118902656,
+    "aspectRatio": 1.0009012408944071,
+    "orientation": {
+      "defined": false,
+      "angleDeg": null,
+      "eigenGap": 0.0009008347769971404,
+      "threshold": 0.05,
+      "confidenceKind": "deterministic eigengap identifiability, not a statistical confidence interval"
+    }
+  },
+  "originalRasterMoments": {
+    "centroidMm": [
+      -0.0004150760892044591,
+      -0.0003163669343719576
+    ],
+    "covarianceMm2": [
+      [
+        0.2952270430305083,
+        0.00009254893587469634
+      ],
+      [
+        0.00009254893587469634,
+        0.28678130006282315
+      ]
+    ],
+    "eigenvaluesMm2": [
+      0.29522805706530636,
+      0.286780286028025
+    ],
+    "majorMm": 2.1733957101836983,
+    "minorMm": 2.1420748297966625,
+    "equivalentMomentDiameterMm": 2.15767843896456,
+    "aspectRatio": 1.0146217489470286,
+    "orientation": {
+      "defined": false,
+      "angleDeg": null,
+      "eigenGap": 0.014514862437163762,
+      "threshold": 0.05,
+      "confidenceKind": "deterministic eigengap identifiability, not a statistical confidence interval"
+    }
+  },
+  "extractedMoment": {
+    "acquisition": {
+      "linearProcessing": {
+        "background": 0,
+        "calibration": {
+          "blackLevel": 0,
+          "contentHash": "812668b44eca9ffba3b9f2963c3476d737656551b8f810fed941c9800fe2ca70",
+          "darkId": null,
+          "exposureScale": 1,
+          "exposureSeconds": null,
+          "flatId": null,
+          "flatKind": null,
+          "kind": "radiometric-calibration",
+          "linearity": "measured-linear",
+          "noiseStandard": null,
+          "provenance": {
+            "kind": "simulation-generated",
+            "source": "Existing LLE native Helios response map exported to TIFFfloat and reimported; not independent physical evidence"
+          },
+          "reference": null,
+          "response": "relative-linear",
+          "saturationLevel": 0.004008891526609659,
+          "schemaVersion": "1.0.0",
+          "sourceStability": null,
+          "uncertainty": {
+            "components": [],
+            "standard": null,
+            "status": "unknown",
+            "units": null
+          },
+          "version": "physical-optical-dna/1.0.0"
+        },
+        "calibrationId": "812668b44eca9ffba3b9f2963c3476d737656551b8f810fed941c9800fe2ca70",
+        "channel": "luminance",
+        "contentHash": "c31d6312b6cce51fe0422a347c57da9dbe3580f1e703479ed2152962a89b95de",
+        "encoding": {
+          "history": [],
+          "primaries": "rec709",
+          "provenance": {
+            "kind": "simulation-generated",
+            "source": "Existing LLE native Helios response map exported to TIFFfloat and reimported; not independent physical evidence"
+          },
+          "transfer": "linear"
+        },
+        "exposureScale": 1,
+        "historyUnsafe": false,
+        "imageId": "cd029fc185b08e6ac45c668f778e2c3e5bc73379f1f6ad5a59b88ee1e4898548",
+        "kind": "linear-buffer",
+        "knownEncoding": true,
+        "negativeCount": 0,
+        "originalPixelHash": "914fcbb0eacc8844d4f086da0cfd8be0e5cf317caefc11b8ebad00dda21cfc64",
+        "processing": [
+          "explicit transfer decoding",
+          "explicit black level subtraction",
+          "optional identified dark/independent-sensor flat",
+          "explicit exposure normalization",
+          "explicit constant background; negatives retained until descriptor weighting"
+        ],
+        "provenance": {
+          "kind": "simulation-generated",
+          "source": "Existing LLE native Helios response map exported to TIFFfloat and reimported; not independent physical evidence"
+        },
+        "quantitative": true,
+        "saturationCount": 0,
+        "schemaVersion": "1.0.0",
+        "spatialId": "f4506176e5d4c905f6fad1482f93144c5dd2a8324265e6a032018bb38d84aa6b",
+        "units": "relative-linear sample units",
+        "version": "physical-optical-dna/1.0.0",
+        "warning": "No automatic sharpening, denoising, contrast, white balance or lens-flat correction"
+      },
+      "spatialCalibration": {
+        "activePixels": [
+          128,
+          128
+        ],
+        "centerPixels": [
+          64,
+          64
+        ],
+        "contentHash": "f4506176e5d4c905f6fad1482f93144c5dd2a8324265e6a032018bb38d84aa6b",
+        "coordinateConvention": "Input pixel centers x+.5,y+.5 from upper-left; physical response maps use +Y up, row0 at ymin",
+        "crop": [
+          0,
+          0,
+          128,
+          128
+        ],
+        "imagePixels": [
+          128,
+          128
+        ],
+        "kind": "spatial-calibration",
+        "opticalCenterMm": [
+          0,
+          0
+        ],
+        "pitchMm": [
+          0.28671875,
+          0.19953125
+        ],
+        "provenance": {
+          "kind": "simulation-generated",
+          "source": "Existing LLE native Helios response map exported to TIFFfloat and reimported; not independent physical evidence"
+        },
+        "rotationDeg": 0,
+        "schemaVersion": "1.0.0",
+        "sensorMm": [
+          36.7,
+          25.54
+        ],
+        "uncertainty": {
+          "components": [],
+          "standard": null,
+          "status": "unknown",
+          "units": null
+        },
+        "version": "physical-optical-dna/1.0.0"
+      }
+    },
+    "conditions": {
+      "fieldSensorMm": [
+        0,
+        0
+      ],
+      "pixelPitchMm": [
+        0.28671875,
+        0.19953125
+      ],
+      "processingKnown": true,
+      "radiometry": "relative-linear",
+      "responseMode": "sensor-observed",
+      "sensorMm": [
+        36.7,
+        25.54
+      ]
+    },
+    "definitionVersion": "1.0.0",
+    "field": {
+      "opticalCenterMm": [
+        0,
+        0
+      ],
+      "sensorMm": [
+        0,
+        0
+      ]
+    },
+    "imageId": "cd029fc185b08e6ac45c668f778e2c3e5bc73379f1f6ad5a59b88ee1e4898548",
+    "metricId": "bokeh.character.moments",
+    "observation": "pixel-center weighted camera image; not continuous optical ray intersections",
+    "provenance": {
+      "kind": "simulation-generated",
+      "source": "Existing LLE native Helios response map exported to TIFFfloat and reimported; not independent physical evidence"
+    },
+    "quality": {
+      "flags": [
+        "image_extraction_only;physical_model_validation_separate"
+      ],
+      "qualified": true,
+      "status": "valid"
+    },
+    "regionId": "fc6b983f366a670646b4",
+    "sourceId": "simulated-center",
+    "uncertainty": {
+      "components": [],
+      "standard": null,
+      "status": "unknown",
+      "units": null
+    },
+    "units": "mm, mm², ratio",
+    "value": {
+      "aspectRatio": 1.0146217511170335,
+      "centroidMm": [
+        -0.0004150750269255693,
+        -0.00031636638851345947
+      ],
+      "covarianceMm2": [
+        [
+          0.2952270433215218,
+          0.00009254920239311694
+        ],
+        [
+          0.00009254920239311694,
+          0.2867812991300392
+        ]
+      ],
+      "equivalentMomentDiameterMm": 2.157678437741452,
+      "majorMm": 2.173395711275837,
+      "minorMm": 2.1420748262917364
+    }
+  },
+  "differenceFromRaster": 1.2231078372337834e-9,
+  "format": "Uncompressed32float TIFF",
+  "precision": "Float32 pixel quantization; compare against original raster separately from continuous ray moments",
+  "samplingSensitivity": [
+    {
+      "resolution": 64,
+      "diameterMm": 2.224985538545542,
+      "energy": 0.10849436709180221
+    },
+    {
+      "resolution": 128,
+      "diameterMm": 2.1576784389645605,
+      "energy": 0.10849436709180199
+    },
+    {
+      "resolution": 256,
+      "diameterMm": 2.1716909237065263,
+      "energy": 0.10849436709180199
+    }
+  ],
+  "physicalMeasurementsAdded": 0
+}

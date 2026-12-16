@@ -1,0 +1,232 @@
+{
+  "cameraTemplate": {
+    "acquisition": "unknown",
+    "activePixels": [
+      4448,
+      3096
+    ],
+    "blackLevel": null,
+    "calibration": {
+      "status": "uncalibrated"
+    },
+    "colorProcessing": [],
+    "contentHash": "47f0e0923ee5a2df82ac3c206012d58e22b957a848a3e3482bd8d64e2ec14520",
+    "coverGlass": null,
+    "crop": null,
+    "id": "c3d16f6fd4fd3cdfabf3299c9ddc20a48010225236dcd63e7103da22422dd6c0",
+    "kind": "camera",
+    "knownLimitations": [
+      "Image extraction validation is not physical lens validation.",
+      "Camera-system SFR is not isolated optical MTF.",
+      "No proprietary RAW, sensor spectral response, coating or physical prototype is inferred.",
+      "Absolute transmission/T-stop requires independent radiometric calibration.",
+      "Scatter and veiling glare have no qualified simulated equivalent.",
+      "Original Helios approximate glass, unknown actual coatings/mechanics and OMIT35/85 feasibility limits remain."
+    ],
+    "manufacturer": "ARRI",
+    "model": "ARRI ALEXA Mini LF · Open Gate",
+    "pixelAspectRatio": 1,
+    "pixelPitchMm": null,
+    "provenance": {
+      "documents": [
+        "https://www.arri.com/en/camera-systems/cameras/alexa-mini-lf"
+      ],
+      "kind": "published-specification",
+      "source": "ARRI camera specification; editable experimental preset, not sensor calibration"
+    },
+    "recordingFormat": "LF Open Gate",
+    "recordingPixels": [
+      4448,
+      3096
+    ],
+    "reflectivity": null,
+    "saturationLevel": null,
+    "schemaVersion": "1.0.0",
+    "sensorMm": [
+      36.7,
+      25.54
+    ],
+    "spectralResponse": null,
+    "version": "physical-optical-dna/1.0.0"
+  },
+  "checklist": [
+    "Register actual physical sample and serial",
+    "Document camera/export/crop/processing",
+    "Measure geometry and uncertainties",
+    "Acquire calibration/optimization/held-out sessions separately",
+    "Preserve original RAW hashes and conversion logs",
+    "No physical/model validation until actual measurements exist"
+  ],
+  "compatibleSimulation": {
+    "focusDistanceMm": 800,
+    "prescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+    "protocol": "A",
+    "requirements": [
+      "Actual aperture evidence",
+      "Measured wavelength/SPD/detector assumptions",
+      "Explicit pixel-cell integration and pitch/crop",
+      "No simulated scatter or veiling glare",
+      "Approximate original glasses and unknown actual coatings/mechanics retained"
+    ],
+    "sensorMm": [
+      36.7,
+      25.54
+    ],
+    "sourceDiameterMm": 5,
+    "sourceDistanceMm": 10000
+  },
+  "equipment": [
+    "Rigid camera and lens support",
+    "Measured active crop and linear export tool",
+    "Tape/laser distance tools with uncertainty",
+    "Stable finite point lights and controllable array",
+    "Flat measured slanted-edge/grid chart",
+    "Uniform target/source and independent uniformity check",
+    "Dark/reference frames and exposure bracketing",
+    "Optional calibrated photometer/spectrometer/reference lens/pupil metrology"
+  ],
+  "fileNaming": "sampleSerial_sessionId_protocol_field_apertureMark_focusMeasured_sourceMeasured_exposure_repeat_partition.ext",
+  "folders": [
+    "sample_identity/",
+    "camera_and_crop/",
+    "calibration/darks/",
+    "calibration/source_uniformity/",
+    "raw/",
+    "linear_exports/",
+    "metadata/",
+    "bokeh/",
+    "sfr/",
+    "distortion/",
+    "illumination/",
+    "flare/",
+    "spectra/",
+    "verification_holdout/",
+    "reports/"
+  ],
+  "kind": "validation-preparation",
+  "knownLimitations": [
+    "Image extraction validation is not physical lens validation.",
+    "Camera-system SFR is not isolated optical MTF.",
+    "No proprietary RAW, sensor spectral response, coating or physical prototype is inferred.",
+    "Absolute transmission/T-stop requires independent radiometric calibration.",
+    "Scatter and veiling glare have no qualified simulated equivalent.",
+    "Original Helios approximate glass, unknown actual coatings/mechanics and OMIT35/85 feasibility limits remain."
+  ],
+  "model": "Physical Helios approximately58mm",
+  "name": "Helios58 physical validation preparation",
+  "physicalSample": null,
+  "prescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+  "prototype": null,
+  "prototypeDesign": null,
+  "recipes": {
+    "bokeh": {
+      "alternatives": [
+        "Single-source horizontal/vertical/diagonal sweeps",
+        "3x3 or smaller measured arrays",
+        "Foreground/background and aperture/focus repeats"
+      ],
+      "approvedLaboratoryStandard": false,
+      "columns": 9,
+      "diameterMm": 5,
+      "distanceMm": 10000,
+      "focusDistanceMm": 800,
+      "instructions": [
+        "Measure actual source diameter and spacing; LEDs are finite emitters, not ideal point sources",
+        "Avoid saturation; capture dark/reference frames and repeats",
+        "Record actual aperture/pupil evidence, measured focus and source distances",
+        "Fix optical center and track source identity across captures"
+      ],
+      "physicalArrayAreaM2": 22.017457,
+      "physicalArrayAreaMm": [
+        5621,
+        3917
+      ],
+      "rows": 7,
+      "sensorMm": [
+        36.7,
+        25.54
+      ],
+      "spacingMm": [
+        702,
+        652
+      ]
+    },
+    "flare": {
+      "directions": [
+        "on-axis",
+        "horizontal",
+        "vertical",
+        "diagonal",
+        "off-field"
+      ],
+      "instructions": [
+        "Dark controlled room, stable measured source",
+        "Record angular extent/distance/SPD, not CCT alone",
+        "Exposure brackets with fixed camera/scene/source",
+        "Reference without flare source and dark target contrast captures"
+      ],
+      "protocols": [
+        "F1 physical angle",
+        "F2 measured equivalent field",
+        "F3 fixed finite geometry"
+      ]
+    },
+    "illumination": {
+      "instructions": [
+        "Independent source uniformity measurement",
+        "Stable exposure/dark frames/repeated apertures",
+        "Avoid lens correction/shading removal",
+        "Independent sensor correction only when identified"
+      ]
+    },
+    "sharpness": {
+      "chart": "known flat slanted-edge chart, finite contrast",
+      "fields": [
+        "center",
+        "horizontal/vertical intermediate",
+        "diagonal",
+        "corners"
+      ],
+      "instructions": [
+        "Rigid camera, chart pose/alignment measured",
+        "Aperture sweep, focus bracket and repeats",
+        "Linear or minimally processed export with exact processing history",
+        "Result is camera-system SFR; no isolated lens MTF claim"
+      ]
+    }
+  },
+  "schemaVersion": "1.0.0",
+  "sessionTemplate": {
+    "calibrations": [],
+    "cameraId": "PENDING_ACTUAL_CAMERA_AND_CROP",
+    "conditions": {
+      "apertureMarking": "widest marked setting; NOT measured F/T",
+      "distanceReference": "measure from stated reference plane; principal plane uncertainty retained",
+      "entrancePupilMm": null,
+      "focusDistanceMm": 800,
+      "focusMarking": "record actual marking",
+      "measuredFNumber": null,
+      "protocol": "A",
+      "sourceDistanceMm": 10000
+    },
+    "date": "PENDING_CAPTURE_DATE",
+    "exposure": {
+      "iso": null,
+      "normalization": null,
+      "seconds": null
+    },
+    "images": [],
+    "measurements": [],
+    "operator": "PENDING_OPERATOR",
+    "partition": "unassigned",
+    "physicalLensId": "PENDING_ACTUAL_SAMPLE_REGISTRATION",
+    "provenance": {
+      "kind": "user-assumption",
+      "source": "Editable acquisition plan only; actual distances/source dimensions/calibration/sample identity required"
+    },
+    "setupId": "PENDING_MEASURED_SETUP"
+  },
+  "status": "PHYSICAL VALIDATION PENDING",
+  "version": "physical-optical-dna/1.0.0",
+  "contentHash": "e6eca89ac2616d26a0b648f007f38635a4a2bea326e16f80a37c9b227aa60435"
+}

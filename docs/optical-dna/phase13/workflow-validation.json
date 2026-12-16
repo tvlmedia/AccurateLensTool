@@ -1,0 +1,12 @@
+{
+  "groups": 4,
+  "stage": "13D",
+  "physicalEvidence": false,
+  "profileId": "79a175bba554b35b939ebee721bcd413e6ad778254cf82bc2f26a9aeb3199a8c",
+  "rawPixelHashUnchanged": "365a290d85c4d9ade7f7b6d57ed3708aba4bffad4fa83dcabb88885b581cddec",
+  "largeBokehArrayMeters": [
+    5.621,
+    3.917
+  ],
+  "largeBokehAreaM2": 22.017457
+}

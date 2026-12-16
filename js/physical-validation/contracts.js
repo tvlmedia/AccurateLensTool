@@ -1,0 +1,14 @@
+'use strict';
+const D=require('../optical-dna/data');
+const version='physical-optical-dna/1.0.0',build='20261216-physical13';
+function known(v,keys,label){if(!v||typeof v!=='object'||Array.isArray(v))throw Error(label+' must be an object');for(const k of Object.keys(v))if(!keys.includes(k))throw Error('Unknown '+label+' key '+k);}
+function seal(body){D.jsonSafe(body);const value=D.clone(body);return D.freeze({...value,contentHash:D.hash(value)});}
+function check(v,label='record'){const {contentHash,...body}=v;if(contentHash!==D.hash(body))throw Error(label+' integrity mismatch');if(v.version!==version||v.schemaVersion!=='1.0.0')throw Error('Unsupported '+label+' schema/version');return true;}
+function record(kind,body){return seal({schemaVersion:'1.0.0',version,kind,...body});}
+function evidence(p){known(p,['kind','source','documents','notes'],'provenance');if(!['physical','synthetic','simulation-generated','published-specification','user-assumption','unknown'].includes(p.kind)||typeof p.source!=='string'||!p.source.trim())throw Error('Explicit physical/synthetic/simulation provenance required');if(p.kind==='physical'&&(!Array.isArray(p.documents)||!p.documents.length))throw Error('Physical evidence needs raw/acquisition document references');return p;}
+function positive(v,label){if(!Number.isFinite(v)||v<=0)throw Error('Positive '+label+' required');return v;}
+function uncertainty(v=null){if(v===null)return {standard:null,units:null,status:'unknown',components:[]};known(v,['standard','units','components','status','coverageFactor'],'uncertainty');if(v.standard!==null&&(!Number.isFinite(v.standard)||v.standard<0||typeof v.units!=='string'||!v.units)||v.standard===null&&v.units!==null&&typeof v.units!=='string')throw Error('Explicit nonnegative standard uncertainty/units required');return {...D.clone(v),status:v.standard===null?'unknown':'declared',components:v.components||[]};}
+const qualityStates=['valid','provisional','uncalibrated','saturated','insufficient_signal','insufficient_spatial_resolution','clipped','overlapping_features','unsupported','missing_calibration','incompatible_acquisition','excessive_uncertainty'];
+function quality(status,flags=[]){if(!qualityStates.includes(status))throw Error('Unknown physical measurement quality');return {status,flags,qualified:status==='valid'};}
+const limitations=['Image extraction validation is not physical lens validation.','Camera-system SFR is not isolated optical MTF.','No proprietary RAW, sensor spectral response, coating or physical prototype is inferred.','Absolute transmission/T-stop requires independent radiometric calibration.','Scatter and veiling glare have no qualified simulated equivalent.','Original Helios approximate glass, unknown actual coatings/mechanics and OMIT35/85 feasibility limits remain.'];
+module.exports={D,version,build,known,seal,check,record,evidence,positive,uncertainty,quality,qualityStates,limitations};

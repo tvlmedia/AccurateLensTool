@@ -1,6 +1,6 @@
 # Optical DNA roadmap and approval gates
 
-Phases0–12 have implementations with the scientific limitations documented in each delivery. Phase12 adds the Lens Family Manager and bounded coordinated optimization; it does not establish a production-ready matched lens family. Phase13 physical validation remains unimplemented and requires separate approval. See [Phase12 delivery](PHASE_12_IMPLEMENTATION.md). Historical acceptance plans below remain for context.
+Phases0–13 have software implementations with the scientific limitations documented in each delivery. Phase13 adds physical-image extraction, calibration metadata, comparison and validation preparation. Actual physical lens validation remains pending; no production-ready matched family is established. See [Phase13 delivery](PHASE_13_IMPLEMENTATION.md). No further software phase is started. Historical acceptance plans below remain for context.
 
 | Phase | Intended result | Exit gate / dependency |
 |---|---|---|

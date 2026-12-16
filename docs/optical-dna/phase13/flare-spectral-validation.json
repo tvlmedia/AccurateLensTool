@@ -1,0 +1,81 @@
+{
+  "groups": 4,
+  "stage": "13B",
+  "physicalMeasurements": 0,
+  "relativeGhostRatio": 0.09999999996812575,
+  "hdrRelativePerSecond": 0.20000000298023224,
+  "glare": {
+    "contrastWith": 0.6666666666666667,
+    "contrastWithout": 0.8181818181818181,
+    "darkIncrement": 0.1,
+    "relativeContrastLoss": 0.185185185185185
+  },
+  "spectrum": {
+    "calibration": {
+      "certificate": "synthetic-only",
+      "reference": true,
+      "wavelength": true
+    },
+    "id": "ca5737108eb67027d1fcfbd01db5934b2206fc25343790de7bad620bf23be76a",
+    "instrumentId": "synthetic-instrument",
+    "kind": "physical-spectrum",
+    "knownLimitations": [
+      "No spectral reconstruction from RGB",
+      "No interpolation outside measured wavelengths",
+      "Physical provenance and instrument calibration remain required for actual validation"
+    ],
+    "name": "Synthetic instrument fixture",
+    "provenance": {
+      "kind": "synthetic",
+      "source": "Deterministic analytic image fixture; not a physical lens measurement"
+    },
+    "quality": {
+      "flags": [
+        "instrument_record_qualification;camera_RGB_not_full_spectrum"
+      ],
+      "qualified": true,
+      "status": "valid"
+    },
+    "rawFile": "synthetic.csv",
+    "rawFileHash": "2a8a6fe927d2c5f0a59f0ea6d0ccf65684692da280eadfd31510a58e997725b4",
+    "rows": [
+      {
+        "reflectance": 0.1,
+        "transmission": 0.8,
+        "uncertainty": {
+          "components": [],
+          "standard": 0.01,
+          "status": "declared",
+          "units": "fraction"
+        },
+        "wavelengthNm": 450
+      },
+      {
+        "reflectance": 0.05,
+        "transmission": 0.9,
+        "uncertainty": {
+          "components": [],
+          "standard": 0.01,
+          "status": "declared",
+          "units": "fraction"
+        },
+        "wavelengthNm": 550
+      },
+      {
+        "reflectance": 0.1,
+        "transmission": 0.85,
+        "uncertainty": {
+          "components": [],
+          "standard": 0.01,
+          "status": "declared",
+          "units": "fraction"
+        },
+        "wavelengthNm": 650
+      }
+    ],
+    "schemaVersion": "1.0.0",
+    "version": "physical-optical-dna/1.0.0",
+    "wavelengthUnits": "nm",
+    "contentHash": "599539b86fcf6958995864572af37653c4b6b0a70df72fd46a243ff87bda6010"
+  }
+}

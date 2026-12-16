@@ -1,0 +1,41 @@
+{
+  "browser": "159.0.8154.107",
+  "build": "20261216-physical13",
+  "checks": [
+    "Helios/OMIT preparation; no invented sample/prototype or measurements",
+    "Real worker linear raster / manual source ROI / native weighted descriptors / physical-pending profile",
+    "Missing real aperture/spectrum/source/observation evidence blocks comparison; no favorable residual",
+    "Qualified native component Master integration requires explicit synthetic-study choice; no fabricated prescription",
+    "JPEG preview cannot trigger quantitative extraction from a previously selected image",
+    "Actual float TIFF import, explicit calibration, linear thumbnail and connected-component candidates",
+    "Portable sessions/profiles; unresolved original-image dependencies visible and analysis blocked",
+    "Worker cancellation request settles; original raster and previous completed results retained"
+  ],
+  "pageErrors": [],
+  "editorUnchanged": true,
+  "physicalEvidence": false,
+  "cancellationMs": 6.783708999999817,
+  "cancelled": {
+    "workingBytes": 294912,
+    "originalImageUnchanged": true
+  },
+  "heapMetrics": [
+    {
+      "name": "Documents",
+      "value": 3
+    },
+    {
+      "name": "Nodes",
+      "value": 12877
+    },
+    {
+      "name": "JSHeapUsedSize",
+      "value": 12717728
+    },
+    {
+      "name": "JSHeapTotalSize",
+      "value": 24838144
+    }
+  ],
+  "memoryMeaning": "Chrome main-renderer JS heap counters; not whole-browser or worker peak RSS"
+}

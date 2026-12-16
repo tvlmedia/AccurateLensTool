@@ -1,0 +1,94 @@
+{
+  "build": "20261216-physical13",
+  "version": "physical-optical-dna/1.0.0",
+  "extractor": {
+    "version": "physical-optical-dna/1.0.0",
+    "sourceHash": "b6e4ff092de72e5cafbda6ba084dc0c1da16b85edd2a1ae37412dbfc9fcc1ee7"
+  },
+  "baseCommit": "781c16db0a0d1303b39377158e36143ed0916601",
+  "commit": "Containing Git release commit; not self-embedded in its own tree.",
+  "tests": {
+    "programs": 68,
+    "passed": 68,
+    "command": "node scripts/check-all.cjs",
+    "prerequisitePrograms": 59
+  },
+  "browser": {
+    "browser": "159.0.8154.107",
+    "build": "20261216-physical13",
+    "checks": [
+      "Helios/OMIT preparation; no invented sample/prototype or measurements",
+      "Real worker linear raster / manual source ROI / native weighted descriptors / physical-pending profile",
+      "Missing real aperture/spectrum/source/observation evidence blocks comparison; no favorable residual",
+      "Qualified native component Master integration requires explicit synthetic-study choice; no fabricated prescription",
+      "JPEG preview cannot trigger quantitative extraction from a previously selected image",
+      "Actual float TIFF import, explicit calibration, linear thumbnail and connected-component candidates",
+      "Portable sessions/profiles; unresolved original-image dependencies visible and analysis blocked",
+      "Worker cancellation request settles; original raster and previous completed results retained"
+    ],
+    "pageErrors": [],
+    "editorUnchanged": true,
+    "physicalEvidence": false,
+    "cancellationMs": 6.783708999999817,
+    "cancelled": {
+      "workingBytes": 294912,
+      "originalImageUnchanged": true
+    },
+    "heapMetrics": [
+      {
+        "name": "Documents",
+        "value": 3
+      },
+      {
+        "name": "Nodes",
+        "value": 12877
+      },
+      {
+        "name": "JSHeapUsedSize",
+        "value": 12717728
+      },
+      {
+        "name": "JSHeapTotalSize",
+        "value": 24838144
+      }
+    ],
+    "memoryMeaning": "Chrome main-renderer JS heap counters; not whole-browser or worker peak RSS"
+  },
+  "parity": {
+    "browser": "159.0.8154.107",
+    "extractor": {
+      "version": "physical-optical-dna/1.0.0",
+      "sourceHash": "b6e4ff092de72e5cafbda6ba084dc0c1da16b85edd2a1ae37412dbfc9fcc1ee7"
+    },
+    "exactSourcePixelHash": true,
+    "maximumDifference": 0,
+    "physicalEvidence": false,
+    "scope": "Exact profile identity/provenance/quality plus numerical descriptors/maps within1e-10; actual production browser worker versus Node"
+  },
+  "familyBrowser": {
+    "checks": [
+      "Actual OMIT import;58 reference,35/85 products; required incomplete visible/current",
+      "Actual recorded curves/maps; shared EV, common axes, missing maps labeled",
+      "Actual native optical sections physical scale/sensor and fitted/flange labeled",
+      "Geometric B unresolved without fallback; native spectral F1 available",
+      "Master revision and restore; staleness and historical target retention",
+      "18mm planned independently; explicit scaled starting point remains unqualified",
+      "Complete/compact browser round trip; explicit missing dependencies stay incomplete",
+      "Actual browser worker optical optimization and checkpoint restore; no automatic prescription apply",
+      "Browser worker pause/resume/cancel settle bounded work"
+    ],
+    "pageErrors": [],
+    "editorUnchanged": true
+  },
+  "physicalImagesAvailable": false,
+  "physicalMeasurementsAdded": 0,
+  "manufacturedPrototypesCreated": 0,
+  "status": "PHASE 13 SOFTWARE COMPLETE — PHYSICAL VALIDATION PENDING",
+  "originalSHA256": "6677b2666cab9821cfab491a58147aa960966f733ad186056187cc77d7764eb5",
+  "pages": {
+    "url": "https://tvlmedia.github.io/AccurateLensTool/",
+    "branch": "main",
+    "path": "/"
+  },
+  "phase14Started": false
+}

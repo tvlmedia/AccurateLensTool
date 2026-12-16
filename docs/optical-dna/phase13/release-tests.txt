@@ -1,0 +1,136 @@
+sample-f35.seq: EFL 35.0886, spot and SEQ export OK
+sample-doublet-f100.seq: EFL 100.0000, spot and SEQ export OK
+sample-gauss-f50.seq: EFL 50.0001, spot and SEQ export OK
+sample-wide-120.seq: EFL 2.9000, spot and SEQ export OK
+sample-plastic-asp-f4.seq: EFL 4.0000, spot and SEQ export OK
+JavaScript syntax, dependencies, and all sample checks passed.
+ARRI ALEXA Mini · Open Gate: fields, units and Zemax export OK
+ARRI ALEXA Mini LF · Open Gate: fields, units and Zemax export OK
+Fujifilm GFX · Full sensor: fields, units and Zemax export OK
+Sony VENICE · Full frame (nominal): fields, units and Zemax export OK
+ARRI ALEXA 65 · Open Gate: fields, units and Zemax export OK
+IMAX · 65mm 15-perf camera gate: fields, units and Zemax export OK
+A: Auto estimation remains field-dependent, without rewriting the prescription.
+B: Full-precision locked dimensions survive all six sensors, return-to-S35, focus and wavelengths.
+C: F2/F2.8/F4/F5.6/F8 affect only the stop; regular aperture editor uses the same physical stop.
+D: SEQ/ZMX/CSV circular apertures round-trip; native comments retain lock ownership; imported/manual shapes are protected.
+E: Required apertures never mutate lens; extreme-field failures stay incomplete; apply preserves STOP.
+Physical stop validation: forward/backward accepted counts 109/61/25/13/9; unnormalized throughput decreases consistently.
+Sensor action freezes the pre-change Auto geometry, remains invariant across every preset and leaves original/Undo snapshot untouched.
+Repeated sensor switches retain the displayed layout scale and origin.
+Bokeh phase 1: actual doublet vs thin-lens diameter 0.08424334838039331 0.08850045267273846 ; symmetry, stop/exposure, deterministic accumulation, clipping, sensor invariance, foreground defocus, PDF and bare Fresnel passed.
+Physical grid/frame/depth/foreground/random scenes and explicit fit passed.
+Linear diagnostics: ellipse moments, axis ratio, energy, threshold circularity and reliability flags passed.
+PNG embeds complete UTF-8 render configuration without altering existing chunks.
+Forward sensor power equals deposited energy; doubling source intensity doubles raw energy; sampled energy converges within specified tolerances.
+Off-axis physical pupil clipping reduces accepted fraction: 0.12335205078125 0.1064453125
+Sensor pixel coordinates, paraxial chart fit, object plane tilt, offsets and UV orientation OK.
+All sensor presets, matched output, fit/crop/non-square geometry, portrait, identity circle/square, cursor zoom and pixel-preserving PNG metadata passed.
+90 forward/backward paths agree within 1e-6 lens units and 1e-9 direction cosine; clipping, guards and immutable prescription OK.
+monochromatic: 1 wavelengths, existing glass dispersion, original prescription unchanged
+rgb: 3 wavelengths, existing glass dispersion, original prescription unchanged
+spectral: 9 wavelengths, existing glass dispersion, original prescription unchanged
+high: 21 wavelengths, existing glass dispersion, original prescription unchanged
+Transfer functions, index-table guard and wavelength-dependent backward ray paths OK.
+Sampling/PDF, blocked-ray denominator, exposure, Fresnel .9216 and progressive sample splitting OK.
+Beer-Lambert absorption, missing-data rejection and reduced flux with a smaller physical aperture agree with analytic references.
+Wave adapter: physical scale, focus units, unit energy, limited-FFT rejection. Image rendering remains unavailable.
+Real doublet PSF adapter passed without changing the lens prescription.
+Real geometric chart image: texture interpolation, physical inversion, sample splitting, ray counts and immutable lens OK.
+Full-support cone/hemisphere mixture integrates the sensor hemisphere cosine to pi.
+Real chart integrator respects letterbox mask, including its registered reference, without tracing outside the sensor.
+{
+  "singletOpenRmsMm": 1.4013445120809982,
+  "singletStoppedRmsMm": 0.10472793479979682,
+  "singletDefocusedRmsMm": 1.8402133075151064,
+  "singletChromaticFocusRangeMm": 0.8247622767910414,
+  "doubletRmsMm": 0.001445713224604666,
+  "doubletDistortionPercent": 0.0042741322632075225,
+  "maximumReciprocityErrorMm": 2.842170943040401e-14,
+  "bestSampledFocusOffsetMm": 0,
+  "illuminationChecks": [
+    {
+      "field": 0,
+      "reference": 0.01227160724536658,
+      "estimate": 0.012277517746297612,
+      "relativeError": 0.0004816403273715242
+    },
+    {
+      "field": 1,
+      "reference": 0.012265136179914248,
+      "estimate": 0.012273517305141863,
+      "relativeError": 0.000683329161998314
+    },
+    {
+      "field": 2,
+      "reference": 0.012257052010499212,
+      "estimate": 0.012262529496754486,
+      "relativeError": 0.00044688447520524477
+    }
+  ]
+}
+Report generated; partial/pending checks are NOT passed.
+Optical DNA contracts, registry, snapshots/hashes, field normalization, analytic thick-lens EFL, independent moments/orientation, cancellation, zero-vs-missing, convergence and strict JSON round trips passed.
+Optical DNA geometric scaling passed: [{"targetMm":35,"scale":0.5972803415160108,"fullScale":{"efl":35.000000000000014,"entrancePupilMm":17.500000000000007,"bfl":22.743379612010816,"nominalFNumber":2,"actualStopEquivalent":2.026299268734277,"diameterRatio":0.5972803414785911,"energyRatio":1,"acceptanceDelta":0},"fixedMiniLF":{"efl":35.000000000000014,"fieldOfView":{"horizontal":55.334761256156675,"vertical":40.089717932554656,"diagonal":65.13647260444957,"model":"rectilinear infinity approximation"},"momentDiameterMm":0.4688310370060236,"momentAspect":1.7637368175803811,"quality":{"status":"unconverged","flags":["convergence_not_checked"]}}},{"targetMm":85,"scale":1.450537972253169,"fullScale":{"efl":84.99999999999997,"entrancePupilMm":42.499999999999986,"bfl":55.233921914883375,"nominalFNumber":2,"actualStopEquivalent":2.026299268734276,"diameterRatio":1.4505379722813803,"energyRatio":1,"acceptanceDelta":0},"fixedMiniLF":{"efl":84.99999999999997,"fieldOfView":{"horizontal":24.36438567977622,"vertical":17.087899717345778,"diagonal":29.471595907779513,"model":"rectilinear infinity approximation"},"momentDiameterMm":4.108428710246437,"momentAspect":1.1563193112861276,"quality":{"status":"unconverged","flags":["convergence_not_checked"]}}}]
+One vs two headless workers, reversed metric/field execution: exact scientific values, quality and cache identities agree; per-request newly executed work may differ by cache order.
+Node/browser same-source identities and numerical results agree within abs/rel 1e-10: {"maxAbsoluteDifference":3.3306690738754696e-16,"maxRelativeDifference":4.1571229008947064e-14}
+Phase 2 recipes/plans/deduplication/budgets, real worker reproducibility, progress/cancellation/partial/failure isolation, optical-vs-sensor moments, aperture immutability, reruns, strict import and 35/85 compatibility passed.
+Current browser compact/gzip export strict validation and exact-input Node parity passed: {"count":95,"maxAbsoluteDifference":4.973799150320701e-14}
+Phase3A aiming/determinism/clipping, sampling ESS/cache, numerical diagnostics, lossless old/new storage, corruption/bomb rejection, budget, startup/crash acknowledgment and immutable prescription passed.
+Default LLE MTF/PSF numerics bit-for-bit equal to Phase2 engine at center/10°/20°; new numerical controls opt-in only.
+Response-map foundation: conservative kernels, 11 synthetic distributions, analytical moments/energy, EE, rotation/translation, numerical vs sensor loss, identical physical paths, exact pilot/replay budgets, memory/cancellation, deterministic float64 and lossless compact round trips passed.
+Actual browser/Node response-map parity: identical paths/counts/physical identity, moments within 1e-10, raw cells within 1e-16; max moment difference 0
+Character: analytic weighted tensors/skew/kurtosis, radial area correction, quantile intervals, anisotropy/domain, orientation, isotropic normalization, HDR holes/unqualified contours, conservative distances, legacy profiles, exact fast/detailed scheduler budgets, protocol B/C, certified-vs-unresolved reachability and defocus sweep passed.
+Actual Chromium/Node Character parity: 6 detailed descriptors and 42 recipe measurements, identities/quality/exact budgets equal; max absolute difference 5.684341886080802e-14
+Dashboard mapping/filter conditions/units, invalid and missing data, orientation domains, measured sensor/optical maps, moment labels, display normalization, XML/CSV exports, immutable profiles, rename/reference, protocol semantics, actual scheduler refinement/history passed.
+Actual Chromium/Node Dashboard parity: six exact full/bounded section view models, scientific values, filter selections, quality and labels equal; exported browser scientific profile validates.
+Comparator compatibility/alignment/units/protocols, exact and spacing-weighted curves, near-zero/axial differences, conservative map/energy/shape invariance, quality/missing/uncertainty, strict identities/serialization, reviewed scheduler plans and prescription immutability passed.
+Actual Helios self/independent-sequence/scaled 35/85/controlled S1-radius sensitivity, B/C single-source field policy, unresolved 35 background, measured focus sweep and source immutability validation passed.
+Real Comparator reviewed MTF 48→96 refinement, first-order fill and one missing Character task acquisition: exact primary execution/skip accounting (MTF/first-order zero MC; Character traces recorded; internal LLE work separate), partial coverage, parent history and original-profile immutability passed.
+Actual Chromium/Node Comparator parity passed: exact source/alignment/quality/configuration identity; 134640 numeric components within established 1e-10 absolute/relative tolerance; maximum absolute difference 3.469446951953614e-18. Result content hashes independently verified.
+Scaling registry/curvature/even-asphere sag, aperture/sensor/focus, immutability, candidate/export roundtrips, geometry failures and actual Maker/Comparator integration passed.
+Actual 35/85 preserve/target candidates, source/materials, six similarity factors, roundtrips, geometry failures, measured pupil/illumination/character comparisons and unresolved 35 background evidence passed.
+Actual Chromium/Node scaling parity, four native candidates/ZMX/CSV, reviewed Maker acquisition and Comparator provenance passed: {
+  sourceAndPrescriptionHashes: 'exact',
+  checkedComponents: 1044,
+  maximumAbsoluteDifference: 0,
+  absoluteTolerance: 1e-10,
+  relativeTolerance: 1e-10,
+  actualCandidateMeasurements: 101,
+  actualPrimaryRayAttempts: 36864
+}
+DNA target editor: 23 scenario groups passed (actual profiles and explicitly synthetic target definitions).
+Advanced target tests: actual compatible curves/distributions, explicit renormalization, candidate distribution parity, condition mismatches, synthetic doubled-angle axial blending, external dependency resolution, source immutability passed.
+Actual Chrome production Worker / Node exact target-hash and 35/85 individual-preview parity; UI edits, validation, family overrides and portable download/import passed.
+Character Merit: 19 deterministic scenario groups passed (synthetic numerical fixtures explicitly separate from actual measured evidence).
+Real six-prescription perturbations, actual sampling/budget/density study, missing/noise/zero-throughput/solver/geometry adversarial fixtures, fixed denominator and optical-cache invalidation passed.
+Real Chrome/Node merit identities, exact residual/loss/weight/constraint/quality parity, reviewed actual scheduler acquisition, cancellation, UI roundtrip and prior workspaces passed.
+Manual optimizer: 14 parameter/session/lock/dependency/compensator/schema and actual-source validation groups passed.
+Synthetic finite differences and actual sequential/parallel determinism, finite budgets, cancellation, stale plans, physical plane/iris preservation and unqualified35mm guards passed.
+Real Chrome/Node manual candidate hash/snapshot, geometry within1e-10, identical preserved-plane measured-profile merit/constraints/quality, finite-study cancellation and UI persistence/undo/limits passed.
+Automatic optimizer: 19 synthetic/schema/locks/acceptance/budget/cancellation/cache/checkpoint/parallel validation groups passed.
+Actual original Helios recovery, finite autonomous85/35, topology/source/constraint preservation, physical ray/runtime budgets, dependencies and checkpoint compatibility passed.
+Real Chrome Worker / Node exact autonomous vector, prescription hash, merit, constraints, quality and acceptance parity; actual pause/export/resume/stop and prior workspaces passed.
+Manufacturing: 12 profile/analytical/interior-extrema/physical-edge/cement/envelope/catalog/distribution/correlation/unknown-yield validation groups passed.
+Manufacturing tolerance: 9 actual optical distribution/sensitivity/budget/cancellation/unsupported/robust/source/serialization validation groups passed.
+Real Chrome Worker / Node matching tolerance identities/statuses, numerical metrics/quality/constraints/statistics within1e-10; actual cancellation/roundtrip/legacy workspaces passed.
+Phase11A: 7 spectral/Fresnel/TIR/Brewster/absorption/coating-domain/energy/provenance validation groups passed.
+Phase11B: 7 native geometry/refraction parity, analytical double reflections/sensor path/clipping/absorption/energy validation groups passed.
+Phase11C: 9 measurement/quality/missing-data/cache/budgets/cancel/color/merit/optimization/image/native F2/persistence/immutability groups passed.
+Phase11 quality: 7 actual numerical seed/budget/map studies, two-worker/serial parity, curve/path targets, finite source and locks passed.
+Real Chrome / Node spectral/ghost paths/maps/quality/energy/native image buffers parity within1e-10, exposure/sweep/cancel/persistence/old-tabs passed.
+Phase12 project: 10 schema/references/immutable Master/targets/revisions/overrides/missing-member/partial/contradiction/persistence/asset identity groups passed.
+Phase12 protection: 9 outlier-vs-mean/hard/invalid/missing/unsupported/stale/coating dependencies/protocol/physical-record integrity groups passed.
+Phase12 queue: 6 actual optical orchestration/family acceptance/two-worker budgets/pause/checkpoint/resume/cancel/immutability groups passed.
+Phase12 bench: 5 actual native B/F2 conditions, bounded worker/sampling/solver plans, raw profile storage, no fallback/stale plan/portability/reference factories passed.
+Phase12 strategies: 5 actual glass/maps/coating verification/scaling integration/source immutability groups passed.
+Phase12 historical browser/Node integrity, declared family-definition staleness and exact parity when unchanged; real browser workflows and Bokeh/Image/Dashboard regressions passed.
+Phase13A: 5 registry/encoding/linear/calibration/cancellation/uncertainty groups passed.
+Phase13A: 4 byte-exact/import precision, CRC/bounds/encoding/unsupported image format groups passed.
+Phase13B: 7 analytic bokeh/detection/saturation/clipping/SFR/distortion/illumination/technical record groups passed.
+Phase13B: 4 actual synthetic ghost extraction/linear bracket compatibility/physical-only glare records/spectralCSV units/calibration guards passed.
+Phase13C: 4 ULP defect/compatibility/uncertainty/profile/Master integration/bounded calibration/held-out/cancellation groups passed.
+Phase13D: 4 service/profile/report/portable missing-image dependencies/planning/no-fabricated-prototype guards passed.
+Phase13 native Helios response→TIFF→linear image→existing weighted descriptors round-trip passed: 1.2231078372337834e-9
+Phase13 resolution/bin/background-threshold/noise/annulus/overlap sensitivity studies passed.
+Phase13 actual browser/Node physical extraction profile, original pixels, descriptors/maps/quality/identity parity passed; max difference 0

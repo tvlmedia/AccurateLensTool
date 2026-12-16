@@ -1,0 +1,11 @@
+{
+  "browser": "159.0.8154.107",
+  "extractor": {
+    "version": "physical-optical-dna/1.0.0",
+    "sourceHash": "b6e4ff092de72e5cafbda6ba084dc0c1da16b85edd2a1ae37412dbfc9fcc1ee7"
+  },
+  "exactSourcePixelHash": true,
+  "maximumDifference": 0,
+  "physicalEvidence": false,
+  "scope": "Exact profile identity/provenance/quality plus numerical descriptors/maps within1e-10; actual production browser worker versus Node"
+}

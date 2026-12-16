@@ -1,0 +1,18 @@
+{
+  "groups": 4,
+  "stage": "13A",
+  "formats": [
+    "PNG8/16noninterlaced",
+    "TIFF uncompressed chunky gray/RGB8/16unsigned32float",
+    "EXR uncompressed single-part scanline HALF/FLOAT"
+  ],
+  "unsupported": [
+    "DNG",
+    "ARRIRAW",
+    "SonyRAW",
+    "X-OCN",
+    "Compressed/tiledEXR",
+    "Compressed/tiledTIFF"
+  ],
+  "physicalMeasurements": 0
+}

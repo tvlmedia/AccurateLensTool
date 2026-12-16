@@ -1,0 +1,1197 @@
+{
+  "syntheticOnly": true,
+  "physicalEvidence": false,
+  "resolutionAndBins": [
+    {
+      "resolution": 64,
+      "bins": 64,
+      "diameterMm": 3.919180217682118,
+      "expectedMm": 3.919183588453085,
+      "errorMm": -0.0000033707709667929464,
+      "quality": {
+        "flags": [
+          "image_extraction_only;physical_model_validation_separate"
+        ],
+        "qualified": true,
+        "status": "valid"
+      },
+      "energyQuality": {
+        "flags": [
+          "finite_profile_support_truncation"
+        ],
+        "qualified": false,
+        "status": "clipped"
+      },
+      "thresholdSensitivity": 0.022881337029912924
+    },
+    {
+      "resolution": 64,
+      "bins": 128,
+      "diameterMm": 3.919180217682118,
+      "expectedMm": 3.919183588453085,
+      "errorMm": -0.0000033707709667929464,
+      "quality": {
+        "flags": [
+          "image_extraction_only;physical_model_validation_separate"
+        ],
+        "qualified": true,
+        "status": "valid"
+      },
+      "energyQuality": {
+        "flags": [
+          "finite_profile_support_truncation"
+        ],
+        "qualified": false,
+        "status": "clipped"
+      },
+      "thresholdSensitivity": 0.022881337029912924
+    },
+    {
+      "resolution": 64,
+      "bins": 256,
+      "diameterMm": 3.919180217682118,
+      "expectedMm": 3.919183588453085,
+      "errorMm": -0.0000033707709667929464,
+      "quality": {
+        "flags": [
+          "image_extraction_only;physical_model_validation_separate"
+        ],
+        "qualified": true,
+        "status": "valid"
+      },
+      "energyQuality": {
+        "flags": [
+          "finite_profile_support_truncation"
+        ],
+        "qualified": false,
+        "status": "clipped"
+      },
+      "thresholdSensitivity": 0.022881337029912924
+    },
+    {
+      "resolution": 128,
+      "bins": 64,
+      "diameterMm": 3.919180105904001,
+      "expectedMm": 3.919183588453085,
+      "errorMm": -0.000003482549083777542,
+      "quality": {
+        "flags": [
+          "image_extraction_only;physical_model_validation_separate"
+        ],
+        "qualified": true,
+        "status": "valid"
+      },
+      "energyQuality": {
+        "flags": [
+          "finite_profile_support_truncation"
+        ],
+        "qualified": false,
+        "status": "clipped"
+      },
+      "thresholdSensitivity": 0.024018869025751524
+    },
+    {
+      "resolution": 128,
+      "bins": 128,
+      "diameterMm": 3.919180105904001,
+      "expectedMm": 3.919183588453085,
+      "errorMm": -0.000003482549083777542,
+      "quality": {
+        "flags": [
+          "image_extraction_only;physical_model_validation_separate"
+        ],
+        "qualified": true,
+        "status": "valid"
+      },
+      "energyQuality": {
+        "flags": [
+          "finite_profile_support_truncation"
+        ],
+        "qualified": false,
+        "status": "clipped"
+      },
+      "thresholdSensitivity": 0.024018869025751524
+    },
+    {
+      "resolution": 128,
+      "bins": 256,
+      "diameterMm": 3.919180105904001,
+      "expectedMm": 3.919183588453085,
+      "errorMm": -0.000003482549083777542,
+      "quality": {
+        "flags": [
+          "image_extraction_only;physical_model_validation_separate"
+        ],
+        "qualified": true,
+        "status": "valid"
+      },
+      "energyQuality": {
+        "flags": [
+          "finite_profile_support_truncation"
+        ],
+        "qualified": false,
+        "status": "clipped"
+      },
+      "thresholdSensitivity": 0.024018869025751524
+    },
+    {
+      "resolution": 256,
+      "bins": 64,
+      "diameterMm": 3.919180400999627,
+      "expectedMm": 3.919183588453085,
+      "errorMm": -0.0000031874534576203928,
+      "quality": {
+        "flags": [
+          "image_extraction_only;physical_model_validation_separate"
+        ],
+        "qualified": true,
+        "status": "valid"
+      },
+      "energyQuality": {
+        "flags": [
+          "finite_profile_support_truncation"
+        ],
+        "qualified": false,
+        "status": "clipped"
+      },
+      "thresholdSensitivity": 0.023377376319629748
+    },
+    {
+      "resolution": 256,
+      "bins": 128,
+      "diameterMm": 3.919180400999627,
+      "expectedMm": 3.919183588453085,
+      "errorMm": -0.0000031874534576203928,
+      "quality": {
+        "flags": [
+          "image_extraction_only;physical_model_validation_separate"
+        ],
+        "qualified": true,
+        "status": "valid"
+      },
+      "energyQuality": {
+        "flags": [
+          "finite_profile_support_truncation"
+        ],
+        "qualified": false,
+        "status": "clipped"
+      },
+      "thresholdSensitivity": 0.023377376319629748
+    },
+    {
+      "resolution": 256,
+      "bins": 256,
+      "diameterMm": 3.919180400999627,
+      "expectedMm": 3.919183588453085,
+      "errorMm": -0.0000031874534576203928,
+      "quality": {
+        "flags": [
+          "image_extraction_only;physical_model_validation_separate"
+        ],
+        "qualified": true,
+        "status": "valid"
+      },
+      "energyQuality": {
+        "flags": [
+          "finite_profile_support_truncation"
+        ],
+        "qualified": false,
+        "status": "clipped"
+      },
+      "thresholdSensitivity": 0.023377376319629748
+    }
+  ],
+  "noiseCases": [
+    {
+      "noise": 0,
+      "moments": {
+        "acquisition": {
+          "linearProcessing": {
+            "background": 0,
+            "calibration": {
+              "blackLevel": 0,
+              "contentHash": "66a77544da6f2dfca30d55333b8ace2fe3a80646aea6aa7d12f38dd206507268",
+              "darkId": null,
+              "exposureScale": 1,
+              "exposureSeconds": null,
+              "flatId": null,
+              "flatKind": null,
+              "kind": "radiometric-calibration",
+              "linearity": "measured-linear",
+              "noiseStandard": 0,
+              "provenance": {
+                "kind": "synthetic",
+                "source": "Deterministic analytic image fixture; not a physical lens measurement"
+              },
+              "reference": null,
+              "response": "relative-linear",
+              "saturationLevel": 2,
+              "schemaVersion": "1.0.0",
+              "sourceStability": null,
+              "uncertainty": {
+                "components": [],
+                "standard": 0,
+                "status": "declared",
+                "units": "relative"
+              },
+              "version": "physical-optical-dna/1.0.0"
+            },
+            "calibrationId": "66a77544da6f2dfca30d55333b8ace2fe3a80646aea6aa7d12f38dd206507268",
+            "channel": "luminance",
+            "contentHash": "b832e20344a8a3baa095b68752c20a742cb5a6ffb09afa16bbbcba5871fd4453",
+            "encoding": {
+              "history": [],
+              "primaries": "rec709",
+              "provenance": {
+                "kind": "synthetic",
+                "source": "Deterministic analytic image fixture; not a physical lens measurement"
+              },
+              "transfer": "linear"
+            },
+            "exposureScale": 1,
+            "historyUnsafe": false,
+            "imageId": "615d840aa8244f1c732b8bfdec2f50d40c567d7aab6295e7866f84b4fffd8dad",
+            "kind": "linear-buffer",
+            "knownEncoding": true,
+            "negativeCount": 0,
+            "originalPixelHash": "f736fef7f0ef207189e6ff82e1c6cdcd0582dfc3fa9ac98fe5d358c0555872be",
+            "processing": [
+              "explicit transfer decoding",
+              "explicit black level subtraction",
+              "optional identified dark/independent-sensor flat",
+              "explicit exposure normalization",
+              "explicit constant background; negatives retained until descriptor weighting"
+            ],
+            "provenance": {
+              "kind": "synthetic",
+              "source": "Deterministic analytic image fixture; not a physical lens measurement"
+            },
+            "quantitative": true,
+            "saturationCount": 0,
+            "schemaVersion": "1.0.0",
+            "spatialId": "f8ea20bbf3df5ca437a4e508a7dd150ece2bd2cd16d581892d9631cf51e7b813",
+            "units": "relative-linear sample units",
+            "version": "physical-optical-dna/1.0.0",
+            "warning": "No automatic sharpening, denoising, contrast, white balance or lens-flat correction"
+          },
+          "spatialCalibration": {
+            "activePixels": [
+              128,
+              128
+            ],
+            "centerPixels": [
+              64,
+              64
+            ],
+            "contentHash": "f8ea20bbf3df5ca437a4e508a7dd150ece2bd2cd16d581892d9631cf51e7b813",
+            "coordinateConvention": "Input pixel centers x+.5,y+.5 from upper-left; physical response maps use +Y up, row0 at ymin",
+            "crop": [
+              0,
+              0,
+              128,
+              128
+            ],
+            "imagePixels": [
+              128,
+              128
+            ],
+            "kind": "spatial-calibration",
+            "opticalCenterMm": [
+              0,
+              0
+            ],
+            "pitchMm": [
+              0.1,
+              0.1
+            ],
+            "provenance": {
+              "kind": "synthetic",
+              "source": "Deterministic analytic image fixture; not a physical lens measurement"
+            },
+            "rotationDeg": 0,
+            "schemaVersion": "1.0.0",
+            "sensorMm": [
+              12.8,
+              12.8
+            ],
+            "uncertainty": {
+              "components": [],
+              "standard": 0,
+              "status": "declared",
+              "units": "mm/pixel"
+            },
+            "version": "physical-optical-dna/1.0.0"
+          }
+        },
+        "conditions": {
+          "fieldSensorMm": [
+            2,
+            0
+          ],
+          "pixelPitchMm": [
+            0.1,
+            0.1
+          ],
+          "processingKnown": true,
+          "radiometry": "relative-linear",
+          "responseMode": "sensor-observed",
+          "sensorMm": [
+            12.8,
+            12.8
+          ]
+        },
+        "definitionVersion": "1.0.0",
+        "field": {
+          "opticalCenterMm": [
+            0,
+            0
+          ],
+          "sensorMm": [
+            2,
+            0
+          ]
+        },
+        "imageId": "615d840aa8244f1c732b8bfdec2f50d40c567d7aab6295e7866f84b4fffd8dad",
+        "metricId": "bokeh.character.moments",
+        "observation": "pixel-center weighted camera image; not continuous optical ray intersections",
+        "provenance": {
+          "kind": "synthetic",
+          "source": "Deterministic analytic image fixture; not a physical lens measurement"
+        },
+        "quality": {
+          "flags": [
+            "image_extraction_only;physical_model_validation_separate"
+          ],
+          "qualified": true,
+          "status": "valid"
+        },
+        "regionId": "d85bc60a0b7d9a147ace",
+        "sourceId": "noisy",
+        "uncertainty": {
+          "components": [],
+          "standard": null,
+          "status": "unknown",
+          "units": null
+        },
+        "units": "mm, mm², ratio",
+        "value": {
+          "aspectRatio": 1.4997768477968243,
+          "centroidMm": [
+            1.2499998809695814,
+            -0.04994782948864119
+          ],
+          "covarianceMm2": [
+            [
+              0.63999948183578,
+              -5.507085370516132e-16
+            ],
+            [
+              -5.507085370516132e-16,
+              1.4395704141172898
+            ]
+          ],
+          "equivalentMomentDiameterMm": 3.918890466362676,
+          "majorMm": 4.799283970122693,
+          "minorMm": 3.199998704589188
+        }
+      },
+      "sensitivity": 0.023359201348073153
+    },
+    {
+      "noise": 0.001,
+      "moments": {
+        "acquisition": {
+          "linearProcessing": {
+            "background": 0,
+            "calibration": {
+              "blackLevel": 0,
+              "contentHash": "053352ac27a800e31f08130e8ae7d29dd3bdfcbf3fdb03d514b618036b223f6f",
+              "darkId": null,
+              "exposureScale": 1,
+              "exposureSeconds": null,
+              "flatId": null,
+              "flatKind": null,
+              "kind": "radiometric-calibration",
+              "linearity": "measured-linear",
+              "noiseStandard": 0.001,
+              "provenance": {
+                "kind": "synthetic",
+                "source": "Deterministic analytic image fixture; not a physical lens measurement"
+              },
+              "reference": null,
+              "response": "relative-linear",
+              "saturationLevel": 2,
+              "schemaVersion": "1.0.0",
+              "sourceStability": null,
+              "uncertainty": {
+                "components": [],
+                "standard": 0,
+                "status": "declared",
+                "units": "relative"
+              },
+              "version": "physical-optical-dna/1.0.0"
+            },
+            "calibrationId": "053352ac27a800e31f08130e8ae7d29dd3bdfcbf3fdb03d514b618036b223f6f",
+            "channel": "luminance",
+            "contentHash": "49e55090098fde85d91ce85b4532188e6d906355fd3ad1ea68636ba2f71bc6a9",
+            "encoding": {
+              "history": [],
+              "primaries": "rec709",
+              "provenance": {
+                "kind": "synthetic",
+                "source": "Deterministic analytic image fixture; not a physical lens measurement"
+              },
+              "transfer": "linear"
+            },
+            "exposureScale": 1,
+            "historyUnsafe": false,
+            "imageId": "04c802fcd4c31294e6b1ed8fc97e3475d24e12b53a77ad483142c5b893215bd5",
+            "kind": "linear-buffer",
+            "knownEncoding": true,
+            "negativeCount": 5849,
+            "originalPixelHash": "9a98b7cc6f97e8d32975700d366e8e549a925dc5dbbf0e2aa6b7d10c09efb930",
+            "processing": [
+              "explicit transfer decoding",
+              "explicit black level subtraction",
+              "optional identified dark/independent-sensor flat",
+              "explicit exposure normalization",
+              "explicit constant background; negatives retained until descriptor weighting"
+            ],
+            "provenance": {
+              "kind": "synthetic",
+              "source": "Deterministic analytic image fixture; not a physical lens measurement"
+            },
+            "quantitative": true,
+            "saturationCount": 0,
+            "schemaVersion": "1.0.0",
+            "spatialId": "f8ea20bbf3df5ca437a4e508a7dd150ece2bd2cd16d581892d9631cf51e7b813",
+            "units": "relative-linear sample units",
+            "version": "physical-optical-dna/1.0.0",
+            "warning": "No automatic sharpening, denoising, contrast, white balance or lens-flat correction"
+          },
+          "spatialCalibration": {
+            "activePixels": [
+              128,
+              128
+            ],
+            "centerPixels": [
+              64,
+              64
+            ],
+            "contentHash": "f8ea20bbf3df5ca437a4e508a7dd150ece2bd2cd16d581892d9631cf51e7b813",
+            "coordinateConvention": "Input pixel centers x+.5,y+.5 from upper-left; physical response maps use +Y up, row0 at ymin",
+            "crop": [
+              0,
+              0,
+              128,
+              128
+            ],
+            "imagePixels": [
+              128,
+              128
+            ],
+            "kind": "spatial-calibration",
+            "opticalCenterMm": [
+              0,
+              0
+            ],
+            "pitchMm": [
+              0.1,
+              0.1
+            ],
+            "provenance": {
+              "kind": "synthetic",
+              "source": "Deterministic analytic image fixture; not a physical lens measurement"
+            },
+            "rotationDeg": 0,
+            "schemaVersion": "1.0.0",
+            "sensorMm": [
+              12.8,
+              12.8
+            ],
+            "uncertainty": {
+              "components": [],
+              "standard": 0,
+              "status": "declared",
+              "units": "mm/pixel"
+            },
+            "version": "physical-optical-dna/1.0.0"
+          }
+        },
+        "conditions": {
+          "fieldSensorMm": [
+            2,
+            0
+          ],
+          "pixelPitchMm": [
+            0.1,
+            0.1
+          ],
+          "processingKnown": true,
+          "radiometry": "relative-linear",
+          "responseMode": "sensor-observed",
+          "sensorMm": [
+            12.8,
+            12.8
+          ]
+        },
+        "definitionVersion": "1.0.0",
+        "field": {
+          "opticalCenterMm": [
+            0,
+            0
+          ],
+          "sensorMm": [
+            2,
+            0
+          ]
+        },
+        "imageId": "04c802fcd4c31294e6b1ed8fc97e3475d24e12b53a77ad483142c5b893215bd5",
+        "metricId": "bokeh.character.moments",
+        "observation": "pixel-center weighted camera image; not continuous optical ray intersections",
+        "provenance": {
+          "kind": "synthetic",
+          "source": "Deterministic analytic image fixture; not a physical lens measurement"
+        },
+        "quality": {
+          "flags": [
+            "positive-part_noise/background_moment_bias_bound_exceeds_tolerance"
+          ],
+          "qualified": false,
+          "status": "provisional"
+        },
+        "regionId": "d85bc60a0b7d9a147ace",
+        "sourceId": "noisy",
+        "uncertainty": {
+          "components": [],
+          "standard": null,
+          "status": "unknown",
+          "units": null
+        },
+        "units": "mm, mm², ratio",
+        "value": {
+          "aspectRatio": 1.4592077181556211,
+          "centroidMm": [
+            1.2447712789105498,
+            -0.04861100756562853
+          ],
+          "covarianceMm2": [
+            [
+              0.6976327278454095,
+              -0.0016070775240294144
+            ],
+            [
+              -0.0016070775240294144,
+              1.4854501544085523
+            ]
+          ],
+          "equivalentMomentDiameterMm": 4.035812239866629,
+          "majorMm": 4.875167168728002,
+          "minorMm": 3.340968601022762
+        }
+      },
+      "sensitivity": 0.05135539625551764
+    },
+    {
+      "noise": 0.01,
+      "moments": {
+        "acquisition": {
+          "linearProcessing": {
+            "background": 0,
+            "calibration": {
+              "blackLevel": 0,
+              "contentHash": "f2486569ee5b79b72fbf84d3ea4a089f4d5ff8ff897c213db58e3578591d39b0",
+              "darkId": null,
+              "exposureScale": 1,
+              "exposureSeconds": null,
+              "flatId": null,
+              "flatKind": null,
+              "kind": "radiometric-calibration",
+              "linearity": "measured-linear",
+              "noiseStandard": 0.01,
+              "provenance": {
+                "kind": "synthetic",
+                "source": "Deterministic analytic image fixture; not a physical lens measurement"
+              },
+              "reference": null,
+              "response": "relative-linear",
+              "saturationLevel": 2,
+              "schemaVersion": "1.0.0",
+              "sourceStability": null,
+              "uncertainty": {
+                "components": [],
+                "standard": 0,
+                "status": "declared",
+                "units": "relative"
+              },
+              "version": "physical-optical-dna/1.0.0"
+            },
+            "calibrationId": "f2486569ee5b79b72fbf84d3ea4a089f4d5ff8ff897c213db58e3578591d39b0",
+            "channel": "luminance",
+            "contentHash": "e70096dc17be4ae1efc8254fa50501d6a100945df78ecbe06ea86dc6d2a1cdef",
+            "encoding": {
+              "history": [],
+              "primaries": "rec709",
+              "provenance": {
+                "kind": "synthetic",
+                "source": "Deterministic analytic image fixture; not a physical lens measurement"
+              },
+              "transfer": "linear"
+            },
+            "exposureScale": 1,
+            "historyUnsafe": false,
+            "imageId": "9fe7537db7dfbca757cf88011afe82c30df024781ca8f7f968b46fcce40af605",
+            "kind": "linear-buffer",
+            "knownEncoding": true,
+            "negativeCount": 6545,
+            "originalPixelHash": "7311122e93422bb48ca9aac57dcd14c5163b922a6c8caa63a09668586ef7da9c",
+            "processing": [
+              "explicit transfer decoding",
+              "explicit black level subtraction",
+              "optional identified dark/independent-sensor flat",
+              "explicit exposure normalization",
+              "explicit constant background; negatives retained until descriptor weighting"
+            ],
+            "provenance": {
+              "kind": "synthetic",
+              "source": "Deterministic analytic image fixture; not a physical lens measurement"
+            },
+            "quantitative": true,
+            "saturationCount": 0,
+            "schemaVersion": "1.0.0",
+            "spatialId": "f8ea20bbf3df5ca437a4e508a7dd150ece2bd2cd16d581892d9631cf51e7b813",
+            "units": "relative-linear sample units",
+            "version": "physical-optical-dna/1.0.0",
+            "warning": "No automatic sharpening, denoising, contrast, white balance or lens-flat correction"
+          },
+          "spatialCalibration": {
+            "activePixels": [
+              128,
+              128
+            ],
+            "centerPixels": [
+              64,
+              64
+            ],
+            "contentHash": "f8ea20bbf3df5ca437a4e508a7dd150ece2bd2cd16d581892d9631cf51e7b813",
+            "coordinateConvention": "Input pixel centers x+.5,y+.5 from upper-left; physical response maps use +Y up, row0 at ymin",
+            "crop": [
+              0,
+              0,
+              128,
+              128
+            ],
+            "imagePixels": [
+              128,
+              128
+            ],
+            "kind": "spatial-calibration",
+            "opticalCenterMm": [
+              0,
+              0
+            ],
+            "pitchMm": [
+              0.1,
+              0.1
+            ],
+            "provenance": {
+              "kind": "synthetic",
+              "source": "Deterministic analytic image fixture; not a physical lens measurement"
+            },
+            "rotationDeg": 0,
+            "schemaVersion": "1.0.0",
+            "sensorMm": [
+              12.8,
+              12.8
+            ],
+            "uncertainty": {
+              "components": [],
+              "standard": 0,
+              "status": "declared",
+              "units": "mm/pixel"
+            },
+            "version": "physical-optical-dna/1.0.0"
+          }
+        },
+        "conditions": {
+          "fieldSensorMm": [
+            2,
+            0
+          ],
+          "pixelPitchMm": [
+            0.1,
+            0.1
+          ],
+          "processingKnown": true,
+          "radiometry": "relative-linear",
+          "responseMode": "sensor-observed",
+          "sensorMm": [
+            12.8,
+            12.8
+          ]
+        },
+        "definitionVersion": "1.0.0",
+        "field": {
+          "opticalCenterMm": [
+            0,
+            0
+          ],
+          "sensorMm": [
+            2,
+            0
+          ]
+        },
+        "imageId": "9fe7537db7dfbca757cf88011afe82c30df024781ca8f7f968b46fcce40af605",
+        "metricId": "bokeh.character.moments",
+        "observation": "pixel-center weighted camera image; not continuous optical ray intersections",
+        "provenance": {
+          "kind": "synthetic",
+          "source": "Deterministic analytic image fixture; not a physical lens measurement"
+        },
+        "quality": {
+          "flags": [
+            "sensor_edge_or_ROI_truncation_not_intrinsic_pupil_acceptance"
+          ],
+          "qualified": false,
+          "status": "clipped"
+        },
+        "regionId": "d85bc60a0b7d9a147ace",
+        "sourceId": "noisy",
+        "uncertainty": {
+          "components": [],
+          "standard": null,
+          "status": "unknown",
+          "units": null
+        },
+        "units": "mm, mm², ratio",
+        "value": {
+          "aspectRatio": 1.2652838899678351,
+          "centroidMm": [
+            1.1997593981907189,
+            -0.037268414128559725
+          ],
+          "covarianceMm2": [
+            [
+              1.2199326795795773,
+              -0.015504495945158053
+            ],
+            [
+              -0.015504495945158053,
+              1.9521896071751843
+            ]
+          ],
+          "equivalentMomentDiameterMm": 4.968937074116602,
+          "majorMm": 5.589300844600651,
+          "minorMm": 4.417428285396677
+        }
+      },
+      "sensitivity": 0.06497699201543575
+    },
+    {
+      "noise": 0.05,
+      "moments": {
+        "acquisition": {
+          "linearProcessing": {
+            "background": 0,
+            "calibration": {
+              "blackLevel": 0,
+              "contentHash": "f71a3f3d2d8e0d94b30e63368c1c38459cc4c7717b9c5a1b6382ee3e55bd81fc",
+              "darkId": null,
+              "exposureScale": 1,
+              "exposureSeconds": null,
+              "flatId": null,
+              "flatKind": null,
+              "kind": "radiometric-calibration",
+              "linearity": "measured-linear",
+              "noiseStandard": 0.05,
+              "provenance": {
+                "kind": "synthetic",
+                "source": "Deterministic analytic image fixture; not a physical lens measurement"
+              },
+              "reference": null,
+              "response": "relative-linear",
+              "saturationLevel": 2,
+              "schemaVersion": "1.0.0",
+              "sourceStability": null,
+              "uncertainty": {
+                "components": [],
+                "standard": 0,
+                "status": "declared",
+                "units": "relative"
+              },
+              "version": "physical-optical-dna/1.0.0"
+            },
+            "calibrationId": "f71a3f3d2d8e0d94b30e63368c1c38459cc4c7717b9c5a1b6382ee3e55bd81fc",
+            "channel": "luminance",
+            "contentHash": "b474e2620d2d3fd825fc4e1bc6155ee5818158f2abc4060adaf915a05ef09c33",
+            "encoding": {
+              "history": [],
+              "primaries": "rec709",
+              "provenance": {
+                "kind": "synthetic",
+                "source": "Deterministic analytic image fixture; not a physical lens measurement"
+              },
+              "transfer": "linear"
+            },
+            "exposureScale": 1,
+            "historyUnsafe": false,
+            "imageId": "0e55972b747e98f80a4f86240b00856a9ec66fbf651f4ba5569ce2f109a6fe95",
+            "kind": "linear-buffer",
+            "knownEncoding": true,
+            "negativeCount": 7024,
+            "originalPixelHash": "20bcdbb8820a37200ae4f3b1844606eadc0584808ca72f014cbe136f66c2049b",
+            "processing": [
+              "explicit transfer decoding",
+              "explicit black level subtraction",
+              "optional identified dark/independent-sensor flat",
+              "explicit exposure normalization",
+              "explicit constant background; negatives retained until descriptor weighting"
+            ],
+            "provenance": {
+              "kind": "synthetic",
+              "source": "Deterministic analytic image fixture; not a physical lens measurement"
+            },
+            "quantitative": true,
+            "saturationCount": 0,
+            "schemaVersion": "1.0.0",
+            "spatialId": "f8ea20bbf3df5ca437a4e508a7dd150ece2bd2cd16d581892d9631cf51e7b813",
+            "units": "relative-linear sample units",
+            "version": "physical-optical-dna/1.0.0",
+            "warning": "No automatic sharpening, denoising, contrast, white balance or lens-flat correction"
+          },
+          "spatialCalibration": {
+            "activePixels": [
+              128,
+              128
+            ],
+            "centerPixels": [
+              64,
+              64
+            ],
+            "contentHash": "f8ea20bbf3df5ca437a4e508a7dd150ece2bd2cd16d581892d9631cf51e7b813",
+            "coordinateConvention": "Input pixel centers x+.5,y+.5 from upper-left; physical response maps use +Y up, row0 at ymin",
+            "crop": [
+              0,
+              0,
+              128,
+              128
+            ],
+            "imagePixels": [
+              128,
+              128
+            ],
+            "kind": "spatial-calibration",
+            "opticalCenterMm": [
+              0,
+              0
+            ],
+            "pitchMm": [
+              0.1,
+              0.1
+            ],
+            "provenance": {
+              "kind": "synthetic",
+              "source": "Deterministic analytic image fixture; not a physical lens measurement"
+            },
+            "rotationDeg": 0,
+            "schemaVersion": "1.0.0",
+            "sensorMm": [
+              12.8,
+              12.8
+            ],
+            "uncertainty": {
+              "components": [],
+              "standard": 0,
+              "status": "declared",
+              "units": "mm/pixel"
+            },
+            "version": "physical-optical-dna/1.0.0"
+          }
+        },
+        "conditions": {
+          "fieldSensorMm": [
+            2,
+            0
+          ],
+          "pixelPitchMm": [
+            0.1,
+            0.1
+          ],
+          "processingKnown": true,
+          "radiometry": "relative-linear",
+          "responseMode": "sensor-observed",
+          "sensorMm": [
+            12.8,
+            12.8
+          ]
+        },
+        "definitionVersion": "1.0.0",
+        "field": {
+          "opticalCenterMm": [
+            0,
+            0
+          ],
+          "sensorMm": [
+            2,
+            0
+          ]
+        },
+        "imageId": "0e55972b747e98f80a4f86240b00856a9ec66fbf651f4ba5569ce2f109a6fe95",
+        "metricId": "bokeh.character.moments",
+        "observation": "pixel-center weighted camera image; not continuous optical ray intersections",
+        "provenance": {
+          "kind": "synthetic",
+          "source": "Deterministic analytic image fixture; not a physical lens measurement"
+        },
+        "quality": {
+          "flags": [
+            "sensor_edge_or_ROI_truncation_not_intrinsic_pupil_acceptance"
+          ],
+          "qualified": false,
+          "status": "clipped"
+        },
+        "regionId": "d85bc60a0b7d9a147ace",
+        "sourceId": "noisy",
+        "uncertainty": {
+          "components": [],
+          "standard": null,
+          "status": "unknown",
+          "units": null
+        },
+        "units": "mm, mm², ratio",
+        "value": {
+          "aspectRatio": 1.1014711096374685,
+          "centroidMm": [
+            1.0472677893397,
+            0.0014510021465715742
+          ],
+          "covarianceMm2": [
+            [
+              3.021512397533686,
+              -0.05760491146029373
+            ],
+            [
+              -0.05760491146029373,
+              3.6543039986732797
+            ]
+          ],
+          "equivalentMomentDiameterMm": 7.290958395991039,
+          "majorMm": 7.651933293014166,
+          "minorMm": 6.947012251217989
+        }
+      },
+      "sensitivity": 0.0037382406905503048
+    }
+  ],
+  "annulus": {
+    "acquisition": {
+      "linearProcessing": {
+        "background": 0,
+        "calibration": {
+          "blackLevel": 0,
+          "contentHash": "66a77544da6f2dfca30d55333b8ace2fe3a80646aea6aa7d12f38dd206507268",
+          "darkId": null,
+          "exposureScale": 1,
+          "exposureSeconds": null,
+          "flatId": null,
+          "flatKind": null,
+          "kind": "radiometric-calibration",
+          "linearity": "measured-linear",
+          "noiseStandard": 0,
+          "provenance": {
+            "kind": "synthetic",
+            "source": "Deterministic analytic image fixture; not a physical lens measurement"
+          },
+          "reference": null,
+          "response": "relative-linear",
+          "saturationLevel": 2,
+          "schemaVersion": "1.0.0",
+          "sourceStability": null,
+          "uncertainty": {
+            "components": [],
+            "standard": 0,
+            "status": "declared",
+            "units": "relative"
+          },
+          "version": "physical-optical-dna/1.0.0"
+        },
+        "calibrationId": "66a77544da6f2dfca30d55333b8ace2fe3a80646aea6aa7d12f38dd206507268",
+        "channel": "luminance",
+        "contentHash": "4aa565c8874110246ec215d978f81b24a84ddc1d7e8df98ad38f37d8e7b91ebe",
+        "encoding": {
+          "history": [],
+          "primaries": "rec709",
+          "provenance": {
+            "kind": "synthetic",
+            "source": "Deterministic analytic image fixture; not a physical lens measurement"
+          },
+          "transfer": "linear"
+        },
+        "exposureScale": 1,
+        "historyUnsafe": false,
+        "imageId": "a3980bcf438ddac004503660fa85ece6b24ad3e427420233280e0301829962c7",
+        "kind": "linear-buffer",
+        "knownEncoding": true,
+        "negativeCount": 0,
+        "originalPixelHash": "14ccb8e9ba60f2da290af94940553f5b8a32e2dbc5f0b7933b232ed6d4d4d376",
+        "processing": [
+          "explicit transfer decoding",
+          "explicit black level subtraction",
+          "optional identified dark/independent-sensor flat",
+          "explicit exposure normalization",
+          "explicit constant background; negatives retained until descriptor weighting"
+        ],
+        "provenance": {
+          "kind": "synthetic",
+          "source": "Deterministic analytic image fixture; not a physical lens measurement"
+        },
+        "quantitative": true,
+        "saturationCount": 0,
+        "schemaVersion": "1.0.0",
+        "spatialId": "b0449096f2cffdc31a5a5133f613c270ea6a9fefbe175b6060ef9ed10f948e1d",
+        "units": "relative-linear sample units",
+        "version": "physical-optical-dna/1.0.0",
+        "warning": "No automatic sharpening, denoising, contrast, white balance or lens-flat correction"
+      },
+      "spatialCalibration": {
+        "activePixels": [
+          160,
+          160
+        ],
+        "centerPixels": [
+          80,
+          80
+        ],
+        "contentHash": "b0449096f2cffdc31a5a5133f613c270ea6a9fefbe175b6060ef9ed10f948e1d",
+        "coordinateConvention": "Input pixel centers x+.5,y+.5 from upper-left; physical response maps use +Y up, row0 at ymin",
+        "crop": [
+          0,
+          0,
+          160,
+          160
+        ],
+        "imagePixels": [
+          160,
+          160
+        ],
+        "kind": "spatial-calibration",
+        "opticalCenterMm": [
+          0,
+          0
+        ],
+        "pitchMm": [
+          0.1,
+          0.1
+        ],
+        "provenance": {
+          "kind": "synthetic",
+          "source": "Deterministic analytic image fixture; not a physical lens measurement"
+        },
+        "rotationDeg": 0,
+        "schemaVersion": "1.0.0",
+        "sensorMm": [
+          16,
+          16
+        ],
+        "uncertainty": {
+          "components": [],
+          "standard": 0,
+          "status": "declared",
+          "units": "mm/pixel"
+        },
+        "version": "physical-optical-dna/1.0.0"
+      }
+    },
+    "conditions": {
+      "fieldSensorMm": [
+        2,
+        0
+      ],
+      "pixelPitchMm": [
+        0.1,
+        0.1
+      ],
+      "processingKnown": true,
+      "radiometry": "relative-linear",
+      "responseMode": "sensor-observed",
+      "sensorMm": [
+        16,
+        16
+      ]
+    },
+    "definitionVersion": "1.0.0",
+    "field": {
+      "opticalCenterMm": [
+        0,
+        0
+      ],
+      "sensorMm": [
+        2,
+        0
+      ]
+    },
+    "imageId": "a3980bcf438ddac004503660fa85ece6b24ad3e427420233280e0301829962c7",
+    "metricId": "bokeh.character.intensity",
+    "observation": "pixel-center weighted camera image; not continuous optical ray intersections",
+    "provenance": {
+      "kind": "synthetic",
+      "source": "Deterministic analytic image fixture; not a physical lens measurement"
+    },
+    "quality": {
+      "flags": [
+        "image_extraction_only;physical_model_validation_separate"
+      ],
+      "qualified": true,
+      "status": "valid"
+    },
+    "regionId": "2ebe8b1cde0c395aa811",
+    "sourceId": "analytic-annulus",
+    "uncertainty": {
+      "components": [],
+      "standard": null,
+      "status": "unknown",
+      "units": null
+    },
+    "units": "relative density/mm², ratio",
+    "value": {
+      "circular": {
+        "centerDensityPerMm2": 0,
+        "centerDepressionRelativeToInterior": 1,
+        "edgeDensityPerMm2": 0.07829097146792009,
+        "edgeEnergyFraction": 0.4117647058823529,
+        "edgeToCenterRatio": null,
+        "regions": {
+          "centerRho": [
+            0,
+            0.25
+          ],
+          "edgeRho": [
+            0.75,
+            1
+          ]
+        }
+      },
+      "coordinateDefinition": "moment-equivalent circular/elliptical rho; centre [0,.25], edge [.75,1]; relative area density, not calibrated brightness",
+      "elliptical": {
+        "centerDensityPerMm2": 0,
+        "centerDepressionRelativeToInterior": 1,
+        "edgeDensityPerMm2": 0.0782909714679201,
+        "edgeEnergyFraction": 0.4117647058823529,
+        "edgeToCenterRatio": null,
+        "regions": {
+          "centerRho": [
+            0,
+            0.25
+          ],
+          "edgeRho": [
+            0.75,
+            1
+          ]
+        }
+      },
+      "normalization": "total transmitted contribution, including profile overflow; not cropped-bin renormalization"
+    }
+  },
+  "overlapProtected": true,
+  "interpretation": "Deterministic extraction sensitivity, not physical repeatability or calibrated uncertainty. Peak and exact pupil contours remain unqualified."
+}
