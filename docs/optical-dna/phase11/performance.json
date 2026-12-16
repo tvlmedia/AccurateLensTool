@@ -1,0 +1,132 @@
+{
+  "platform": "darwin",
+  "arch": "arm64",
+  "node": "v24.16.0",
+  "timing": "Actual wall clocks; millisecond granularity in profile, high resolution elapsed outside. No large-scale throughput extrapolation.",
+  "rows": [
+    {
+      "name": "Original catalog/approximate dispersion evaluation",
+      "iterations": 10000,
+      "elapsedMs": 1.2954579999999964
+    },
+    {
+      "name": "Fresnel unpolarized + S/P",
+      "iterations": 10000,
+      "elapsedMs": 0.9337500000000034
+    },
+    {
+      "name": "Explicit Beer-Lambert absorption",
+      "iterations": 10000,
+      "elapsedMs": 0.21070899999999426
+    },
+    {
+      "name": "Synthetic coating evaluate",
+      "iterations": 10000,
+      "elapsedMs": 1.9627079999999921
+    },
+    {
+      "name": "Ghost path enumeration",
+      "iterations": 1000,
+      "elapsedMs": 13.996499999999997
+    },
+    {
+      "name": "Spectral integration",
+      "iterations": 10000,
+      "elapsedMs": 2.5285420000000016
+    },
+    {
+      "name": "Primary only",
+      "elapsedMs": 50.22666699999999,
+      "tracingAndMapsMs": 46,
+      "rootAttempts": 2048,
+      "nativeIntersections": 24120,
+      "branchStates": 24120,
+      "heapUsedBefore": 22095920,
+      "heapUsedAfter": 18171056,
+      "rssAfter": 115916800,
+      "plannedMapBytes": 73728,
+      "serializedCompactBytes": 64704,
+      "diagnosticErrors": 0
+    },
+    {
+      "name": "Selected double path",
+      "elapsedMs": 59.06058299999998,
+      "tracingAndMapsMs": 55,
+      "rootAttempts": 2048,
+      "nativeIntersections": 36140,
+      "branchStates": 36672,
+      "heapUsedBefore": 25771136,
+      "heapUsedAfter": 36950416,
+      "rssAfter": 161857536,
+      "plannedMapBytes": 98304,
+      "serializedCompactBytes": 77275,
+      "diagnosticErrors": 0
+    },
+    {
+      "name": "Two path flare",
+      "elapsedMs": 55.04766700000002,
+      "tracingAndMapsMs": 50,
+      "rootAttempts": 2048,
+      "nativeIntersections": 47852,
+      "branchStates": 48926,
+      "heapUsedBefore": 32622424,
+      "heapUsedAfter": 46330464,
+      "rssAfter": 176291840,
+      "plannedMapBytes": 122880,
+      "serializedCompactBytes": 102205,
+      "diagnosticErrors": 0
+    },
+    {
+      "name": "All45 paths",
+      "elapsedMs": 221.219041,
+      "tracingAndMapsMs": 199,
+      "rootAttempts": 2048,
+      "nativeIntersections": 236623,
+      "branchStates": 241922,
+      "heapUsedBefore": 46933832,
+      "heapUsedAfter": 64220824,
+      "rssAfter": 206225408,
+      "plannedMapBytes": 1179648,
+      "serializedCompactBytes": 1142315,
+      "diagnosticErrors": 2
+    },
+    {
+      "name": "Exact configuration cache",
+      "coldMs": 66.71725000000004,
+      "warmMs": 11.135041000000001,
+      "hit": true,
+      "executedNewRootAttempts": 0
+    },
+    {
+      "name": "Three-source sweep including worker startup",
+      "workers": 1,
+      "maximumActiveWorkers": 1,
+      "elapsedMs": 152.11679100000003,
+      "frameMs": [
+        53,
+        47,
+        39
+      ],
+      "attempts": 6144
+    },
+    {
+      "name": "Three-source sweep including worker startup",
+      "workers": 2,
+      "maximumActiveWorkers": 2,
+      "elapsedMs": 212.84741700000006,
+      "frameMs": [
+        88,
+        80,
+        57
+      ],
+      "attempts": 6144
+    },
+    {
+      "name": "Actual two-parameter coating search",
+      "evaluations": 18,
+      "rootAttempts": 270336,
+      "improvementVerified": true
+    }
+  ],
+  "memoryNote": "Process heap/RSS snapshots include retained profiles and V8 allocator effects; not isolated allocation attribution. Raster estimate is preflight storage, not full process memory."
+}

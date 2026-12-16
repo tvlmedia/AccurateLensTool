@@ -1,0 +1,409 @@
+{
+  "stage": "11B",
+  "syntheticAnalytical": true,
+  "groups": 7,
+  "sphericalNativePrimary": {
+    "nativeX": 0.6713797982084483,
+    "adaptedX": 0.6713797982084483,
+    "nativeTransmission": 0.9215999393612014,
+    "adaptedTransmission": 0.9215999393612011
+  },
+  "primary": {
+    "key": "primary",
+    "xMm": 0,
+    "yMm": 0,
+    "weight": 0.9216000000000001,
+    "insideSensor": true,
+    "reflections": [],
+    "wavelengthNm": 550,
+    "geometricLengthMm": 21,
+    "opticalPathLengthMm": 23.5,
+    "materialTransmission": 1,
+    "interfaceTransmission": 0.9216000000000001,
+    "bareFresnelTransmission": 0.9216000000000001,
+    "path": [
+      {
+        "surface": "source",
+        "positionMm": [
+          0,
+          0,
+          -1
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "weight": 1,
+        "action": "source"
+      },
+      {
+        "surface": 1,
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "weight": 0.9600000000000002,
+        "action": "transmit",
+        "coefficients": {
+          "Rs": 0.04000000000000001,
+          "Rp": 0.04000000000000001,
+          "Ts": 0.9600000000000002,
+          "Tp": 0.9600000000000002,
+          "R": 0.04000000000000001,
+          "T": 0.9600000000000002,
+          "A": 0,
+          "tir": false,
+          "cosTransmitted": 1,
+          "amplitudes": {
+            "rs": -0.2,
+            "rp": 0.2,
+            "ts": 0.8,
+            "tp": 0.8
+          },
+          "convention": "Power coefficients use n_out*cos(theta_out)/(n_in*cos(theta_in)); scalar unpolarized average. No coherent macroscopic ghost interference.",
+          "coatingId": "98cc4155b597164f9c3a2e5450575132d7457df047c265625a2acbc4ceef91ed"
+        }
+      },
+      {
+        "surface": 2,
+        "positionMm": [
+          0,
+          0,
+          5
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "weight": 0.9216000000000001,
+        "action": "transmit",
+        "coefficients": {
+          "Rs": 0.04000000000000001,
+          "Rp": 0.04000000000000001,
+          "Ts": 0.9599999999999999,
+          "Tp": 0.9599999999999999,
+          "R": 0.04000000000000001,
+          "T": 0.9599999999999999,
+          "A": 0,
+          "tir": false,
+          "cosTransmitted": 1,
+          "amplitudes": {
+            "rs": 0.2,
+            "rp": -0.2,
+            "ts": 1.2,
+            "tp": 1.2
+          },
+          "convention": "Power coefficients use n_out*cos(theta_out)/(n_in*cos(theta_in)); scalar unpolarized average. No coherent macroscopic ghost interference.",
+          "coatingId": "98cc4155b597164f9c3a2e5450575132d7457df047c265625a2acbc4ceef91ed"
+        }
+      },
+      {
+        "surface": 3,
+        "positionMm": [
+          0,
+          0,
+          10
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "weight": 0.9216000000000001,
+        "action": "transmit",
+        "coefficients": {
+          "R": 0,
+          "T": 1,
+          "A": 0
+        }
+      },
+      {
+        "surface": "sensor",
+        "positionMm": [
+          0,
+          0,
+          20
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "weight": 0.9216000000000001,
+        "action": "sensor-intercept"
+      }
+    ]
+  },
+  "ghost": {
+    "key": "2:1",
+    "xMm": 0,
+    "yMm": 0,
+    "weight": 0.0014745600000000006,
+    "insideSensor": true,
+    "reflections": [
+      2,
+      1
+    ],
+    "wavelengthNm": 550,
+    "geometricLengthMm": 31,
+    "opticalPathLengthMm": 38.5,
+    "materialTransmission": 1,
+    "interfaceTransmission": 0.9216000000000001,
+    "bareFresnelTransmission": 0.9216000000000001,
+    "path": [
+      {
+        "surface": "source",
+        "positionMm": [
+          0,
+          0,
+          -1
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "weight": 1,
+        "action": "source"
+      },
+      {
+        "surface": 1,
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "weight": 0.9600000000000002,
+        "action": "transmit",
+        "coefficients": {
+          "Rs": 0.04000000000000001,
+          "Rp": 0.04000000000000001,
+          "Ts": 0.9600000000000002,
+          "Tp": 0.9600000000000002,
+          "R": 0.04000000000000001,
+          "T": 0.9600000000000002,
+          "A": 0,
+          "tir": false,
+          "cosTransmitted": 1,
+          "amplitudes": {
+            "rs": -0.2,
+            "rp": 0.2,
+            "ts": 0.8,
+            "tp": 0.8
+          },
+          "convention": "Power coefficients use n_out*cos(theta_out)/(n_in*cos(theta_in)); scalar unpolarized average. No coherent macroscopic ghost interference.",
+          "coatingId": "98cc4155b597164f9c3a2e5450575132d7457df047c265625a2acbc4ceef91ed"
+        }
+      },
+      {
+        "surface": 2,
+        "positionMm": [
+          0,
+          0,
+          5
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "weight": 0.03840000000000002,
+        "action": "reflect",
+        "coefficients": {
+          "Rs": 0.04000000000000001,
+          "Rp": 0.04000000000000001,
+          "Ts": 0.9599999999999999,
+          "Tp": 0.9599999999999999,
+          "R": 0.04000000000000001,
+          "T": 0.9599999999999999,
+          "A": 0,
+          "tir": false,
+          "cosTransmitted": 1,
+          "amplitudes": {
+            "rs": 0.2,
+            "rp": -0.2,
+            "ts": 1.2,
+            "tp": 1.2
+          },
+          "convention": "Power coefficients use n_out*cos(theta_out)/(n_in*cos(theta_in)); scalar unpolarized average. No coherent macroscopic ghost interference.",
+          "coatingId": "98cc4155b597164f9c3a2e5450575132d7457df047c265625a2acbc4ceef91ed"
+        }
+      },
+      {
+        "surface": 1,
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "weight": 0.001536000000000001,
+        "action": "reflect",
+        "coefficients": {
+          "Rs": 0.04000000000000001,
+          "Rp": 0.04000000000000001,
+          "Ts": 0.9599999999999999,
+          "Tp": 0.9599999999999999,
+          "R": 0.04000000000000001,
+          "T": 0.9599999999999999,
+          "A": 0,
+          "tir": false,
+          "cosTransmitted": 1,
+          "amplitudes": {
+            "rs": 0.2,
+            "rp": -0.2,
+            "ts": 1.2,
+            "tp": 1.2
+          },
+          "convention": "Power coefficients use n_out*cos(theta_out)/(n_in*cos(theta_in)); scalar unpolarized average. No coherent macroscopic ghost interference.",
+          "coatingId": "98cc4155b597164f9c3a2e5450575132d7457df047c265625a2acbc4ceef91ed"
+        }
+      },
+      {
+        "surface": 2,
+        "positionMm": [
+          0,
+          0,
+          5
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "weight": 0.0014745600000000006,
+        "action": "transmit",
+        "coefficients": {
+          "Rs": 0.04000000000000001,
+          "Rp": 0.04000000000000001,
+          "Ts": 0.9599999999999999,
+          "Tp": 0.9599999999999999,
+          "R": 0.04000000000000001,
+          "T": 0.9599999999999999,
+          "A": 0,
+          "tir": false,
+          "cosTransmitted": 1,
+          "amplitudes": {
+            "rs": 0.2,
+            "rp": -0.2,
+            "ts": 1.2,
+            "tp": 1.2
+          },
+          "convention": "Power coefficients use n_out*cos(theta_out)/(n_in*cos(theta_in)); scalar unpolarized average. No coherent macroscopic ghost interference.",
+          "coatingId": "98cc4155b597164f9c3a2e5450575132d7457df047c265625a2acbc4ceef91ed"
+        }
+      },
+      {
+        "surface": 3,
+        "positionMm": [
+          0,
+          0,
+          10
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "weight": 0.0014745600000000006,
+        "action": "transmit",
+        "coefficients": {
+          "R": 0,
+          "T": 1,
+          "A": 0
+        }
+      },
+      {
+        "surface": "sensor",
+        "positionMm": [
+          0,
+          0,
+          20
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "weight": 0.0014745600000000006,
+        "action": "sensor-intercept"
+      }
+    ]
+  },
+  "ledger": {
+    "incident": 1,
+    "materialAbsorption": 0,
+    "coatingAbsorption": 0,
+    "apertureBlocked": 0,
+    "mechanicalBlocked": 0,
+    "sensorAbsorbed": 0.9230745600000001,
+    "escaped": 0.07686400000000002,
+    "numericalTerminated": 0,
+    "untraced": 0.00006144000000000005,
+    "accounted": 1.0000000000000002,
+    "residual": -2.220446049250313e-16,
+    "conserved": true
+  },
+  "sensorReflection": [
+    {
+      "key": "primary",
+      "weight": 0.9216000000000001
+    },
+    {
+      "key": "sensor:1",
+      "weight": 0.0033973862400000017
+    },
+    {
+      "key": "sensor:2",
+      "weight": 0.0036864000000000016
+    },
+    {
+      "key": "2:1",
+      "weight": 0.0014745600000000006
+    }
+  ],
+  "nativePrimaryParity": {
+    "native": {
+      "x": 0.579963908437309,
+      "y": 1.3866426056248728,
+      "transmission": 0.9215999471599441
+    },
+    "adapted": {
+      "x": 0.579963908437309,
+      "y": 1.3866426056248728,
+      "transmission": 0.9215999471599443
+    }
+  },
+  "absorptionLedger": {
+    "incident": 1,
+    "materialAbsorption": 0.3871171083635051,
+    "coatingAbsorption": 0,
+    "apertureBlocked": 0,
+    "mechanicalBlocked": 0,
+    "sensorAbsorbed": 0.5593076748001113,
+    "escaped": 0.05356150771934406,
+    "numericalTerminated": 0,
+    "untraced": 0.000013709117039519539,
+    "accounted": 1,
+    "residual": 0,
+    "conserved": true
+  },
+  "scatter": "unsupported"
+}

@@ -1,0 +1,14 @@
+{
+  "browser": "159.0.8154.107",
+  "build": "20261216-spectral11",
+  "bokeh": {
+    "status": "Complete · 1 sources · 0.03 s · estimated accumulation/buffer footprint 0.1 MiB (not whole browser memory). Geometric monochrome; independent accuracy validation pending.",
+    "stats": "100.0% · 13.545 attempts/s · 2.275 accepted/s · ETA 0.0 s · 256 attempts"
+  },
+  "image": {
+    "status": "Geometric chart render complete. Monochrome; no diffraction. Accuracy is limited to the supported lens model.",
+    "stats": "100.0% · 77.913 ray attempts/s · 2.688 attempts · ETA 0.0 s"
+  },
+  "dashboard": "Helios · Dashboard Demonstration · HELIOS-44 59mm f2 GOI ST01FB06 - approximate model glasses · complete · 2070/2070 scientific measurements recorded · sensor 36.7 × 25.54mm. Inspection is independent of the current lens editor.",
+  "pageErrors": []
+}

@@ -1,0 +1,9 @@
+{
+  "prescriptionAndConfigurationIdentities": "exact",
+  "spectralPrimaryGhostMapsQualityEnergyWork": "within1e-10",
+  "spectralChartAndGhostLinearBuffers": "within1e-10",
+  "maximumAbsoluteDifference": 8.242295734817162e-12,
+  "actualChromeBrowser": "159.0.8154.107",
+  "renderAttempts": 36864,
+  "cancelledRootAttempts": 1408
+}

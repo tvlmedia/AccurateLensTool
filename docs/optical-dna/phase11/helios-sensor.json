@@ -1,0 +1,187 @@
+{
+  "configurationHash": "b20fc72861df50741fbc3ef77b6111fb20d118b52b40a03ee8edeb004eb07423",
+  "prescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+  "source": {
+    "angleDeg": [
+      0,
+      0
+    ],
+    "angularRadiusDeg": 0,
+    "extent": {
+      "shape": "point"
+    },
+    "kind": "infinity",
+    "power": 1,
+    "referenceRadiusMm": 30
+  },
+  "physicalStopRadiusMm": null,
+  "wavelengthsNm": [
+    486.1327,
+    587.5618,
+    656.2725
+  ],
+  "transmission": {
+    "x": [
+      486.1327,
+      587.5618,
+      656.2725
+    ],
+    "y": [
+      0.14792656934087392,
+      0.14790548850744378,
+      0.14704498690490397
+    ],
+    "units": "fraction incident reference-disk spectral power"
+  },
+  "primary": {
+    "integratedTransmission": 0.1476256815844072,
+    "conditionalOpticalThroughput": 0.627268382161939,
+    "color": {
+      "detectorChannels": [
+        0.07989678436702212,
+        0.05845805827371433,
+        0.03311192810749435
+      ],
+      "linearRGB": [
+        0.07989678436702212,
+        0.05845805827371433,
+        0.03311192810749435
+      ],
+      "model": "illustrative-rgb",
+      "calibrated": false,
+      "whitePoint": "undefined illustrative channels"
+    },
+    "quality": {
+      "energy": "qualified-model-estimate",
+      "spatial": "qualified-model-estimate",
+      "effectiveOpticalSamples": 241.42723812742054,
+      "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+      "prefixEnergyRelativeDifference": 0.0014013287949072228,
+      "prefixCentroidDifferenceMm": 0.0001013140744947873,
+      "prefixSizeRelativeDifference": 0.0013482088001838212,
+      "prefixMapTV": 0.014134389073184192,
+      "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+      "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+    },
+    "modelTNumber": {
+      "status": "provisional",
+      "paraxialFNumber": 2.0262992687342765,
+      "value": 2.5584497357999343,
+      "reason": "Conditional optical transmission excludes geometric pupil acceptance; reference disk is not an entrance pupil calibration. Never a certified T-stop."
+    }
+  },
+  "flare": {
+    "ghostSensorPower": 0.00023781742241075801,
+    "primarySensorPower": 0.1476256815844071,
+    "ghostToPrimary": 0.0016109488529255833,
+    "quality": {
+      "energy": "qualified-model-estimate",
+      "spatial": "unqualified",
+      "effectiveOpticalSamples": 60.999999820656626,
+      "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+      "prefixEnergyRelativeDifference": 0.016395812943410443,
+      "prefixCentroidDifferenceMm": 1.7820494638674251,
+      "prefixSizeRelativeDifference": 0.008853555708624136,
+      "prefixMapTV": 0.491802093528295,
+      "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+      "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+    },
+    "scatter": null,
+    "veilingGlare": null
+  },
+  "ledger": {
+    "incident": 1.0000000000000453,
+    "materialAbsorption": 0,
+    "coatingAbsorption": 0,
+    "apertureBlocked": 0.7638635642070422,
+    "mechanicalBlocked": 0,
+    "sensorAbsorbed": 0.13307714910613616,
+    "escaped": 0.02337838577459808,
+    "numericalTerminated": 0,
+    "untraced": 0.07968090091224211,
+    "accounted": 1.0000000000000453,
+    "residual": -5.890831803837908e-18,
+    "conserved": true
+  },
+  "work": {
+    "rootAttempts": 6144,
+    "intersections": 30822,
+    "branchStates": 31545,
+    "interfaceEvents": 23955,
+    "sensorEncounters": 2169
+  },
+  "runtimeMs": 98,
+  "paths": [
+    {
+      "key": "sensor:11",
+      "power": 0.00023781742241075801,
+      "ratio": 0.0016109488529255833,
+      "moments": {
+        "centroidMm": [
+          -0.5224951622730505,
+          -0.019461301938103637
+        ],
+        "covarianceMm2": [
+          [
+            101.48023208593334,
+            5.322554565677603
+          ],
+          [
+            5.322554565677603,
+            57.60613634663106
+          ]
+        ],
+        "eigenvaluesMm2": [
+          102.11670091926806,
+          56.96966751329635
+        ],
+        "majorMm": 40.42112337266604,
+        "minorMm": 30.191301399786358,
+        "equivalentMomentDiameterMm": 34.93374183596869,
+        "aspectRatio": 1.3388334221641758,
+        "orientation": {
+          "defined": true,
+          "angleDeg": 6.819025823326061,
+          "eigenGap": 0.28378945255205323,
+          "threshold": 0.05,
+          "confidenceKind": "deterministic eigengap identifiability, not a statistical confidence interval"
+        }
+      },
+      "quality": {
+        "energy": "qualified-model-estimate",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 60.999999820656626,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.016395812943410443,
+        "prefixCentroidDifferenceMm": 1.7820494638674251,
+        "prefixSizeRelativeDifference": 0.008853555708624136,
+        "prefixMapTV": 0.491802093528295,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "spectralPower": [
+        0.00023600550416969654,
+        0.00023726571259987127,
+        0.00024018105046270623
+      ],
+      "spectralQualified": true,
+      "clipping": {
+        "acceptedOptical": 0.0009396442880165399,
+        "insideNumerical": 0.0008538733974598828,
+        "outsideNumerical": 0.00008577089055665706,
+        "insideSensor": 0.00023781742241075801,
+        "outsideSensor": 0.0007018268656057818,
+        "sensorInsideNumerical": 0.00023781742241075801,
+        "sensorOutsideNumerical": 0,
+        "interpretation": "Raw sums of supported ray contributions. Divide by attempted rays for the Monte Carlo mean; never normalized to hide sensor/numerical loss."
+      }
+    }
+  ],
+  "errors": [],
+  "reference": {
+    "radiusMm": 30,
+    "zMm": -0.02973527242755577,
+    "areaMm2": 2827.4333882308138,
+    "convention": "Uniform irradiance on axial reference disk; unit total incident power"
+  }
+}

@@ -1,0 +1,1671 @@
+{
+  "groups": 7,
+  "reference": "4096 rays, seed113 at same angle/map; finite numerical reference, not physical ground truth",
+  "comparisons": [
+    {
+      "angle": 0,
+      "map": 32,
+      "rays": 256,
+      "seed": 42,
+      "ghostPower": 0.000751567894730922,
+      "energyRelativeDifference": 0.0077298489705878975,
+      "centroidDifferenceMm": 0.19264193444080926,
+      "sizeRelativeDifference": 0.003131320416592229,
+      "mapTV": 0.2864735762635028,
+      "quality": {
+        "energy": "qualified-model-estimate",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 54.267819525787104,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.019675516209538852,
+        "prefixCentroidDifferenceMm": 0.48865402339652375,
+        "prefixSizeRelativeDifference": 0.026936869144103905,
+        "prefixMapTV": 0.2860267964342834,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.00004500565506441335,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.000250993842897358,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0.0004555683967691508,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "map": 32,
+      "rays": 256,
+      "seed": 113,
+      "ghostPower": 0.0007636246663128793,
+      "energyRelativeDifference": 0.008188306451470263,
+      "centroidDifferenceMm": 0.343851083859177,
+      "sizeRelativeDifference": 0.018959660825034648,
+      "mapTV": 0.23486289490496606,
+      "quality": {
+        "energy": "qualified-model-estimate",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 54.44590972148585,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.01574824800056076,
+        "prefixCentroidDifferenceMm": 0.32326945332699775,
+        "prefixSizeRelativeDifference": 0.04109283371121742,
+        "prefixMapTV": 0.2892267787576652,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.00005249809274984697,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.00025299679957508205,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0.0004581297739879502,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "map": 32,
+      "rays": 1024,
+      "seed": 42,
+      "ghostPower": 0.0007587043948468564,
+      "energyRelativeDifference": 0.0016922353114913642,
+      "centroidDifferenceMm": 0.14315901732582964,
+      "sizeRelativeDifference": 0.00494371520978458,
+      "mapTV": 0.12248116630972086,
+      "quality": {
+        "energy": "qualified-model-estimate",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 217.74725214201553,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.001476318776959897,
+        "prefixCentroidDifferenceMm": 0.08981699033044732,
+        "prefixSizeRelativeDifference": 0.0005871489564952503,
+        "prefixMapTV": 0.15921173214133208,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000048752737490267514,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.0002524886908755306,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0.0004574629664810594,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "map": 32,
+      "rays": 1024,
+      "seed": 113,
+      "ghostPower": 0.0007512842929845754,
+      "energyRelativeDifference": 0.008104278945115163,
+      "centroidDifferenceMm": 0.12486131137948484,
+      "sizeRelativeDifference": 0.015336793462775814,
+      "mapTV": 0.11208931781011049,
+      "quality": {
+        "energy": "qualified-model-estimate",
+        "spatial": "qualified-model-estimate",
+        "effectiveOpticalSamples": 218.484767370154,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.0030197276753582193,
+        "prefixCentroidDifferenceMm": 0.02222442688211379,
+        "prefixSizeRelativeDifference": 0.0016192412989887988,
+        "prefixMapTV": 0.12803005274555015,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000042491739991303914,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.0002519573635154345,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0.000456835189477837,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "map": 32,
+      "rays": 4096,
+      "seed": 42,
+      "ghostPower": 0.0007573183771113851,
+      "energyRelativeDifference": 0.00013767791038457136,
+      "centroidDifferenceMm": 0.029753716805309045,
+      "sizeRelativeDifference": 0.0036359051799778933,
+      "mapTV": 0.06811120641034338,
+      "quality": {
+        "energy": "qualified-model-estimate",
+        "spatial": "qualified-model-estimate",
+        "effectiveOpticalSamples": 871.0826851970079,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.000508003028974441,
+        "prefixCentroidDifferenceMm": 0.046728402797615205,
+        "prefixSizeRelativeDifference": 0.0027437810632359597,
+        "prefixMapTV": 0.05387396895574103,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000047809438308478206,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "7:3",
+          "power": 0.00025236076239183985,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "qualified-model-estimate",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0.00045714817641106755,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "qualified-model-estimate",
+          "spectralQualified": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "map": 32,
+      "rays": 4096,
+      "seed": 113,
+      "ghostPower": 0.0007574226574801449,
+      "energyRelativeDifference": 0,
+      "centroidDifferenceMm": 0,
+      "sizeRelativeDifference": 0,
+      "mapTV": 0,
+      "quality": {
+        "energy": "qualified-model-estimate",
+        "spatial": "qualified-model-estimate",
+        "effectiveOpticalSamples": 872.3694526788269,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.0028667804093144692,
+        "prefixCentroidDifferenceMm": 0.03365573934736784,
+        "prefixSizeRelativeDifference": 0.00575997982982505,
+        "prefixMapTV": 0.06011607053264301,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.00004718710167890448,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "7:3",
+          "power": 0.00025261333283137975,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "qualified-model-estimate",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0.00045762222296986076,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "qualified-model-estimate",
+          "spectralQualified": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "map": 64,
+      "rays": 256,
+      "seed": 42,
+      "ghostPower": 0.000751567894730922,
+      "energyRelativeDifference": 0.0077298489705878975,
+      "centroidDifferenceMm": 0.19264193444080926,
+      "sizeRelativeDifference": 0.003131320416592229,
+      "mapTV": 0.28647357626350284,
+      "quality": {
+        "energy": "qualified-model-estimate",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 54.267819525787104,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.019675516209538852,
+        "prefixCentroidDifferenceMm": 0.48865402339652375,
+        "prefixSizeRelativeDifference": 0.026936869144103905,
+        "prefixMapTV": 0.28602679643428347,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.00004500565506441335,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.000250993842897358,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0.0004555683967691508,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "map": 64,
+      "rays": 256,
+      "seed": 113,
+      "ghostPower": 0.0007636246663128793,
+      "energyRelativeDifference": 0.008188306451470263,
+      "centroidDifferenceMm": 0.343851083859177,
+      "sizeRelativeDifference": 0.018959660825034648,
+      "mapTV": 0.23486289490496612,
+      "quality": {
+        "energy": "qualified-model-estimate",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 54.44590972148585,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.01574824800056076,
+        "prefixCentroidDifferenceMm": 0.32326945332699775,
+        "prefixSizeRelativeDifference": 0.04109283371121742,
+        "prefixMapTV": 0.2892267787576651,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.00005249809274984697,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.00025299679957508205,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0.0004581297739879502,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "map": 64,
+      "rays": 1024,
+      "seed": 42,
+      "ghostPower": 0.0007587043948468564,
+      "energyRelativeDifference": 0.0016922353114913642,
+      "centroidDifferenceMm": 0.14315901732582964,
+      "sizeRelativeDifference": 0.00494371520978458,
+      "mapTV": 0.12248116630972086,
+      "quality": {
+        "energy": "qualified-model-estimate",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 217.74725214201553,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.001476318776959897,
+        "prefixCentroidDifferenceMm": 0.08981699033044732,
+        "prefixSizeRelativeDifference": 0.0005871489564952503,
+        "prefixMapTV": 0.15921173214133205,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000048752737490267514,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.0002524886908755306,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0.0004574629664810594,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "map": 64,
+      "rays": 1024,
+      "seed": 113,
+      "ghostPower": 0.0007512842929845754,
+      "energyRelativeDifference": 0.008104278945115163,
+      "centroidDifferenceMm": 0.12486131137948484,
+      "sizeRelativeDifference": 0.015336793462775814,
+      "mapTV": 0.11208931781011058,
+      "quality": {
+        "energy": "qualified-model-estimate",
+        "spatial": "qualified-model-estimate",
+        "effectiveOpticalSamples": 218.484767370154,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.0030197276753582193,
+        "prefixCentroidDifferenceMm": 0.02222442688211379,
+        "prefixSizeRelativeDifference": 0.0016192412989887988,
+        "prefixMapTV": 0.12803005274555013,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000042491739991303914,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.0002519573635154345,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0.000456835189477837,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "map": 64,
+      "rays": 4096,
+      "seed": 42,
+      "ghostPower": 0.0007573183771113851,
+      "energyRelativeDifference": 0.00013767791038457136,
+      "centroidDifferenceMm": 0.029753716805309045,
+      "sizeRelativeDifference": 0.0036359051799778933,
+      "mapTV": 0.06811120641034342,
+      "quality": {
+        "energy": "qualified-model-estimate",
+        "spatial": "qualified-model-estimate",
+        "effectiveOpticalSamples": 871.0826851970079,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.000508003028974441,
+        "prefixCentroidDifferenceMm": 0.046728402797615205,
+        "prefixSizeRelativeDifference": 0.0027437810632359597,
+        "prefixMapTV": 0.05387396895574102,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000047809438308478206,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "7:3",
+          "power": 0.00025236076239183985,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "qualified-model-estimate",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0.00045714817641106755,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "qualified-model-estimate",
+          "spectralQualified": true
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "map": 64,
+      "rays": 4096,
+      "seed": 113,
+      "ghostPower": 0.0007574226574801449,
+      "energyRelativeDifference": 0,
+      "centroidDifferenceMm": 0,
+      "sizeRelativeDifference": 0,
+      "mapTV": 0,
+      "quality": {
+        "energy": "qualified-model-estimate",
+        "spatial": "qualified-model-estimate",
+        "effectiveOpticalSamples": 872.3694526788269,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.0028667804093144692,
+        "prefixCentroidDifferenceMm": 0.03365573934736784,
+        "prefixSizeRelativeDifference": 0.00575997982982505,
+        "prefixMapTV": 0.06011607053264307,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.00004718710167890448,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "7:3",
+          "power": 0.00025261333283137975,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "qualified-model-estimate",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0.00045762222296986076,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "qualified-model-estimate",
+          "spectralQualified": true
+        }
+      ]
+    },
+    {
+      "angle": 20,
+      "map": 32,
+      "rays": 256,
+      "seed": 42,
+      "ghostPower": 0.0001268709185827335,
+      "energyRelativeDifference": 0.11211006447940075,
+      "centroidDifferenceMm": 0.7532402062513922,
+      "sizeRelativeDifference": 0.06943165126767699,
+      "mapTV": 0.735233937463451,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 18.88356452532511,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.15768054185946653,
+        "prefixCentroidDifferenceMm": 0.04182282608216602,
+        "prefixSizeRelativeDifference": 0.10759784013675787,
+        "prefixMapTV": 0.5788402709297332,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000037655746615836136,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.00008921517196689734,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 20,
+      "map": 32,
+      "rays": 256,
+      "seed": 113,
+      "ghostPower": 0.0001270355792310628,
+      "energyRelativeDifference": 0.11095770794205481,
+      "centroidDifferenceMm": 1.0368518924806192,
+      "sizeRelativeDifference": 0.10650910385080013,
+      "mapTV": 0.7218207009391486,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 18.886241291861683,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.06100778981500392,
+        "prefixCentroidDifferenceMm": 2.129786444687002,
+        "prefixSizeRelativeDifference": 0.1348230887783302,
+        "prefixMapTV": 0.4795187221979844,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000037653719618612516,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.00008938185961245029,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 20,
+      "map": 32,
+      "rays": 1024,
+      "seed": 42,
+      "ghostPower": 0.00013851857665539077,
+      "energyRelativeDifference": 0.03059541564871798,
+      "centroidDifferenceMm": 0.9042185307516989,
+      "sizeRelativeDifference": 0.026901532157925522,
+      "mapTV": 0.4097798252751036,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 82.48241757399798,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.012479071540008753,
+        "prefixCentroidDifferenceMm": 0.7039243407993961,
+        "prefixSizeRelativeDifference": 0.05044509222288084,
+        "prefixMapTV": 0.37695770389761807,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000041408593256899194,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.00009710998339849144,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 20,
+      "map": 32,
+      "rays": 1024,
+      "seed": 113,
+      "ghostPower": 0.00013585223495493135,
+      "energyRelativeDifference": 0.0492554678257107,
+      "centroidDifferenceMm": 0.2528243260130347,
+      "sizeRelativeDifference": 0.016426831795714227,
+      "mapTV": 0.35936504279115383,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 81.01449054488587,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.013468630025481078,
+        "prefixCentroidDifferenceMm": 0.24221133901947076,
+        "prefixSizeRelativeDifference": 0.07426684538427518,
+        "prefixMapTV": 0.37815243712079327,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.0000414098259667622,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.0000944424089881691,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 20,
+      "map": 32,
+      "rays": 4096,
+      "seed": 42,
+      "ghostPower": 0.0001417329713795912,
+      "energyRelativeDifference": 0.008099884314270054,
+      "centroidDifferenceMm": 0.40017387864026827,
+      "sizeRelativeDifference": 0.002105441348079579,
+      "mapTV": 0.25270073612648886,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 336.8514980425599,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.0016361052493955685,
+        "prefixCentroidDifferenceMm": 0.14006383633212727,
+        "prefixSizeRelativeDifference": 0.005552204753863017,
+        "prefixMapTV": 0.2127978565649136,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.00004563398391635363,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.0000960989874632375,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 20,
+      "map": 32,
+      "rays": 4096,
+      "seed": 113,
+      "ghostPower": 0.00014289036682046054,
+      "energyRelativeDifference": 0,
+      "centroidDifferenceMm": 0,
+      "sizeRelativeDifference": 0,
+      "mapTV": 0,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 339.9248010837816,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.023733457188701925,
+        "prefixCentroidDifferenceMm": 0.08706728907466367,
+        "prefixSizeRelativeDifference": 0.01144034337917612,
+        "prefixMapTV": 0.1944899517528815,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000046104593249258804,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.00009678577357120166,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "qualified-model-estimate",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 20,
+      "map": 64,
+      "rays": 256,
+      "seed": 42,
+      "ghostPower": 0.0001268709185827335,
+      "energyRelativeDifference": 0.11211006447940075,
+      "centroidDifferenceMm": 0.7532402062513922,
+      "sizeRelativeDifference": 0.06943165126767699,
+      "mapTV": 0.735233937463451,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 18.88356452532511,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.15768054185946653,
+        "prefixCentroidDifferenceMm": 0.04182282608216602,
+        "prefixSizeRelativeDifference": 0.10759784013675787,
+        "prefixMapTV": 0.5788402709297332,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000037655746615836136,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.00008921517196689734,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 20,
+      "map": 64,
+      "rays": 256,
+      "seed": 113,
+      "ghostPower": 0.0001270355792310628,
+      "energyRelativeDifference": 0.11095770794205481,
+      "centroidDifferenceMm": 1.0368518924806192,
+      "sizeRelativeDifference": 0.10650910385080013,
+      "mapTV": 0.7218207009391486,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 18.886241291861683,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.06100778981500392,
+        "prefixCentroidDifferenceMm": 2.129786444687002,
+        "prefixSizeRelativeDifference": 0.1348230887783302,
+        "prefixMapTV": 0.4795187221979844,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000037653719618612516,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.00008938185961245029,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 20,
+      "map": 64,
+      "rays": 1024,
+      "seed": 42,
+      "ghostPower": 0.00013851857665539077,
+      "energyRelativeDifference": 0.03059541564871798,
+      "centroidDifferenceMm": 0.9042185307516989,
+      "sizeRelativeDifference": 0.026901532157925522,
+      "mapTV": 0.40977982527510354,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 82.48241757399798,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.012479071540008753,
+        "prefixCentroidDifferenceMm": 0.7039243407993961,
+        "prefixSizeRelativeDifference": 0.05044509222288084,
+        "prefixMapTV": 0.37695770389761807,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000041408593256899194,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.00009710998339849144,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 20,
+      "map": 64,
+      "rays": 1024,
+      "seed": 113,
+      "ghostPower": 0.00013585223495493135,
+      "energyRelativeDifference": 0.0492554678257107,
+      "centroidDifferenceMm": 0.2528243260130347,
+      "sizeRelativeDifference": 0.016426831795714227,
+      "mapTV": 0.3593650427911539,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 81.01449054488587,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.013468630025481078,
+        "prefixCentroidDifferenceMm": 0.24221133901947076,
+        "prefixSizeRelativeDifference": 0.07426684538427518,
+        "prefixMapTV": 0.37815243712079327,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.0000414098259667622,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.0000944424089881691,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 20,
+      "map": 64,
+      "rays": 4096,
+      "seed": 42,
+      "ghostPower": 0.0001417329713795912,
+      "energyRelativeDifference": 0.008099884314270054,
+      "centroidDifferenceMm": 0.40017387864026827,
+      "sizeRelativeDifference": 0.002105441348079579,
+      "mapTV": 0.25270073612648886,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 336.8514980425599,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.0016361052493955685,
+        "prefixCentroidDifferenceMm": 0.14006383633212727,
+        "prefixSizeRelativeDifference": 0.005552204753863017,
+        "prefixMapTV": 0.21279785656491362,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.00004563398391635363,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.0000960989874632375,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "unqualified",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 20,
+      "map": 64,
+      "rays": 4096,
+      "seed": 113,
+      "ghostPower": 0.00014289036682046054,
+      "energyRelativeDifference": 0,
+      "centroidDifferenceMm": 0,
+      "sizeRelativeDifference": 0,
+      "mapTV": 0,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 339.9248010837816,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.023733457188701925,
+        "prefixCentroidDifferenceMm": 0.08706728907466367,
+        "prefixSizeRelativeDifference": 0.01144034337917612,
+        "prefixMapTV": 0.1944899517528815,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000046104593249258804,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0.00009678577357120166,
+          "energyQuality": "qualified-model-estimate",
+          "spatialQuality": "qualified-model-estimate",
+          "spectralQualified": true
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 40,
+      "map": 32,
+      "rays": 256,
+      "seed": 42,
+      "ghostPower": 0.00002348439320455545,
+      "energyRelativeDifference": 0.2446653290559305,
+      "centroidDifferenceMm": 5.889353226242638,
+      "sizeRelativeDifference": 0.2949508208052142,
+      "mapTV": 0.9846300227438661,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 2.9983731945224315,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.314138938049165,
+        "prefixCentroidDifferenceMm": 10.074202687424094,
+        "prefixSizeRelativeDifference": 0.9995687232608965,
+        "prefixMapTV": 0.6570694690245826,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.00002348439320455545,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 40,
+      "map": 32,
+      "rays": 256,
+      "seed": 113,
+      "ghostPower": 0.00004660548422029127,
+      "energyRelativeDifference": 0.4989843587227189,
+      "centroidDifferenceMm": 0.9073177498017986,
+      "sizeRelativeDifference": 0.023470894888918906,
+      "mapTV": 0.9063134775798304,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 5.9939535579071395,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.01877527736384085,
+        "prefixCentroidDifferenceMm": 5.579759944778446,
+        "prefixSizeRelativeDifference": 0.1719517335809301,
+        "prefixMapTV": 0.5093876386819205,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.00004660548422029127,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 40,
+      "map": 32,
+      "rays": 1024,
+      "seed": 42,
+      "ghostPower": 0.000027320286696784974,
+      "energyRelativeDifference": 0.12129048502684754,
+      "centroidDifferenceMm": 1.220674301107775,
+      "sizeRelativeDifference": 0.03309251702616122,
+      "mapTV": 0.9333881168539249,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 13.98736194662595,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.15057839440862428,
+        "prefixCentroidDifferenceMm": 2.983462550122939,
+        "prefixSizeRelativeDifference": 0.014792101867052803,
+        "prefixMapTV": 0.575289197204312,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000027320286696784974,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 40,
+      "map": 32,
+      "rays": 1024,
+      "seed": 113,
+      "ghostPower": 0.00002910858235348939,
+      "energyRelativeDifference": 0.06377306485584139,
+      "centroidDifferenceMm": 0.38505672382613115,
+      "sizeRelativeDifference": 0.026284454206482448,
+      "mapTV": 0.7503675629495917,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 14.987402354318146,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.4692540671173013,
+        "prefixCentroidDifferenceMm": 0.9833736765483163,
+        "prefixSizeRelativeDifference": 0.05625888286139026,
+        "prefixMapTV": 0.2653729664413493,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.00002910858235348939,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 40,
+      "map": 32,
+      "rays": 4096,
+      "seed": 42,
+      "ghostPower": 0.000030164321193619114,
+      "energyRelativeDifference": 0.02981706086347191,
+      "centroidDifferenceMm": 0.41160550286432257,
+      "sizeRelativeDifference": 0.012836302964429612,
+      "mapTV": 0.6805133385649808,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 61.95058770454658,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.0006385040879081756,
+        "prefixCentroidDifferenceMm": 0.48302765233492456,
+        "prefixSizeRelativeDifference": 0.013111428619019577,
+        "prefixMapTV": 0.46374297230807465,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000030164321193619114,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 40,
+      "map": 32,
+      "rays": 4096,
+      "seed": 113,
+      "ghostPower": 0.000031091374602469965,
+      "energyRelativeDifference": 0,
+      "centroidDifferenceMm": 0,
+      "sizeRelativeDifference": 0,
+      "mapTV": 0,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 64.39425854803117,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.0001762750538927376,
+        "prefixCentroidDifferenceMm": 0.44745641891663257,
+        "prefixSizeRelativeDifference": 0.034560903121555096,
+        "prefixMapTV": 0.42677726031789376,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000031091374602469965,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 40,
+      "map": 64,
+      "rays": 256,
+      "seed": 42,
+      "ghostPower": 0.00002348439320455545,
+      "energyRelativeDifference": 0.2446653290559305,
+      "centroidDifferenceMm": 5.889353226242638,
+      "sizeRelativeDifference": 0.2949508208052142,
+      "mapTV": 0.9846300227438661,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 2.9983731945224315,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.314138938049165,
+        "prefixCentroidDifferenceMm": 10.074202687424094,
+        "prefixSizeRelativeDifference": 0.9995687232608965,
+        "prefixMapTV": 0.6570694690245826,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.00002348439320455545,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 40,
+      "map": 64,
+      "rays": 256,
+      "seed": 113,
+      "ghostPower": 0.00004660548422029127,
+      "energyRelativeDifference": 0.4989843587227189,
+      "centroidDifferenceMm": 0.9073177498017986,
+      "sizeRelativeDifference": 0.023470894888918906,
+      "mapTV": 0.9063134775798304,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 5.9939535579071395,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.01877527736384085,
+        "prefixCentroidDifferenceMm": 5.579759944778446,
+        "prefixSizeRelativeDifference": 0.1719517335809301,
+        "prefixMapTV": 0.5093876386819205,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.00004660548422029127,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 40,
+      "map": 64,
+      "rays": 1024,
+      "seed": 42,
+      "ghostPower": 0.000027320286696784974,
+      "energyRelativeDifference": 0.12129048502684754,
+      "centroidDifferenceMm": 1.220674301107775,
+      "sizeRelativeDifference": 0.03309251702616122,
+      "mapTV": 0.9333881168539249,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 13.98736194662595,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.15057839440862428,
+        "prefixCentroidDifferenceMm": 2.983462550122939,
+        "prefixSizeRelativeDifference": 0.014792101867052803,
+        "prefixMapTV": 0.575289197204312,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000027320286696784974,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 40,
+      "map": 64,
+      "rays": 1024,
+      "seed": 113,
+      "ghostPower": 0.00002910858235348939,
+      "energyRelativeDifference": 0.06377306485584139,
+      "centroidDifferenceMm": 0.38505672382613115,
+      "sizeRelativeDifference": 0.026284454206482448,
+      "mapTV": 0.7503675629495917,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 14.987402354318146,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.4692540671173013,
+        "prefixCentroidDifferenceMm": 0.9833736765483163,
+        "prefixSizeRelativeDifference": 0.05625888286139026,
+        "prefixMapTV": 0.2653729664413492,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.00002910858235348939,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 40,
+      "map": 64,
+      "rays": 4096,
+      "seed": 42,
+      "ghostPower": 0.000030164321193619114,
+      "energyRelativeDifference": 0.02981706086347191,
+      "centroidDifferenceMm": 0.41160550286432257,
+      "sizeRelativeDifference": 0.012836302964429612,
+      "mapTV": 0.6805133385649808,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 61.95058770454658,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.0006385040879081756,
+        "prefixCentroidDifferenceMm": 0.48302765233492456,
+        "prefixSizeRelativeDifference": 0.013111428619019577,
+        "prefixMapTV": 0.46374297230807465,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000030164321193619114,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    },
+    {
+      "angle": 40,
+      "map": 64,
+      "rays": 4096,
+      "seed": 113,
+      "ghostPower": 0.000031091374602469965,
+      "energyRelativeDifference": 0,
+      "centroidDifferenceMm": 0,
+      "sizeRelativeDifference": 0,
+      "mapTV": 0,
+      "quality": {
+        "energy": "unqualified",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 64.39425854803117,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.0001762750538927376,
+        "prefixCentroidDifferenceMm": 0.44745641891663257,
+        "prefixSizeRelativeDifference": 0.034560903121555096,
+        "prefixMapTV": 0.42677726031789376,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "paths": [
+        {
+          "key": "2:1",
+          "power": 0.000031091374602469965,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "7:3",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        },
+        {
+          "key": "11:9",
+          "power": 0,
+          "energyQuality": "unqualified",
+          "spatialQuality": "unqualified",
+          "spectralQualified": false
+        }
+      ]
+    }
+  ],
+  "timing": {
+    "workerBudget": 2,
+    "maximumActiveWorkers": 2,
+    "parallelFrameRuntimeMs": [
+      23,
+      22
+    ],
+    "singleSceneMs": 16
+  }
+}

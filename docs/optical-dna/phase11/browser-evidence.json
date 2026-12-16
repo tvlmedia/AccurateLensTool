@@ -1,0 +1,228 @@
+{
+  "url": "http://127.0.0.1:33012/",
+  "browser": "159.0.8154.107",
+  "pageErrors": [],
+  "baseline": {
+    "prescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+    "configurationHash": "d867b5518cef448bdcd5b61969df6f19165efe71c284118b6432db2f40d0bcfb",
+    "primary": {
+      "integratedTransmission": 0.14741880946593505,
+      "conditionalOpticalThroughput": 0.6272586193881569,
+      "color": {
+        "detectorChannels": [
+          0.07972437738769958,
+          0.058334092179211906,
+          0.033110944974959755
+        ],
+        "linearRGB": [
+          0.07972437738769958,
+          0.058334092179211906,
+          0.033110944974959755
+        ],
+        "model": "illustrative-rgb",
+        "calibrated": false,
+        "whitePoint": "undefined illustrative channels"
+      },
+      "quality": {
+        "energy": "qualified-model-estimate",
+        "spatial": "qualified-model-estimate",
+        "effectiveOpticalSamples": 120.54584179864182,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.0027791398635577673,
+        "prefixCentroidDifferenceMm": 0.0002083639634423514,
+        "prefixSizeRelativeDifference": 0.004408422799489317,
+        "prefixMapTV": 0.009741812171343206,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "modelTNumber": {
+        "status": "provisional",
+        "paraxialFNumber": 2.0262992687342765,
+        "value": 2.5584696458243195,
+        "reason": "Conditional optical transmission excludes geometric pupil acceptance; reference disk is not an entrance pupil calibration. Never a certified T-stop."
+      }
+    },
+    "flare": {
+      "ghostSensorPower": 0.0004568432134779224,
+      "primarySensorPower": 0.14741880946593505,
+      "ghostToPrimary": 0.0030989479234906445,
+      "quality": {
+        "energy": "qualified-model-estimate",
+        "spatial": "unqualified",
+        "effectiveOpticalSamples": 120.56939893415415,
+        "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+        "prefixEnergyRelativeDifference": 0.0027904906347771285,
+        "prefixCentroidDifferenceMm": 0.11710173774266826,
+        "prefixSizeRelativeDifference": 0.003983094123099232,
+        "prefixMapTV": 0.2077395558398795,
+        "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+        "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+      },
+      "scatter": null,
+      "veilingGlare": null
+    },
+    "ledger": {
+      "incident": 0.9999999999999772,
+      "materialAbsorption": 0,
+      "coatingAbsorption": 0,
+      "apertureBlocked": 0.7676869450829411,
+      "mechanicalBlocked": 0,
+      "sensorAbsorbed": 0.14787565267941294,
+      "escaped": 0.01699024878980998,
+      "numericalTerminated": 0,
+      "untraced": 0.06744715344782701,
+      "accounted": 0.9999999999999772,
+      "residual": -5.1318902830980546e-18,
+      "conserved": true
+    },
+    "work": {
+      "rootAttempts": 3072,
+      "intersections": 15415,
+      "branchStates": 15607,
+      "interfaceEvents": 11813,
+      "sensorEncounters": 1083
+    }
+  },
+  "image": {
+    "attempts": 36864,
+    "accepted": 1456,
+    "runtimeMs": 43
+  },
+  "sweep": {
+    "frames": [
+      {
+        "index": 0,
+        "source": {
+          "angleDeg": [
+            0,
+            0
+          ],
+          "angularRadiusDeg": 0,
+          "extent": {
+            "shape": "point"
+          },
+          "kind": "infinity",
+          "power": 1,
+          "referenceRadiusMm": 30
+        },
+        "stop": null,
+        "ghost": 0.00045692918733897757
+      },
+      {
+        "index": 1,
+        "source": {
+          "angleDeg": [
+            10,
+            0
+          ],
+          "angularRadiusDeg": 0,
+          "extent": {
+            "shape": "point"
+          },
+          "kind": "infinity",
+          "power": 1,
+          "referenceRadiusMm": 30
+        },
+        "stop": null,
+        "ghost": 0.0003653575272692289
+      },
+      {
+        "index": 2,
+        "source": {
+          "angleDeg": [
+            20,
+            0
+          ],
+          "angularRadiusDeg": 0,
+          "extent": {
+            "shape": "point"
+          },
+          "kind": "infinity",
+          "power": 1,
+          "referenceRadiusMm": 30
+        },
+        "stop": null,
+        "ghost": 0
+      },
+      {
+        "index": 3,
+        "source": {
+          "angleDeg": [
+            30,
+            0
+          ],
+          "angularRadiusDeg": 0,
+          "extent": {
+            "shape": "point"
+          },
+          "kind": "infinity",
+          "power": 1,
+          "referenceRadiusMm": 30
+        },
+        "stop": null,
+        "ghost": 0
+      },
+      {
+        "index": 4,
+        "source": {
+          "angleDeg": [
+            40,
+            0
+          ],
+          "angularRadiusDeg": 0,
+          "extent": {
+            "shape": "point"
+          },
+          "kind": "infinity",
+          "power": 1,
+          "referenceRadiusMm": 30
+        },
+        "stop": null,
+        "ghost": 0
+      }
+    ],
+    "execution": {
+      "requested": 5,
+      "maximumActiveWorkers": 2,
+      "workerBudget": 2,
+      "completionStatus": "complete"
+    }
+  },
+  "cancelled": {
+    "completion": "cancelled",
+    "work": {
+      "rootAttempts": 1408,
+      "intersections": 40228,
+      "branchStates": 41105,
+      "interfaceEvents": 33494,
+      "sensorEncounters": 3512
+    },
+    "quality": {
+      "energy": "unqualified",
+      "spatial": "unqualified",
+      "effectiveOpticalSamples": 107.3821526309814,
+      "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+      "prefixEnergyRelativeDifference": 1,
+      "prefixCentroidDifferenceMm": 0,
+      "prefixSizeRelativeDifference": 0,
+      "prefixMapTV": 0,
+      "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+      "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+    }
+  },
+  "tabs": [
+    "manufacturing",
+    "automatic",
+    "optimizer",
+    "merit",
+    "targets",
+    "scaling",
+    "comparator",
+    "dna",
+    "simulation",
+    "bokeh",
+    "layout"
+  ],
+  "exposureRetrace": false,
+  "compactRoundtrip": true
+}

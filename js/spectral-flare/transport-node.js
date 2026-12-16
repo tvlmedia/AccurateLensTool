@@ -1,0 +1,3 @@
+'use strict';
+function execute(lens,configuration,options={}){return new Promise((resolve,reject)=>{const Worker=require('node:worker_threads').Worker,path=require('node:path'),w=new Worker(path.join(__dirname,'worker-node.cjs'));const cancel=()=>w.postMessage({cancel:true});if(options.signal?.aborted)cancel();options.signal?.addEventListener?.('abort',cancel,{once:true});function done(){options.signal?.removeEventListener?.('abort',cancel);w.terminate();}w.on('message',m=>{if(m.event){options.onProgress?.(m.value);return;}done();m.error?reject(Error(m.error)):resolve(m.value);});w.on('error',e=>{done();reject(e);});w.postMessage({lens,configuration});});}
+module.exports={execute};

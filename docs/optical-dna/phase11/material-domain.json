@@ -1,0 +1,380 @@
+[
+  {
+    "index": 0,
+    "identity": "1af98ebdb390f334ba382a29be4780d8df59ea24a4d0b66938786e40668176b2",
+    "glass": {
+      "kind": "air",
+      "name": ""
+    },
+    "dispersionRangeNm": [
+      380,
+      780
+    ],
+    "dispersionQuality": "air-assumed-unit-index",
+    "absorption": {
+      "provenance": {
+        "source": "Unknown absorption explicitly treated as lossless; not measured perfect transmission",
+        "status": "user_assumption"
+      },
+      "type": "lossless-assumption"
+    },
+    "alphaPerMm": [
+      0,
+      0,
+      0
+    ],
+    "indices": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "index": 1,
+    "identity": "41fbdc1945ea4e37fa6b9cc8a122f2321f91b186261a429433b120906c989a20",
+    "glass": {
+      "kind": "fict",
+      "name": "1.613093:60.3048",
+      "nd": 1.613093174743246,
+      "vd": 60.3047544908614,
+      "zname": ""
+    },
+    "dispersionRangeNm": [
+      400,
+      700
+    ],
+    "dispersionQuality": "approximate-nd-Vd-under-declared-domain",
+    "absorption": {
+      "provenance": {
+        "source": "Unknown absorption explicitly treated as lossless; not measured perfect transmission",
+        "status": "user_assumption"
+      },
+      "type": "lossless-assumption"
+    },
+    "alphaPerMm": [
+      0,
+      0,
+      0
+    ],
+    "indices": [
+      1.6201554874559752,
+      1.613093174743246,
+      1.6099889063974926
+    ]
+  },
+  {
+    "index": 2,
+    "identity": "1af98ebdb390f334ba382a29be4780d8df59ea24a4d0b66938786e40668176b2",
+    "glass": {
+      "kind": "air",
+      "name": ""
+    },
+    "dispersionRangeNm": [
+      380,
+      780
+    ],
+    "dispersionQuality": "air-assumed-unit-index",
+    "absorption": {
+      "provenance": {
+        "source": "Unknown absorption explicitly treated as lossless; not measured perfect transmission",
+        "status": "user_assumption"
+      },
+      "type": "lossless-assumption"
+    },
+    "alphaPerMm": [
+      0,
+      0,
+      0
+    ],
+    "indices": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "index": 3,
+    "identity": "41fbdc1945ea4e37fa6b9cc8a122f2321f91b186261a429433b120906c989a20",
+    "glass": {
+      "kind": "fict",
+      "name": "1.613093:60.3048",
+      "nd": 1.613093174743246,
+      "vd": 60.3047544908614,
+      "zname": ""
+    },
+    "dispersionRangeNm": [
+      400,
+      700
+    ],
+    "dispersionQuality": "approximate-nd-Vd-under-declared-domain",
+    "absorption": {
+      "provenance": {
+        "source": "Unknown absorption explicitly treated as lossless; not measured perfect transmission",
+        "status": "user_assumption"
+      },
+      "type": "lossless-assumption"
+    },
+    "alphaPerMm": [
+      0,
+      0,
+      0
+    ],
+    "indices": [
+      1.6201554874559752,
+      1.613093174743246,
+      1.6099889063974926
+    ]
+  },
+  {
+    "index": 4,
+    "identity": "7a7699bcae11552f322ab7704013230ca69d44607b33afc8ea04d69229cd3ef8",
+    "glass": {
+      "kind": "fict",
+      "name": "1.578423:40.6527",
+      "nd": 1.578422876316758,
+      "vd": 40.65265428760212,
+      "zname": ""
+    },
+    "dispersionRangeNm": [
+      400,
+      700
+    ],
+    "dispersionQuality": "approximate-nd-Vd-under-declared-domain",
+    "absorption": {
+      "provenance": {
+        "source": "Unknown absorption explicitly treated as lossless; not measured perfect transmission",
+        "status": "user_assumption"
+      },
+      "type": "lossless-assumption"
+    },
+    "alphaPerMm": [
+      0,
+      0,
+      0
+    ],
+    "indices": [
+      1.5884442754238377,
+      1.578422876316758,
+      1.5742158594334659
+    ]
+  },
+  {
+    "index": 5,
+    "identity": "1af98ebdb390f334ba382a29be4780d8df59ea24a4d0b66938786e40668176b2",
+    "glass": {
+      "kind": "air",
+      "name": ""
+    },
+    "dispersionRangeNm": [
+      380,
+      780
+    ],
+    "dispersionQuality": "air-assumed-unit-index",
+    "absorption": {
+      "provenance": {
+        "source": "Unknown absorption explicitly treated as lossless; not measured perfect transmission",
+        "status": "user_assumption"
+      },
+      "type": "lossless-assumption"
+    },
+    "alphaPerMm": [
+      0,
+      0,
+      0
+    ],
+    "indices": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "index": 6,
+    "identity": "1af98ebdb390f334ba382a29be4780d8df59ea24a4d0b66938786e40668176b2",
+    "glass": {
+      "kind": "air",
+      "name": ""
+    },
+    "dispersionRangeNm": [
+      380,
+      780
+    ],
+    "dispersionQuality": "air-assumed-unit-index",
+    "absorption": {
+      "provenance": {
+        "source": "Unknown absorption explicitly treated as lossless; not measured perfect transmission",
+        "status": "user_assumption"
+      },
+      "type": "lossless-assumption"
+    },
+    "alphaPerMm": [
+      0,
+      0,
+      0
+    ],
+    "indices": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "index": 7,
+    "identity": "7a7699bcae11552f322ab7704013230ca69d44607b33afc8ea04d69229cd3ef8",
+    "glass": {
+      "kind": "fict",
+      "name": "1.578423:40.6527",
+      "nd": 1.578422876316758,
+      "vd": 40.65265428760212,
+      "zname": ""
+    },
+    "dispersionRangeNm": [
+      400,
+      700
+    ],
+    "dispersionQuality": "approximate-nd-Vd-under-declared-domain",
+    "absorption": {
+      "provenance": {
+        "source": "Unknown absorption explicitly treated as lossless; not measured perfect transmission",
+        "status": "user_assumption"
+      },
+      "type": "lossless-assumption"
+    },
+    "alphaPerMm": [
+      0,
+      0,
+      0
+    ],
+    "indices": [
+      1.5884442754238377,
+      1.578422876316758,
+      1.5742158594334659
+    ]
+  },
+  {
+    "index": 8,
+    "identity": "41fbdc1945ea4e37fa6b9cc8a122f2321f91b186261a429433b120906c989a20",
+    "glass": {
+      "kind": "fict",
+      "name": "1.613093:60.3048",
+      "nd": 1.613093174743246,
+      "vd": 60.3047544908614,
+      "zname": ""
+    },
+    "dispersionRangeNm": [
+      400,
+      700
+    ],
+    "dispersionQuality": "approximate-nd-Vd-under-declared-domain",
+    "absorption": {
+      "provenance": {
+        "source": "Unknown absorption explicitly treated as lossless; not measured perfect transmission",
+        "status": "user_assumption"
+      },
+      "type": "lossless-assumption"
+    },
+    "alphaPerMm": [
+      0,
+      0,
+      0
+    ],
+    "indices": [
+      1.6201554874559752,
+      1.613093174743246,
+      1.6099889063974926
+    ]
+  },
+  {
+    "index": 9,
+    "identity": "1af98ebdb390f334ba382a29be4780d8df59ea24a4d0b66938786e40668176b2",
+    "glass": {
+      "kind": "air",
+      "name": ""
+    },
+    "dispersionRangeNm": [
+      380,
+      780
+    ],
+    "dispersionQuality": "air-assumed-unit-index",
+    "absorption": {
+      "provenance": {
+        "source": "Unknown absorption explicitly treated as lossless; not measured perfect transmission",
+        "status": "user_assumption"
+      },
+      "type": "lossless-assumption"
+    },
+    "alphaPerMm": [
+      0,
+      0,
+      0
+    ],
+    "indices": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "index": 10,
+    "identity": "a2d3971e5823c02dcc40b0d4c6392cdb253552ea8d56b0198b18b418ac11144d",
+    "glass": {
+      "kind": "fict",
+      "name": "1.671026:46.8919",
+      "nd": 1.6710261098691008,
+      "vd": 46.891887199791746,
+      "zname": ""
+    },
+    "dispersionRangeNm": [
+      400,
+      700
+    ],
+    "dispersionQuality": "approximate-nd-Vd-under-declared-domain",
+    "absorption": {
+      "provenance": {
+        "source": "Unknown absorption explicitly treated as lossless; not measured perfect transmission",
+        "status": "user_assumption"
+      },
+      "type": "lossless-assumption"
+    },
+    "alphaPerMm": [
+      0,
+      0,
+      0
+    ],
+    "indices": [
+      1.681054788616853,
+      1.6710261098691008,
+      1.6667447202886134
+    ]
+  },
+  {
+    "index": 11,
+    "identity": "1af98ebdb390f334ba382a29be4780d8df59ea24a4d0b66938786e40668176b2",
+    "glass": {
+      "kind": "air",
+      "name": ""
+    },
+    "dispersionRangeNm": [
+      380,
+      780
+    ],
+    "dispersionQuality": "air-assumed-unit-index",
+    "absorption": {
+      "provenance": {
+        "source": "Unknown absorption explicitly treated as lossless; not measured perfect transmission",
+        "status": "user_assumption"
+      },
+      "type": "lossless-assumption"
+    },
+    "alphaPerMm": [
+      0,
+      0,
+      0
+    ],
+    "indices": [
+      1,
+      1,
+      1
+    ]
+  }
+]

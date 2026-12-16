@@ -1,0 +1,29 @@
+{
+  "glass": {
+    "vendor": "SCHOTT",
+    "key": "NBK7",
+    "rec": [
+      2,
+      [
+        0,
+        1.03961212,
+        0.00600069867,
+        0.231792344,
+        0.0200179144,
+        1.01046945,
+        103.560653
+      ],
+      0.3,
+      2.5,
+      1.5168,
+      64.17,
+      "N-BK7"
+    ]
+  },
+  "wavelengthNm": 587.5618,
+  "index": 1.5168000345005885,
+  "reference": 1.5168,
+  "tolerance": 0.00005,
+  "passed": true,
+  "provenance": "Existing SCHOTT catalogue embedded Sellmeier coefficients/nd; no new melt data"
+}

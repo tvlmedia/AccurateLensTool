@@ -1,0 +1,17 @@
+{
+  "elapsedMs": 25912.206709000002,
+  "sourceHashes": {
+    "35": "9032dc552ae5c1ed44397d7a6a8a1ec0ca22d520003be2f8990d87539e969f4d",
+    "85": "25ed5e91c726af90d10a177b5aa539f3d6f8b70227ca1475c5dd55fe451b2adb",
+    "helios": "332928a68333f75f107c709150c86ebfc0f8eea3444df77f92e05b2acaf385e9"
+  },
+  "originalSha256": "6677b2666cab9821cfab491a58147aa960966f733ad186056187cc77d7764eb5",
+  "unchangedOriginal": true,
+  "physicalValidation": false,
+  "coatingAuthenticity": false,
+  "limitations": [
+    "Approximate Helios nd/Vd preserved; unknown absorption assumed lossless.",
+    "35/85 not qualified full optical/manufacturing feasibility. 35 Mini LF coverage and corner/Protocol C remain unproven;21.2563615106mm rear optical protrusion behind LPL flange; camera collision unknown.",
+    "Six Helios elements;9/25 Phase10 fully qualified samples/16 incomplete, no factory yield;decenter/tilt/wedge/glass tolerance unsupported;robust optimization no extra benefit."
+  ]
+}

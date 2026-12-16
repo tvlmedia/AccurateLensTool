@@ -1,0 +1,1189 @@
+{
+  "groups": 9,
+  "analyticalTransmission": {
+    "integratedTransmission": 0.9216000000000085,
+    "conditionalOpticalThroughput": 0.9216000000000085,
+    "color": {
+      "detectorChannels": [
+        0.5266285714285762,
+        0.8448000000000078,
+        0.08378181818181898
+      ],
+      "linearRGB": [
+        0.5266285714285762,
+        0.8448000000000078,
+        0.08378181818181898
+      ],
+      "model": "illustrative-rgb",
+      "calibrated": false,
+      "whitePoint": "undefined illustrative channels"
+    },
+    "quality": {
+      "energy": "qualified-model-estimate",
+      "spatial": "qualified-model-estimate",
+      "effectiveOpticalSamples": 512.0000000000081,
+      "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+      "prefixEnergyRelativeDifference": 3.975407965780146e-15,
+      "prefixCentroidDifferenceMm": 0.039817301729256016,
+      "prefixSizeRelativeDifference": 0.0009333582049051965,
+      "prefixMapTV": 0.07421875,
+      "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+      "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+    },
+    "modelTNumber": {
+      "status": "provisional",
+      "paraxialFNumber": null,
+      "value": null,
+      "reason": "Conditional optical transmission excludes geometric pupil acceptance; reference disk is not an entrance pupil calibration. Never a certified T-stop."
+    }
+  },
+  "ledger": {
+    "incident": 1,
+    "materialAbsorption": 0,
+    "coatingAbsorption": 0,
+    "apertureBlocked": 0,
+    "mechanicalBlocked": 0,
+    "sensorAbsorbed": 0.9230745599999901,
+    "escaped": 0.07686400000000035,
+    "numericalTerminated": 0,
+    "untraced": 0.00006143999999999962,
+    "accounted": 1.0000000000000002,
+    "residual": -2.220446049250313e-16,
+    "conserved": true
+  },
+  "ghost": {
+    "ghostSensorPower": 0.0014745600000000113,
+    "primarySensorPower": 0.9216000000000085,
+    "ghostToPrimary": 0.0015999999999999975,
+    "quality": {
+      "energy": "qualified-model-estimate",
+      "spatial": "qualified-model-estimate",
+      "effectiveOpticalSamples": 512.0000000000076,
+      "effectiveSampleDefinition": "ESS=(sum root weights)^2/sum squared root weights; common wavelength and ghost-branch contributions grouped by actual root when aggregated.",
+      "prefixEnergyRelativeDifference": 1.4705433112053714e-15,
+      "prefixCentroidDifferenceMm": 0.03981730172925596,
+      "prefixSizeRelativeDifference": 0.0009333582049044858,
+      "prefixMapTV": 0.07421875,
+      "independentVerification": "Not established by nested prefix. Independent seed/budget studies reported separately.",
+      "scope": "Selected supported optical paths only; no physical calibration or scatter. Zero positive samples never establishes absence."
+    },
+    "scatter": null,
+    "veilingGlare": null
+  },
+  "optimization": {
+    "version": "spectral-flare/1.0.0",
+    "algorithm": "pattern",
+    "parameters": [
+      {
+        "surfaces": [
+          1,
+          2
+        ],
+        "lower": 0.002,
+        "upper": 0.04,
+        "initial": 0.02,
+        "id": "coating-group:0"
+      }
+    ],
+    "baseline": {
+      "vector": [
+        0.4736842105263159
+      ],
+      "configurationHash": "23efae89cddd34b1c596ee86e97a20ef99f07026b66349ca09b95e5faf473b2f",
+      "profileHash": "ab0b2a045c9fa21bfef3f2c3547a88f6082a2723a5ba3ccdbacb438ecd81d095",
+      "primaryTransmission": 0.9603999999999938,
+      "ghostPower": 0.00038415999999999657,
+      "qualified": true,
+      "feasible": true,
+      "merit": 0.08074690559999806,
+      "status": "evaluated",
+      "rootAttempts": 1024,
+      "summary": {
+        "characterMerit": 0.08074690559999806,
+        "partialDiagnosticMerit": 0.08074690559999806,
+        "diagnosticMeaning": "Incomplete exploratory sum on the FIXED requested denominator; absent losses are unknown, not zero residuals. Not comparable or rankable.",
+        "completeness": {
+          "complete": true,
+          "requiredObjectives": 1,
+          "qualifiedObjectives": 1,
+          "requestedWeight": 1,
+          "qualifiedWeight": 1,
+          "missingWeight": 0
+        },
+        "categoryContributions": [
+          {
+            "category": "flare",
+            "requestedWeight": 1,
+            "qualifiedWeight": 1,
+            "weightedContribution": 0.08074690559999806,
+            "requiredObjectives": 1,
+            "qualifiedObjectives": 1
+          }
+        ],
+        "objectives": [
+          {
+            "objectiveId": "spectral-0",
+            "category": "flare",
+            "effectiveWeight": 1,
+            "status": "qualified",
+            "qualified": true,
+            "loss": 0.08074690559999806,
+            "diagnosticLoss": 0.08074690559999806,
+            "weightedContribution": 0.08074690559999806,
+            "value": 0.00038415999999999657,
+            "rawResidual": 0.0002841599999999966,
+            "units": "relative power"
+          }
+        ],
+        "contractIssues": [],
+        "scope": "Scoped extension of Character Merit; original target schema and legacy contracts unchanged"
+      }
+    },
+    "selected": {
+      "vector": [
+        0.22368421052631587
+      ],
+      "configurationHash": "b9a2361b04e098e38fde54881bb6bcece38e0d78ccd77931946d4b306a45ff2d",
+      "profileHash": "aeff1c5414005f1fe6fffaa0b4683fcc458c4bd20f71f962579d42e49f04fa6c",
+      "primaryTransmission": 0.9791102500000076,
+      "ghostPower": 0.00010794690506250128,
+      "qualified": true,
+      "feasible": true,
+      "merit": 0.00006315330007240832,
+      "status": "evaluated",
+      "rootAttempts": 1024,
+      "summary": {
+        "characterMerit": 0.00006315330007240832,
+        "partialDiagnosticMerit": 0.00006315330007240832,
+        "diagnosticMeaning": "Incomplete exploratory sum on the FIXED requested denominator; absent losses are unknown, not zero residuals. Not comparable or rankable.",
+        "completeness": {
+          "complete": true,
+          "requiredObjectives": 1,
+          "qualifiedObjectives": 1,
+          "requestedWeight": 1,
+          "qualifiedWeight": 1,
+          "missingWeight": 0
+        },
+        "categoryContributions": [
+          {
+            "category": "flare",
+            "requestedWeight": 1,
+            "qualifiedWeight": 1,
+            "weightedContribution": 0.00006315330007240832,
+            "requiredObjectives": 1,
+            "qualifiedObjectives": 1
+          }
+        ],
+        "objectives": [
+          {
+            "objectiveId": "spectral-0",
+            "category": "flare",
+            "effectiveWeight": 1,
+            "status": "qualified",
+            "qualified": true,
+            "loss": 0.00006315330007240832,
+            "diagnosticLoss": 0.00006315330007240832,
+            "weightedContribution": 0.00006315330007240832,
+            "value": 0.00010794690506250128,
+            "rawResidual": 0.00000794690506250127,
+            "units": "relative power"
+          }
+        ],
+        "contractIssues": [],
+        "scope": "Scoped extension of Character Merit; original target schema and legacy contracts unchanged"
+      }
+    },
+    "selectedConfiguration": {
+      "build": "20261216-spectral11",
+      "coatings": {
+        "default": {
+          "schemaVersion": "1.0.0",
+          "name": "Synthetic bare dielectric",
+          "type": "bare",
+          "rangeNm": [
+            400,
+            700
+          ],
+          "angleRangeDeg": [
+            0,
+            90
+          ],
+          "interface": "any-dielectric",
+          "reciprocalPower": true,
+          "provenance": {
+            "source": "Analytical bare dielectric model; not historical manufacturer coating",
+            "status": "synthetic"
+          },
+          "coatingId": "98cc4155b597164f9c3a2e5450575132d7457df047c265625a2acbc4ceef91ed"
+        },
+        "locks": [],
+        "surfaces": {
+          "1": {
+            "schemaVersion": "1.0.0",
+            "name": "Synthetic bounded reciprocal constant power",
+            "type": "constant-power",
+            "rangeNm": [
+              400,
+              700
+            ],
+            "angleRangeDeg": [
+              0,
+              90
+            ],
+            "interface": "air-glass",
+            "reciprocalPower": true,
+            "provenance": {
+              "source": "Bounded experimental reflectivity; not a manufacturable thin-film design",
+              "status": "synthetic"
+            },
+            "coefficients": {
+              "A": 0,
+              "R": 0.010500000000000002,
+              "T": 0.9895
+            },
+            "coatingId": "54bb95499c19e4863d60fe3301fe89943715f5e50a3de8c038e2f19f15a06c79"
+          },
+          "2": {
+            "schemaVersion": "1.0.0",
+            "name": "Synthetic bounded reciprocal constant power",
+            "type": "constant-power",
+            "rangeNm": [
+              400,
+              700
+            ],
+            "angleRangeDeg": [
+              0,
+              90
+            ],
+            "interface": "air-glass",
+            "reciprocalPower": true,
+            "provenance": {
+              "source": "Bounded experimental reflectivity; not a manufacturable thin-film design",
+              "status": "synthetic"
+            },
+            "coefficients": {
+              "A": 0,
+              "R": 0.010500000000000002,
+              "T": 0.9895
+            },
+            "coatingId": "54bb95499c19e4863d60fe3301fe89943715f5e50a3de8c038e2f19f15a06c79"
+          }
+        }
+      },
+      "detector": {
+        "provenance": {
+          "source": "Broad triangular channel curves; no real camera sensitivity",
+          "status": "synthetic"
+        },
+        "type": "illustrative-rgb",
+        "whiteBalance": [
+          1,
+          1,
+          1
+        ]
+      },
+      "dispersionAssumptions": {
+        "approximateRangeNm": [
+          400,
+          700
+        ],
+        "provenance": {
+          "source": "Declared visible-range validity assumption for approximate original nd/Vd glasses",
+          "status": "user_assumption"
+        }
+      },
+      "focus": {
+        "mode": "prescribed"
+      },
+      "materials": {
+        "default": {
+          "provenance": {
+            "source": "Unknown absorption explicitly treated as lossless; not measured perfect transmission",
+            "status": "user_assumption"
+          },
+          "type": "lossless-assumption"
+        },
+        "overrides": {}
+      },
+      "mechanics": {
+        "baffles": [],
+        "mode": "optical-only"
+      },
+      "name": "Explicit spectral/ghost experiment",
+      "paths": {
+        "maximumPairs": 128,
+        "mode": "double",
+        "selectedPairs": null
+      },
+      "physicalStopRadiusMm": null,
+      "provenance": {
+        "source": "Explicit numerical model configuration; no physical calibration",
+        "status": "user_assumption"
+      },
+      "radiometry": {
+        "coherence": "incoherent macroscopic paths",
+        "normalization": "unit incident power through explicit axial reference sampling disk",
+        "polarization": "unpolarized-scalar-each-encounter"
+      },
+      "sampling": {
+        "boundsMm": [
+          -40,
+          -30,
+          40,
+          30
+        ],
+        "centroidToleranceMm": 0.1,
+        "energyRelativeTolerance": 0.08,
+        "mapHeight": 32,
+        "mapWidth": 32,
+        "maxAttempts": 2000000,
+        "maxInteractions": 100,
+        "maxMilliseconds": 120000,
+        "minEffectiveSamples": 32,
+        "rays": 512,
+        "seed": 42,
+        "sizeRelativeTolerance": 0.15,
+        "workers": 1
+      },
+      "schemaVersion": "1.0.0",
+      "sensor": {
+        "height": 25.54,
+        "width": 36.7
+      },
+      "sensorReflection": {
+        "enabled": false
+      },
+      "source": {
+        "angleDeg": [
+          0,
+          0
+        ],
+        "angularRadiusDeg": 0,
+        "extent": {
+          "shape": "point"
+        },
+        "kind": "infinity",
+        "power": 1
+      },
+      "sourceSpectrum": {
+        "provenance": {
+          "source": "Equal-energy discrete experimental spectrum; not a measured illuminant",
+          "status": "synthetic"
+        },
+        "type": "equal-energy"
+      },
+      "version": "spectral-flare/1.0.0",
+      "wavelengthsNm": [
+        550
+      ],
+      "weights": [
+        1
+      ],
+      "units": {
+        "wavelength": "nm",
+        "length": "mm",
+        "absorption": "mm^-1",
+        "rayWeight": "relative power through explicit reference disk"
+      },
+      "engineVersions": {
+        "backend": {
+          "engineVersion": "LLE/1.0.0",
+          "engineHash": "3e9c87cf5f3917055e7a242cc4ddb3e7b678ab8e15c5a5ca4136b14a3dcbf115",
+          "coreVersion": "optical-dna-core/1.0.0",
+          "coreHash": "92968a5d59c29edcf160379bde862c0aa6eaaccd31c266aba16cf415007ef800",
+          "applicationBuild": "20261213-dna3c"
+        },
+        "extension": "spectral-flare/1.0.0",
+        "responseMap": "bokeh-response-map/1.0.0"
+      },
+      "knownLimitations": [
+        "Unpolarized scalar power approximation after each encounter; no exact polarization chain.",
+        "Thin films, wave diffraction, surface/bulk scatter, barrel reflection and cover-glass reflection unsupported.",
+        "Approximate original glasses and explicitly assumed absorption/coatings are not historical measured lens properties.",
+        "Model-based detector/color/T-number results are not calibrated camera measurements."
+      ],
+      "configurationHash": "b9a2361b04e098e38fde54881bb6bcece38e0d78ccd77931946d4b306a45ff2d"
+    },
+    "history": [
+      {
+        "vector": [
+          0.4736842105263159
+        ],
+        "configurationHash": "23efae89cddd34b1c596ee86e97a20ef99f07026b66349ca09b95e5faf473b2f",
+        "profileHash": "ab0b2a045c9fa21bfef3f2c3547a88f6082a2723a5ba3ccdbacb438ecd81d095",
+        "primaryTransmission": 0.9603999999999938,
+        "ghostPower": 0.00038415999999999657,
+        "qualified": true,
+        "feasible": true,
+        "merit": 0.08074690559999806,
+        "status": "evaluated",
+        "rootAttempts": 1024,
+        "summary": {
+          "characterMerit": 0.08074690559999806,
+          "partialDiagnosticMerit": 0.08074690559999806,
+          "diagnosticMeaning": "Incomplete exploratory sum on the FIXED requested denominator; absent losses are unknown, not zero residuals. Not comparable or rankable.",
+          "completeness": {
+            "complete": true,
+            "requiredObjectives": 1,
+            "qualifiedObjectives": 1,
+            "requestedWeight": 1,
+            "qualifiedWeight": 1,
+            "missingWeight": 0
+          },
+          "categoryContributions": [
+            {
+              "category": "flare",
+              "requestedWeight": 1,
+              "qualifiedWeight": 1,
+              "weightedContribution": 0.08074690559999806,
+              "requiredObjectives": 1,
+              "qualifiedObjectives": 1
+            }
+          ],
+          "objectives": [
+            {
+              "objectiveId": "spectral-0",
+              "category": "flare",
+              "effectiveWeight": 1,
+              "status": "qualified",
+              "qualified": true,
+              "loss": 0.08074690559999806,
+              "diagnosticLoss": 0.08074690559999806,
+              "weightedContribution": 0.08074690559999806,
+              "value": 0.00038415999999999657,
+              "rawResidual": 0.0002841599999999966,
+              "units": "relative power"
+            }
+          ],
+          "contractIssues": [],
+          "scope": "Scoped extension of Character Merit; original target schema and legacy contracts unchanged"
+        }
+      },
+      {
+        "vector": [
+          0.6736842105263159
+        ],
+        "configurationHash": "2a4a07b38b593a0b51ca8cbf969591fb40679456926ec06f3a194cc072509bff",
+        "profileHash": "29e21c13c35c8b73ccfe52a0c6801864cbe1275c7904406b8cc60458c8ee14df",
+        "primaryTransmission": 0.9455617599999898,
+        "ghostPower": 0.0007202911262976052,
+        "qualified": true,
+        "feasible": true,
+        "merit": 0.38476108136355147,
+        "status": "evaluated",
+        "rootAttempts": 1024,
+        "summary": {
+          "characterMerit": 0.38476108136355147,
+          "partialDiagnosticMerit": 0.38476108136355147,
+          "diagnosticMeaning": "Incomplete exploratory sum on the FIXED requested denominator; absent losses are unknown, not zero residuals. Not comparable or rankable.",
+          "completeness": {
+            "complete": true,
+            "requiredObjectives": 1,
+            "qualifiedObjectives": 1,
+            "requestedWeight": 1,
+            "qualifiedWeight": 1,
+            "missingWeight": 0
+          },
+          "categoryContributions": [
+            {
+              "category": "flare",
+              "requestedWeight": 1,
+              "qualifiedWeight": 1,
+              "weightedContribution": 0.38476108136355147,
+              "requiredObjectives": 1,
+              "qualifiedObjectives": 1
+            }
+          ],
+          "objectives": [
+            {
+              "objectiveId": "spectral-0",
+              "category": "flare",
+              "effectiveWeight": 1,
+              "status": "qualified",
+              "qualified": true,
+              "loss": 0.38476108136355147,
+              "diagnosticLoss": 0.38476108136355147,
+              "weightedContribution": 0.38476108136355147,
+              "value": 0.0007202911262976052,
+              "rawResidual": 0.0006202911262976051,
+              "units": "relative power"
+            }
+          ],
+          "contractIssues": [],
+          "scope": "Scoped extension of Character Merit; original target schema and legacy contracts unchanged"
+        }
+      },
+      {
+        "vector": [
+          0.27368421052631586
+        ],
+        "configurationHash": "895a0fb15dc4fd840f422e6edec9358393cafccbc9ad71cd445f9fdb71ab9e49",
+        "profileHash": "bc56ad14ff4b73356933316f0744b53091f0da2468f2fc4cb706cadd63c2f609",
+        "primaryTransmission": 0.975353760000007,
+        "ghostPower": 0.00014997039413759824,
+        "qualified": true,
+        "feasible": true,
+        "merit": 0.002497040290266912,
+        "status": "evaluated",
+        "rootAttempts": 1024,
+        "summary": {
+          "characterMerit": 0.002497040290266912,
+          "partialDiagnosticMerit": 0.002497040290266912,
+          "diagnosticMeaning": "Incomplete exploratory sum on the FIXED requested denominator; absent losses are unknown, not zero residuals. Not comparable or rankable.",
+          "completeness": {
+            "complete": true,
+            "requiredObjectives": 1,
+            "qualifiedObjectives": 1,
+            "requestedWeight": 1,
+            "qualifiedWeight": 1,
+            "missingWeight": 0
+          },
+          "categoryContributions": [
+            {
+              "category": "flare",
+              "requestedWeight": 1,
+              "qualifiedWeight": 1,
+              "weightedContribution": 0.002497040290266912,
+              "requiredObjectives": 1,
+              "qualifiedObjectives": 1
+            }
+          ],
+          "objectives": [
+            {
+              "objectiveId": "spectral-0",
+              "category": "flare",
+              "effectiveWeight": 1,
+              "status": "qualified",
+              "qualified": true,
+              "loss": 0.002497040290266912,
+              "diagnosticLoss": 0.002497040290266912,
+              "weightedContribution": 0.002497040290266912,
+              "value": 0.00014997039413759824,
+              "rawResidual": 0.000049970394137598234,
+              "units": "relative power"
+            }
+          ],
+          "contractIssues": [],
+          "scope": "Scoped extension of Character Merit; original target schema and legacy contracts unchanged"
+        }
+      },
+      {
+        "vector": [
+          0.07368421052631585
+        ],
+        "configurationHash": "de21fe30a98905c0131410b4cd393dde5c03da9b686c1f5027792aba1c5ce514",
+        "profileHash": "69020577c8fa551d46372b8da2c9ffb78e8f4a8e5f1d6894a90217f3215f40d3",
+        "primaryTransmission": 0.9904230399999967,
+        "ghostPower": 0.000022819346841599735,
+        "qualified": true,
+        "feasible": true,
+        "merit": 0.005956853221957281,
+        "status": "evaluated",
+        "rootAttempts": 1024,
+        "summary": {
+          "characterMerit": 0.005956853221957281,
+          "partialDiagnosticMerit": 0.005956853221957281,
+          "diagnosticMeaning": "Incomplete exploratory sum on the FIXED requested denominator; absent losses are unknown, not zero residuals. Not comparable or rankable.",
+          "completeness": {
+            "complete": true,
+            "requiredObjectives": 1,
+            "qualifiedObjectives": 1,
+            "requestedWeight": 1,
+            "qualifiedWeight": 1,
+            "missingWeight": 0
+          },
+          "categoryContributions": [
+            {
+              "category": "flare",
+              "requestedWeight": 1,
+              "qualifiedWeight": 1,
+              "weightedContribution": 0.005956853221957281,
+              "requiredObjectives": 1,
+              "qualifiedObjectives": 1
+            }
+          ],
+          "objectives": [
+            {
+              "objectiveId": "spectral-0",
+              "category": "flare",
+              "effectiveWeight": 1,
+              "status": "qualified",
+              "qualified": true,
+              "loss": 0.005956853221957281,
+              "diagnosticLoss": 0.005956853221957281,
+              "weightedContribution": 0.005956853221957281,
+              "value": 0.000022819346841599735,
+              "rawResidual": -0.00007718065315840027,
+              "units": "relative power"
+            }
+          ],
+          "contractIssues": [],
+          "scope": "Scoped extension of Character Merit; original target schema and legacy contracts unchanged"
+        }
+      },
+      {
+        "vector": [
+          0.4736842105263159
+        ],
+        "configurationHash": "23efae89cddd34b1c596ee86e97a20ef99f07026b66349ca09b95e5faf473b2f",
+        "profileHash": "fca42e8f564a625799ccb485980c8e255b0b4f81be7f9a6d71800cf4194981be",
+        "primaryTransmission": 0.9603999999999938,
+        "ghostPower": 0.00038415999999999657,
+        "qualified": true,
+        "feasible": true,
+        "merit": 0.08074690559999806,
+        "status": "evaluated",
+        "rootAttempts": 1024,
+        "summary": {
+          "characterMerit": 0.08074690559999806,
+          "partialDiagnosticMerit": 0.08074690559999806,
+          "diagnosticMeaning": "Incomplete exploratory sum on the FIXED requested denominator; absent losses are unknown, not zero residuals. Not comparable or rankable.",
+          "completeness": {
+            "complete": true,
+            "requiredObjectives": 1,
+            "qualifiedObjectives": 1,
+            "requestedWeight": 1,
+            "qualifiedWeight": 1,
+            "missingWeight": 0
+          },
+          "categoryContributions": [
+            {
+              "category": "flare",
+              "requestedWeight": 1,
+              "qualifiedWeight": 1,
+              "weightedContribution": 0.08074690559999806,
+              "requiredObjectives": 1,
+              "qualifiedObjectives": 1
+            }
+          ],
+          "objectives": [
+            {
+              "objectiveId": "spectral-0",
+              "category": "flare",
+              "effectiveWeight": 1,
+              "status": "qualified",
+              "qualified": true,
+              "loss": 0.08074690559999806,
+              "diagnosticLoss": 0.08074690559999806,
+              "weightedContribution": 0.08074690559999806,
+              "value": 0.00038415999999999657,
+              "rawResidual": 0.0002841599999999966,
+              "units": "relative power"
+            }
+          ],
+          "contractIssues": [],
+          "scope": "Scoped extension of Character Merit; original target schema and legacy contracts unchanged"
+        }
+      },
+      {
+        "vector": [
+          0.37368421052631584
+        ],
+        "configurationHash": "51a73eab281b6551fbdc6d22b8709f364be9631bf6426cea12268164fa9ab25a",
+        "profileHash": "a79e7bde315bac2616c7047385cccd898af6c125d24d4f5c8d5344dc9ffcf085",
+        "primaryTransmission": 0.9678624399999902,
+        "ghostPower": 0.0002540058187535975,
+        "qualified": true,
+        "feasible": true,
+        "merit": 0.023717792209965925,
+        "status": "evaluated",
+        "rootAttempts": 1024,
+        "summary": {
+          "characterMerit": 0.023717792209965925,
+          "partialDiagnosticMerit": 0.023717792209965925,
+          "diagnosticMeaning": "Incomplete exploratory sum on the FIXED requested denominator; absent losses are unknown, not zero residuals. Not comparable or rankable.",
+          "completeness": {
+            "complete": true,
+            "requiredObjectives": 1,
+            "qualifiedObjectives": 1,
+            "requestedWeight": 1,
+            "qualifiedWeight": 1,
+            "missingWeight": 0
+          },
+          "categoryContributions": [
+            {
+              "category": "flare",
+              "requestedWeight": 1,
+              "qualifiedWeight": 1,
+              "weightedContribution": 0.023717792209965925,
+              "requiredObjectives": 1,
+              "qualifiedObjectives": 1
+            }
+          ],
+          "objectives": [
+            {
+              "objectiveId": "spectral-0",
+              "category": "flare",
+              "effectiveWeight": 1,
+              "status": "qualified",
+              "qualified": true,
+              "loss": 0.023717792209965925,
+              "diagnosticLoss": 0.023717792209965925,
+              "weightedContribution": 0.023717792209965925,
+              "value": 0.0002540058187535975,
+              "rawResidual": 0.0001540058187535975,
+              "units": "relative power"
+            }
+          ],
+          "contractIssues": [],
+          "scope": "Scoped extension of Character Merit; original target schema and legacy contracts unchanged"
+        }
+      },
+      {
+        "vector": [
+          0.17368421052631586
+        ],
+        "configurationHash": "2a41772da35766d9c16a6c3ac8bd776829f3efb412436a96e798a8a8a16eca13",
+        "profileHash": "f17c1f6f9e24e5bd1d616fc3d4d7cd5a3fede9a21ba737a16f74954512bb8247",
+        "primaryTransmission": 0.9828739600000054,
+        "ghostPower": 0.0000726933580816001,
+        "qualified": true,
+        "feasible": true,
+        "merit": 0.0007456526928597148,
+        "status": "evaluated",
+        "rootAttempts": 1024,
+        "summary": {
+          "characterMerit": 0.0007456526928597148,
+          "partialDiagnosticMerit": 0.0007456526928597148,
+          "diagnosticMeaning": "Incomplete exploratory sum on the FIXED requested denominator; absent losses are unknown, not zero residuals. Not comparable or rankable.",
+          "completeness": {
+            "complete": true,
+            "requiredObjectives": 1,
+            "qualifiedObjectives": 1,
+            "requestedWeight": 1,
+            "qualifiedWeight": 1,
+            "missingWeight": 0
+          },
+          "categoryContributions": [
+            {
+              "category": "flare",
+              "requestedWeight": 1,
+              "qualifiedWeight": 1,
+              "weightedContribution": 0.0007456526928597148,
+              "requiredObjectives": 1,
+              "qualifiedObjectives": 1
+            }
+          ],
+          "objectives": [
+            {
+              "objectiveId": "spectral-0",
+              "category": "flare",
+              "effectiveWeight": 1,
+              "status": "qualified",
+              "qualified": true,
+              "loss": 0.0007456526928597148,
+              "diagnosticLoss": 0.0007456526928597148,
+              "weightedContribution": 0.0007456526928597148,
+              "value": 0.0000726933580816001,
+              "rawResidual": -0.000027306641918399904,
+              "units": "relative power"
+            }
+          ],
+          "contractIssues": [],
+          "scope": "Scoped extension of Character Merit; original target schema and legacy contracts unchanged"
+        }
+      },
+      {
+        "vector": [
+          0.07368421052631585
+        ],
+        "configurationHash": "de21fe30a98905c0131410b4cd393dde5c03da9b686c1f5027792aba1c5ce514",
+        "profileHash": "5d7d9f1478132f6881cc1abd8b33de3009d23a4c5269d9628fe20ff9e7f8254b",
+        "primaryTransmission": 0.9904230399999967,
+        "ghostPower": 0.000022819346841599735,
+        "qualified": true,
+        "feasible": true,
+        "merit": 0.005956853221957281,
+        "status": "evaluated",
+        "rootAttempts": 1024,
+        "summary": {
+          "characterMerit": 0.005956853221957281,
+          "partialDiagnosticMerit": 0.005956853221957281,
+          "diagnosticMeaning": "Incomplete exploratory sum on the FIXED requested denominator; absent losses are unknown, not zero residuals. Not comparable or rankable.",
+          "completeness": {
+            "complete": true,
+            "requiredObjectives": 1,
+            "qualifiedObjectives": 1,
+            "requestedWeight": 1,
+            "qualifiedWeight": 1,
+            "missingWeight": 0
+          },
+          "categoryContributions": [
+            {
+              "category": "flare",
+              "requestedWeight": 1,
+              "qualifiedWeight": 1,
+              "weightedContribution": 0.005956853221957281,
+              "requiredObjectives": 1,
+              "qualifiedObjectives": 1
+            }
+          ],
+          "objectives": [
+            {
+              "objectiveId": "spectral-0",
+              "category": "flare",
+              "effectiveWeight": 1,
+              "status": "qualified",
+              "qualified": true,
+              "loss": 0.005956853221957281,
+              "diagnosticLoss": 0.005956853221957281,
+              "weightedContribution": 0.005956853221957281,
+              "value": 0.000022819346841599735,
+              "rawResidual": -0.00007718065315840027,
+              "units": "relative power"
+            }
+          ],
+          "contractIssues": [],
+          "scope": "Scoped extension of Character Merit; original target schema and legacy contracts unchanged"
+        }
+      },
+      {
+        "vector": [
+          0.27368421052631586
+        ],
+        "configurationHash": "895a0fb15dc4fd840f422e6edec9358393cafccbc9ad71cd445f9fdb71ab9e49",
+        "profileHash": "43f62316eb47ed813a5456785e80479eda221a9711af88588fa9a140433789cb",
+        "primaryTransmission": 0.975353760000007,
+        "ghostPower": 0.00014997039413759824,
+        "qualified": true,
+        "feasible": true,
+        "merit": 0.002497040290266912,
+        "status": "evaluated",
+        "rootAttempts": 1024,
+        "summary": {
+          "characterMerit": 0.002497040290266912,
+          "partialDiagnosticMerit": 0.002497040290266912,
+          "diagnosticMeaning": "Incomplete exploratory sum on the FIXED requested denominator; absent losses are unknown, not zero residuals. Not comparable or rankable.",
+          "completeness": {
+            "complete": true,
+            "requiredObjectives": 1,
+            "qualifiedObjectives": 1,
+            "requestedWeight": 1,
+            "qualifiedWeight": 1,
+            "missingWeight": 0
+          },
+          "categoryContributions": [
+            {
+              "category": "flare",
+              "requestedWeight": 1,
+              "qualifiedWeight": 1,
+              "weightedContribution": 0.002497040290266912,
+              "requiredObjectives": 1,
+              "qualifiedObjectives": 1
+            }
+          ],
+          "objectives": [
+            {
+              "objectiveId": "spectral-0",
+              "category": "flare",
+              "effectiveWeight": 1,
+              "status": "qualified",
+              "qualified": true,
+              "loss": 0.002497040290266912,
+              "diagnosticLoss": 0.002497040290266912,
+              "weightedContribution": 0.002497040290266912,
+              "value": 0.00014997039413759824,
+              "rawResidual": 0.000049970394137598234,
+              "units": "relative power"
+            }
+          ],
+          "contractIssues": [],
+          "scope": "Scoped extension of Character Merit; original target schema and legacy contracts unchanged"
+        }
+      },
+      {
+        "vector": [
+          0.22368421052631587
+        ],
+        "configurationHash": "b9a2361b04e098e38fde54881bb6bcece38e0d78ccd77931946d4b306a45ff2d",
+        "profileHash": "aeff1c5414005f1fe6fffaa0b4683fcc458c4bd20f71f962579d42e49f04fa6c",
+        "primaryTransmission": 0.9791102500000076,
+        "ghostPower": 0.00010794690506250128,
+        "qualified": true,
+        "feasible": true,
+        "merit": 0.00006315330007240832,
+        "status": "evaluated",
+        "rootAttempts": 1024,
+        "summary": {
+          "characterMerit": 0.00006315330007240832,
+          "partialDiagnosticMerit": 0.00006315330007240832,
+          "diagnosticMeaning": "Incomplete exploratory sum on the FIXED requested denominator; absent losses are unknown, not zero residuals. Not comparable or rankable.",
+          "completeness": {
+            "complete": true,
+            "requiredObjectives": 1,
+            "qualifiedObjectives": 1,
+            "requestedWeight": 1,
+            "qualifiedWeight": 1,
+            "missingWeight": 0
+          },
+          "categoryContributions": [
+            {
+              "category": "flare",
+              "requestedWeight": 1,
+              "qualifiedWeight": 1,
+              "weightedContribution": 0.00006315330007240832,
+              "requiredObjectives": 1,
+              "qualifiedObjectives": 1
+            }
+          ],
+          "objectives": [
+            {
+              "objectiveId": "spectral-0",
+              "category": "flare",
+              "effectiveWeight": 1,
+              "status": "qualified",
+              "qualified": true,
+              "loss": 0.00006315330007240832,
+              "diagnosticLoss": 0.00006315330007240832,
+              "weightedContribution": 0.00006315330007240832,
+              "value": 0.00010794690506250128,
+              "rawResidual": 0.00000794690506250127,
+              "units": "relative power"
+            }
+          ],
+          "contractIssues": [],
+          "scope": "Scoped extension of Character Merit; original target schema and legacy contracts unchanged"
+        }
+      }
+    ],
+    "independentVerification": [
+      {
+        "configurationHash": "97526ce8db8433fdb3007b97ad89c77eddef6d593db7acdb92e8cafb4180be49",
+        "primaryTransmission": 0.9604000000000206,
+        "ghostPower": 0.0003841600000000057,
+        "merit": {
+          "characterMerit": 0.08074690560000324,
+          "partialDiagnosticMerit": 0.08074690560000324,
+          "diagnosticMeaning": "Incomplete exploratory sum on the FIXED requested denominator; absent losses are unknown, not zero residuals. Not comparable or rankable.",
+          "completeness": {
+            "complete": true,
+            "requiredObjectives": 1,
+            "qualifiedObjectives": 1,
+            "requestedWeight": 1,
+            "qualifiedWeight": 1,
+            "missingWeight": 0
+          },
+          "categoryContributions": [
+            {
+              "category": "flare",
+              "requestedWeight": 1,
+              "qualifiedWeight": 1,
+              "weightedContribution": 0.08074690560000324,
+              "requiredObjectives": 1,
+              "qualifiedObjectives": 1
+            }
+          ],
+          "objectives": [
+            {
+              "objectiveId": "spectral-0",
+              "category": "flare",
+              "effectiveWeight": 1,
+              "status": "qualified",
+              "qualified": true,
+              "loss": 0.08074690560000324,
+              "diagnosticLoss": 0.08074690560000324,
+              "weightedContribution": 0.08074690560000324,
+              "value": 0.0003841600000000057,
+              "rawResidual": 0.0002841600000000057,
+              "units": "relative power"
+            }
+          ],
+          "contractIssues": [],
+          "scope": "Scoped extension of Character Merit; original target schema and legacy contracts unchanged"
+        }
+      },
+      {
+        "configurationHash": "a908e3635965a1a1421ec079d0e89a3eb5d9e4c9830e296f83c149e38116bd81",
+        "primaryTransmission": 0.9791102499999856,
+        "ghostPower": 0.0001079469050624985,
+        "merit": {
+          "characterMerit": 0.00006315330007236418,
+          "partialDiagnosticMerit": 0.00006315330007236418,
+          "diagnosticMeaning": "Incomplete exploratory sum on the FIXED requested denominator; absent losses are unknown, not zero residuals. Not comparable or rankable.",
+          "completeness": {
+            "complete": true,
+            "requiredObjectives": 1,
+            "qualifiedObjectives": 1,
+            "requestedWeight": 1,
+            "qualifiedWeight": 1,
+            "missingWeight": 0
+          },
+          "categoryContributions": [
+            {
+              "category": "flare",
+              "requestedWeight": 1,
+              "qualifiedWeight": 1,
+              "weightedContribution": 0.00006315330007236418,
+              "requiredObjectives": 1,
+              "qualifiedObjectives": 1
+            }
+          ],
+          "objectives": [
+            {
+              "objectiveId": "spectral-0",
+              "category": "flare",
+              "effectiveWeight": 1,
+              "status": "qualified",
+              "qualified": true,
+              "loss": 0.00006315330007236418,
+              "diagnosticLoss": 0.00006315330007236418,
+              "weightedContribution": 0.00006315330007236418,
+              "value": 0.0001079469050624985,
+              "rawResidual": 0.000007946905062498492,
+              "units": "relative power"
+            }
+          ],
+          "contractIssues": [],
+          "scope": "Scoped extension of Character Merit; original target schema and legacy contracts unchanged"
+        }
+      }
+    ],
+    "improvementVerified": true,
+    "attempts": 11264,
+    "termination": "explicit_budget",
+    "fixedPrescriptionHash": "4886fbd0447c8ed92f79a1b06fe1b11a7b831523c0db65c15e78631b000ce6da",
+    "limitations": [
+      "Synthetic constant-power reciprocal coating groups only; no material discovery, layer synthesis or manufacturing claim.",
+      "Independent verification uses paired seed+71 and twice rays; unqualified objectives cannot rank."
+    ]
+  },
+  "image": {
+    "attempts": 8192,
+    "accepted": 1024
+  },
+  "verifiedF2": {
+    "angleDeg": [
+      0,
+      6.214928293699877
+    ],
+    "diagnostics": {
+      "classification": "verified_legacy_root",
+      "definitionVersion": "source-aiming/1.0.0",
+      "fallback": null,
+      "fieldAngleDeg": 6.2149282936999635,
+      "finalResidualMm": 1.7763568394002505e-15,
+      "finalStopResidualMm": 4.440892098500626e-15,
+      "initialParameters": {
+        "incomingAx": 0,
+        "incomingAy": 6.2210931219664864,
+        "xo": null,
+        "yo": null
+      },
+      "legacy": {
+        "available": true,
+        "iterationCount": null,
+        "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100",
+        "residualMm": 1.7763568394002505e-15
+      },
+      "method": "existing LLE RI aiming",
+      "physicalChief": {
+        "accepted": true,
+        "firstRejection": null
+      },
+      "physicallyMeaningfulSolution": "unclipped chief mapping verified; physical clipping evaluated separately",
+      "targetSensorMm": [
+        0,
+        6.385
+      ],
+      "toleranceMm": 1e-8
+    },
+    "kind": "native-real-chief",
+    "normalizedImagePosition": [
+      0,
+      0.5
+    ],
+    "prescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+    "residualMm": 1.7763568394002505e-15,
+    "verified": true
+  },
+  "registry": [
+    {
+      "id": "spectral.transmission",
+      "units": "fraction",
+      "path": "spectralDNA.integratedTransmission",
+      "quality": "energy",
+      "family": "spectral",
+      "definitionVersion": "1.0.0",
+      "normalization": "Explicit incident reference disk, actual source/SPD/sensor. No unit-energy map normalization.",
+      "scope": "spectral-flare/1.0.0"
+    },
+    {
+      "id": "flare.ghost_power",
+      "units": "relative power",
+      "path": "flareDNA.ghostSensorPower",
+      "quality": "energy",
+      "family": "flare",
+      "definitionVersion": "1.0.0",
+      "normalization": "Explicit incident reference disk, actual source/SPD/sensor. No unit-energy map normalization.",
+      "scope": "spectral-flare/1.0.0"
+    },
+    {
+      "id": "flare.ghost_to_primary",
+      "units": "ratio",
+      "path": "flareDNA.ghostToPrimary",
+      "quality": "energy",
+      "family": "flare",
+      "definitionVersion": "1.0.0",
+      "normalization": "Explicit incident reference disk, actual source/SPD/sensor. No unit-energy map normalization.",
+      "scope": "spectral-flare/1.0.0"
+    },
+    {
+      "id": "spectral.t_number",
+      "units": "F-number-equivalent",
+      "path": "spectralDNA.modelTNumber.value",
+      "quality": "provisional",
+      "family": "spectral",
+      "definitionVersion": "1.0.0",
+      "normalization": "Explicit incident reference disk, actual source/SPD/sensor. No unit-energy map normalization.",
+      "scope": "spectral-flare/1.0.0"
+    },
+    {
+      "id": "spectral.transmission_curve",
+      "units": "fraction",
+      "quality": "curve",
+      "family": "spectral",
+      "definitionVersion": "1.0.0",
+      "scope": "spectral-flare/1.0.0"
+    },
+    {
+      "id": "flare.path_power",
+      "units": "relative power",
+      "quality": "energy",
+      "family": "flare",
+      "definitionVersion": "1.0.0",
+      "scope": "spectral-flare/1.0.0"
+    },
+    {
+      "id": "flare.path_centroid_x",
+      "units": "mm",
+      "quality": "spatial",
+      "family": "flare",
+      "definitionVersion": "1.0.0",
+      "scope": "spectral-flare/1.0.0"
+    },
+    {
+      "id": "flare.path_centroid_y",
+      "units": "mm",
+      "quality": "spatial",
+      "family": "flare",
+      "definitionVersion": "1.0.0",
+      "scope": "spectral-flare/1.0.0"
+    },
+    {
+      "id": "flare.path_diameter",
+      "units": "mm",
+      "quality": "spatial",
+      "family": "flare",
+      "definitionVersion": "1.0.0",
+      "scope": "spectral-flare/1.0.0"
+    },
+    {
+      "id": "flare.path_spectral_ratio",
+      "units": "ratio",
+      "quality": "spectral",
+      "family": "flare",
+      "definitionVersion": "1.0.0",
+      "scope": "spectral-flare/1.0.0"
+    }
+  ]
+}

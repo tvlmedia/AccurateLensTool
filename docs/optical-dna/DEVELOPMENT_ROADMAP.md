@@ -101,3 +101,10 @@ Build20261215-auto9 adds bounded coordinate/pattern/multi-start search with immu
 ## Phase10 engineering and conditional tolerancing
 
 Build20261216-engineering10 adds explicit sourced manufacturing profiles, actual sag thickness/clearance, declared axisymmetric envelopes, unsupported-aware seeded tolerances and bounded robust hooks. Original optical/metric models remain unchanged; scientific profile schema2/compact3 is unchanged. See [Phase10](PHASE_10_IMPLEMENTATION.md), [validation](MANUFACTURING_VALIDATION_RESULTS.md) and [tolerance contract](TOLERANCE_MODEL.md). No camera/supplier/production qualification is inferred. Phase11 is recommendation only.
+
+
+## Phase11 — Spectral & Flare DNA (20261216-spectral11)
+
+Implemented within the explicitly approved Phase11 scope: validated spectral power/coating foundation, native directional double-reflection/sensor paths, response maps, source sweeps, scoped spectral/flare targets and merit, bounded synthetic coating search, and native multi-wave image rendering. See [Phase11 delivery](PHASE_11_IMPLEMENTATION.md) for actual tests, studies, performance and unsupported mechanisms. All-pair ghosts with unresolved encounter order remain unqualified; T estimates are provisional; no physical/manufacturing validation is claimed. Original prescriptions remain unchanged.
+
+Phase12 Lens Family Manager is a recommendation only: immutable source/candidate membership; versioned geometric/spectral/flare/engineering fingerprints; explicit comparison protocols; missing-condition coverage; target priorities and independent verification. **Not implemented; requires approval after Phase11.**

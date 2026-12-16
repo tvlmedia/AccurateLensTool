@@ -1,0 +1,17 @@
+{
+  "build": "20261216-spectral11",
+  "prerequisitePrograms": 48,
+  "releasePrograms": 53,
+  "finalRunnerExitCode": 0,
+  "freshChromeEvidence": "browser-evidence.json",
+  "browserNodeParity": "browser-parity.json",
+  "freshExistingRenders": "browser-render-regression.json",
+  "lastScopedChecks": [
+    "check-analysis.cjs",
+    "check-browser.cjs"
+  ],
+  "originalHeliosSha256": "6677b2666cab9821cfab491a58147aa960966f733ad186056187cc77d7764eb5",
+  "candidateFilesChanged": false,
+  "physicalCalibration": false,
+  "stopAfterPhase11": true
+}
