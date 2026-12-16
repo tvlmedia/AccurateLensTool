@@ -1,0 +1,9 @@
+# Versioned sourced glass metadata
+
+Structured catalog import requires name/version/source/license and explicit records. Records preserve manufacturer/designation/catalog revision, original model, wavelength interval, available transmission/density/thermal/cost metadata, source evidence and availability status. No manufacturer coefficients are fabricated or downloaded/relicensed. No automatic glass substitution exists.
+
+Existing imported prescription glasses remain byte-equivalent models. Helios/Phase5 examples use approximate nd/Vd fictitious glasses; those are not exact named manufacturer dispersions or measured melt data. Imported supported fict models and actually resolved existing engine catalog names are labeled separately from metadata-only/unqualified dispersion/constant-index representations. New metadata never changes an existing prescription's glass behavior.
+
+Availability is unknown unless separately documented. A historical catalog entry does not imply current stock. confirmed_available requires documented supplier/measured evidence; documented_discontinued requires source documentation. The software validates evidence shape, not its authenticity. Rules support allowed/prohibited identities, approved suppliers, explicit availability and data requirements; preferred families and user costs are advisory metadata. Unsupported coating/roughness/thermal/figure requirements remain metadata, never evaluated physical properties.
+
+No new actual supplier catalog is claimed in this release. Required next inputs include licensed supplier catalogs, actual melt/dispersion/transmission ranges, availability statements and process requirements. Unsupported glass nd/Vd/melt perturbations remain unsupported in the tolerance engine; immutable original optical models are preserved.

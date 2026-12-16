@@ -1,0 +1,128 @@
+{
+  "groups": 9,
+  "actualSyntheticOpticalStudy": {
+    "count": 8,
+    "statistics": {
+      "expectedSamples": 8,
+      "recordedSamples": 8,
+      "counts": {
+        "qualified_pass": 8,
+        "known_fail": 0,
+        "invalid_geometry": 0,
+        "unsupported": 0,
+        "unresolved": 0,
+        "incomplete": 0,
+        "not_evaluated": 0
+      },
+      "conditionalYield": {
+        "passing": 8,
+        "denominator": 8,
+        "knownFailing": 0,
+        "unresolved": 0,
+        "lowerBound": 1,
+        "possibleUpperBound": 1,
+        "fullyResolvedPointEstimate": 1,
+        "binomialWilson95": [
+          0.6755924351161198,
+          1
+        ],
+        "conditions": "Conditional simulation under explicit distributions/model/profile/selected requirements; not measured factory yield. Unknown samples remain in the denominator."
+      },
+      "merit": {
+        "count": 8,
+        "mean": 0.7589117014292579,
+        "median": 0.7568070634769757,
+        "stddev": 0.004490421584115411,
+        "min": 0.7557003756212471,
+        "max": 0.7668216740223095,
+        "quantiles": {
+          "0.05": 0.7557718169546883,
+          "0.25": 0.7559159287802666,
+          "0.5": 0.7568070634769757,
+          "0.75": 0.7598570021796842,
+          "0.95": 0.7662841169308499
+        },
+        "population": "Qualified complete feasible optical subset only; count is explicit, missing samples are not imputed"
+      },
+      "metrics": {
+        "first_order.efl": {
+          "count": 8,
+          "mean": 20.871152057218985,
+          "median": 20.86994658308232,
+          "stddev": 0.0025734096082009033,
+          "min": 20.869310287308995,
+          "max": 20.875683546734955,
+          "quantiles": {
+            "0.05": 20.86935137534797,
+            "0.25": 20.869434257874538,
+            "0.5": 20.86994658308232,
+            "0.75": 20.871695920418603,
+            "0.95": 20.87537645718563
+          }
+        }
+      },
+      "constraintViolationFrequency": 0,
+      "invalidGeometryFrequency": 0,
+      "incompleteFrequency": 0
+    },
+    "counters": {
+      "reservedEvaluations": 0,
+      "reservedAttempts": 0,
+      "evaluations": 8,
+      "requestedAttempts": 0,
+      "executedAttempts": 0,
+      "cacheHits": 0
+    }
+  },
+  "cancellation": {
+    "qualified_pass": 2,
+    "known_fail": 0,
+    "invalid_geometry": 0,
+    "unsupported": 0,
+    "unresolved": 0,
+    "incomplete": 0,
+    "not_evaluated": 6
+  },
+  "budget": {
+    "reservedEvaluations": 0,
+    "reservedAttempts": 0,
+    "evaluations": 2,
+    "requestedAttempts": 0,
+    "executedAttempts": 0,
+    "cacheHits": 0
+  },
+  "unsupported": {
+    "qualified_pass": 0,
+    "known_fail": 0,
+    "invalid_geometry": 0,
+    "unsupported": 3,
+    "unresolved": 0,
+    "incomplete": 0,
+    "not_evaluated": 0
+  },
+  "sensitivity": [
+    {
+      "parameter": "surface:1:radius",
+      "tolerance": "error",
+      "step": 0.01,
+      "lower": 1,
+      "upper": 2,
+      "units": "mm",
+      "metrics": [
+        {
+          "id": "first_order.efl",
+          "qualified": true,
+          "derivative": 0.4991295277424257,
+          "normalizedToleranceEffect": 0.004991295277424257,
+          "nominal": 20.872589435340704,
+          "interpretation": "Local tolerance-scaled metric change; no raw cross-unit derivative ranking"
+        }
+      ],
+      "merit": {
+        "derivative": 0.8710690057447124,
+        "toleranceScaledEffect": 0.008710690057447124
+      }
+    }
+  ],
+  "independentActualData": "Original Helios/Phase5/Phase9 retained; no camera/supplier compatibility invented"
+}

@@ -1,0 +1,194 @@
+{
+  "build": "20261216-engineering10",
+  "environment": "v24.16.0",
+  "times": [
+    {
+      "operation": "actual-LLE-sag",
+      "iterations": 1000,
+      "medianMs": 0.00016600000000721593,
+      "p95Ms": 0.0002090000000123382
+    },
+    {
+      "operation": "element-reconstruction-thickness-clearance-256",
+      "iterations": 10,
+      "medianMs": 2.3434580000000125,
+      "p95Ms": 5.177375000000012
+    },
+    {
+      "operation": "element-reconstruction-thickness-clearance-1024",
+      "iterations": 5,
+      "medianMs": 2.5229580000000027,
+      "p95Ms": 2.9277079999999955
+    },
+    {
+      "operation": "manufacturing-rule-evaluation",
+      "iterations": 100,
+      "medianMs": 0.04112500000000807,
+      "p95Ms": 0.05533399999998778
+    },
+    {
+      "operation": "mechanical-envelope-evaluation",
+      "iterations": 100,
+      "medianMs": 0.0010830000000083828,
+      "p95Ms": 0.0040410000000008495
+    },
+    {
+      "operation": "25-correlated-capable-draws",
+      "iterations": 100,
+      "medianMs": 0.1218330000000094,
+      "p95Ms": 0.17749999999999488
+    },
+    {
+      "operation": "sample-generation-plus-Phase8-geometry",
+      "iterations": 10,
+      "medianMs": 22.312750000000023,
+      "p95Ms": 27.60654200000002
+    },
+    {
+      "operation": "conditional-statistics",
+      "iterations": 100,
+      "medianMs": 0.031083999999964362,
+      "p95Ms": 0.04958299999998417
+    },
+    {
+      "operation": "study-serialization",
+      "iterations": 5,
+      "medianMs": 15.797042000000033,
+      "p95Ms": 17.203167000000008
+    }
+  ],
+  "actualOpticalStudies": {
+    "firstOrder": {
+      "elapsedMs": 326.16416699999996,
+      "counters": {
+        "reservedEvaluations": 0,
+        "reservedAttempts": 0,
+        "evaluations": 3,
+        "requestedAttempts": 0,
+        "executedAttempts": 0,
+        "cacheHits": 0
+      }
+    },
+    "repeat": {
+      "elapsedMs": 161.53324999999995,
+      "counters": {
+        "reservedEvaluations": 0,
+        "reservedAttempts": 0,
+        "evaluations": 0,
+        "requestedAttempts": 0,
+        "executedAttempts": 0,
+        "cacheHits": 3
+      }
+    },
+    "fast": {
+      "elapsedMs": 452.97291700000005,
+      "counters": {
+        "reservedEvaluations": 0,
+        "reservedAttempts": 0,
+        "evaluations": 3,
+        "requestedAttempts": 61440,
+        "executedAttempts": 61440,
+        "cacheHits": 0
+      }
+    },
+    "refined": {
+      "elapsedMs": 604.551958,
+      "counters": {
+        "reservedEvaluations": 0,
+        "reservedAttempts": 0,
+        "evaluations": 3,
+        "requestedAttempts": 245760,
+        "executedAttempts": 245760,
+        "cacheHits": 0
+      }
+    }
+  },
+  "actualDemonstrations": [
+    {
+      "name": "helios",
+      "samples": 25,
+      "elapsedMs": 2112.659041,
+      "counters": {
+        "reservedEvaluations": 0,
+        "reservedAttempts": 0,
+        "evaluations": 25,
+        "requestedAttempts": 512000,
+        "executedAttempts": 512000,
+        "cacheHits": 0
+      },
+      "candidatesPerSecond": 11.833428638899807,
+      "primaryAttemptsPerSecond": 242348.61852466807
+    },
+    {
+      "name": "85",
+      "samples": 25,
+      "elapsedMs": 4429.228709000001,
+      "counters": {
+        "reservedEvaluations": 0,
+        "reservedAttempts": 0,
+        "evaluations": 25,
+        "requestedAttempts": 0,
+        "executedAttempts": 0,
+        "cacheHits": 0
+      },
+      "candidatesPerSecond": 5.644323570196563,
+      "primaryAttemptsPerSecond": 0
+    },
+    {
+      "name": "35",
+      "samples": 25,
+      "elapsedMs": 4484.296333,
+      "counters": {
+        "reservedEvaluations": 0,
+        "reservedAttempts": 0,
+        "evaluations": 25,
+        "requestedAttempts": 0,
+        "executedAttempts": 0,
+        "cacheHits": 0
+      },
+      "candidatesPerSecond": 5.575010691426578,
+      "primaryAttemptsPerSecond": 0
+    }
+  ],
+  "robustExperiment": {
+    "nominal": {
+      "proposals": 13,
+      "opticalEvaluations": 12,
+      "verificationEvaluations": 0,
+      "requestedRayAttempts": 0,
+      "reservedRayAttempts": 0,
+      "executedRayAttempts": 0,
+      "reservedEvaluations": 0,
+      "cacheHits": 1,
+      "cacheMisses": 12,
+      "elapsedMs": 1642.7667079999992,
+      "compensatorFailures": 0,
+      "measurementFailures": 0,
+      "promotions": 0
+    },
+    "robust": {
+      "proposals": 13,
+      "opticalEvaluations": 48,
+      "verificationEvaluations": 0,
+      "requestedRayAttempts": 0,
+      "reservedRayAttempts": 0,
+      "executedRayAttempts": 0,
+      "reservedEvaluations": 0,
+      "cacheHits": 1,
+      "cacheMisses": 12,
+      "elapsedMs": 6108.97925,
+      "compensatorFailures": 0,
+      "measurementFailures": 0,
+      "promotions": 0
+    }
+  },
+  "memory": {
+    "rss": 287784960,
+    "heapTotal": 170115072,
+    "heapUsed": 97130952,
+    "external": 2278394,
+    "arrayBuffers": 400993
+  },
+  "maxRSSKiB": 283744,
+  "scope": "Measured Node process including profiles/snapshots and optical modules. Primary attempts exclude unexposed internal LLE traces. Estimated acquisition buffers are not a process memory hard cap."
+}

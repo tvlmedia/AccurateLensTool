@@ -1,0 +1,11 @@
+# Manufacturing profile schema1.0.0
+
+API manufacturing/1.0.0; build20261216-engineering10. Runtime validator/profile.js is authoritative. Outer machine-readable contract:phase10/manufacturing-profile-schema.json. A profile stores identity/name/revision/history, supplier and source documents, per-rule provenance/severity/units, global limits, per-element and per-surface declarations, supported surface capabilities, glass requirements, tolerance definitions, mount/camera/housing/iris/focus definitions and limitations.
+
+Evidence statuses: user_assumption, demonstration, supplier_confirmed, measured, unsupported, unknown. Every engineering rule/mechanical declaration requires a source. Confirmed/measured evidence requires an actual document reference; the software cannot authenticate a user-provided document. Generic presets are explicitly demonstrations, never IronGlass production specifications. Original imported optical glasses do not acquire a supplier identity by entering this workspace.
+
+Canonical SHA256 configurationHash covers numerical/source engineering configuration, including provenance; contentHash also preserves descriptive metadata and history. Serialization rejects unknown profile fields/versions/hash mismatches. Hashes provide integrity, not trusted signatures or supplier certification. Supplier import preserves unsupported scratch-dig/figure/roughness/coating requirements as metadata only. Evaluated rules must use supported types/physical units.
+
+Geometry Validation Only has no invented universal manufacturing minima. Spherical/Cinema presets explicitly assume center≥0.5mm, edge/local≥0.3mm, airgap≥0.1mm and sag≤30mm for demonstration only. Unknown physical edge remains unknown rather than being inferred from clear aperture. Custom Supplier Profile starts without confirmed limits.
+
+Rules support mandatory/advisory classes and explicit element/surface selection. Surface-descriptor defaults expand to applicable glass surfaces; explicit element/surface overrides replace those defaults at their stated scope. Optical center/edge/local thickness and assembly requirements remain separate. The supportedSurfaceTypes declaration and evaluated glass requirements are enforced; preferred families/cost labels remain documented advisory metadata, without automatic substitution.

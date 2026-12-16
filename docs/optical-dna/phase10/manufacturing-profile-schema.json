@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "manufacturing-profile/1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "version",
+    "profileId",
+    "name",
+    "revision",
+    "rules",
+    "elements",
+    "surfaces",
+    "mount",
+    "camera",
+    "housing",
+    "iris",
+    "verification",
+    "configurationHash",
+    "contentHash"
+  ],
+  "properties": {
+    "elements": {
+      "type": "object"
+    },
+    "surfaces": {
+      "type": "object"
+    },
+    "glassRequirements": {
+      "type": "object"
+    },
+    "verification": {
+      "type": "object"
+    },
+    "supplier": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "mount": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "camera": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "housing": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "iris": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "history": {
+      "type": "array"
+    },
+    "sources": {
+      "type": "array"
+    },
+    "rules": {
+      "type": "array"
+    },
+    "focusPositions": {
+      "type": "array"
+    },
+    "tolerances": {
+      "type": "array"
+    },
+    "supportedSurfaceTypes": {
+      "type": "array"
+    },
+    "limitations": {
+      "type": "array"
+    },
+    "profileId": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "configurationHash": {
+      "type": "string"
+    },
+    "contentHash": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "version": {
+      "const": "manufacturing/1.0.0"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0
+    }
+  }
+}

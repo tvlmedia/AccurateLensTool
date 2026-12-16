@@ -1,0 +1,7 @@
+{
+  "prescriptionHashes": "exact",
+  "statusesAndIdentities": "exact",
+  "absoluteTolerance": 1e-10,
+  "relativeTolerance": 1e-10,
+  "maximumAbsoluteDifference": 1.2774503677093207e-13
+}

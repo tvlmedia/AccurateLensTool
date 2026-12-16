@@ -1,0 +1,9 @@
+# Mechanical coordinates and supported envelopes
+
+Origin is S1 front optical vertex; +z toward sensor. Flange z = selected sensor z − nominal flange distance. PL52mm/LPL44mm are user-specified nominal interface values from the phase request; they are not official throat/camera drawings. Custom flange distances and explicit provenance are supported. Optical EFL, BFL, sensor plane, optical track, mount flange and mechanical references remain distinct; absent back-working-distance/housing references stay null.
+
+Axisymmetric cylindrical or piecewise radial clearance and forbidden annular regions use explicit zMin/zMax/radius in optical, flange or sensor coordinates. Overlapping bounding volumes yield potential collision; an actual sampled occupied optical/glass point inside a forbidden/insufficient-clearance region provides a confirmed collision within that defined sampled model. Missing physical radius or axial envelope coverage prevents a full clearance pass. Unknown bevel solids downgrade bounding overlap to potential collision. No exact3D/CAD contact guarantee is claimed.
+
+Housing/adapter/mount restrictions may be explicitly conceptual or documented. Source/provenance stays attached. Mechanical glass edges are independent of clear optical apertures. Optional flat edges and explicit bevel side/width/depth can be inspected/annotated; bevel/seating/retaining structures do not alter optical ray intersections. They are not a detailed manufacturing solid or drawing package. Non-axisymmetric envelopes remain unsupported.
+
+Focus configurations are explicit bounded Phase8 group/sensor movements, evaluated separately for geometry, housing/camera/iris and gap constraints. Image-plane compensation is sensor movement, not an invented internal focus mechanism. No close-focus mechanical qualification is inferred without a defined mechanism. The API caps explicit focus configurations at32; it never creates automatic unknown hardware.

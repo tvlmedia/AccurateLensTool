@@ -237,3 +237,7 @@ Build20261215-manual8 adds independent session1.0.0, typed bounded variables/loc
 ## Phase9 autonomous optimizer validation
 
 Build20261215-auto9 adds bounded coordinate/pattern/multi-start search with immutable targets/parameters, explicit budgets, geometry/constraints/qualification, paired fidelity verification and resumable settled checkpoints. Scientific profile schema2/compact3 remains unchanged. See [Phase9](PHASE_09_IMPLEMENTATION.md), [actual validation](OPTIMIZATION_VALIDATION_RESULTS.md) and [checkpoint contract](OPTIMIZATION_CHECKPOINT_SCHEMA.md). Full OMIT85/35 qualification and independent four-goal Helios verification remain unestablished. Phase10 manufacturing is recommendation only.
+
+## Phase10 manufacturing validation
+
+Build20261216-engineering10 adds explicit sourced manufacturing profiles, actual sag thickness/clearance, declared axisymmetric envelopes, unsupported-aware seeded tolerances and bounded robust hooks. Original optical/metric models remain unchanged; scientific profile schema2/compact3 is unchanged. See [Phase10](PHASE_10_IMPLEMENTATION.md), [validation](MANUFACTURING_VALIDATION_RESULTS.md) and [tolerance contract](TOLERANCE_MODEL.md). No camera/supplier/production qualification is inferred. Phase11 is recommendation only.

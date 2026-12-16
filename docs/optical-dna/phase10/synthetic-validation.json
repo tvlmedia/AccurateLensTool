@@ -1,0 +1,128 @@
+{
+  "syntheticOnly": true,
+  "groups": 12,
+  "geometryResults": [
+    {
+      "name": "plano-plano",
+      "center": 5,
+      "edge": 5,
+      "minimum": 5
+    },
+    {
+      "name": "plano-convex",
+      "center": 5,
+      "edge": 4.7737199332851885,
+      "minimum": 4.7737199332851885
+    },
+    {
+      "name": "biconvex",
+      "center": 5,
+      "edge": 4.547439866570377,
+      "minimum": 4.547439866570377
+    },
+    {
+      "name": "biconcave",
+      "center": 5,
+      "edge": 5.452560133429623,
+      "minimum": 5
+    },
+    {
+      "name": "positive-meniscus",
+      "center": 5,
+      "edge": 4.92409682008659,
+      "minimum": 4.92409682008659
+    },
+    {
+      "name": "negative-meniscus",
+      "center": 5,
+      "edge": 5.07590317991341,
+      "minimum": 5
+    },
+    {
+      "name": "interior-aspheric-minimum",
+      "radius": 1.4142135614488227,
+      "value": 0.6000000000000001,
+      "convergence": [
+        0.6000000000000001,
+        0.6000000000000001,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "uniform": {
+    "count": 1000,
+    "mean": 0.011414100531488657,
+    "median": 0.005082316696643829,
+    "stddev": 0.5854062631808373,
+    "min": -0.999288183869794,
+    "max": 0.9986243641469628,
+    "quantiles": {
+      "0.05": -0.9075731424614787,
+      "0.25": -0.5006098854355514,
+      "0.5": 0.005082316696643829,
+      "0.75": 0.5039578238502145,
+      "0.95": 0.9120149762835352
+    }
+  },
+  "normal": {
+    "count": 50000,
+    "mean": -0.0020320608634641552,
+    "median": -0.004761027178968574,
+    "stddev": 0.9927786724379283,
+    "min": -4.481845846264136,
+    "max": 4.02337550292237,
+    "quantiles": {
+      "0.05": -1.6357420998939802,
+      "0.25": -0.6730364391574477,
+      "0.5": -0.004761027178968574,
+      "0.75": 0.6684249050408904,
+      "0.95": 1.637578418665555
+    }
+  },
+  "observedCorrelation": 0.8036336217868281,
+  "unknownYieldProtection": {
+    "expectedSamples": 4,
+    "recordedSamples": 3,
+    "counts": {
+      "qualified_pass": 1,
+      "known_fail": 0,
+      "invalid_geometry": 1,
+      "unsupported": 0,
+      "unresolved": 0,
+      "incomplete": 1,
+      "not_evaluated": 1
+    },
+    "conditionalYield": {
+      "passing": 1,
+      "denominator": 4,
+      "knownFailing": 1,
+      "unresolved": 2,
+      "lowerBound": 0.25,
+      "possibleUpperBound": 0.75,
+      "fullyResolvedPointEstimate": null,
+      "binomialWilson95": null,
+      "conditions": "Conditional simulation under explicit distributions/model/profile/selected requirements; not measured factory yield. Unknown samples remain in the denominator."
+    },
+    "merit": {
+      "count": 1,
+      "mean": 1,
+      "median": 1,
+      "stddev": null,
+      "min": 1,
+      "max": 1,
+      "quantiles": {
+        "0.05": 1,
+        "0.25": 1,
+        "0.5": 1,
+        "0.75": 1,
+        "0.95": 1
+      },
+      "population": "Qualified complete feasible optical subset only; count is explicit, missing samples are not imputed"
+    },
+    "metrics": {},
+    "constraintViolationFrequency": 0,
+    "invalidGeometryFrequency": 0.25,
+    "incompleteFrequency": 0.5
+  }
+}

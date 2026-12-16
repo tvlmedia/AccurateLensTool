@@ -1,0 +1,15 @@
+# Manufacturing and Tolerancing workflow
+
+Open Manufacturing & Tolerancing. Load original Helios/85/35 source, copy a Manual source or explicitly selected Automatic incumbent, or import an independent Manual session. Source/current editor and original files remain independent. Choose a provisional profile or enter documented rules/mechanical dimensions with provenance. The JSON editor supports global/per-element/per-surface rules, physical edges/bevel annotation, mount/camera/housing/iris and source status.
+
+Analyze. Inspect the element/surface table, physical edge unknowns, supported thickness progression/minimum position, gap table, optical/mechanical layout and flange/sensor/camera/iris status. Filter/sort element rows and select actual surfaces. Blue is optical domain; orange explicit physical edge; dashed annotations are provisional/unknown geometry. A favorable mathematical screen is not complete manufacturing/CAD validity.
+
+Define tolerance parameters/distributions/units/provenance, optional correlation matrix, bounds and assembly compensators. Review exact workload before running paired sensitivity or finite MonteCarlo study. Quick25/Engineering100/Extended500 are computational presets, not guaranteed statistical adequacy. Unsupported perturbations stay unsupported. Cancel retains all planned sample slots and completed results. Inspect each virtual manufactured copy and actual sample status rather than only the qualified mean.
+
+Conditional yield retains every sample. Missing/invalid/unqualified counts, descriptor qualification, quantiles and possible bounds stay visible. A25/25 technical subset result is not factory yield. A noisy/unconverged descriptor cannot become a robust best through averaging.
+
+Explicit robustness search reuses bounded coordinate/pattern search with a separately hashed profile/technical subset and2–10 tolerance samples per candidate. Define authorized independent bounds in Manual before copying; do not assume arbitrary unconfigured variables are unlocked. Verify selected candidates with independent larger tolerance/optical seeds using the headless workflow. Manufacturing and nominal/robust scores remain separate; no automatic original overwrite occurs.
+
+Export the profile, structured/human-readable engineering report, element CSV, sample CSV or complete tolerance study. Reports preserve target/source/profile identities, model provenance, dimensions/unknowns, actual constraints/optical qualification, distribution assumptions and remaining work. They are not production drawings.
+
+Phase11 recommendation: ingest supplier-confirmed process/melt/tolerance evidence, verified camera/mount/iris/barrel drawings and measured prototype response in a versioned requirements repository. Add a separately validated3D assembly/collision representation for non-axisymmetric surfaces/hardware and measured-model residual comparison. Bind uncertainty/source revisions into current rule/statistical identities; qualify new perturbation DOFs before enabling them in search. No such extension is implemented in Phase10.

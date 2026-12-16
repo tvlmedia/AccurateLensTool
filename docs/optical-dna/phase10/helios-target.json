@@ -1,0 +1,293 @@
+{
+  "capsules": {},
+  "configurationHash": "41d2ab30d8869331302e00348d51b866a836f0702d6ddc499e0a93228e1c72c8",
+  "contentHash": "5cd21d65489a77187b4b3a9669e39833d73172c27d4c02c1f967f5c10b279dbb",
+  "createdAt": "2026-12-16T01:55:25.834Z",
+  "dependencies": [],
+  "description": "",
+  "evaluationConfiguration": {
+    "filters": {},
+    "policy": "recorded-compatible-only",
+    "protocolEvidence": "verified-acquisitions-only"
+  },
+  "family": {
+    "active": null,
+    "configurations": [],
+    "masterTargetId": null
+  },
+  "hardConstraints": [
+    {
+      "conditions": {},
+      "enabled": true,
+      "id": "geometry",
+      "kind": "valid_geometry",
+      "provenance": "User-defined requirement; not production qualification",
+      "type": "required",
+      "units": "boolean",
+      "value": true
+    },
+    {
+      "conditions": {},
+      "enabled": true,
+      "id": "intersections",
+      "kind": "no_intersections",
+      "provenance": "User-defined requirement; not production qualification",
+      "type": "required",
+      "units": "boolean",
+      "value": true
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-12-16T01:55:25.834Z",
+      "configurationHash": "068245acd1c96beb716596590331c075fe313232b34e6c47294c09b4227b3c12",
+      "contentHash": "db23aea8938a5c9c19887d0665102c74ece7b5145086b6629155666ffd7828b1",
+      "description": "Added first_order.efl",
+      "revision": 0
+    },
+    {
+      "at": "2026-12-16T01:55:25.834Z",
+      "configurationHash": "724b6cf955303b2d195de571f1d4fef88a2c8ca41cfce275c1d355c7c430599f",
+      "contentHash": "e14c875f07b8129ebefa59506dd4c4a4c3707677c4c324fe2f6b9e5e57b051f7",
+      "description": "Added first_order.f_number.actual",
+      "revision": 1
+    },
+    {
+      "at": "2026-12-16T01:55:25.835Z",
+      "configurationHash": "e999b57d938683014a19131e1cea64867f5ad4b8a20fd665fc29b07b42833d25",
+      "contentHash": "90ae634c16a40a220ea5b129b5fd03296de85e26dbcf87192af40e25efb068e2",
+      "description": "Added bokeh.character.anisotropy",
+      "revision": 2
+    },
+    {
+      "at": "2026-12-16T01:55:25.835Z",
+      "configurationHash": "a76660e5a30fc210f173814c451fa6e12100ed0ffb40e0932ea8dd6237fe759a",
+      "contentHash": "748bb56966a8699849ea3487ac6eaeb9f70e0b8f761ff08dcebae23b2dd6f449",
+      "description": "Added bokeh.character.acceptance",
+      "revision": 3
+    },
+    {
+      "at": "2026-12-16T01:55:25.836Z",
+      "configurationHash": "7c6b8fb53d275dd05ef6f2a0a967c01f5bb9a916a97db3c4a4e1b90afed32278",
+      "contentHash": "8f8fa6c98aa4187c048118653bd11eb1399826fac7a00ce3b7d6643330115b83",
+      "description": "Added explicit hard constraint",
+      "revision": 4
+    },
+    {
+      "at": "2026-12-16T01:55:25.836Z",
+      "configurationHash": "1cb49a4697af8e0e73a1b9f6c4ec816b4285783fe38063f6f2d81b8dd45de992",
+      "contentHash": "1171313010cbb8b1b9f96f13cb278144a5e93f1ac0dd909d034e4500d73212cc",
+      "description": "Added explicit hard constraint",
+      "revision": 5
+    }
+  ],
+  "knownLimitations": [
+    "Mathematical target validity is not proof of physical optical feasibility.",
+    "No merit aggregation, match percentage, optimization or production certification."
+  ],
+  "measurementConditions": {
+    "coordinate": "normalized-sensor",
+    "protocol": "A"
+  },
+  "name": "Explicit measured original Helios fixed-plane numerical tolerance experiment",
+  "objectives": [
+    {
+      "category": "first-order",
+      "component": "",
+      "conditions": {
+        "aperture": 2,
+        "focus": 800,
+        "wavelength": 589.3
+      },
+      "definitionVersion": "1.0.0",
+      "desired": {
+        "value": 58.60022698590704
+      },
+      "enabled": true,
+      "id": "f918e4bb63214cfc378a",
+      "limitations": [
+        "Numerical descriptor goal; exact cross-prescription real-ray aperture equivalence is not asserted."
+      ],
+      "metricId": "first_order.efl",
+      "missingPolicy": "unresolved",
+      "name": "first_order.efl",
+      "normalization": "none",
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "protocol": "A",
+      "provenance": {
+        "kind": "explicit-numerical-goal-from-actual-qualified-record",
+        "sourcePrescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+        "sourceProfileHash": "d6ffef82aa133763e0d7c5fdaaf977ac103be5621b078ea4db15de5c4db8a52d"
+      },
+      "qualityRequirements": {
+        "allowProvisional": false,
+        "referenceStatus": "valid"
+      },
+      "referenceIds": [],
+      "shape": "scalar",
+      "tolerance": {
+        "mode": "none"
+      },
+      "transformations": [],
+      "type": "exact",
+      "units": "mm"
+    },
+    {
+      "category": "first-order",
+      "component": "",
+      "conditions": {
+        "aperture": 2,
+        "focus": 800,
+        "wavelength": 589.3
+      },
+      "definitionVersion": "1.0.0",
+      "desired": {
+        "value": 2.0264272107035546
+      },
+      "enabled": true,
+      "id": "091fd23ffba4c39cef2c",
+      "limitations": [
+        "Numerical descriptor goal; exact cross-prescription real-ray aperture equivalence is not asserted."
+      ],
+      "metricId": "first_order.f_number.actual",
+      "missingPolicy": "unresolved",
+      "name": "first_order.f_number.actual",
+      "normalization": "none",
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "protocol": "A",
+      "provenance": {
+        "kind": "explicit-numerical-goal-from-actual-qualified-record",
+        "sourcePrescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+        "sourceProfileHash": "d6ffef82aa133763e0d7c5fdaaf977ac103be5621b078ea4db15de5c4db8a52d"
+      },
+      "qualityRequirements": {
+        "allowProvisional": false,
+        "referenceStatus": "valid"
+      },
+      "referenceIds": [],
+      "shape": "scalar",
+      "tolerance": {
+        "mode": "none"
+      },
+      "transformations": [],
+      "type": "exact",
+      "units": "f/#"
+    },
+    {
+      "category": "character",
+      "component": "",
+      "conditions": {
+        "aperture": 2,
+        "defocus": "background",
+        "focus": 800,
+        "position": 0.5,
+        "sourceMm": 10000,
+        "wavelength": 589.3
+      },
+      "definitionVersion": "1.0.0",
+      "desired": {
+        "value": 0.2
+      },
+      "enabled": true,
+      "id": "c666955f2aab76980e26",
+      "limitations": [
+        "Numerical descriptor goal; exact cross-prescription real-ray aperture equivalence is not asserted."
+      ],
+      "metricId": "bokeh.character.anisotropy",
+      "missingPolicy": "unresolved",
+      "name": "bokeh.character.anisotropy",
+      "normalization": "weighted optical distribution before sensor crop",
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "protocol": "A",
+      "provenance": {
+        "kind": "explicit-demonstration-aspiration-not-qualified-measured-reference",
+        "sourcePrescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+        "sourceProfileHash": "d6ffef82aa133763e0d7c5fdaaf977ac103be5621b078ea4db15de5c4db8a52d"
+      },
+      "qualityRequirements": {
+        "allowProvisional": false,
+        "referenceStatus": "valid"
+      },
+      "referenceIds": [],
+      "shape": "scalar",
+      "tolerance": {
+        "mode": "none"
+      },
+      "transformations": [],
+      "type": "exact",
+      "units": "1"
+    },
+    {
+      "category": "character",
+      "component": "proposalAcceptance",
+      "conditions": {
+        "aperture": 2,
+        "defocus": "background",
+        "focus": 800,
+        "position": 0.5,
+        "sourceMm": 10000,
+        "wavelength": 589.3
+      },
+      "definitionVersion": "1.0.0",
+      "desired": {
+        "value": 0.31683349609375
+      },
+      "enabled": true,
+      "id": "6f4bcced0eb9a78b34d2",
+      "limitations": [
+        "Numerical descriptor goal; exact cross-prescription real-ray aperture equivalence is not asserted."
+      ],
+      "metricId": "bokeh.character.acceptance",
+      "missingPolicy": "unresolved",
+      "name": "bokeh.character.acceptance",
+      "normalization": "weighted optical distribution before sensor crop",
+      "priority": {
+        "label": "medium",
+        "value": 50
+      },
+      "protocol": "A",
+      "provenance": {
+        "kind": "explicit-numerical-goal-from-actual-qualified-record",
+        "sourcePrescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+        "sourceProfileHash": "d6ffef82aa133763e0d7c5fdaaf977ac103be5621b078ea4db15de5c4db8a52d"
+      },
+      "qualityRequirements": {
+        "allowProvisional": false,
+        "referenceStatus": "valid"
+      },
+      "referenceIds": [],
+      "shape": "scalar",
+      "tolerance": {
+        "mode": "none"
+      },
+      "transformations": [],
+      "type": "exact",
+      "units": "fraction"
+    }
+  ],
+  "provenance": {
+    "applicationBuild": "20261214-target6",
+    "creationKey": "user-target",
+    "kind": "desired virtual optical identity"
+  },
+  "references": {},
+  "revision": 6,
+  "schemaVersion": "1.0.0",
+  "sensor": {
+    "height": 25.54,
+    "name": "ARRI ALEXA Mini LF · Open Gate",
+    "width": 36.7
+  },
+  "targetId": "dd0b34ce0522eda5d390be63df659fa09a74ede16e9b748544dbbe72473cacdf",
+  "unsupportedDefinitions": [],
+  "version": "dna-targets/1.0.0"
+}
