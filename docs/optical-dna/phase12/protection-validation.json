@@ -1,0 +1,252 @@
+{
+  "groups": 9,
+  "syntheticPolicyFixtures": true,
+  "actualOpticalProfiles": true,
+  "outlierSummary": {
+    "mean": 0.5740087506002689,
+    "worst": {
+      "memberId": "eb7a9edaaac9f2334c1c681c09bd1c6d403ff18f47cb0035799d9722f966f5a6",
+      "merit": 1.1480175012005378
+    },
+    "familyMerit": null
+  },
+  "hardConstraints": {
+    "required": 2,
+    "rows": [
+      {
+        "constraint": {
+          "conditions": {},
+          "enabled": true,
+          "id": "member:eb7a9edaaac9f2334c1c681c09bd1c6d403ff18f47cb0035799d9722f966f5a6:efl",
+          "kind": "efl",
+          "lower": 64.9,
+          "provenance": "User-defined requirement; not production qualification",
+          "type": "range",
+          "units": "mm",
+          "upper": 65.1
+        },
+        "id": "member:eb7a9edaaac9f2334c1c681c09bd1c6d403ff18f47cb0035799d9722f966f5a6:efl",
+        "kind": "efl",
+        "rows": [
+          {
+            "conditions": {
+              "aperture": 2,
+              "calculatedParaxialFNumber": 2.0264272107035546,
+              "convergence": null,
+              "defocus": "not-applicable",
+              "direction": "center",
+              "field": "center",
+              "focus": 800,
+              "metricId": "first_order.efl",
+              "mode": "analysis",
+              "normalizedSensor": [
+                0,
+                0
+              ],
+              "physicalStopDiameterMm": 19.15,
+              "position": 0,
+              "protocol": "A-identical-distances",
+              "quality": {
+                "flags": [],
+                "status": "valid"
+              },
+              "recordId": "0",
+              "sampling": {
+                "accepted": null,
+                "attempted": null,
+                "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+                "countAvailability": "engine call does not expose exact trace count; no Monte Carlo budget applied",
+                "executedNewRayAttempts": 0,
+                "method": "deterministic LLE firstOrder calculation"
+              },
+              "seed": null,
+              "sensorMm": [
+                0,
+                0
+              ],
+              "sourceMm": null,
+              "taskId": "ac08e73e21069806dd6ec5f2e7bd3dd55c4a70145c6f49c726906f7f18f8782b",
+              "wavelength": 589.3
+            },
+            "interval": [
+              64.9,
+              65.1
+            ],
+            "meaning": "Individual numerical constraint only; not production or whole-target feasibility",
+            "quality": {
+              "flags": [],
+              "status": "valid"
+            },
+            "recordId": "0",
+            "status": "fail",
+            "units": "mm",
+            "value": 58.60022698590704
+          }
+        ],
+        "sourceStatus": "fail",
+        "status": "violated",
+        "violations": [
+          {
+            "magnitude": 6.299773014092963,
+            "normalization": "No engineering scale specified for constraints; physical units retained",
+            "normalizedViolation": null,
+            "signedViolation": -6.299773014092963,
+            "units": "mm",
+            "value": 58.60022698590704
+          }
+        ]
+      },
+      {
+        "constraint": {
+          "conditions": {},
+          "enabled": true,
+          "id": "member:eb7a9edaaac9f2334c1c681c09bd1c6d403ff18f47cb0035799d9722f966f5a6:fno",
+          "kind": "paraxial_f_number",
+          "lower": 1.95,
+          "provenance": "User-defined requirement; not production qualification",
+          "type": "range",
+          "units": "f/#",
+          "upper": 2.05
+        },
+        "id": "member:eb7a9edaaac9f2334c1c681c09bd1c6d403ff18f47cb0035799d9722f966f5a6:fno",
+        "kind": "paraxial_f_number",
+        "rows": [
+          {
+            "conditions": {
+              "aperture": 2,
+              "calculatedParaxialFNumber": 2.0264272107035546,
+              "convergence": null,
+              "defocus": "not-applicable",
+              "direction": "center",
+              "field": "center",
+              "focus": 800,
+              "metricId": "first_order.f_number.actual",
+              "mode": "analysis",
+              "normalizedSensor": [
+                0,
+                0
+              ],
+              "physicalStopDiameterMm": 19.15,
+              "position": 0,
+              "protocol": "A-identical-distances",
+              "quality": {
+                "flags": [],
+                "status": "valid"
+              },
+              "recordId": "2",
+              "sampling": {
+                "accepted": null,
+                "attempted": null,
+                "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+                "countAvailability": "engine call does not expose exact trace count; no Monte Carlo budget applied",
+                "executedNewRayAttempts": 0,
+                "method": "deterministic LLE firstOrder calculation"
+              },
+              "seed": null,
+              "sensorMm": [
+                0,
+                0
+              ],
+              "sourceMm": null,
+              "taskId": "ac08e73e21069806dd6ec5f2e7bd3dd55c4a70145c6f49c726906f7f18f8782b",
+              "wavelength": 589.3
+            },
+            "interval": [
+              1.95,
+              2.05
+            ],
+            "meaning": "Individual numerical constraint only; not production or whole-target feasibility",
+            "quality": {
+              "flags": [],
+              "status": "valid"
+            },
+            "recordId": "2",
+            "status": "pass",
+            "units": "f/#",
+            "value": 2.0264272107035546
+          }
+        ],
+        "sourceStatus": "pass",
+        "status": "satisfied",
+        "violations": [
+          {
+            "magnitude": 0,
+            "normalization": "No engineering scale specified for constraints; physical units retained",
+            "normalizedViolation": null,
+            "signedViolation": 0,
+            "units": "f/#",
+            "value": 2.0264272107035546
+          }
+        ]
+      }
+    ],
+    "satisfied": 1,
+    "status": "violated",
+    "unverified": 0,
+    "violated": 1
+  },
+  "invalidGeometry": {
+    "issues": [
+      {
+        "code": "invalid_spacing",
+        "detail": "Glass thickness must be positive; air spacing cannot be negative",
+        "status": "invalid_geometry",
+        "surface": 1
+      },
+      {
+        "code": "surface_intersection",
+        "detail": "Nonpositive material thickness / colliding surfaces in common domain",
+        "status": "intersecting_geometry",
+        "surface": 1
+      }
+    ],
+    "status": "invalid_geometry",
+    "valid": false
+  },
+  "unsupported": {
+    "dimensions": {
+      "coverage": false,
+      "flare": false,
+      "glassAvailability": false,
+      "manufacturing": true,
+      "mechanical": false,
+      "optical": true,
+      "physical": false,
+      "spectral": false
+    },
+    "full": false,
+    "missing": [
+      "unsupported-scatter"
+    ],
+    "required": {
+      "coverage": false,
+      "flare": false,
+      "manufacturing": false,
+      "mechanical": false,
+      "optical": true,
+      "physical": false,
+      "spectral": false,
+      "unsupported-scatter": true
+    }
+  },
+  "missingDependencies": 17,
+  "coatingStaleness": {
+    "current": false,
+    "issues": [
+      {
+        "domain": "spectral",
+        "dependency": "spectral-configuration"
+      }
+    ],
+    "measurementCurrent": {
+      "optical": true,
+      "spectral": false
+    },
+    "domains": {
+      "optical": true,
+      "spectral": false,
+      "engineering": true
+    }
+  },
+  "originalPrescriptionsChanged": false
+}

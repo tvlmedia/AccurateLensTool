@@ -1,0 +1,682 @@
+{
+  "groups": 10,
+  "actualProfilesUsed": true,
+  "syntheticFamilyPolicies": true,
+  "identicalFamily": {
+    "consistencyMerit": 0,
+    "familyMerit": 0,
+    "feasible": true,
+    "fullyQualified": true,
+    "individualMerit": 0,
+    "masterId": "5657d339aa9420528d5bda1ca75eb05df11fed745b0dac83caec61e433d0dd1e",
+    "matrix": [
+      {
+        "actual": [
+          2.0264272107035546
+        ],
+        "category": "first-order",
+        "constraints": "satisfied",
+        "individualTarget": {
+          "value": 2.0264272107035546
+        },
+        "inheritance": "inherited",
+        "loss": 0,
+        "masterTarget": {
+          "value": 2.0264272107035546
+        },
+        "memberId": "05eb8260e70266c3100bf4fc44e06ae5610846c748a127f20dba8a59c976d14f",
+        "metricId": "first_order.f_number.actual",
+        "normalizedResidual": [
+          0
+        ],
+        "objectiveId": "5abb47273eafda839fce",
+        "protocol": "A",
+        "qualified": true,
+        "signedResidual": [
+          0
+        ],
+        "status": "qualified",
+        "tolerance": {
+          "mode": "absolute",
+          "value": 0.05
+        }
+      },
+      {
+        "actual": [
+          2.0264272107035546
+        ],
+        "category": "first-order",
+        "constraints": "satisfied",
+        "individualTarget": {
+          "value": 2.0264272107035546
+        },
+        "inheritance": "inherited",
+        "loss": 0,
+        "masterTarget": {
+          "value": 2.0264272107035546
+        },
+        "memberId": "cff93df95fc4ae24f69bf30276232aa2f23e92e76a925e7fd27983d3589fb96a",
+        "metricId": "first_order.f_number.actual",
+        "normalizedResidual": [
+          0
+        ],
+        "objectiveId": "5abb47273eafda839fce",
+        "protocol": "A",
+        "qualified": true,
+        "signedResidual": [
+          0
+        ],
+        "status": "qualified",
+        "tolerance": {
+          "mode": "absolute",
+          "value": 0.05
+        }
+      }
+    ],
+    "memberIds": [
+      "05eb8260e70266c3100bf4fc44e06ae5610846c748a127f20dba8a59c976d14f",
+      "cff93df95fc4ae24f69bf30276232aa2f23e92e76a925e7fd27983d3589fb96a"
+    ],
+    "missingRequired": [],
+    "outliers": {
+      "constraintViolations": [],
+      "invalidGeometryMembers": [],
+      "largestQualifiedCategory": {
+        "category": "First order",
+        "meanNormalizedLoss": 0,
+        "memberId": "cff93df95fc4ae24f69bf30276232aa2f23e92e76a925e7fd27983d3589fb96a"
+      },
+      "largestQualifiedObjective": {
+        "actual": [
+          2.0264272107035546
+        ],
+        "category": "first-order",
+        "constraints": "satisfied",
+        "individualTarget": {
+          "value": 2.0264272107035546
+        },
+        "inheritance": "inherited",
+        "loss": 0,
+        "masterTarget": {
+          "value": 2.0264272107035546
+        },
+        "memberId": "05eb8260e70266c3100bf4fc44e06ae5610846c748a127f20dba8a59c976d14f",
+        "metricId": "first_order.f_number.actual",
+        "normalizedResidual": [
+          0
+        ],
+        "objectiveId": "5abb47273eafda839fce",
+        "protocol": "A",
+        "qualified": true,
+        "signedResidual": [
+          0
+        ],
+        "status": "qualified",
+        "tolerance": {
+          "mode": "absolute",
+          "value": 0.05
+        }
+      },
+      "overLimit": [],
+      "unqualifiedMembers": [],
+      "worstMember": {
+        "memberId": "cff93df95fc4ae24f69bf30276232aa2f23e92e76a925e7fd27983d3589fb96a",
+        "merit": 0
+      },
+      "worstQualifiedPair": {
+        "a": "05eb8260e70266c3100bf4fc44e06ae5610846c748a127f20dba8a59c976d14f",
+        "b": "cff93df95fc4ae24f69bf30276232aa2f23e92e76a925e7fd27983d3589fb96a",
+        "conditions": [
+          {
+            "candidate": {
+              "aperture": 2,
+              "calculatedParaxialFNumber": 2.0264272107035546,
+              "convergence": null,
+              "defocus": "not-applicable",
+              "direction": "center",
+              "field": "center",
+              "focus": 800,
+              "metricId": "first_order.f_number.actual",
+              "mode": "analysis",
+              "normalizedSensor": [
+                0,
+                0
+              ],
+              "physicalStopDiameterMm": 19.15,
+              "position": 0,
+              "protocol": "A-identical-distances",
+              "quality": {
+                "flags": [],
+                "status": "valid"
+              },
+              "recordId": "2",
+              "sampling": {
+                "accepted": null,
+                "attempted": null,
+                "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+                "countAvailability": "engine call does not expose exact trace count; no Monte Carlo budget applied",
+                "executedNewRayAttempts": 0,
+                "method": "deterministic LLE firstOrder calculation"
+              },
+              "seed": null,
+              "sensorMm": [
+                0,
+                0
+              ],
+              "sourceMm": null,
+              "taskId": "ac08e73e21069806dd6ec5f2e7bd3dd55c4a70145c6f49c726906f7f18f8782b",
+              "wavelength": 589.3
+            },
+            "reference": {
+              "aperture": 2,
+              "calculatedParaxialFNumber": 2.0264272107035546,
+              "convergence": null,
+              "defocus": "not-applicable",
+              "direction": "center",
+              "field": "center",
+              "focus": 800,
+              "metricId": "first_order.f_number.actual",
+              "mode": "analysis",
+              "normalizedSensor": [
+                0,
+                0
+              ],
+              "physicalStopDiameterMm": 19.15,
+              "position": 0,
+              "protocol": "A-identical-distances",
+              "quality": {
+                "flags": [],
+                "status": "valid"
+              },
+              "recordId": "2",
+              "sampling": {
+                "accepted": null,
+                "attempted": null,
+                "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+                "countAvailability": "engine call does not expose exact trace count; no Monte Carlo budget applied",
+                "executedNewRayAttempts": 0,
+                "method": "deterministic LLE firstOrder calculation"
+              },
+              "seed": null,
+              "sensorMm": [
+                0,
+                0
+              ],
+              "sourceMm": null,
+              "taskId": "ac08e73e21069806dd6ec5f2e7bd3dd55c4a70145c6f49c726906f7f18f8782b",
+              "wavelength": 589.3
+            }
+          }
+        ],
+        "id": "common-fno",
+        "loss": 0,
+        "policy": "absolute",
+        "protocol": "A",
+        "qualified": true,
+        "required": true,
+        "scale": 0.05,
+        "signedResidual": 0,
+        "status": "qualified",
+        "units": "f/#",
+        "weight": 1
+      }
+    },
+    "pairRows": [
+      {
+        "a": "05eb8260e70266c3100bf4fc44e06ae5610846c748a127f20dba8a59c976d14f",
+        "b": "cff93df95fc4ae24f69bf30276232aa2f23e92e76a925e7fd27983d3589fb96a",
+        "conditions": [
+          {
+            "candidate": {
+              "aperture": 2,
+              "calculatedParaxialFNumber": 2.0264272107035546,
+              "convergence": null,
+              "defocus": "not-applicable",
+              "direction": "center",
+              "field": "center",
+              "focus": 800,
+              "metricId": "first_order.f_number.actual",
+              "mode": "analysis",
+              "normalizedSensor": [
+                0,
+                0
+              ],
+              "physicalStopDiameterMm": 19.15,
+              "position": 0,
+              "protocol": "A-identical-distances",
+              "quality": {
+                "flags": [],
+                "status": "valid"
+              },
+              "recordId": "2",
+              "sampling": {
+                "accepted": null,
+                "attempted": null,
+                "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+                "countAvailability": "engine call does not expose exact trace count; no Monte Carlo budget applied",
+                "executedNewRayAttempts": 0,
+                "method": "deterministic LLE firstOrder calculation"
+              },
+              "seed": null,
+              "sensorMm": [
+                0,
+                0
+              ],
+              "sourceMm": null,
+              "taskId": "ac08e73e21069806dd6ec5f2e7bd3dd55c4a70145c6f49c726906f7f18f8782b",
+              "wavelength": 589.3
+            },
+            "reference": {
+              "aperture": 2,
+              "calculatedParaxialFNumber": 2.0264272107035546,
+              "convergence": null,
+              "defocus": "not-applicable",
+              "direction": "center",
+              "field": "center",
+              "focus": 800,
+              "metricId": "first_order.f_number.actual",
+              "mode": "analysis",
+              "normalizedSensor": [
+                0,
+                0
+              ],
+              "physicalStopDiameterMm": 19.15,
+              "position": 0,
+              "protocol": "A-identical-distances",
+              "quality": {
+                "flags": [],
+                "status": "valid"
+              },
+              "recordId": "2",
+              "sampling": {
+                "accepted": null,
+                "attempted": null,
+                "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+                "countAvailability": "engine call does not expose exact trace count; no Monte Carlo budget applied",
+                "executedNewRayAttempts": 0,
+                "method": "deterministic LLE firstOrder calculation"
+              },
+              "seed": null,
+              "sensorMm": [
+                0,
+                0
+              ],
+              "sourceMm": null,
+              "taskId": "ac08e73e21069806dd6ec5f2e7bd3dd55c4a70145c6f49c726906f7f18f8782b",
+              "wavelength": 589.3
+            }
+          }
+        ],
+        "id": "common-fno",
+        "loss": 0,
+        "policy": "absolute",
+        "protocol": "A",
+        "qualified": true,
+        "required": true,
+        "scale": 0.05,
+        "signedResidual": 0,
+        "status": "qualified",
+        "units": "f/#",
+        "weight": 1
+      }
+    ],
+    "partial": false,
+    "partialReason": null,
+    "partialStudyMerit": null,
+    "policy": {
+      "consistencyWeight": 1,
+      "doubleCounting": "Individual target fit and pairwise consistency explicitly weighted separately. individual-only consistency objectives carry no pairwise weight.",
+      "individualWeight": 1,
+      "maximumMemberMerit": 1,
+      "meaning": "Explicit numerical design priorities; never a percent of visual similarity.",
+      "missing": "No qualified full-family merit with missing required members or measurements. Partial scores never promote full-family status."
+    },
+    "requiredDenominator": 2,
+    "schemaVersion": "1.0.0",
+    "selectedWeight": 1,
+    "subsetComplete": true,
+    "version": "lens-family/1.0.0",
+    "contentHash": "d87d97b3e682415a2ad0609adcb307f1b127101e0e680c2557a30e56083db8dc"
+  },
+  "partialMissingMember": {
+    "consistencyMerit": 0,
+    "familyMerit": null,
+    "feasible": true,
+    "fullyQualified": false,
+    "individualMerit": 0,
+    "masterId": "5657d339aa9420528d5bda1ca75eb05df11fed745b0dac83caec61e433d0dd1e",
+    "matrix": [
+      {
+        "actual": [
+          2.0264272107035546
+        ],
+        "category": "first-order",
+        "constraints": "satisfied",
+        "individualTarget": {
+          "value": 2.0264272107035546
+        },
+        "inheritance": "inherited",
+        "loss": 0,
+        "masterTarget": {
+          "value": 2.0264272107035546
+        },
+        "memberId": "05eb8260e70266c3100bf4fc44e06ae5610846c748a127f20dba8a59c976d14f",
+        "metricId": "first_order.f_number.actual",
+        "normalizedResidual": [
+          0
+        ],
+        "objectiveId": "5abb47273eafda839fce",
+        "protocol": "A",
+        "qualified": true,
+        "signedResidual": [
+          0
+        ],
+        "status": "qualified",
+        "tolerance": {
+          "mode": "absolute",
+          "value": 0.05
+        }
+      },
+      {
+        "actual": [
+          2.0264272107035546
+        ],
+        "category": "first-order",
+        "constraints": "satisfied",
+        "individualTarget": {
+          "value": 2.0264272107035546
+        },
+        "inheritance": "inherited",
+        "loss": 0,
+        "masterTarget": {
+          "value": 2.0264272107035546
+        },
+        "memberId": "cff93df95fc4ae24f69bf30276232aa2f23e92e76a925e7fd27983d3589fb96a",
+        "metricId": "first_order.f_number.actual",
+        "normalizedResidual": [
+          0
+        ],
+        "objectiveId": "5abb47273eafda839fce",
+        "protocol": "A",
+        "qualified": true,
+        "signedResidual": [
+          0
+        ],
+        "status": "qualified",
+        "tolerance": {
+          "mode": "absolute",
+          "value": 0.05
+        }
+      }
+    ],
+    "memberIds": [
+      "05eb8260e70266c3100bf4fc44e06ae5610846c748a127f20dba8a59c976d14f",
+      "cff93df95fc4ae24f69bf30276232aa2f23e92e76a925e7fd27983d3589fb96a"
+    ],
+    "missingRequired": [
+      "68a4b49a0fbd447ebc3da479b26c9bb9815dd6fb89473f715e25bcbd6dae831c"
+    ],
+    "outliers": {
+      "constraintViolations": [],
+      "invalidGeometryMembers": [],
+      "largestQualifiedCategory": {
+        "category": "First order",
+        "meanNormalizedLoss": 0,
+        "memberId": "cff93df95fc4ae24f69bf30276232aa2f23e92e76a925e7fd27983d3589fb96a"
+      },
+      "largestQualifiedObjective": {
+        "actual": [
+          2.0264272107035546
+        ],
+        "category": "first-order",
+        "constraints": "satisfied",
+        "individualTarget": {
+          "value": 2.0264272107035546
+        },
+        "inheritance": "inherited",
+        "loss": 0,
+        "masterTarget": {
+          "value": 2.0264272107035546
+        },
+        "memberId": "05eb8260e70266c3100bf4fc44e06ae5610846c748a127f20dba8a59c976d14f",
+        "metricId": "first_order.f_number.actual",
+        "normalizedResidual": [
+          0
+        ],
+        "objectiveId": "5abb47273eafda839fce",
+        "protocol": "A",
+        "qualified": true,
+        "signedResidual": [
+          0
+        ],
+        "status": "qualified",
+        "tolerance": {
+          "mode": "absolute",
+          "value": 0.05
+        }
+      },
+      "overLimit": [],
+      "unqualifiedMembers": [],
+      "worstMember": {
+        "memberId": "cff93df95fc4ae24f69bf30276232aa2f23e92e76a925e7fd27983d3589fb96a",
+        "merit": 0
+      },
+      "worstQualifiedPair": {
+        "a": "05eb8260e70266c3100bf4fc44e06ae5610846c748a127f20dba8a59c976d14f",
+        "b": "cff93df95fc4ae24f69bf30276232aa2f23e92e76a925e7fd27983d3589fb96a",
+        "conditions": [
+          {
+            "candidate": {
+              "aperture": 2,
+              "calculatedParaxialFNumber": 2.0264272107035546,
+              "convergence": null,
+              "defocus": "not-applicable",
+              "direction": "center",
+              "field": "center",
+              "focus": 800,
+              "metricId": "first_order.f_number.actual",
+              "mode": "analysis",
+              "normalizedSensor": [
+                0,
+                0
+              ],
+              "physicalStopDiameterMm": 19.15,
+              "position": 0,
+              "protocol": "A-identical-distances",
+              "quality": {
+                "flags": [],
+                "status": "valid"
+              },
+              "recordId": "2",
+              "sampling": {
+                "accepted": null,
+                "attempted": null,
+                "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+                "countAvailability": "engine call does not expose exact trace count; no Monte Carlo budget applied",
+                "executedNewRayAttempts": 0,
+                "method": "deterministic LLE firstOrder calculation"
+              },
+              "seed": null,
+              "sensorMm": [
+                0,
+                0
+              ],
+              "sourceMm": null,
+              "taskId": "ac08e73e21069806dd6ec5f2e7bd3dd55c4a70145c6f49c726906f7f18f8782b",
+              "wavelength": 589.3
+            },
+            "reference": {
+              "aperture": 2,
+              "calculatedParaxialFNumber": 2.0264272107035546,
+              "convergence": null,
+              "defocus": "not-applicable",
+              "direction": "center",
+              "field": "center",
+              "focus": 800,
+              "metricId": "first_order.f_number.actual",
+              "mode": "analysis",
+              "normalizedSensor": [
+                0,
+                0
+              ],
+              "physicalStopDiameterMm": 19.15,
+              "position": 0,
+              "protocol": "A-identical-distances",
+              "quality": {
+                "flags": [],
+                "status": "valid"
+              },
+              "recordId": "2",
+              "sampling": {
+                "accepted": null,
+                "attempted": null,
+                "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+                "countAvailability": "engine call does not expose exact trace count; no Monte Carlo budget applied",
+                "executedNewRayAttempts": 0,
+                "method": "deterministic LLE firstOrder calculation"
+              },
+              "seed": null,
+              "sensorMm": [
+                0,
+                0
+              ],
+              "sourceMm": null,
+              "taskId": "ac08e73e21069806dd6ec5f2e7bd3dd55c4a70145c6f49c726906f7f18f8782b",
+              "wavelength": 589.3
+            }
+          }
+        ],
+        "id": "common-fno",
+        "loss": 0,
+        "policy": "absolute",
+        "protocol": "A",
+        "qualified": true,
+        "required": true,
+        "scale": 0.05,
+        "signedResidual": 0,
+        "status": "qualified",
+        "units": "f/#",
+        "weight": 1
+      }
+    },
+    "pairRows": [
+      {
+        "a": "05eb8260e70266c3100bf4fc44e06ae5610846c748a127f20dba8a59c976d14f",
+        "b": "cff93df95fc4ae24f69bf30276232aa2f23e92e76a925e7fd27983d3589fb96a",
+        "conditions": [
+          {
+            "candidate": {
+              "aperture": 2,
+              "calculatedParaxialFNumber": 2.0264272107035546,
+              "convergence": null,
+              "defocus": "not-applicable",
+              "direction": "center",
+              "field": "center",
+              "focus": 800,
+              "metricId": "first_order.f_number.actual",
+              "mode": "analysis",
+              "normalizedSensor": [
+                0,
+                0
+              ],
+              "physicalStopDiameterMm": 19.15,
+              "position": 0,
+              "protocol": "A-identical-distances",
+              "quality": {
+                "flags": [],
+                "status": "valid"
+              },
+              "recordId": "2",
+              "sampling": {
+                "accepted": null,
+                "attempted": null,
+                "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+                "countAvailability": "engine call does not expose exact trace count; no Monte Carlo budget applied",
+                "executedNewRayAttempts": 0,
+                "method": "deterministic LLE firstOrder calculation"
+              },
+              "seed": null,
+              "sensorMm": [
+                0,
+                0
+              ],
+              "sourceMm": null,
+              "taskId": "ac08e73e21069806dd6ec5f2e7bd3dd55c4a70145c6f49c726906f7f18f8782b",
+              "wavelength": 589.3
+            },
+            "reference": {
+              "aperture": 2,
+              "calculatedParaxialFNumber": 2.0264272107035546,
+              "convergence": null,
+              "defocus": "not-applicable",
+              "direction": "center",
+              "field": "center",
+              "focus": 800,
+              "metricId": "first_order.f_number.actual",
+              "mode": "analysis",
+              "normalizedSensor": [
+                0,
+                0
+              ],
+              "physicalStopDiameterMm": 19.15,
+              "position": 0,
+              "protocol": "A-identical-distances",
+              "quality": {
+                "flags": [],
+                "status": "valid"
+              },
+              "recordId": "2",
+              "sampling": {
+                "accepted": null,
+                "attempted": null,
+                "attemptedCountMeaning": "Rays in the sample set used; executedNewRayAttempts separately excludes reused cached passes",
+                "countAvailability": "engine call does not expose exact trace count; no Monte Carlo budget applied",
+                "executedNewRayAttempts": 0,
+                "method": "deterministic LLE firstOrder calculation"
+              },
+              "seed": null,
+              "sensorMm": [
+                0,
+                0
+              ],
+              "sourceMm": null,
+              "taskId": "ac08e73e21069806dd6ec5f2e7bd3dd55c4a70145c6f49c726906f7f18f8782b",
+              "wavelength": 589.3
+            }
+          }
+        ],
+        "id": "common-fno",
+        "loss": 0,
+        "policy": "absolute",
+        "protocol": "A",
+        "qualified": true,
+        "required": true,
+        "scale": 0.05,
+        "signedResidual": 0,
+        "status": "qualified",
+        "units": "f/#",
+        "weight": 1
+      }
+    ],
+    "partial": true,
+    "partialReason": "Explicit optical subset; planned18 omitted",
+    "partialStudyMerit": 0,
+    "policy": {
+      "consistencyWeight": 1,
+      "doubleCounting": "Individual target fit and pairwise consistency explicitly weighted separately. individual-only consistency objectives carry no pairwise weight.",
+      "individualWeight": 1,
+      "maximumMemberMerit": 1,
+      "meaning": "Explicit numerical design priorities; never a percent of visual similarity.",
+      "missing": "No qualified full-family merit with missing required members or measurements. Partial scores never promote full-family status."
+    },
+    "requiredDenominator": 3,
+    "schemaVersion": "1.0.0",
+    "selectedWeight": 1,
+    "subsetComplete": true,
+    "version": "lens-family/1.0.0",
+    "contentHash": "4dbe51d34dd6636447f76715ed84a16cff13ec4d010cf23507ad8ae743215b4a"
+  },
+  "projectBytes": 480368,
+  "compactMissingDependencies": 3,
+  "originalPreserved": true
+}

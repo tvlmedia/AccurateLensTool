@@ -1,6 +1,6 @@
 # Optical DNA roadmap and approval gates
 
-Phases 0–2 are complete. Phase 3A improves numerical reliability and preserves explicit limitations. Phases 3B and later remain unimplemented and require approval. Product rebranding and the original Bokeh Simulator predate Optical DNA.
+Phases0–12 have implementations with the scientific limitations documented in each delivery. Phase12 adds the Lens Family Manager and bounded coordinated optimization; it does not establish a production-ready matched lens family. Phase13 physical validation remains unimplemented and requires separate approval. See [Phase12 delivery](PHASE_12_IMPLEMENTATION.md). Historical acceptance plans below remain for context.
 
 | Phase | Intended result | Exit gate / dependency |
 |---|---|---|

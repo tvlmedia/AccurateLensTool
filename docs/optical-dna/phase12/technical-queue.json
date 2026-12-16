@@ -1,0 +1,106 @@
+{
+  "name": "Actual85 family-aware technical subset",
+  "mode": "family-aware",
+  "jobs": [
+    {
+      "memberId": "6dbe5388a3f2039e448e680be0aee8b1e15eed73613d2bbcde54383051eabd27",
+      "recipeAssetId": "5b87d54a253a56aec9863eeb59549ce98affe195c36e75cf33a52cce688b0c08",
+      "settings": {
+        "surface:1:curvature": {
+          "lower": 0.017746943693873175,
+          "upper": 0.018471308742602693,
+          "step": 0.000018109126218237934,
+          "locked": false
+        }
+      },
+      "meritConfiguration": {
+        "level": "fast",
+        "sampling": {
+          "rays": 512,
+          "pupilGrid": 16,
+          "seed": 42
+        }
+      },
+      "optimizer": {
+        "parameters": [
+          "surface:1:curvature"
+        ],
+        "algorithm": {
+          "kind": "coordinate",
+          "initialStep": 0.2,
+          "minStep": 0.01,
+          "maxStep": 0.4
+        },
+        "fidelities": {
+          "fast": {
+            "level": "fast",
+            "sampling": {
+              "rays": 512,
+              "pupilGrid": 16,
+              "seed": 42
+            }
+          },
+          "refined": {
+            "level": "fast",
+            "sampling": {
+              "rays": 1024,
+              "pupilGrid": 24,
+              "seed": 42
+            }
+          },
+          "reference": {
+            "level": "fast",
+            "sampling": {
+              "rays": 2048,
+              "pupilGrid": 32,
+              "seed": 113
+            }
+          }
+        },
+        "budgets": {
+          "proposals": 16,
+          "opticalEvaluations": 12,
+          "iterations": 2,
+          "rayAttempts": 100000,
+          "runtimeMs": 60000,
+          "workers": 1,
+          "verificationEvaluations": 2,
+          "compensatorIterations": 60
+        },
+        "verification": {
+          "seeds": [
+            113
+          ],
+          "rays": 2048,
+          "pupilGrid": 32
+        },
+        "promotion": {
+          "enabled": false
+        },
+        "acceptance": {
+          "absoluteImprovement": 1e-10,
+          "relativeImprovement": 0,
+          "demonstratedMeritVariation": 0,
+          "noiseMultiplier": 1
+        }
+      },
+      "verification": true
+    }
+  ],
+  "budgets": {
+    "evaluations": 12,
+    "rayAttempts": 100000,
+    "runtimeMs": 120000,
+    "workers": 1,
+    "verificationEvaluations": 2
+  },
+  "study": {
+    "memberIds": [
+      "5b0ff23a26a88de4ca01f28cc3bb416164bb2e4ec7c4414ad8b48079641d28df",
+      "6dbe5388a3f2039e448e680be0aee8b1e15eed73613d2bbcde54383051eabd27"
+    ],
+    "partial": true,
+    "reason": "Explicit technical F/# subset;35mm required member excluded, full coverage/manufacturing/camera/physical/artistic conditions are not qualified."
+  },
+  "minimumImprovement": 1e-10
+}

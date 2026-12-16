@@ -1,0 +1,13 @@
+{
+  "elapsedMs": 10036.426333,
+  "sourceHashes": {
+    "35": "b60dfccd23bb8325f67e076c0cead1149d4772b4eccaeba6220d8f57d00684e0",
+    "85": "eceeffb5616e494029a323e16613dd3cdd124ce003a66b86eaf9cd092cf21018",
+    "helios": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b"
+  },
+  "originalSha256": "6677b2666cab9821cfab491a58147aa960966f733ad186056187cc77d7764eb5",
+  "physicalMeasurementsAdded": 0,
+  "fullyQualifiedFamily": false,
+  "originalPrescriptionsChanged": false,
+  "phase13Implemented": false
+}

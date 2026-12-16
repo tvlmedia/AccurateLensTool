@@ -1,0 +1,61 @@
+{
+  "fixture": "12 members sharing actual immutable Helios source profile. Management timings do not estimate new tracing throughput.",
+  "timings": {
+    "emptyFamilyCreationMs": 0.2984160000000031,
+    "masterRevisionMs": 1.4720420000000018,
+    "twelveMemberAndTargetCreationMs": 101.52545799999999,
+    "twelveSerialRecordedProfileEvaluationsMs": 577.794791,
+    "dependencyTracking12Ms": 0.46462499999995543,
+    "familyConsistencyColdMs": 0.8466250000000173,
+    "familyConsistencyWarmMs": 0.41975000000002183,
+    "pairwiseCachedMs": 14.584708000000091,
+    "completeSerializationMs": 123.57554200000004,
+    "compactSerializationMs": 84.13041600000008,
+    "completeImportMs": 91.36633299999994,
+    "compactImportMissingDependenciesMs": 23.322582999999895,
+    "recordedVisualPreparationMs": 2.228915999999799,
+    "queueConfigurationMs": 0.668416999999863,
+    "twoSerialSpectralMeasurementsMs": 52.8951669999999,
+    "twoConcurrentSpectralMeasurementsMs": 32.0568330000001
+  },
+  "counts": {
+    "members": 12,
+    "storedProfiles": 1,
+    "matrixCells": 12,
+    "bytesFull": 567277,
+    "bytesCompact": 141832
+  },
+  "cache": {
+    "hits": 2,
+    "misses": 1
+  },
+  "memoryBefore": {
+    "rss": 65601536,
+    "heapTotal": 18857984,
+    "heapUsed": 10697816,
+    "external": 1909409,
+    "arrayBuffers": 30975
+  },
+  "memoryAfter": {
+    "rss": 306102272,
+    "heapTotal": 183107584,
+    "heapUsed": 66852728,
+    "external": 6250036,
+    "arrayBuffers": 1948562
+  },
+  "parallelActualQueue": {
+    "evaluations": 6,
+    "rayAttempts": 0,
+    "verificationEvaluations": 0,
+    "runtimeMs": 706.2121669999999,
+    "maximumActiveJobs": 2
+  },
+  "parallelInterpretation": "Independent bounded actual optical runs with maximum2 active jobs, innerworker1. Wall time includes optical tracing; no large-family throughput extrapolation.",
+  "opticalTracingDuringManagementBenchmark": false,
+  "separateTracingBenchmark": {
+    "measurements": 4,
+    "rootAttempts": 2048,
+    "parallelism": "Two concurrent existing async SF evaluators in one process, not two OS cores or a claimed speedup",
+    "cache": false
+  }
+}

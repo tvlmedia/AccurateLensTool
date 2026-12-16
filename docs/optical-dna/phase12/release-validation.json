@@ -1,0 +1,3075 @@
+{
+  "build": "20261216-family12",
+  "version": "lens-family/1.0.0",
+  "familyEngine": {
+    "version": "lens-family/1.0.0",
+    "sourceHash": "2cc965dd99a4f29330d844cfc581ea2bd516e5fbbd23c9a0690d9c1b83344cfc"
+  },
+  "baseCommit": "9ee4676d9cd903f48256a2cbf26ad0b91e4fae85",
+  "releaseCommit": "See containing Git commit and delivery message; self-hash is not embedded in its own tree.",
+  "tests": {
+    "programs": 59,
+    "passed": 59,
+    "command": "node scripts/check-all.cjs",
+    "prerequisitePrograms": 53,
+    "log": "release-tests.txt"
+  },
+  "browser": {
+    "browser": "159.0.8154.107",
+    "url": "http://127.0.0.1:33112/",
+    "build": "20261216-family12",
+    "checks": [
+      "Actual OMIT import;58 reference,35/85 products; required incomplete visible/current",
+      "Actual recorded curves/maps; shared EV, common axes, missing maps labeled",
+      "Actual native optical sections physical scale/sensor and fitted/flange labeled",
+      "Geometric B unresolved without fallback; native spectral F1 available",
+      "Master revision and restore; staleness and historical target retention",
+      "18mm planned independently; explicit scaled starting point remains unqualified",
+      "Complete/compact browser round trip; explicit missing dependencies stay incomplete",
+      "Actual browser worker optical optimization and checkpoint restore; no automatic prescription apply",
+      "Browser worker pause/resume/cancel settle bounded work"
+    ],
+    "matrixPaginationMs": 162.20970899999975,
+    "largeMatrixMs": 812.296875,
+    "largeMatrixCells": 1200,
+    "pageErrors": [],
+    "editorUnchanged": true,
+    "queue": {
+      "id": "f9c484c4307ab4da022b76e08c2430e10d35b9a0a8be88d786917233b5ed7015",
+      "state": "completed",
+      "jobs": [
+        {
+          "index": 0,
+          "memberId": "6dbe5388a3f2039e448e680be0aee8b1e15eed73613d2bbcde54383051eabd27",
+          "state": "completed",
+          "selected": {
+            "historyId": "75ca9a1adeb2453339960df633576c2e1b5dd8017e6afacb8606e19b027d798f",
+            "candidateId": "333ffeeead7d08d816b28021098013b603d865410e07f5707a8f79796e0a6025",
+            "prescriptionHash": "cbeabd30e52b1f2b25631cbf0b63eb43caabdde59d9fce7f0db3c663725574b5",
+            "individualMerit": 0.13873418602344273,
+            "individualQualified": true,
+            "qualified": true,
+            "memberQualification": true,
+            "family": null,
+            "prescriptionSnapshot": {
+              "encoding": "dna-tree/1",
+              "hash": "cbeabd30e52b1f2b25631cbf0b63eb43caabdde59d9fce7f0db3c663725574b5",
+              "tree": [
+                "object",
+                "plain",
+                [
+                  [
+                    "apMode",
+                    [
+                      "string",
+                      "zmx"
+                    ]
+                  ],
+                  [
+                    "ca",
+                    [
+                      "string",
+                      "YES"
+                    ]
+                  ],
+                  [
+                    "cra",
+                    [
+                      "array",
+                      0,
+                      []
+                    ]
+                  ],
+                  [
+                    "dim",
+                    [
+                      "string",
+                      "M"
+                    ]
+                  ],
+                  [
+                    "fieldType",
+                    [
+                      "string",
+                      "AN"
+                    ]
+                  ],
+                  [
+                    "fields",
+                    [
+                      "array",
+                      3,
+                      [
+                        [
+                          "0",
+                          [
+                            "object",
+                            "plain",
+                            [
+                              [
+                                "vlx",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "vly",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "vux",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "vuy",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "wt",
+                                [
+                                  "number",
+                                  1
+                                ]
+                              ],
+                              [
+                                "x",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "y",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "1",
+                          [
+                            "object",
+                            "plain",
+                            [
+                              [
+                                "vlx",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "vly",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "vux",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "vuy",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "wt",
+                                [
+                                  "number",
+                                  1
+                                ]
+                              ],
+                              [
+                                "x",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "y",
+                                [
+                                  "number",
+                                  14.14
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "2",
+                          [
+                            "object",
+                            "plain",
+                            [
+                              [
+                                "vlx",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "vly",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "vux",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "vuy",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "wt",
+                                [
+                                  "number",
+                                  1
+                                ]
+                              ],
+                              [
+                                "x",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "y",
+                                [
+                                  "number",
+                                  20
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "fileName",
+                    [
+                      "string",
+                      ""
+                    ]
+                  ],
+                  [
+                    "focus",
+                    [
+                      "null"
+                    ]
+                  ],
+                  [
+                    "gcat",
+                    [
+                      "array",
+                      1,
+                      [
+                        [
+                          "0",
+                          [
+                            "string",
+                            "SCHOTT"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "glassSubs",
+                    [
+                      "object",
+                      "plain",
+                      []
+                    ]
+                  ],
+                  [
+                    "hasImage",
+                    [
+                      "boolean",
+                      true
+                    ]
+                  ],
+                  [
+                    "indexTable",
+                    [
+                      "null"
+                    ]
+                  ],
+                  [
+                    "info",
+                    [
+                      "array",
+                      1,
+                      [
+                        [
+                          "0",
+                          [
+                            "string",
+                            "Imported from an OpticStudio .zmx file: rays are aimed at the real stop (as with ray aiming on), and only surface apertures defined in the file clip rays."
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "prv",
+                    [
+                      "object",
+                      "plain",
+                      []
+                    ]
+                  ],
+                  [
+                    "pupil",
+                    [
+                      "object",
+                      "plain",
+                      [
+                        [
+                          "type",
+                          [
+                            "string",
+                            "FNO"
+                          ]
+                        ],
+                        [
+                          "value",
+                          [
+                            "number",
+                            2
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "ref",
+                    [
+                      "number",
+                      0
+                    ]
+                  ],
+                  [
+                    "surfaces",
+                    [
+                      "array",
+                      13,
+                      [
+                        [
+                          "0",
+                          [
+                            "object",
+                            "plain",
+                            [
+                              [
+                                "adx",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "ady",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "asp",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "cir",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "dec",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "edg",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "glass",
+                                [
+                                  "object",
+                                  "plain",
+                                  [
+                                    [
+                                      "kind",
+                                      [
+                                        "string",
+                                        "air"
+                                      ]
+                                    ],
+                                    [
+                                      "name",
+                                      [
+                                        "string",
+                                        ""
+                                      ]
+                                    ]
+                                  ]
+                                ]
+                              ],
+                              [
+                                "k",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "label",
+                                [
+                                  "string",
+                                  ""
+                                ]
+                              ],
+                              [
+                                "obs",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "pim",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "r",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "rex",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "rey",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sps",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sto",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "t",
+                                [
+                                  "number",
+                                  10000000000
+                                ]
+                              ],
+                              [
+                                "zfix",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "zsd",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "1",
+                          [
+                            "object",
+                            "plain",
+                            [
+                              [
+                                "adx",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "ady",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "asp",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "cir",
+                                [
+                                  "number",
+                                  21.394968321565006
+                                ]
+                              ],
+                              [
+                                "dec",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "edg",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "glass",
+                                [
+                                  "object",
+                                  "plain",
+                                  [
+                                    [
+                                      "kind",
+                                      [
+                                        "string",
+                                        "fict"
+                                      ]
+                                    ],
+                                    [
+                                      "name",
+                                      [
+                                        "string",
+                                        "1.613093:60.3048"
+                                      ]
+                                    ],
+                                    [
+                                      "nd",
+                                      [
+                                        "number",
+                                        1.613093174743246
+                                      ]
+                                    ],
+                                    [
+                                      "vd",
+                                      [
+                                        "number",
+                                        60.3047544908614
+                                      ]
+                                    ],
+                                    [
+                                      "zname",
+                                      [
+                                        "string",
+                                        ""
+                                      ]
+                                    ]
+                                  ]
+                                ]
+                              ],
+                              [
+                                "k",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "label",
+                                [
+                                  "string",
+                                  ""
+                                ]
+                              ],
+                              [
+                                "obs",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "pim",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "r",
+                                [
+                                  "number",
+                                  55.00077277344722
+                                ]
+                              ],
+                              [
+                                "rex",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "rey",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sps",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sto",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "t",
+                                [
+                                  "number",
+                                  6.976935432320521
+                                ]
+                              ],
+                              [
+                                "zfix",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "zsd",
+                                [
+                                  "number",
+                                  21.394968321565006
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "10",
+                          [
+                            "object",
+                            "plain",
+                            [
+                              [
+                                "adx",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "ady",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "asp",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "cir",
+                                [
+                                  "number",
+                                  17.913753137039176
+                                ]
+                              ],
+                              [
+                                "dec",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "edg",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "glass",
+                                [
+                                  "object",
+                                  "plain",
+                                  [
+                                    [
+                                      "kind",
+                                      [
+                                        "string",
+                                        "fict"
+                                      ]
+                                    ],
+                                    [
+                                      "name",
+                                      [
+                                        "string",
+                                        "1.671026:46.8919"
+                                      ]
+                                    ],
+                                    [
+                                      "nd",
+                                      [
+                                        "number",
+                                        1.6710261098691008
+                                      ]
+                                    ],
+                                    [
+                                      "vd",
+                                      [
+                                        "number",
+                                        46.891887199791746
+                                      ]
+                                    ],
+                                    [
+                                      "zname",
+                                      [
+                                        "string",
+                                        ""
+                                      ]
+                                    ]
+                                  ]
+                                ]
+                              ],
+                              [
+                                "k",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "label",
+                                [
+                                  "string",
+                                  ""
+                                ]
+                              ],
+                              [
+                                "obs",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "pim",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "r",
+                                [
+                                  "number",
+                                  277.82998185169913
+                                ]
+                              ],
+                              [
+                                "rex",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "rey",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sps",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sto",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "t",
+                                [
+                                  "number",
+                                  7.165501254815671
+                                ]
+                              ],
+                              [
+                                "zfix",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "zsd",
+                                [
+                                  "number",
+                                  17.913753137039176
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "11",
+                          [
+                            "object",
+                            "plain",
+                            [
+                              [
+                                "adx",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "ady",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "asp",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "cir",
+                                [
+                                  "number",
+                                  17.913753137039176
+                                ]
+                              ],
+                              [
+                                "dec",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "edg",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "glass",
+                                [
+                                  "object",
+                                  "plain",
+                                  [
+                                    [
+                                      "kind",
+                                      [
+                                        "string",
+                                        "air"
+                                      ]
+                                    ],
+                                    [
+                                      "name",
+                                      [
+                                        "string",
+                                        ""
+                                      ]
+                                    ]
+                                  ]
+                                ]
+                              ],
+                              [
+                                "k",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "label",
+                                [
+                                  "string",
+                                  ""
+                                ]
+                              ],
+                              [
+                                "obs",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "pim",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "r",
+                                [
+                                  "number",
+                                  -76.47794608505188
+                                ]
+                              ],
+                              [
+                                "rex",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "rey",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sps",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sto",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "t",
+                                [
+                                  "number",
+                                  55.234550617049834
+                                ]
+                              ],
+                              [
+                                "zfix",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "zsd",
+                                [
+                                  "number",
+                                  17.913753137039176
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "12",
+                          [
+                            "object",
+                            "plain",
+                            [
+                              [
+                                "adx",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "ady",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "asp",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "cir",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "dec",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "edg",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "glass",
+                                [
+                                  "object",
+                                  "plain",
+                                  [
+                                    [
+                                      "kind",
+                                      [
+                                        "string",
+                                        "air"
+                                      ]
+                                    ],
+                                    [
+                                      "name",
+                                      [
+                                        "string",
+                                        ""
+                                      ]
+                                    ]
+                                  ]
+                                ]
+                              ],
+                              [
+                                "k",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "label",
+                                [
+                                  "string",
+                                  ""
+                                ]
+                              ],
+                              [
+                                "obs",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "pim",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "r",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "rex",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "rey",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sps",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sto",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "t",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "zfix",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "zsd",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "2",
+                          [
+                            "object",
+                            "plain",
+                            [
+                              [
+                                "adx",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "ady",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "asp",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "cir",
+                                [
+                                  "number",
+                                  21.394968321565006
+                                ]
+                              ],
+                              [
+                                "dec",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "edg",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "glass",
+                                [
+                                  "object",
+                                  "plain",
+                                  [
+                                    [
+                                      "kind",
+                                      [
+                                        "string",
+                                        "air"
+                                      ]
+                                    ],
+                                    [
+                                      "name",
+                                      [
+                                        "string",
+                                        ""
+                                      ]
+                                    ]
+                                  ]
+                                ]
+                              ],
+                              [
+                                "k",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "label",
+                                [
+                                  "string",
+                                  ""
+                                ]
+                              ],
+                              [
+                                "obs",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "pim",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "r",
+                                [
+                                  "number",
+                                  197.7982952657771
+                                ]
+                              ],
+                              [
+                                "rex",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "rey",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sps",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sto",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "t",
+                                [
+                                  "number",
+                                  3.2781442987618243
+                                ]
+                              ],
+                              [
+                                "zfix",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "zsd",
+                                [
+                                  "number",
+                                  21.394968321565006
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "3",
+                          [
+                            "object",
+                            "plain",
+                            [
+                              [
+                                "adx",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "ady",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "asp",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "cir",
+                                [
+                                  "number",
+                                  19.14668351489207
+                                ]
+                              ],
+                              [
+                                "dec",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "edg",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "glass",
+                                [
+                                  "object",
+                                  "plain",
+                                  [
+                                    [
+                                      "kind",
+                                      [
+                                        "string",
+                                        "fict"
+                                      ]
+                                    ],
+                                    [
+                                      "name",
+                                      [
+                                        "string",
+                                        "1.613093:60.3048"
+                                      ]
+                                    ],
+                                    [
+                                      "nd",
+                                      [
+                                        "number",
+                                        1.613093174743246
+                                      ]
+                                    ],
+                                    [
+                                      "vd",
+                                      [
+                                        "number",
+                                        60.3047544908614
+                                      ]
+                                    ],
+                                    [
+                                      "zname",
+                                      [
+                                        "string",
+                                        ""
+                                      ]
+                                    ]
+                                  ]
+                                ]
+                              ],
+                              [
+                                "k",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "label",
+                                [
+                                  "string",
+                                  ""
+                                ]
+                              ],
+                              [
+                                "obs",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "pim",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "r",
+                                [
+                                  "number",
+                                  36.741325260016374
+                                ]
+                              ],
+                              [
+                                "rex",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "rey",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sps",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sto",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "t",
+                                [
+                                  "number",
+                                  13.156092384853872
+                                ]
+                              ],
+                              [
+                                "zfix",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "zsd",
+                                [
+                                  "number",
+                                  19.14668351489207
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "4",
+                          [
+                            "object",
+                            "plain",
+                            [
+                              [
+                                "adx",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "ady",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "asp",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "cir",
+                                [
+                                  "number",
+                                  16.825873391874854
+                                ]
+                              ],
+                              [
+                                "dec",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "edg",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "glass",
+                                [
+                                  "object",
+                                  "plain",
+                                  [
+                                    [
+                                      "kind",
+                                      [
+                                        "string",
+                                        "fict"
+                                      ]
+                                    ],
+                                    [
+                                      "name",
+                                      [
+                                        "string",
+                                        "1.578423:40.6527"
+                                      ]
+                                    ],
+                                    [
+                                      "nd",
+                                      [
+                                        "number",
+                                        1.578422876316758
+                                      ]
+                                    ],
+                                    [
+                                      "vd",
+                                      [
+                                        "number",
+                                        40.65265428760212
+                                      ]
+                                    ],
+                                    [
+                                      "zname",
+                                      [
+                                        "string",
+                                        ""
+                                      ]
+                                    ]
+                                  ]
+                                ]
+                              ],
+                              [
+                                "k",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "label",
+                                [
+                                  "string",
+                                  ""
+                                ]
+                              ],
+                              [
+                                "obs",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "pim",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "r",
+                                [
+                                  "number",
+                                  -180.1891484573839
+                                ]
+                              ],
+                              [
+                                "rex",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "rey",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sps",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sto",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "t",
+                                [
+                                  "number",
+                                  1.9001632882203499
+                                ]
+                              ],
+                              [
+                                "zfix",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "zsd",
+                                [
+                                  "number",
+                                  16.825873391874854
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "5",
+                          [
+                            "object",
+                            "plain",
+                            [
+                              [
+                                "adx",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "ady",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "asp",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "cir",
+                                [
+                                  "number",
+                                  14.142436687136192
+                                ]
+                              ],
+                              [
+                                "dec",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "edg",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "glass",
+                                [
+                                  "object",
+                                  "plain",
+                                  [
+                                    [
+                                      "kind",
+                                      [
+                                        "string",
+                                        "air"
+                                      ]
+                                    ],
+                                    [
+                                      "name",
+                                      [
+                                        "string",
+                                        ""
+                                      ]
+                                    ]
+                                  ]
+                                ]
+                              ],
+                              [
+                                "k",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "label",
+                                [
+                                  "string",
+                                  ""
+                                ]
+                              ],
+                              [
+                                "obs",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "pim",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "r",
+                                [
+                                  "number",
+                                  23.20084869853778
+                                ]
+                              ],
+                              [
+                                "rex",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "rey",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sps",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sto",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "t",
+                                [
+                                  "number",
+                                  6.817379736363088
+                                ]
+                              ],
+                              [
+                                "zfix",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "zsd",
+                                [
+                                  "number",
+                                  14.142436687136192
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "6",
+                          [
+                            "object",
+                            "plain",
+                            [
+                              [
+                                "adx",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "ady",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "asp",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "cir",
+                                [
+                                  "number",
+                                  13.888598079931182
+                                ]
+                              ],
+                              [
+                                "dec",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "edg",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "glass",
+                                [
+                                  "object",
+                                  "plain",
+                                  [
+                                    [
+                                      "kind",
+                                      [
+                                        "string",
+                                        "air"
+                                      ]
+                                    ],
+                                    [
+                                      "name",
+                                      [
+                                        "string",
+                                        ""
+                                      ]
+                                    ]
+                                  ]
+                                ]
+                              ],
+                              [
+                                "k",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "label",
+                                [
+                                  "string",
+                                  ""
+                                ]
+                              ],
+                              [
+                                "obs",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "pim",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "r",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "rex",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "rey",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sps",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sto",
+                                [
+                                  "boolean",
+                                  true
+                                ]
+                              ],
+                              [
+                                "t",
+                                [
+                                  "number",
+                                  6.715844293481084
+                                ]
+                              ],
+                              [
+                                "zfix",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "zsd",
+                                [
+                                  "number",
+                                  13.888598079931182
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "7",
+                          [
+                            "object",
+                            "plain",
+                            [
+                              [
+                                "adx",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "ady",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "asp",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "cir",
+                                [
+                                  "number",
+                                  13.562234156381885
+                                ]
+                              ],
+                              [
+                                "dec",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "edg",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "glass",
+                                [
+                                  "object",
+                                  "plain",
+                                  [
+                                    [
+                                      "kind",
+                                      [
+                                        "string",
+                                        "fict"
+                                      ]
+                                    ],
+                                    [
+                                      "name",
+                                      [
+                                        "string",
+                                        "1.578423:40.6527"
+                                      ]
+                                    ],
+                                    [
+                                      "nd",
+                                      [
+                                        "number",
+                                        1.578422876316758
+                                      ]
+                                    ],
+                                    [
+                                      "vd",
+                                      [
+                                        "number",
+                                        40.65265428760212
+                                      ]
+                                    ],
+                                    [
+                                      "zname",
+                                      [
+                                        "string",
+                                        ""
+                                      ]
+                                    ]
+                                  ]
+                                ]
+                              ],
+                              [
+                                "k",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "label",
+                                [
+                                  "string",
+                                  ""
+                                ]
+                              ],
+                              [
+                                "obs",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "pim",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "r",
+                                [
+                                  "number",
+                                  -24.107415152841387
+                                ]
+                              ],
+                              [
+                                "rex",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "rey",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sps",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sto",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "t",
+                                [
+                                  "number",
+                                  1.9146683514892076
+                                ]
+                              ],
+                              [
+                                "zfix",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "zsd",
+                                [
+                                  "number",
+                                  13.562234156381885
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "8",
+                          [
+                            "object",
+                            "plain",
+                            [
+                              [
+                                "adx",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "ady",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "asp",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "cir",
+                                [
+                                  "number",
+                                  14.795164534234784
+                                ]
+                              ],
+                              [
+                                "dec",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "edg",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "glass",
+                                [
+                                  "object",
+                                  "plain",
+                                  [
+                                    [
+                                      "kind",
+                                      [
+                                        "string",
+                                        "fict"
+                                      ]
+                                    ],
+                                    [
+                                      "name",
+                                      [
+                                        "string",
+                                        "1.613093:60.3048"
+                                      ]
+                                    ],
+                                    [
+                                      "nd",
+                                      [
+                                        "number",
+                                        1.613093174743246
+                                      ]
+                                    ],
+                                    [
+                                      "vd",
+                                      [
+                                        "number",
+                                        60.3047544908614
+                                      ]
+                                    ],
+                                    [
+                                      "zname",
+                                      [
+                                        "string",
+                                        ""
+                                      ]
+                                    ]
+                                  ]
+                                ]
+                              ],
+                              [
+                                "k",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "label",
+                                [
+                                  "string",
+                                  ""
+                                ]
+                              ],
+                              [
+                                "obs",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "pim",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "r",
+                                [
+                                  "number",
+                                  95.85671061224565
+                                ]
+                              ],
+                              [
+                                "rex",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "rey",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sps",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sto",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "t",
+                                [
+                                  "number",
+                                  9.06566454303602
+                                ]
+                              ],
+                              [
+                                "zfix",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "zsd",
+                                [
+                                  "number",
+                                  14.795164534234784
+                                ]
+                              ]
+                            ]
+                          ]
+                        ],
+                        [
+                          "9",
+                          [
+                            "object",
+                            "plain",
+                            [
+                              [
+                                "adx",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "ady",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "asp",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "cir",
+                                [
+                                  "number",
+                                  15.375367064989089
+                                ]
+                              ],
+                              [
+                                "dec",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "edg",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "glass",
+                                [
+                                  "object",
+                                  "plain",
+                                  [
+                                    [
+                                      "kind",
+                                      [
+                                        "string",
+                                        "air"
+                                      ]
+                                    ],
+                                    [
+                                      "name",
+                                      [
+                                        "string",
+                                        ""
+                                      ]
+                                    ]
+                                  ]
+                                ]
+                              ],
+                              [
+                                "k",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "label",
+                                [
+                                  "string",
+                                  ""
+                                ]
+                              ],
+                              [
+                                "obs",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "pim",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "r",
+                                [
+                                  "number",
+                                  -32.2157455201328
+                                ]
+                              ],
+                              [
+                                "rex",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "rey",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sps",
+                                [
+                                  "null"
+                                ]
+                              ],
+                              [
+                                "sto",
+                                [
+                                  "boolean",
+                                  false
+                                ]
+                              ],
+                              [
+                                "t",
+                                [
+                                  "number",
+                                  0.7252531634428816
+                                ]
+                              ],
+                              [
+                                "zfix",
+                                [
+                                  "number",
+                                  0
+                                ]
+                              ],
+                              [
+                                "zsd",
+                                [
+                                  "number",
+                                  15.375367064989089
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "tel",
+                    [
+                      "boolean",
+                      false
+                    ]
+                  ],
+                  [
+                    "title",
+                    [
+                      "string",
+                      "OMIT 85 mm F2 · preserve · starting prescription"
+                    ]
+                  ],
+                  [
+                    "warnings",
+                    [
+                      "array",
+                      0,
+                      []
+                    ]
+                  ],
+                  [
+                    "wid",
+                    [
+                      "boolean",
+                      false
+                    ]
+                  ],
+                  [
+                    "wl",
+                    [
+                      "array",
+                      3,
+                      [
+                        [
+                          "0",
+                          [
+                            "number",
+                            589.3
+                          ]
+                        ],
+                        [
+                          "1",
+                          [
+                            "number",
+                            434
+                          ]
+                        ],
+                        [
+                          "2",
+                          [
+                            "number",
+                            656.3
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "wtw",
+                    [
+                      "array",
+                      3,
+                      [
+                        [
+                          "0",
+                          [
+                            "number",
+                            1
+                          ]
+                        ],
+                        [
+                          "1",
+                          [
+                            "number",
+                            1
+                          ]
+                        ],
+                        [
+                          "2",
+                          [
+                            "number",
+                            1
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "zenvd",
+                    [
+                      "array",
+                      3,
+                      [
+                        [
+                          "0",
+                          [
+                            "string",
+                            "20"
+                          ]
+                        ],
+                        [
+                          "1",
+                          [
+                            "string",
+                            "1"
+                          ]
+                        ],
+                        [
+                          "2",
+                          [
+                            "string",
+                            "0"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "zoom",
+                    [
+                      "object",
+                      "plain",
+                      [
+                        [
+                          "entries",
+                          [
+                            "array",
+                            0,
+                            []
+                          ]
+                        ],
+                        [
+                          "n",
+                          [
+                            "number",
+                            1
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          "verification": {
+            "candidateId": "75ca9a1adeb2453339960df633576c2e1b5dd8017e6afacb8606e19b027d798f",
+            "pairs": [
+              {
+                "seed": 113,
+                "baseline": {
+                  "id": "819f1b584022f88c4e5fa9ec5644bcf2586c91c1083d2800a74b6012ceda0746",
+                  "order": 5,
+                  "parentId": "75ca9a1adeb2453339960df633576c2e1b5dd8017e6afacb8606e19b027d798f",
+                  "vector": [
+                    0.5
+                  ],
+                  "fidelity": "reference",
+                  "configuration": {
+                    "allowIndependentSampling": true,
+                    "level": "fast",
+                    "sampling": {
+                      "pupilGrid": 32,
+                      "rays": 2048,
+                      "seed": 113
+                    }
+                  },
+                  "purpose": "verification",
+                  "iteration": 2,
+                  "direction": null,
+                  "steps": null,
+                  "status": "evaluated",
+                  "acceptance": null,
+                  "elapsedMs": 160.40000009536743,
+                  "requestedRayAttempts": 0,
+                  "executedRayAttempts": 0,
+                  "cacheHit": false,
+                  "candidateId": "6da3a92fac675e2d79a9ee3653146703cc923451bc00f09e1a5ed273afc42ce6",
+                  "prescriptionHash": "eceeffb5616e494029a323e16613dd3cdd124ce003a66b86eaf9cd092cf21018",
+                  "physicalValues": [
+                    {
+                      "id": "surface:1:curvature",
+                      "value": 0.018109126218237934,
+                      "units": "mm^-1",
+                      "role": "independent",
+                      "lower": 0.017746943693873175,
+                      "upper": 0.018471308742602693
+                    }
+                  ],
+                  "changes": [],
+                  "geometry": "valid_mechanically_unverified",
+                  "firstOrder": {
+                    "rearOpticalExtentMm": 57.715646746784515,
+                    "paraxialOnAxisApertureLimitations": [
+                      {
+                        "surface": 3,
+                        "requiredParaxialRadiusMm": 19.405459817714735,
+                        "availableRadiusMm": 19.14668351489207
+                      },
+                      {
+                        "surface": 5,
+                        "requiredParaxialRadiusMm": 14.771328075819753,
+                        "availableRadiusMm": 14.142436687136192
+                      }
+                    ],
+                    "eflMm": 84.99999999999994,
+                    "referenceWavelengthNm": 589.3,
+                    "nominalFNumber": 2,
+                    "calculatedParaxialFNumber": 2.0264272107035524,
+                    "nominalEntrancePupilDiameterMm": 42.49999999999997,
+                    "physicalStopEquivalentEntrancePupilDiameterMm": 41.94574547313196,
+                    "stopRadiusMm": 13.888598079931182,
+                    "bflMm": 55.23455061704975,
+                    "trackMm": 112.95019736383435,
+                    "rearSurfaceMm": 57.715646746784515,
+                    "imagePlaneMm": 112.95019736383435,
+                    "maxOpticalDiameterMm": 42.78993664313001,
+                    "definition": "Infinity paraxial, physical-stop equivalent is separate from requested pupil; no real-ray F-number/T-stop certification"
+                  },
+                  "mechanical": {
+                    "mount": {
+                      "allowedRearDepthMm": null,
+                      "flangeMm": 44,
+                      "type": "LPL"
+                    },
+                    "intrusionBehindFlangeMm": 0,
+                    "axialClearanceMm": null,
+                    "status": "unverified"
+                  },
+                  "compensation": {
+                    "status": "not_requested",
+                    "logs": []
+                  },
+                  "firstOrderScreen": {
+                    "rows": [
+                      {
+                        "id": "member:6dbe5388a3f2039e448e680be0aee8b1e15eed73613d2bbcde54383051eabd27:efl",
+                        "kind": "efl",
+                        "status": "pass",
+                        "value": 84.99999999999994,
+                        "magnitude": 0,
+                        "normalized": null
+                      },
+                      {
+                        "id": "member:6dbe5388a3f2039e448e680be0aee8b1e15eed73613d2bbcde54383051eabd27:fno",
+                        "kind": "paraxial_f_number",
+                        "status": "pass",
+                        "value": 2.0264272107035524,
+                        "magnitude": 0,
+                        "normalized": null
+                      }
+                    ],
+                    "violated": false,
+                    "meaning": "Inexpensive declared first-order/geometric requirements only; missing conditions remain unresolved in full evaluation"
+                  },
+                  "acquisition": {
+                    "acquisitionId": "0104abd48403f4e89d719fdee58518aa42af91088e44f427ca0e0a8691de6012",
+                    "cacheHit": false,
+                    "requestedPrimaryRayAttempts": 0,
+                    "executedNewPrimaryAttempts": 0,
+                    "opticalMs": 96.40000009536743,
+                    "profileSampling": {
+                      "acceptedRays": 0,
+                      "cachedRayLookups": 0,
+                      "executedRayAttempts": 0,
+                      "knownAcceptedLowerBound": 0,
+                      "knownExecutedLowerBound": 0,
+                      "knownRejectedLowerBound": 0,
+                      "method": {
+                        "batchSize": 1024,
+                        "minAccepted": 1024,
+                        "psfMaxN": 512,
+                        "pupilGrid": 32,
+                        "rays": 2048,
+                        "seed": 113
+                      },
+                      "rejectedRays": 0,
+                      "requestedRayAttempts": 0,
+                      "scope": "Primary bokeh Monte Carlo attempts only; aiming/bounds/MTF/PSF/illumination internal ray counts not exposed",
+                      "skippedOrUnexecutedRayAttempts": 0,
+                      "unknownWorkUnits": []
+                    },
+                    "workerExecution": {
+                      "adaptiveRefinement": false,
+                      "cachePolicy": "One private context per unit retained for all compatible tasks, then released; exact per-field/refinement component caches",
+                      "cancelled": false,
+                      "contextConstructionMs": 10.300000071525574,
+                      "determinism": "Task order canonical; worker timings excluded from numerical comparisons",
+                      "elapsedMs": 82.59999990463257,
+                      "estimatedMemoryBytes": 100683296,
+                      "executedUnits": 1,
+                      "maximumRayAttempts": 0,
+                      "memoryEstimateMethod": "Conservative planning allowance 32MiB/worker + 64 bytes/maximum FFT cell + 10KB/measurement; not measured process RSS",
+                      "opticalAndContractMs": 1.899999976158142,
+                      "planningMs": 3.5,
+                      "scheduledRequestedRayAttempts": 0,
+                      "workerFailures": [],
+                      "workerStartupMs": 0.10000002384185791,
+                      "workers": 1
+                    }
+                  },
+                  "evaluationId": "da64592a7b7fdcec80692c936f05ee599032eea13f43b665361668fabc89ee8c",
+                  "summary": {
+                    "classification": "qualified_feasible",
+                    "qualified": true,
+                    "feasible": true,
+                    "merit": 0.279358986227981,
+                    "diagnostic": 0.279358986227981,
+                    "comparisonKey": "b82842dd66312a78be7103d7d13de6e0fbfc9717af237a6a43c8d827d1dbcf1f",
+                    "quality": "qualified",
+                    "constraints": "satisfied",
+                    "violations": [
+                      {
+                        "id": "member:6dbe5388a3f2039e448e680be0aee8b1e15eed73613d2bbcde54383051eabd27:efl",
+                        "status": "satisfied",
+                        "magnitude": 0,
+                        "normalized": null,
+                        "scale": null,
+                        "units": "mm"
+                      },
+                      {
+                        "id": "member:6dbe5388a3f2039e448e680be0aee8b1e15eed73613d2bbcde54383051eabd27:fno",
+                        "status": "satisfied",
+                        "magnitude": 0,
+                        "normalized": null,
+                        "scale": null,
+                        "units": "f/#"
+                      }
+                    ],
+                    "unknown": [],
+                    "objectives": [
+                      {
+                        "id": "5abb47273eafda839fce",
+                        "qualified": true,
+                        "contribution": 0.279358986227981,
+                        "loss": 0.279358986227981
+                      }
+                    ],
+                    "coverage": []
+                  },
+                  "elapsedRuntimeMs": 728.2000000476837,
+                  "cumulativePrimaryAttempts": 0
+                },
+                "candidate": {
+                  "id": "7c535e8ecfe7205e1e1fdea774af36254946fdf6ab2280f52ae193f4ed29e5cd",
+                  "order": 6,
+                  "parentId": "75ca9a1adeb2453339960df633576c2e1b5dd8017e6afacb8606e19b027d798f",
+                  "vector": [
+                    0.6
+                  ],
+                  "fidelity": "reference",
+                  "configuration": {
+                    "allowIndependentSampling": true,
+                    "level": "fast",
+                    "sampling": {
+                      "pupilGrid": 32,
+                      "rays": 2048,
+                      "seed": 113
+                    }
+                  },
+                  "purpose": "verification",
+                  "iteration": 2,
+                  "direction": null,
+                  "steps": null,
+                  "status": "evaluated",
+                  "acceptance": null,
+                  "elapsedMs": 166.10000002384186,
+                  "requestedRayAttempts": 0,
+                  "executedRayAttempts": 0,
+                  "cacheHit": false,
+                  "candidateId": "d3071e3d09dbc0017e159d1c21dbb717e6cb39eea007bccfa0679da205877fd5",
+                  "prescriptionHash": "cbeabd30e52b1f2b25631cbf0b63eb43caabdde59d9fce7f0db3c663725574b5",
+                  "physicalValues": [
+                    {
+                      "id": "surface:1:curvature",
+                      "value": 0.018181562723110885,
+                      "units": "mm^-1",
+                      "role": "independent",
+                      "lower": 0.017746943693873175,
+                      "upper": 0.018471308742602693
+                    }
+                  ],
+                  "changes": [
+                    {
+                      "parameter": "surface:1:curvature",
+                      "before": 0.018109126218237934,
+                      "after": 0.018181562723110885,
+                      "role": "independent",
+                      "units": "mm^-1"
+                    }
+                  ],
+                  "geometry": "valid_mechanically_unverified",
+                  "firstOrder": {
+                    "rearOpticalExtentMm": 57.715646746784515,
+                    "paraxialOnAxisApertureLimitations": [
+                      {
+                        "surface": 3,
+                        "requiredParaxialRadiusMm": 19.430470294516745,
+                        "availableRadiusMm": 19.14668351489207
+                      },
+                      {
+                        "surface": 5,
+                        "requiredParaxialRadiusMm": 14.780931214223328,
+                        "availableRadiusMm": 14.142436687136192
+                      }
+                    ],
+                    "eflMm": 84.81292454642971,
+                    "referenceWavelengthNm": 589.3,
+                    "nominalFNumber": 2,
+                    "calculatedParaxialFNumber": 2.018623519137333,
+                    "nominalEntrancePupilDiameterMm": 42.406462273214856,
+                    "physicalStopEquivalentEntrancePupilDiameterMm": 42.015226585031996,
+                    "stopRadiusMm": 13.888598079931182,
+                    "bflMm": 54.91443973241958,
+                    "trackMm": 112.95019736383435,
+                    "rearSurfaceMm": 57.715646746784515,
+                    "imagePlaneMm": 112.95019736383435,
+                    "maxOpticalDiameterMm": 42.78993664313001,
+                    "definition": "Infinity paraxial, physical-stop equivalent is separate from requested pupil; no real-ray F-number/T-stop certification"
+                  },
+                  "mechanical": {
+                    "mount": {
+                      "allowedRearDepthMm": null,
+                      "flangeMm": 44,
+                      "type": "LPL"
+                    },
+                    "intrusionBehindFlangeMm": 0,
+                    "axialClearanceMm": null,
+                    "status": "unverified"
+                  },
+                  "compensation": {
+                    "status": "not_requested",
+                    "logs": []
+                  },
+                  "firstOrderScreen": {
+                    "rows": [
+                      {
+                        "id": "member:6dbe5388a3f2039e448e680be0aee8b1e15eed73613d2bbcde54383051eabd27:efl",
+                        "kind": "efl",
+                        "status": "pass",
+                        "value": 84.81292454642971,
+                        "magnitude": 0,
+                        "normalized": null
+                      },
+                      {
+                        "id": "member:6dbe5388a3f2039e448e680be0aee8b1e15eed73613d2bbcde54383051eabd27:fno",
+                        "kind": "paraxial_f_number",
+                        "status": "pass",
+                        "value": 2.018623519137333,
+                        "magnitude": 0,
+                        "normalized": null
+                      }
+                    ],
+                    "violated": false,
+                    "meaning": "Inexpensive declared first-order/geometric requirements only; missing conditions remain unresolved in full evaluation"
+                  },
+                  "acquisition": {
+                    "acquisitionId": "53c1e3c9f0e813cb8dc0eaa2e1ecf2e1f74c2e7161553cf81035059d9d2d809c",
+                    "cacheHit": false,
+                    "requestedPrimaryRayAttempts": 0,
+                    "executedNewPrimaryAttempts": 0,
+                    "opticalMs": 96.79999995231628,
+                    "profileSampling": {
+                      "acceptedRays": 0,
+                      "cachedRayLookups": 0,
+                      "executedRayAttempts": 0,
+                      "knownAcceptedLowerBound": 0,
+                      "knownExecutedLowerBound": 0,
+                      "knownRejectedLowerBound": 0,
+                      "method": {
+                        "batchSize": 1024,
+                        "minAccepted": 1024,
+                        "psfMaxN": 512,
+                        "pupilGrid": 32,
+                        "rays": 2048,
+                        "seed": 113
+                      },
+                      "rejectedRays": 0,
+                      "requestedRayAttempts": 0,
+                      "scope": "Primary bokeh Monte Carlo attempts only; aiming/bounds/MTF/PSF/illumination internal ray counts not exposed",
+                      "skippedOrUnexecutedRayAttempts": 0,
+                      "unknownWorkUnits": []
+                    },
+                    "workerExecution": {
+                      "adaptiveRefinement": false,
+                      "cachePolicy": "One private context per unit retained for all compatible tasks, then released; exact per-field/refinement component caches",
+                      "cancelled": false,
+                      "contextConstructionMs": 10.199999928474426,
+                      "determinism": "Task order canonical; worker timings excluded from numerical comparisons",
+                      "elapsedMs": 82.29999995231628,
+                      "estimatedMemoryBytes": 100683296,
+                      "executedUnits": 1,
+                      "maximumRayAttempts": 0,
+                      "memoryEstimateMethod": "Conservative planning allowance 32MiB/worker + 64 bytes/maximum FFT cell + 10KB/measurement; not measured process RSS",
+                      "opticalAndContractMs": 1.9000000953674316,
+                      "planningMs": 3.1999999284744263,
+                      "scheduledRequestedRayAttempts": 0,
+                      "workerFailures": [],
+                      "workerStartupMs": 0.10000002384185791,
+                      "workers": 1
+                    }
+                  },
+                  "evaluationId": "1545690ef425e2b92779d872ea40faddf609245a3a74b2ab419d0fc37ee5172b",
+                  "summary": {
+                    "classification": "qualified_feasible",
+                    "qualified": true,
+                    "feasible": true,
+                    "merit": 0.13873418602344273,
+                    "diagnostic": 0.13873418602344273,
+                    "comparisonKey": "b82842dd66312a78be7103d7d13de6e0fbfc9717af237a6a43c8d827d1dbcf1f",
+                    "quality": "qualified",
+                    "constraints": "satisfied",
+                    "violations": [
+                      {
+                        "id": "member:6dbe5388a3f2039e448e680be0aee8b1e15eed73613d2bbcde54383051eabd27:efl",
+                        "status": "satisfied",
+                        "magnitude": 0,
+                        "normalized": null,
+                        "scale": null,
+                        "units": "mm"
+                      },
+                      {
+                        "id": "member:6dbe5388a3f2039e448e680be0aee8b1e15eed73613d2bbcde54383051eabd27:fno",
+                        "status": "satisfied",
+                        "magnitude": 0,
+                        "normalized": null,
+                        "scale": null,
+                        "units": "f/#"
+                      }
+                    ],
+                    "unknown": [],
+                    "objectives": [
+                      {
+                        "id": "5abb47273eafda839fce",
+                        "qualified": true,
+                        "contribution": 0.13873418602344273,
+                        "loss": 0.13873418602344273
+                      }
+                    ],
+                    "coverage": []
+                  },
+                  "elapsedRuntimeMs": 894.3999999761581,
+                  "cumulativePrimaryAttempts": 0
+                }
+              }
+            ],
+            "expectedPairs": 1,
+            "classification": "independently_verified_numerical_improvement",
+            "pairedMeritReductions": [
+              0.14062480020453827
+            ],
+            "observedBaselineRange": 0,
+            "minimumMeaningfulReduction": 1e-10,
+            "seeds": [
+              113
+            ],
+            "physicalValidation": false
+          },
+          "events": [],
+          "error": null,
+          "profileAssetIds": {
+            "bf6a1a2d41e32e97065efa8073edafc4d6cd61f8f93138b5eb26278491752458": "fad011d75302dc2b38985daf3f17816e7ab31cba89e9b18a372a3eeff957a1f9",
+            "ce712beccfb3d68c3ff18765b437cdff46e4d4753b0a3ee4aaca413a1f1c8976": "eaf4da85184f9bf3496b8e5e66e9a11d6c716173de7b0f7e0d55d823b3236636",
+            "237fa6d3af2d068d8d9619746402891de68018ede137c9ff0c5d737915feb3ab": "96e9b152648bbd7502a77af1647e1e03df7eb699696052f07d98a3d259f53728",
+            "7f6b9a3fec573ec065c881e36a0023b956fb4ab4f2d8e778a05f5a9268f19b11": "1654b8999150d86be14179d53bcbfc63b42b44ace89663a7f9378b34cf402222",
+            "ad3394e2823ce96648bac84ec66d4874190bf8c8359688331d4209c045251587": "1d28159431ee6cc8bd5830972a15c9bcc1a52f14ac1c5de23d7f6ce9235b57f5"
+          }
+        }
+      ],
+      "counters": {
+        "evaluations": 5,
+        "rayAttempts": 0,
+        "verificationEvaluations": 2,
+        "runtimeMs": 1182.8999999761581,
+        "maximumActiveJobs": 1
+      }
+    },
+    "pausedState": "paused",
+    "cancelledState": "cancelled",
+    "projectBytes": 1719080
+  },
+  "pages": {
+    "url": "https://tvlmedia.github.io/AccurateLensTool/",
+    "source": {
+      "branch": "main",
+      "path": "/"
+    },
+    "publication": "Authorized; cold live build verified after push in delivery"
+  },
+  "originalSHA256": "6677b2666cab9821cfab491a58147aa960966f733ad186056187cc77d7764eb5",
+  "physicalMeasurementsAdded": 0,
+  "productionFamilyQualified": false,
+  "phase13Implemented": false
+}

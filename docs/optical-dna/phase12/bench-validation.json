@@ -1,0 +1,786 @@
+{
+  "groups": 5,
+  "actualNativeProtocols": true,
+  "planMaximum": 2176,
+  "result": {
+    "completionStatus": "complete",
+    "configuration": {
+      "branch": "background",
+      "finiteSourceDistanceMm": 1000,
+      "flareProtocol": "F2",
+      "maxRayAttempts": 100000,
+      "memberIds": [
+        "5c8cf11f7b71f3d1a4da2c412a3ae0d30bbae6aa5668f674ffd00b443a0a535d",
+        "a66d43bb4a3c89c945ea0e47e1ac509a48518962a204db9d587bab0771480279"
+      ],
+      "normalizedField": [
+        0,
+        0.5
+      ],
+      "protocol": "B",
+      "pupilGrid": 16,
+      "rays": 128,
+      "referenceMemberId": "5c8cf11f7b71f3d1a4da2c412a3ae0d30bbae6aa5668f674ffd00b443a0a535d",
+      "referenceWavelengthNm": 587.5618,
+      "seed": 42,
+      "solverRays": 128,
+      "verificationRays": 512,
+      "wavelengthsNm": [
+        587.5618
+      ]
+    },
+    "knownRootAttempts": 1088,
+    "masterId": "a647932f94322c4e408cad1cf21719737982c31659e0287bf76d1dcef7cd57fd",
+    "planId": "9eaaad92d6d624a67f46ff5d777cd3f0f8fe6c4aeab2273e6cc72652e6259762",
+    "qualification": "Measurement completion is not family optical/manufacturing/physical qualification",
+    "rows": [
+      {
+        "actualFocusDistancesMm": [
+          799.9991458767536
+        ],
+        "actualRecipeHash": "06584002643cea91813c731c2654f0b1b913e485567f491d1a713e1c808471a5",
+        "actualSources": [
+          {
+            "distanceMm": 9999.98932345942,
+            "id": "background",
+            "kind": "background"
+          }
+        ],
+        "deferred": null,
+        "flareMaximum": 128,
+        "flareStatus": "complete",
+        "geometricMaximum": 960,
+        "geometricProfileId": "c7bf5a64c9abdb51d8ca2ad9195ac18460e4fa9e453c19773775df7978fcc322",
+        "geometricStatus": "complete",
+        "memberId": "5c8cf11f7b71f3d1a4da2c412a3ae0d30bbae6aa5668f674ffd00b443a0a535d",
+        "prescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+        "solution": {
+          "achievedMagnification": -0.07652441477295183,
+          "acquisitionBinding": {
+            "candidate": {
+              "nominalFNumber": 2,
+              "physicalStopDiameterMm": 19.15,
+              "prescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b"
+            },
+            "meaning": "Physical iris on original solver prescription; focus/source changes do not replace this iris. Compared acquired records must preserve it.",
+            "reference": {
+              "nominalFNumber": 2,
+              "physicalStopDiameterMm": 19.15,
+              "prescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b"
+            }
+          },
+          "aperturePolicy": "unchanged physical clear apertures and iris; supported sensor-plane focusing only",
+          "candidateIdentity": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+          "candidateSensorPlaneMm": 82.35248257650491,
+          "candidateSourceMm": 9999.98932345942,
+          "candidateSubjectMm": 799.9991458767536,
+          "evaluations": [
+            {
+              "magnification": -0.8911602461426377,
+              "subjectMm": 100.00000000000004
+            },
+            {
+              "magnification": -0.5912639377716643,
+              "subjectMm": 133.35214321633242
+            },
+            {
+              "magnification": -0.4081169013444239,
+              "subjectMm": 177.82794100389242
+            },
+            {
+              "magnification": -0.28881677212706686,
+              "subjectMm": 237.13737056616563
+            },
+            {
+              "magnification": -0.20780980558012516,
+              "subjectMm": 316.22776601683796
+            },
+            {
+              "magnification": -0.15124171183917168,
+              "subjectMm": 421.69650342858256
+            },
+            {
+              "magnification": -0.11096244714009942,
+              "subjectMm": 562.3413251903493
+            },
+            {
+              "magnification": -0.08188213283984008,
+              "subjectMm": 749.8942093324565
+            },
+            {
+              "magnification": -0.060676776654595505,
+              "subjectMm": 999.9999999999998
+            },
+            {
+              "magnification": -0.04510118965959535,
+              "subjectMm": 1333.5214321633246
+            },
+            {
+              "magnification": -0.03359963631967353,
+              "subjectMm": 1778.2794100389244
+            },
+            {
+              "magnification": -0.025073043056936157,
+              "subjectMm": 2371.3737056616546
+            },
+            {
+              "magnification": -0.018733478853720405,
+              "subjectMm": 3162.2776601683804
+            },
+            {
+              "magnification": -0.014009768035606572,
+              "subjectMm": 4216.965034285826
+            },
+            {
+              "magnification": -0.010484375776913973,
+              "subjectMm": 5623.413251903489
+            },
+            {
+              "magnification": -0.007850143360046183,
+              "subjectMm": 7498.94209332456
+            },
+            {
+              "magnification": -0.005880030553021975,
+              "subjectMm": 10000.00000000001
+            },
+            {
+              "magnification": -0.00440561463123006,
+              "subjectMm": 13335.214321633237
+            },
+            {
+              "magnification": -0.003301618943429743,
+              "subjectMm": 17782.794100389234
+            },
+            {
+              "magnification": -0.002474670759143847,
+              "subjectMm": 23713.73705661657
+            },
+            {
+              "magnification": -0.0018550703088717742,
+              "subjectMm": 31622.77660168378
+            },
+            {
+              "magnification": -0.0013907294107288937,
+              "subjectMm": 42169.65034285824
+            },
+            {
+              "magnification": -0.0010426879893557647,
+              "subjectMm": 56234.13251903495
+            },
+            {
+              "magnification": -0.0007817865437109694,
+              "subjectMm": 74989.42093324555
+            },
+            {
+              "magnification": -0.0005861902216531969,
+              "subjectMm": 100000.00000000001
+            },
+            {
+              "magnification": -0.0704551295604258,
+              "subjectMm": 865.9643233600657
+            },
+            {
+              "magnification": -0.07594492212009976,
+              "subjectMm": 805.8421877614824
+            },
+            {
+              "magnification": -0.0788552099805045,
+              "subjectMm": 777.3650302387764
+            },
+            {
+              "magnification": -0.0773857944044948,
+              "subjectMm": 791.4755439411167
+            },
+            {
+              "magnification": -0.07666182801394607,
+              "subjectMm": 798.626560971534
+            },
+            {
+              "magnification": -0.07630249716369306,
+              "subjectMm": 802.2262617851212
+            },
+            {
+              "magnification": -0.07648194253281558,
+              "subjectMm": 800.4243877909395
+            },
+            {
+              "magnification": -0.07657183018666887,
+              "subjectMm": 799.5249690530143
+            },
+            {
+              "magnification": -0.07652687259716154,
+              "subjectMm": 799.9745520188935
+            },
+            {
+              "magnification": -0.07650440412547983,
+              "subjectMm": 800.1994382952627
+            },
+            {
+              "magnification": -0.07651563750130153,
+              "subjectMm": 800.0869872557748
+            },
+            {
+              "magnification": -0.07652125483420896,
+              "subjectMm": 800.0307676621472
+            },
+            {
+              "magnification": -0.07652406366192745,
+              "subjectMm": 800.0026593467406
+            },
+            {
+              "magnification": -0.07652546811610476,
+              "subjectMm": 799.9886055593745
+            },
+            {
+              "magnification": -0.07652476588565613,
+              "subjectMm": 799.995632422197
+            },
+            {
+              "magnification": -0.07652441477295183,
+              "subjectMm": 799.9991458767536
+            }
+          ],
+          "feasibility": "bracketed_on_sampled_branch",
+          "iterations": 16,
+          "method": "LLE thick-system paraxial finite conjugates, safeguarded log-distance bisection; independently checked real-chief central differential",
+          "protocol": "B-equivalent-framing",
+          "realCandidate": {
+            "deltaImageMm": 0.01,
+            "magnification": -0.07652441480572314,
+            "method": "LLE real-chief central differential at +/-0.01 mm image height; mathematical unclipped reference, physical pupil acceptance remains separate",
+            "residualMm": 8.673617379884035e-18
+          },
+          "realReference": {
+            "deltaImageMm": 0.01,
+            "magnification": -0.07652432945046853,
+            "method": "LLE real-chief central differential at +/-0.01 mm image height; mathematical unclipped reference, physical pupil acceptance remains separate",
+            "residualMm": 6.938893903907228e-18
+          },
+          "realResidual": -8.535525461428328e-8,
+          "referenceIdentity": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+          "referenceSourceMm": 10000,
+          "referenceSubjectMm": 800,
+          "residual": -8.535525576613967e-8,
+          "search": {
+            "brackets": [
+              [
+                {
+                  "x": 6.619932142357882,
+                  "y": -0.08188213283984008
+                },
+                {
+                  "x": 6.907755278982137,
+                  "y": -0.060676776654595505
+                }
+              ]
+            ],
+            "feasibility": "bracketed_on_sampled_branch",
+            "iterations": 16,
+            "residual": -8.535525576613967e-8,
+            "sampledRange": [
+              -0.8911602461426377,
+              -0.0005861902216531969
+            ],
+            "samples": [
+              {
+                "x": 4.605170185988092,
+                "y": -0.8911602461426377
+              },
+              {
+                "x": 4.892993322612347,
+                "y": -0.5912639377716643
+              },
+              {
+                "x": 5.1808164592366035,
+                "y": -0.4081169013444239
+              },
+              {
+                "x": 5.468639595860859,
+                "y": -0.28881677212706686
+              },
+              {
+                "x": 5.756462732485114,
+                "y": -0.20780980558012516
+              },
+              {
+                "x": 6.044285869109371,
+                "y": -0.15124171183917168
+              },
+              {
+                "x": 6.332109005733626,
+                "y": -0.11096244714009942
+              },
+              {
+                "x": 6.619932142357882,
+                "y": -0.08188213283984008
+              },
+              {
+                "x": 6.907755278982137,
+                "y": -0.060676776654595505
+              },
+              {
+                "x": 7.195578415606393,
+                "y": -0.04510118965959535
+              },
+              {
+                "x": 7.483401552230649,
+                "y": -0.03359963631967353
+              },
+              {
+                "x": 7.771224688854904,
+                "y": -0.025073043056936157
+              },
+              {
+                "x": 8.05904782547916,
+                "y": -0.018733478853720405
+              },
+              {
+                "x": 8.346870962103417,
+                "y": -0.014009768035606572
+              },
+              {
+                "x": 8.634694098727671,
+                "y": -0.010484375776913973
+              },
+              {
+                "x": 8.922517235351927,
+                "y": -0.007850143360046183
+              },
+              {
+                "x": 9.210340371976184,
+                "y": -0.005880030553021975
+              },
+              {
+                "x": 9.498163508600438,
+                "y": -0.00440561463123006
+              },
+              {
+                "x": 9.785986645224694,
+                "y": -0.003301618943429743
+              },
+              {
+                "x": 10.07380978184895,
+                "y": -0.002474670759143847
+              },
+              {
+                "x": 10.361632918473205,
+                "y": -0.0018550703088717742
+              },
+              {
+                "x": 10.649456055097462,
+                "y": -0.0013907294107288937
+              },
+              {
+                "x": 10.937279191721718,
+                "y": -0.0010426879893557647
+              },
+              {
+                "x": 11.225102328345972,
+                "y": -0.0007817865437109694
+              },
+              {
+                "x": 11.512925464970229,
+                "y": -0.0005861902216531969
+              }
+            ],
+            "selectionPolicy": "first sampled sign-changing bracket; all brackets retained, no global monotonicity assumed",
+            "solution": {
+              "x": 6.684610660013299,
+              "y": -0.07652441477295183
+            },
+            "status": "converged"
+          },
+          "sourceConvention": "Preserve source/subject object-distance ratio from S1; separately labelled protocol B, not matched blur",
+          "status": "converged",
+          "targetMagnification": -0.07652432941769606
+        },
+        "solverMaximum": 0,
+        "spectralConfigurationId": "ddcefafa2bbbb28d043d1db51ba3ab794dec49c2e8435d6a5795d524d511705d",
+        "spectralProfileId": "b8121eb4b98a727a3f6e16268bd11373fe398750a660b1af46bd0618a079bec4"
+      },
+      {
+        "actualFocusDistancesMm": [
+          799.9991458767536
+        ],
+        "actualRecipeHash": "06584002643cea91813c731c2654f0b1b913e485567f491d1a713e1c808471a5",
+        "actualSources": [
+          {
+            "distanceMm": 9999.98932345942,
+            "id": "background",
+            "kind": "background"
+          }
+        ],
+        "deferred": null,
+        "flareMaximum": 128,
+        "flareStatus": "complete",
+        "geometricMaximum": 960,
+        "geometricProfileId": "37fb924a58c24ae994018472d09880b2f587cac2b976f8d30a842a770c229c50",
+        "geometricStatus": "complete",
+        "memberId": "a66d43bb4a3c89c945ea0e47e1ac509a48518962a204db9d587bab0771480279",
+        "prescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+        "solution": {
+          "achievedMagnification": -0.07652441477295183,
+          "acquisitionBinding": {
+            "candidate": {
+              "nominalFNumber": 2,
+              "physicalStopDiameterMm": 19.15,
+              "prescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b"
+            },
+            "meaning": "Physical iris on original solver prescription; focus/source changes do not replace this iris. Compared acquired records must preserve it.",
+            "reference": {
+              "nominalFNumber": 2,
+              "physicalStopDiameterMm": 19.15,
+              "prescriptionHash": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b"
+            }
+          },
+          "aperturePolicy": "unchanged physical clear apertures and iris; supported sensor-plane focusing only",
+          "candidateIdentity": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+          "candidateSensorPlaneMm": 82.35248257650491,
+          "candidateSourceMm": 9999.98932345942,
+          "candidateSubjectMm": 799.9991458767536,
+          "evaluations": [
+            {
+              "magnification": -0.8911602461426377,
+              "subjectMm": 100.00000000000004
+            },
+            {
+              "magnification": -0.5912639377716643,
+              "subjectMm": 133.35214321633242
+            },
+            {
+              "magnification": -0.4081169013444239,
+              "subjectMm": 177.82794100389242
+            },
+            {
+              "magnification": -0.28881677212706686,
+              "subjectMm": 237.13737056616563
+            },
+            {
+              "magnification": -0.20780980558012516,
+              "subjectMm": 316.22776601683796
+            },
+            {
+              "magnification": -0.15124171183917168,
+              "subjectMm": 421.69650342858256
+            },
+            {
+              "magnification": -0.11096244714009942,
+              "subjectMm": 562.3413251903493
+            },
+            {
+              "magnification": -0.08188213283984008,
+              "subjectMm": 749.8942093324565
+            },
+            {
+              "magnification": -0.060676776654595505,
+              "subjectMm": 999.9999999999998
+            },
+            {
+              "magnification": -0.04510118965959535,
+              "subjectMm": 1333.5214321633246
+            },
+            {
+              "magnification": -0.03359963631967353,
+              "subjectMm": 1778.2794100389244
+            },
+            {
+              "magnification": -0.025073043056936157,
+              "subjectMm": 2371.3737056616546
+            },
+            {
+              "magnification": -0.018733478853720405,
+              "subjectMm": 3162.2776601683804
+            },
+            {
+              "magnification": -0.014009768035606572,
+              "subjectMm": 4216.965034285826
+            },
+            {
+              "magnification": -0.010484375776913973,
+              "subjectMm": 5623.413251903489
+            },
+            {
+              "magnification": -0.007850143360046183,
+              "subjectMm": 7498.94209332456
+            },
+            {
+              "magnification": -0.005880030553021975,
+              "subjectMm": 10000.00000000001
+            },
+            {
+              "magnification": -0.00440561463123006,
+              "subjectMm": 13335.214321633237
+            },
+            {
+              "magnification": -0.003301618943429743,
+              "subjectMm": 17782.794100389234
+            },
+            {
+              "magnification": -0.002474670759143847,
+              "subjectMm": 23713.73705661657
+            },
+            {
+              "magnification": -0.0018550703088717742,
+              "subjectMm": 31622.77660168378
+            },
+            {
+              "magnification": -0.0013907294107288937,
+              "subjectMm": 42169.65034285824
+            },
+            {
+              "magnification": -0.0010426879893557647,
+              "subjectMm": 56234.13251903495
+            },
+            {
+              "magnification": -0.0007817865437109694,
+              "subjectMm": 74989.42093324555
+            },
+            {
+              "magnification": -0.0005861902216531969,
+              "subjectMm": 100000.00000000001
+            },
+            {
+              "magnification": -0.0704551295604258,
+              "subjectMm": 865.9643233600657
+            },
+            {
+              "magnification": -0.07594492212009976,
+              "subjectMm": 805.8421877614824
+            },
+            {
+              "magnification": -0.0788552099805045,
+              "subjectMm": 777.3650302387764
+            },
+            {
+              "magnification": -0.0773857944044948,
+              "subjectMm": 791.4755439411167
+            },
+            {
+              "magnification": -0.07666182801394607,
+              "subjectMm": 798.626560971534
+            },
+            {
+              "magnification": -0.07630249716369306,
+              "subjectMm": 802.2262617851212
+            },
+            {
+              "magnification": -0.07648194253281558,
+              "subjectMm": 800.4243877909395
+            },
+            {
+              "magnification": -0.07657183018666887,
+              "subjectMm": 799.5249690530143
+            },
+            {
+              "magnification": -0.07652687259716154,
+              "subjectMm": 799.9745520188935
+            },
+            {
+              "magnification": -0.07650440412547983,
+              "subjectMm": 800.1994382952627
+            },
+            {
+              "magnification": -0.07651563750130153,
+              "subjectMm": 800.0869872557748
+            },
+            {
+              "magnification": -0.07652125483420896,
+              "subjectMm": 800.0307676621472
+            },
+            {
+              "magnification": -0.07652406366192745,
+              "subjectMm": 800.0026593467406
+            },
+            {
+              "magnification": -0.07652546811610476,
+              "subjectMm": 799.9886055593745
+            },
+            {
+              "magnification": -0.07652476588565613,
+              "subjectMm": 799.995632422197
+            },
+            {
+              "magnification": -0.07652441477295183,
+              "subjectMm": 799.9991458767536
+            }
+          ],
+          "feasibility": "bracketed_on_sampled_branch",
+          "iterations": 16,
+          "method": "LLE thick-system paraxial finite conjugates, safeguarded log-distance bisection; independently checked real-chief central differential",
+          "protocol": "B-equivalent-framing",
+          "realCandidate": {
+            "deltaImageMm": 0.01,
+            "magnification": -0.07652441480572314,
+            "method": "LLE real-chief central differential at +/-0.01 mm image height; mathematical unclipped reference, physical pupil acceptance remains separate",
+            "residualMm": 8.673617379884035e-18
+          },
+          "realReference": {
+            "deltaImageMm": 0.01,
+            "magnification": -0.07652432945046853,
+            "method": "LLE real-chief central differential at +/-0.01 mm image height; mathematical unclipped reference, physical pupil acceptance remains separate",
+            "residualMm": 6.938893903907228e-18
+          },
+          "realResidual": -8.535525461428328e-8,
+          "referenceIdentity": "f36b7ad34cd0ee4a9c79e83eee3884a90b1d07e327035cb776aff36f0c45b93b",
+          "referenceSourceMm": 10000,
+          "referenceSubjectMm": 800,
+          "residual": -8.535525576613967e-8,
+          "search": {
+            "brackets": [
+              [
+                {
+                  "x": 6.619932142357882,
+                  "y": -0.08188213283984008
+                },
+                {
+                  "x": 6.907755278982137,
+                  "y": -0.060676776654595505
+                }
+              ]
+            ],
+            "feasibility": "bracketed_on_sampled_branch",
+            "iterations": 16,
+            "residual": -8.535525576613967e-8,
+            "sampledRange": [
+              -0.8911602461426377,
+              -0.0005861902216531969
+            ],
+            "samples": [
+              {
+                "x": 4.605170185988092,
+                "y": -0.8911602461426377
+              },
+              {
+                "x": 4.892993322612347,
+                "y": -0.5912639377716643
+              },
+              {
+                "x": 5.1808164592366035,
+                "y": -0.4081169013444239
+              },
+              {
+                "x": 5.468639595860859,
+                "y": -0.28881677212706686
+              },
+              {
+                "x": 5.756462732485114,
+                "y": -0.20780980558012516
+              },
+              {
+                "x": 6.044285869109371,
+                "y": -0.15124171183917168
+              },
+              {
+                "x": 6.332109005733626,
+                "y": -0.11096244714009942
+              },
+              {
+                "x": 6.619932142357882,
+                "y": -0.08188213283984008
+              },
+              {
+                "x": 6.907755278982137,
+                "y": -0.060676776654595505
+              },
+              {
+                "x": 7.195578415606393,
+                "y": -0.04510118965959535
+              },
+              {
+                "x": 7.483401552230649,
+                "y": -0.03359963631967353
+              },
+              {
+                "x": 7.771224688854904,
+                "y": -0.025073043056936157
+              },
+              {
+                "x": 8.05904782547916,
+                "y": -0.018733478853720405
+              },
+              {
+                "x": 8.346870962103417,
+                "y": -0.014009768035606572
+              },
+              {
+                "x": 8.634694098727671,
+                "y": -0.010484375776913973
+              },
+              {
+                "x": 8.922517235351927,
+                "y": -0.007850143360046183
+              },
+              {
+                "x": 9.210340371976184,
+                "y": -0.005880030553021975
+              },
+              {
+                "x": 9.498163508600438,
+                "y": -0.00440561463123006
+              },
+              {
+                "x": 9.785986645224694,
+                "y": -0.003301618943429743
+              },
+              {
+                "x": 10.07380978184895,
+                "y": -0.002474670759143847
+              },
+              {
+                "x": 10.361632918473205,
+                "y": -0.0018550703088717742
+              },
+              {
+                "x": 10.649456055097462,
+                "y": -0.0013907294107288937
+              },
+              {
+                "x": 10.937279191721718,
+                "y": -0.0010426879893557647
+              },
+              {
+                "x": 11.225102328345972,
+                "y": -0.0007817865437109694
+              },
+              {
+                "x": 11.512925464970229,
+                "y": -0.0005861902216531969
+              }
+            ],
+            "selectionPolicy": "first sampled sign-changing bracket; all brackets retained, no global monotonicity assumed",
+            "solution": {
+              "x": 6.684610660013299,
+              "y": -0.07652441477295183
+            },
+            "status": "converged"
+          },
+          "sourceConvention": "Preserve source/subject object-distance ratio from S1; separately labelled protocol B, not matched blur",
+          "status": "converged",
+          "targetMagnification": -0.07652432941769606
+        },
+        "solverMaximum": 0,
+        "spectralConfigurationId": "ddcefafa2bbbb28d043d1db51ba3ab794dec49c2e8435d6a5795d524d511705d",
+        "spectralProfileId": "0999f5c0e080c6b05e3201b636e453120bf97f6f815c2b61bef1a7b223fbe957"
+      }
+    ],
+    "schemaVersion": "1.0.0",
+    "solverWork": {
+      "actualCMonteCarloAttempts": "Not exposed as an exact aggregate; bounded by declared conservative maximum. Hidden deterministic LLE work is not zero.",
+      "requestedMaximum": 0
+    },
+    "version": "lens-family/1.0.0",
+    "contentHash": "3a8211cf3f8af0fac634da377fa7c0e1b13131ee350991c208448cab7a52b53c"
+  },
+  "activePrescriptionsUnchanged": true,
+  "supportedF2Angles": [
+    [
+      0,
+      6.214928293699877
+    ],
+    [
+      0,
+      6.214928293699877
+    ]
+  ],
+  "futurePhysicalCalibrationImplemented": false
+}
