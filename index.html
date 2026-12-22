@@ -283,7 +283,7 @@ No, R, d, nd, vd
 
     <div class="pane" id="pane-simulation" role="tabpanel" hidden>
       <h2>Image Simulation · Setup</h2>
-      <p class="note">Geometric monochrome chart rendering uses the loaded optical prescription. Focus offsets move the virtual sensor, not lens elements. Wave-optics image rendering and spectral colour are not validated.</p>
+      <p class="note">Geometric monochrome / colour chart rendering uses the loaded optical prescription. Focus offsets move the virtual sensor, not lens elements. RGB and spectral modes trace glass dispersion with an approximate colour response; no calibrated spectrum reconstruction or wave-optics image rendering.</p>
       <h3>Source image &amp; physical object plane</h3>
       <label>Source image (JPEG / PNG / WebP) <input id="simFile" type="file" accept="image/jpeg,image/png,image/webp"></label>
       <p id="simSourceInfo"></p>
@@ -333,7 +333,7 @@ No, R, d, nd, vd
       <p id="simMessage" role="status"></p>
       <section id="diagnosticOutput">
         <h3>Render output · geometric image / diagnostics</h3>
-        <label>Rendering approach <select class="btn" id="simApproach"><option value="chart">Geometric chart rendering · monochrome</option><option value="diagnostic">Geometric — uniform-source diagnostics</option><option disabled>Wave optics image rendering — not implemented</option></select></label>
+        <label>Rendering approach <select class="btn" id="simApproach"><option value="chart">Geometric chart rendering · monochrome / colour</option><option value="diagnostic">Geometric — uniform-source diagnostics</option><option disabled>Wave optics image rendering — not implemented</option></select></label>
         <p class="muted small">Geometric tracing has no diffraction. The existing PSF analysis is available in the PSF tab. A field-dependent wave-optics image renderer still needs independent validation; it will not blur an already aberrated geometric image a second time.</p>
         <div class="tools">
           <label>Diagnostic view <select class="btn" id="diagView"><option value="image">Rendered chart</option><option value="irradiance">Relative irradiance · uniform source</option><option value="acceptance">Ray acceptance</option><option value="convergence">Sampling variation indicator</option><option disabled>Pupil visibility — not implemented</option><option disabled>Distortion displacement — not implemented</option><option disabled>Chromatic displacement — not implemented</option><option disabled>Object-plane intersections — not implemented</option></select></label>
@@ -483,13 +483,13 @@ No, R, d, nd, vd
 <script src="js/tasks.js?v=20261216-physical13"></script>
 <script src="js/sensor.js?v=20261216-physical13"></script>
 <script src="js/image-geometry.js?v=20261216-physical13"></script>
-<script src="js/render-core.js?v=20261222-imagefix"></script>
-<script src="js/render-pool.js?v=20261222-imagefix"></script>
-<script src="js/spectral.js?v=20261216-physical13"></script>
+<script src="js/render-core.js?v=20261222-colour"></script>
+<script src="js/render-pool.js?v=20261222-colour"></script>
+<script src="js/spectral.js?v=20261222-colour"></script>
 <script src="js/image-viewer.js?v=20261216-physical13"></script>
-<script src="js/diagnostic-output.js?v=20261222-imagefix"></script>
+<script src="js/diagnostic-output.js?v=20261222-colour"></script>
 <script src="js/focus-search.js?v=20261222-imagefix"></script>
-<script src="js/image-simulation.js?v=20261222-imagefix"></script>
+<script src="js/image-simulation.js?v=20261222-colour"></script>
 <script src="js/apertures.js?v=20261216-physical13"></script>
 <script src="js/aperture-ui.js?v=20261216-physical13"></script>
 <script src="js/bokeh-core.js?v=20261216-physical13"></script>

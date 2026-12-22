@@ -1,4 +1,4 @@
-/* Relative radiometry and deterministic sampling. No RGB image renderer. */
+/* Relative radiometry and deterministic sampling. */
 (function(root){
 'use strict';
 const resolutions={draft:[480,320],preview:[960,640],fullhd:[1920,1280],high:[1920,1280],ultra:[3840,2560],reference:[6000,4000],chart:[6000,4000]};
@@ -51,8 +51,8 @@ function diagnosticTile(engine,S,job){
    const q=sample(pixel,n,seed),h=hemisphere(q[2],q[3]);
    const point=job.geometry?root.AccurateLensGeometry.sensorPoint(job.geometry,px+q[0],py+q[1]):[((px+q[0])/width-.5)*sensor.width,(.5-(py+q[1])/height)*sensor.height];if(!point){attempted++;continue;}
    const origin=[point[0]/scale,point[1]/scale,S.zpos[S.N]+sensorOffset/scale];
-   const result=engine.traceBackward(S,S.ref,origin,h.direction,{objectZ,transmission:job.transmission||'none',absorb:!!job.absorb,record:false});attempted++;
-   if(result.ok){accepted++;passed++;const value=contribution({cosine:h.cosine,pdf:h.pdf,transmission:result.transmission,nSensor:Math.abs(S.n[S.N-1][S.ref]),nObject:Math.abs(S.n[0][S.ref])});sum+=value;sum2+=value*value;}
+   const result=engine.traceBackward(S,job.wavelengthIndex??S.ref,origin,h.direction,{objectZ,transmission:job.transmission||'none',absorb:!!job.absorb,record:false});attempted++;
+   if(result.ok){accepted++;passed++;const value=contribution({cosine:h.cosine,pdf:h.pdf,transmission:result.transmission,nSensor:Math.abs(S.n[S.N-1][job.wavelengthIndex??S.ref]),nObject:Math.abs(S.n[0][job.wavelengthIndex??S.ref])});sum+=value;sum2+=value*value;}
    else if(!['clip','miss','tir','object-plane-miss'].includes(result.why))throw Error(result.why);
   }
   data[y*tile.width+x]=sum;squares[y*tile.width+x]=sum2;acceptance[y*tile.width+x]=passed;

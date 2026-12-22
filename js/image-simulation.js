@@ -52,13 +52,13 @@ function init({engine,getLens,getSensor,setAperture}){
   if(cachedTexture)return cachedTexture;if(!image)throw Error('Import a source image first');
   const bitmap=image,cv=el('simSource');
   const context=cv.getContext('2d',{willReadFrequently:true,colorSpace:'srgb'});context.drawImage(bitmap,0,0);
-  const bytes=context.getImageData(0,0,cv.width,cv.height).data,data=new Uint16Array(cv.width*cv.height),lut=Float64Array.from({length:256},(_,i)=>root.AccurateLensSpectral.srgbToLinear(i/255));
+  const bytes=context.getImageData(0,0,cv.width,cv.height).data,data=new Uint16Array(cv.width*cv.height),channels=Array.from({length:3},()=>new Uint16Array(data.length)),lut=Float64Array.from({length:256},(_,i)=>root.AccurateLensSpectral.srgbToLinear(i/255));
   for(let y=0;y<cv.height;y++){
-   for(let x=0;x<cv.width;x++){const i=y*cv.width+x,j=i*4;data[i]=Math.round(65535*(.2126*lut[bytes[j]]+.7152*lut[bytes[j+1]]+.0722*lut[bytes[j+2]])*bytes[j+3]/255);}
+   for(let x=0;x<cv.width;x++){const i=y*cv.width+x,j=i*4;for(let c=0;c<3;c++)channels[c][i]=Math.round(65535*lut[bytes[j+c]]*bytes[j+3]/255);data[i]=Math.round(65535*(.2126*lut[bytes[j]]+.7152*lut[bytes[j+1]]+.0722*lut[bytes[j+2]])*bytes[j+3]/255);}
    if(y%128===0)await new Promise(resolve=>setTimeout(resolve,0));
   }
   if(image!==bitmap)throw Error('Source changed during preparation');
-  cachedTexture={width:cv.width,height:cv.height,data};return cachedTexture;
+  cachedTexture={width:cv.width,height:cv.height,data,channels};return cachedTexture;
  }
  el('simFile').addEventListener('change',async()=>{const file=el('simFile').files[0];if(!file)return;try{if(!['image/jpeg','image/png','image/webp'].includes(file.type))throw Error('Use JPEG, PNG or WebP');await installSource(file,file.name);}catch(error){el('simMessage').textContent=error.message;}});
  for(const id of ['simWidth','simHeight'])el(id).addEventListener('input',()=>{if(!image||!el('simAspect').checked)return;if(id==='simWidth')el('simHeight').value=(number(id)*image.height/image.width).toFixed(4);else el('simWidth').value=(number(id)*image.width/image.height).toFixed(4);});

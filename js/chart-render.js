@@ -1,4 +1,4 @@
-/* Geometric monochrome chart image formation; uses the existing optical tracer. */
+/* Geometric chart image formation; uses the existing optical tracer. */
 (function(root){
 'use strict';
 function bilinear(texture,u,v,background=0){
@@ -40,11 +40,11 @@ function tile(engine,S,job,texture){
    ideal+=idealHit?bilinear(texture,idealHit.u,idealHit.v,job.backgroundRadiance||0):0;
    const h=lensDirection(engine,S,origin,q[2],q[3]);attempted++;
    if(h.direction[2]>=0)continue;
-   const ray=engine.traceBackward(S,S.ref,origin,h.direction,{objectZ:job.objectZ,toObject:false,transmission:job.transmission||'none',absorb:!!job.absorb,record:false});
+   const ray=engine.traceBackward(S,job.wavelengthIndex??S.ref,origin,h.direction,{objectZ:job.objectZ,toObject:false,transmission:job.transmission||'none',absorb:!!job.absorb,record:false});
    if(!ray.ok){if(!['miss','clip','tir'].includes(ray.why))throw Error(ray.why);continue;}
    const hit=P.planeUV([ray.x*scale,ray.y*scale,ray.z*scale],[ray.L,ray.M,ray.N],plane);if(!hit)continue;
    passed++;accepted++;
-   const weight=C.contribution({cosine:h.cosine,pdf:h.pdf,transmission:ray.transmission,nSensor:Math.abs(S.n[S.N-1][S.ref]),nObject:Math.abs(S.n[0][S.ref])});
+   const weight=C.contribution({cosine:h.cosine,pdf:h.pdf,transmission:ray.transmission,nSensor:Math.abs(S.n[S.N-1][job.wavelengthIndex??S.ref]),nObject:Math.abs(S.n[0][job.wavelengthIndex??S.ref])});
    flux+=weight;const value=weight*bilinear(texture,hit.u,hit.v,job.backgroundRadiance||0);sum+=value;sum2+=value*value;
   }
   data[index]=sum;squares[index]=sum2;acceptance[index]=passed;throughput[index]=flux;reference[index]=ideal;

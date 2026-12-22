@@ -21,13 +21,13 @@ function init({getLens,getConfiguration,getTexture}){
   const context=cv.getContext('2d'),image=context.createImageData(cv.width,cv.height);
   for(let i=0;i<values.length;i++){
    const sourceIndex=el('diagUpright').checked?values.length-1-i:i;const linear=Math.max(0,values[sourceIndex]*gain),encoded=linear<=.0031308?12.92*linear:1.055*Math.pow(linear,1/2.4)-.055;
-   const byte=Math.round(Math.min(1,encoded)*255);image.data[4*i]=image.data[4*i+1]=image.data[4*i+2]=byte;image.data[4*i+3]=255;
+   const byte=Math.round(Math.min(1,encoded)*255);for(let c=0;c<3;c++){const v=view==='image'&&last.rgb?Math.max(0,last.rgb[sourceIndex*3+c]*gain):linear;image.data[4*i+c]=Math.round(Math.min(1,root.AccurateLensSpectral.linearToSrgb(v))*255);}image.data[4*i+3]=255;
   }
   context.putImageData(image,0,0);
   const referenceImage=context.createImageData(cv.width,cv.height);
-  for(let i=0;i<values.length;i++){const j=el('diagUpright').checked?values.length-1-i:i,v=Math.max(0,last.reference?.[j]||0),e=v<=.0031308?12.92*v:1.055*Math.pow(v,1/2.4)-.055,b=Math.round(Math.min(1,e)*255);referenceImage.data[i*4]=referenceImage.data[i*4+1]=referenceImage.data[i*4+2]=b;referenceImage.data[i*4+3]=255;}
+  for(let i=0;i<values.length;i++){const j=el('diagUpright').checked?values.length-1-i:i,v=Math.max(0,last.reference?.[j]||0),e=v<=.0031308?12.92*v:1.055*Math.pow(v,1/2.4)-.055,b=Math.round(Math.min(1,e)*255);for(let c=0;c<3;c++)referenceImage.data[i*4+c]=last.referenceRGB?Math.round(Math.min(1,root.AccurateLensSpectral.linearToSrgb(Math.max(0,last.referenceRGB[j*3+c])))*255):b;referenceImage.data[i*4+3]=255;}
   viewer.update({frame:last.geometry,referencePixels:referenceImage,referenceAvailable:last.kind==='chart'});
-  el('diagLegend').textContent=view==='image'?`Geometric monochrome image · ${last.exposure} relative exposure · linear-light luminance source approximation`:view==='irradiance'?`Relative irradiance · ${last.exposure} exposure · display gain ${gain.toPrecision(4)} · display clips above white`:view==='acceptance'?'Ray acceptance: black = 0%, white = 100%':(last.samples<2?'Insufficient samples for a variation indicator.':'Sampling variation indicator, normalized to this preview maximum. QMC samples are correlated: this is not a statistical confidence interval.');
+  el('diagLegend').textContent=view==='image'?`Geometric ${last.spectral==='monochromatic'?'monochrome':last.spectral+' colour'} image · ${last.exposure} relative exposure · linear-light source approximation`:view==='irradiance'?`Relative irradiance · ${last.exposure} exposure · display gain ${gain.toPrecision(4)} · display clips above white`:view==='acceptance'?'Ray acceptance: black = 0%, white = 100%':(last.samples<2?'Insufficient samples for a variation indicator.':'Sampling variation indicator, normalized to this preview maximum. QMC samples are correlated: this is not a statistical confidence interval.');
   el('diagExport').disabled=false;
  }
  el('diagView').addEventListener('change',draw);el('diagUpright').addEventListener('change',draw);el('simApproach').addEventListener('change',()=>{cancel();el('diagView').value=el('simApproach').value==='chart'?'image':'irradiance';});
@@ -39,7 +39,6 @@ function init({getLens,getConfiguration,getTexture}){
   try{
    const configuration=getConfiguration(),lens=getLens();if(!lens||!configuration.sensor)throw Error('Load a valid lens and sensor');
    const settings=root.AccurateLensRenderCore.settings(configuration.render);lastFingerprint=JSON.stringify({lens,configuration,transmission:el('diagTransmission').value});
-   if(settings.spectral!=='monochromatic')throw Error('Image rendering currently requires Monochromatic. RGB/spectral integration is not validated yet.');
    const kind=el('simApproach').value==='chart'?'chart':'diagnostic';
    if(!Number.isFinite(configuration.distance)||configuration.distance<=0||!Number.isFinite(configuration.sensorOffset))throw Error('Invalid object distance or sensor offset');
    const copy=JSON.parse(JSON.stringify(lens)),scale={M:1,C:10,I:25.4}[copy.dim]||1;copy.surfaces[0].t=configuration.distance/scale;
@@ -47,12 +46,12 @@ function init({getLens,getConfiguration,getTexture}){
    viewer.begin();
    message(kind==='chart'?'Preparing the source in linear light…':'Tracing a uniform monochromatic source…');
    preparing=kind==='chart';const texture=kind==='chart'?await getTexture():null;preparing=false;if(token!==sequence)return;
-   active=root.AccurateLensRenderPool.startDiagnostic({...settings,kind,texture,plane:configuration,backgroundRadiance:background(configuration.background),lens:copy,zoom:Number(el('zoomSel').value)||0,catalogs:readCatalogs(),sensor:configuration.sensor,sensorOffset:configuration.sensorOffset,objectZ:-configuration.distance/scale,transmission:el('diagTransmission').value,
+   active=root.AccurateLensRenderPool.startDiagnostic({...settings,kind,texture,plane:configuration,backgroundRadiance:background(configuration.background),backgroundRGB:[1,3,5].map(i=>root.AccurateLensSpectral.srgbToLinear(parseInt(configuration.background.slice(i,i+2),16)/255)),lens:copy,zoom:Number(el('zoomSel').value)||0,catalogs:readCatalogs(),sensor:configuration.sensor,sensorOffset:configuration.sensorOffset,objectZ:-configuration.distance/scale,transmission:el('diagTransmission').value,
     onPass:pass=>{if(token!==sequence)return;last={...pass,kind,geometry:settings.geometry,exposure:settings.exposure,complete:false};draw();}},p=>{
      if(token!==sequence)return;el('diagProgress').value=p.progress;el('diagStats').textContent=`${p.progress.toFixed(1)}% · ${Math.round(p.raysPerSecond).toLocaleString()} ray attempts/s · ${p.attempted.toLocaleString()} attempts · ETA ${p.etaSeconds===null?'—':p.etaSeconds.toFixed(1)+' s'}`;
     });
    const result=await active.promise;if(token!==sequence)return;active=null;
-   if(!result.cancelled){last={...result,kind,geometry:settings.geometry,exposure:settings.exposure,complete:true};draw();message(kind==='chart'?'Geometric chart render complete. Monochrome; no diffraction. Accuracy is limited to the supported lens model.':'Uniform-source diagnostic complete.');}
+   if(!result.cancelled){last={...result,kind,geometry:settings.geometry,exposure:settings.exposure,complete:true};draw();message(kind==='chart'?'Geometric chart render complete. No diffraction; RGB/spectral colour uses an approximate channel response. Accuracy is limited to the supported lens model.':'Uniform-source diagnostic complete.');}
   }catch(error){if(token===sequence)message(error.message);}
   finally{if(token===sequence){active=null;preparing=false;el('diagRun').disabled=false;el('diagCancel').disabled=true;}}
  });
