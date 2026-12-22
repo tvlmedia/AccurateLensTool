@@ -13,7 +13,7 @@ function init({getLens,getConfiguration,getTexture}){
   try{
    if(view==='irradiance'||view==='image'){
     const mode=last.exposure;
-    const center=last.throughput[Math.floor(last.height/2)*last.width+Math.floor(last.width/2)];
+    const center=C.centerReference(last.throughput,last.width,last.height);
     gain=C.exposureGain(mode,values,center);
    }else if(view==='convergence'){const max=values.reduce((a,b)=>Math.max(a,b),0);gain=max>0?1/max:1;}
   }catch(error){message(error.message);return;}

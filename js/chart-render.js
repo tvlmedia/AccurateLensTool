@@ -9,7 +9,13 @@ function bilinear(texture,u,v,background=0){
 }
 function lensDirection(engine,S,origin,u,v){
  const C=root.AccurateLensRenderCore,k=S.N-1,rad=S.semiDia?.[k]||S.ap[k]?.r||Math.abs(S.par?.epd||1),sag=engine.sag(S,k,rad,0);
- const R=1.1*(rad+Math.abs(Number.isFinite(sag)?sag:0)),delta=[-origin[0],-origin[1],S.zpos[k]-origin[2]],D=Math.hypot(...delta);
+ // Guide towards the exit pupil, not a sphere around the last lens. A fast,
+ // nearby rear element can enclose the sensor in that sphere and previously
+ // disabled importance sampling entirely. The hemisphere component retains
+ // full support even when the paraxial pupil is an imperfect guide.
+ const pupilZ=S.zpos[k]+S.par?.exp,pupilRadius=Math.abs(S.par?.xpd||0)/2;
+ const usePupil=Number.isFinite(pupilZ)&&pupilRadius>0&&pupilZ<origin[2];
+ const R=usePupil?1.15*pupilRadius:1.1*(rad+Math.abs(Number.isFinite(sag)?sag:0)),delta=[-origin[0],-origin[1],(usePupil?pupilZ:S.zpos[k])-origin[2]],D=Math.hypot(...delta);
  if(!(D>R&&R>0))return C.hemisphere(u,v);
  const axis=delta.map(a=>a/D),cosMax=Math.sqrt(1-(R/D)**2),mix=.9,solid=2*Math.PI*(1-cosMax);
  let dir;

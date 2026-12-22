@@ -313,8 +313,8 @@ No, R, d, nd, vd
       <h3>Render settings · preparation</h3>
       <div class="tools">
         <label>Resolution preset <select class="btn" id="simResolution"><option value="draft">Draft · 480 px wide</option><option value="preview">Preview · 960 px wide</option><option value="high">High · 1920 px wide</option><option value="ultra">Ultra · 3840 px wide</option><option value="reference">Reference · 6000 px wide</option><option value="custom">Custom</option></select></label>
-        <label>Ray samples <select class="btn" id="simSamplesPreset"><option>16</option><option>64</option><option>256</option><option>1024</option><option>4096</option><option value="custom">Custom</option></select></label>
-        <label>Samples per pixel <input id="simSamples" type="number" min="1" max="65536" step="1" value="16"></label>
+        <label>Ray samples <select class="btn" id="simSamplesPreset"><option>16</option><option>64</option><option selected>256</option><option>1024</option><option>4096</option><option value="custom">Custom</option></select></label>
+        <label>Samples per pixel <input id="simSamples" type="number" min="1" max="65536" step="1" value="256"></label>
         <label>Spectral quality <select class="btn" id="simSpectral"><option value="monochromatic">Monochromatic — 1</option><option value="rgb">RGB Preview — 3</option><option value="spectral">Spectral — 9</option><option value="high">High Quality Spectral — 21</option></select></label>
         <label>Exposure <select class="btn" id="simExposure"><option value="physical">Physical exposure (relative units)</option><option value="center" selected>Center-normalized exposure</option><option value="auto">Global auto exposure</option></select></label>
         <label>Sampling seed <input id="simSeed" type="number" min="0" max="4294967295" value="1" step="1"></label>
@@ -323,11 +323,12 @@ No, R, d, nd, vd
       <h3>Focus &amp; aperture</h3>
       <p id="simOptics"></p>
       <div class="tools">
-        <label>Focus position <select class="btn" id="simFocus"><option value="current">Current prescription plane</option><option value="paraxial">Paraxial focus at chart distance</option><option value="manual">Manual sensor offset</option><option value="best">Best on-axis geometric focus (sampled)</option></select></label>
+        <label>Focus position <select class="btn" id="simFocus"><option value="current">Current prescription plane</option><option value="paraxial">Paraxial focus at chart distance</option><option value="manual">Manual sensor offset</option><option value="best" selected>Best on-axis geometric focus (sampled)</option></select></label>
         <label>Sensor offset (mm) <input id="simFocusOffset" type="number" value="0" step="0.01"></label>
         <label>Lens f-number <input id="simAperture" type="number" min="0.01" value="2" step="0.1"></label><button class="btn" id="simApertureApply" type="button">Apply aperture to lens</button>
       </div>
       <p class="muted small">Positive offset moves the sensor in +Z from the prescribed image plane. Best focus searches the virtual sensor position, minimizing sampled on-axis polychromatic geometric RMS spot size. It is not diffraction-aware or an internal lens-group focus mechanism. Aperture Apply changes the existing lens specification and recalculates analyses; it does not apply image blur. No internal focusing motion is assumed.</p>
+      <p class="muted small">Best focus is selected automatically for the chart distance. Choose Manual sensor offset to keep your own focus setting. Use 1024 or more samples per pixel when inspecting fine detail; 16 samples is a noisy draft.</p>
       <div class="tools"><label>Focus sweep range (mm) <input id="simFocusRange" type="number" min="0.001" value="2" step="0.1"></label><button class="btn" id="simSweep" type="button">Measure focus sweep</button><button class="btn" id="simSweepCancel" type="button" disabled>Cancel focus sweep</button></div><pre id="simSweepResults" style="max-height:160px;overflow:auto" aria-label="Focus sweep measurements"></pre>
       <p id="simMessage" role="status"></p>
       <section id="diagnosticOutput">
@@ -482,13 +483,13 @@ No, R, d, nd, vd
 <script src="js/tasks.js?v=20261216-physical13"></script>
 <script src="js/sensor.js?v=20261216-physical13"></script>
 <script src="js/image-geometry.js?v=20261216-physical13"></script>
-<script src="js/render-core.js?v=20261216-physical13"></script>
-<script src="js/render-pool.js?v=20261216-physical13"></script>
+<script src="js/render-core.js?v=20261222-imagefix"></script>
+<script src="js/render-pool.js?v=20261222-imagefix"></script>
 <script src="js/spectral.js?v=20261216-physical13"></script>
 <script src="js/image-viewer.js?v=20261216-physical13"></script>
-<script src="js/diagnostic-output.js?v=20261216-physical13"></script>
-<script src="js/focus-search.js?v=20261216-physical13"></script>
-<script src="js/image-simulation.js?v=20261216-physical13"></script>
+<script src="js/diagnostic-output.js?v=20261222-imagefix"></script>
+<script src="js/focus-search.js?v=20261222-imagefix"></script>
+<script src="js/image-simulation.js?v=20261222-imagefix"></script>
 <script src="js/apertures.js?v=20261216-physical13"></script>
 <script src="js/aperture-ui.js?v=20261216-physical13"></script>
 <script src="js/bokeh-core.js?v=20261216-physical13"></script>

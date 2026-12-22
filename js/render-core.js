@@ -28,6 +28,17 @@ function exposureGain(mode,values,centerReference){
  let sum=0;for(const value of values){if(!Number.isFinite(value)||value<0)throw Error('Invalid image value');sum+=value;}
  return sum>0?.18/(sum/values.length):1;
 }
+// Uniform-source throughput, averaged near the optical axis. One noisy pixel
+// must not set the brightness of an entire image or change gain on every pass.
+function centerReference(values,width,height){
+ if(values.length!==width*height)throw Error('Invalid throughput raster');
+ const radius=Math.min(15,Math.max(1,Math.floor(Math.min(width,height)*.025))),cx=Math.floor(width/2),cy=Math.floor(height/2);
+ let sum=0,count=0;
+ for(let y=Math.max(0,cy-radius);y<=Math.min(height-1,cy+radius);y++)for(let x=Math.max(0,cx-radius);x<=Math.min(width-1,cx+radius);x++){
+  const v=values[y*width+x];if(!Number.isFinite(v)||v<0)throw Error('Invalid throughput value');sum+=v;count++;
+ }
+ return sum/count;
+}
 function tiles(width,height,size=16){if(!Number.isInteger(size)||size<1)throw Error('Invalid tile size');const result=[];for(let y=0;y<height;y+=size)for(let x=0;x<width;x+=size)result.push({x,y,width:Math.min(size,width-x),height:Math.min(size,height-y)});return result;}
 // Diagnostic only: a unit-radiance infinite plane behind the lens, monochromatic.
 // This measures geometric throughput, not the imported chart or a colour image.
@@ -48,6 +59,6 @@ function diagnosticTile(engine,S,job){
  }
  return {tile,data,squares,acceptance,attempted,accepted,sampleCount};
 }
-const api={resolutions,settings,sample,hemisphere,contribution,mean,exposureGain,tiles,diagnosticTile};
+const api={resolutions,settings,sample,hemisphere,contribution,mean,exposureGain,centerReference,tiles,diagnosticTile};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.AccurateLensRenderCore=api;
 })(typeof self!=='undefined'?self:globalThis);
