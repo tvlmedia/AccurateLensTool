@@ -2,14 +2,21 @@
 
 The Flare Simulator tab extends the existing Spectral & Flare DNA workbench. It uses the same native prescription tracer and spectral energy accounting; the preview does not draw decorative ghost sprites or boost individual paths.
 
-## Start an experiment
+## Quick start
 
-1. Load a lens in the editor and click **Use current lens**, or load the independent **Original Helios copy**. This creates a working copy. Native automatic apertures can be frozen using the existing checkbox; their dimensions are estimates, not measured mechanics.
-2. Set the sensor width/height, or click **Use selected camera sensor**. Using the current lens also copies the selected camera sensor when available. Sample lens buttons preserve the experiment's sensor until you change it.
-3. Drag the light on the direction pad. Its coordinates are incoming ray directions, not a predicted source position on the image. Arrow keys move 1°, Shift+arrows move 5°, and Home centers the light. The range selector changes the pad's angular span. Lights can illuminate the lens from outside the camera field of view.
-4. Choose a distant source with angular radius, or a finite-distance source with a disk emitter. Source power is relative. A distant source uses total incident power through an axial reference disk; a finite source uses radiant intensity and solid-angle weighting. These conventions are different: identical numeric power does not mean identical irradiance at the lens.
-5. Choose equal-energy illumination, an ideal blackbody temperature, or a sourced spectrum through the advanced JSON editor. The wavelength selector offers 1, 3, 7 or 21 visible samples, as well as an advanced custom grid. Coating tables and material models must cover that grid.
-6. Click **Trace light source**. The calculated workload is displayed automatically. **Auto trace after changes** debounces edits and runs after releasing the light. Runs are serialized, use the configured work/time caps, and can be cancelled. Increasing the ray count costs time; increasing map resolution alone does not increase ray sampling.
+1. Load a lens in the editor and select your camera sensor there.
+2. Open **Flare Simulator**. Optionally drag the yellow light to change its direction.
+3. Click **Render**. The simulator picks up the current editor lens automatically and fits the preview brightness. Click **Save image** to export the visible result.
+
+The recommended defaults are 8,192 rays per wavelength, seven visible wavelengths (400–700 nm), a 128 × 128 sensor map, a distant point source at 12° / 3°, spectral color and Reinhard highlights. These are practical preview settings, not physical calibration. The current lens's stop is preserved. Native automatic apertures are frozen as estimated dimensions. Map bounds match the selected sensor so its available map resolution is used fully. Display gain changes preserve raw power and path ratios.
+
+The current editor lens is refreshed when it changes. The selected camera sensor is followed automatically until you explicitly set custom sensor dimensions or apply advanced JSON. Selecting a built-in lens example or importing a profile in Advanced uses that explicit source instead.
+
+**Advanced settings & optical analysis** is closed by default. It contains source examples, ray and wavelength settings, coatings, physical emitter controls, numerical diagnostics, independent sampling checks, sweeps and raw exports. You do not need to review a workload or select a source before the normal Render flow. A local background photo has its own optional disclosure beneath the render controls.
+
+## Advanced experiments
+
+The detailed controls remain available. Change the wavelength grid, source geometry/power, illuminant, sensor, aperture or sampling, then render. Coating/material tables must cover the selected wavelengths. A distant source uses total incident power through an axial reference disk; a finite source uses radiant intensity and solid-angle weighting. Equal numeric power across those conventions does not imply equal irradiance at the lens. Default RGB sensitivities and coating presets are illustrative unless replaced by measured data with provenance.
 
 The preview can show the primary source, all ghosts, their linear sum, or one selected reflection path. It uses the per-wavelength sensor maps, source spectrum and configured detector sensitivities. The default RGB detector is illustrative; it is not the measured spectral response of a camera. The ray inspector shows actual stored traced coordinates, not reconstructed decorative paths.
 

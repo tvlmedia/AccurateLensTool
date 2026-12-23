@@ -1,6 +1,6 @@
 {
   "feature": "Flare Simulator",
-  "build": "20261223-flare-simulator",
+  "build": "20261223-flare-simple",
   "focusedChecks": {
     "scripts/spectral-flare/check-simulator.cjs": "passed",
     "scripts/spectral-flare/check-foundation.cjs": "passed: 7 groups",
@@ -18,6 +18,8 @@
     "pageErrors": [],
     "failedResponses": [],
     "checks": [
+      "One-click render from current editor lens and camera without loading a separate optical source",
+      "Recommended defaults and closed advanced panel",
       "Spectral sensor projection and global display exposure preserve profile identity",
       "Light source movement by keyboard and pointer",
       "Debounced auto trace",
@@ -45,5 +47,27 @@
   "fullRepositoryTestSuiteRun": false,
   "physicalLensCalibrationEstablished": false,
   "measuredCameraColorEstablished": false,
-  "scope": "Supported refracting geometry and configured reflection paths. No new scatter, barrel-reflection, cover-glass geometry, diffraction or coherent thin-film model."
+  "scope": "Supported refracting geometry and configured reflection paths. No new scatter, barrel-reflection, cover-glass geometry, diffraction or coherent thin-film model.",
+  "recommendedDefaults": {
+    "raysPerWavelength": 8192,
+    "wavelengthsNm": [
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700
+    ],
+    "sensorMap": [
+      128,
+      128
+    ],
+    "sourceAngleDeg": [
+      12,
+      3
+    ],
+    "automaticPreviewExposure": true,
+    "advancedControlsOpen": false
+  }
 }

@@ -64,7 +64,7 @@ Output defaults to the sensor aspect ratio (ALEXA Mini: 960×617 for a 960 px wi
 
 ## Flare Simulator
 
-The **Flare Simulator** tab now provides a draggable light direction pad, finite/distant emitters, source power and blackbody temperature, 1–21 wavelength presets, sensor selection, spectral-color sensor previews, linear-light photo backplates, PNG/raw exports and independent sampling checks. It traces the existing physical reflection paths; display changes preserve raw power. Sweeps restore each frame's actual configuration, and cancellation also covers spectral image renders and sampling checks. See [usage, numerical checks and model limits](docs/FLARE-SIMULATOR.md). Run `npm run test:flare-simulator` for focused checks.
+The **Flare Simulator** opens with recommended settings and a single **Render** button using the current editor lens and camera. Technical controls are collapsed under **Advanced settings & optical analysis**. It provides a draggable light direction pad, finite/distant emitters, source power and blackbody temperature, 1–21 wavelength presets, sensor selection, spectral-color sensor previews, linear-light photo backplates, PNG/raw exports and independent sampling checks. It traces the existing physical reflection paths; display changes preserve raw power. Sweeps restore each frame's actual configuration, and cancellation also covers spectral image renders and sampling checks. See [usage, numerical checks and model limits](docs/FLARE-SIMULATOR.md). Run `npm run test:flare-simulator` for focused checks.
 
 ## Physical Bokeh Test Bench
 
