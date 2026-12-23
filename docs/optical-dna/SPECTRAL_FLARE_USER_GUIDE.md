@@ -1,11 +1,13 @@
 # Spectral and Flare workspace guide
 
+The tab is now named **Flare Simulator**. See the [interactive simulator guide](../FLARE-SIMULATOR.md) for the new light controls, color preview, photo backplate and independent sampling study. The underlying spectral model described here is retained.
+
 Build **20261216-spectral11** · API **spectral-flare/1.0.0** · 16 December 2026.
 
 1. Open Spectral & Flare DNA. Use the current prescription or load an independent original Helios/Phase5 copy. The workspace source/sensor define the experiment. Freeze native auto apertures only with the explicit checkbox; these remain estimated dimensions.
 2. Select wavelengths, source X/Y direction, physical stop and sampling. The advanced editor supports custom quadrature/SPD, finite/extended sources, detector tables/manual WB, explicit material assumptions, sensor reflectivity with provenance, selected pairs, bounds/seed/time/workers and explicit baffles. Apply that configuration. Presets cover400–700nm; out-of-domain data throw.
 3. Assign synthetic presets only to external air/glass interfaces, or edit individual surface records with provenance and optional locks. Cemented interfaces need an explicit compatible model.
-4. Review the current workload, then evaluate. Inspect primary acceptance/loss factors, absolute ghost energy, omitted/unresolved ledger entries and each energy/spatial quality label. Ranking does not certify unqualified values.
+4. Click Trace light source to display the workload and evaluate, or inspect the workload separately first. Inspect primary acceptance/loss factors, absolute ghost energy, omitted/unresolved ledger entries and each energy/spatial quality label. Ranking does not certify unqualified values.
 5. Isolate a pair to inspect actual traced forward/reverse paths, reflecting encounters, weights and sensor intersections over native surface cross sections. Missing recorded examples are not proof that a path is absent.
 6. Choose aggregate, primary, selected path or linear addition. Exposure changes only cached display. Raw power/maps stay unnormalized. Spectral checker/uniform chart rendering traces each wavelength through native backward LLE, with absorption/coatings and existing cosine/PDF integration. Source/ghost compositing converts cell power into irradiance; chart/source are independent light contributions.
 7. Review a sweep separately before running: horizontal/vertical/diagonal, physical aperture, per-wave spectrum, source distance or explicit sensor on/off. At most two workers evaluate separate frames. Scrub/play actual evaluated frames; no path interpolation. Cancel preserves partial work/quality.

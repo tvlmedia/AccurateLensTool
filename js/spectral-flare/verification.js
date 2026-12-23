@@ -1,0 +1,11 @@
+'use strict';
+// A second independent sample sequence, not a physical calibration or error bound.
+const C=require('./configuration'),Measure=require('./measure');
+function difference(a,b){return Number.isFinite(a)&&Number.isFinite(b)?{baseline:a,verification:b,absolute:b-a,relative:a!==0?(b-a)/a:null}:null;}
+function spatial(a,b){const x=a?.directMoments,y=b?.directMoments;return {centroidShiftMm:x&&y?Math.hypot(...x.centroidMm.map((v,i)=>v-y.centroidMm[i])):null,diameter:difference(x?.equivalentMomentDiameterMm,y?.equivalentMomentDiameterMm)};}
+async function verify(lens,baseline,options={}){
+ const original=baseline.configuration,c=C.create({...C.input(original),sampling:{...original.sampling,seed:(original.sampling.seed+2654435761)>>>0,rays:Math.min(65536,original.sampling.rays*2)}});
+ const candidate=await Measure.evaluate(lens,c,{...options,noCache:true});
+ return {version:'flare-sampling-study/1.0.0',baselineProfileHash:baseline.profileHash,verificationProfileHash:candidate.profileHash,prescriptionHash:baseline.prescriptionHash,baselineConfigurationHash:original.configurationHash,verificationConfigurationHash:c.configurationHash,baselineSampling:original.sampling,verificationSampling:c.sampling,completionStatus:baseline.completionStatus==='complete'&&candidate.completionStatus==='complete'?'complete':'partial',transmission:difference(baseline.spectralDNA.integratedTransmission,candidate.spectralDNA.integratedTransmission),ghostPower:difference(baseline.flareDNA.ghostSensorPower,candidate.flareDNA.ghostSensorPower),ghostToPrimary:difference(baseline.flareDNA.ghostToPrimary,candidate.flareDNA.ghostToPrimary),spatial:spatial(baseline.ghost.sensor,candidate.ghost.sensor),paths:baseline.paths.map(p=>{const q=candidate.paths.find(q=>q.key===p.key);return {key:p.key,power:difference(p.sensorPower,q?.sensorPower),spatial:spatial(p.response.sensor,q?.response.sensor),baselineQuality:p.quality,verificationQuality:q?.quality||null};}),verificationWork:candidate.work,verificationRuntimeMs:candidate.runtimeMs,interpretation:'Independent seed and up to twice the rays. Differences describe numerical sensitivity, not a confidence interval. Agreement does not validate missing physics, measured coatings or camera calibration. Zero detected power does not establish absence.'};
+}
+module.exports={verify,difference};

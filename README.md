@@ -54,13 +54,17 @@ The initial default is paraxial focus at the chart distance and centre-normalize
 
 Supported backward geometry is currently centred, purely refracting systems, including engine-supported aspheres. Unsupported reflective, diffractive, tilted/decentred and general freeform systems fail explicitly. Rendering is monochrome: source sRGB is converted to linear luminance and stored at 16-bit precision. That is a documented source-radiance approximation, not spectral reconstruction. Source alpha is composited over black. Upright display is a 180° presentation rotation of the physically inverted sensor image.
 
-No blanket physical-accuracy claim is made. Spectral colour images, full wave-optics images, four diagnostic maps, flare, ghosts, stray light and arbitrary aperture blades remain unavailable. Existing independent PSF/MTF analyses remain available. Full-chart output is computationally and memory intensive; it has not been stress-tested at the maximum resolution.
+No blanket physical-accuracy claim is made. Within this geometric monochrome renderer, spectral colour images, full wave-optics images, four diagnostic maps, flare, ghosts, stray light and arbitrary aperture blades remain unavailable. The separate Flare Simulator provides spectral reflection experiments as described below. Existing independent PSF/MTF analyses remain available. Full-chart output is computationally and memory intensive; it has not been stress-tested at the maximum resolution.
 
 Run all automated checks with `npm test`; run the actual-browser worker checks at `/scripts/render-worker-smoke.html`. The validation inventory distinguishes passed, partial and pending checks in [docs/OPTICAL-VALIDATION.json](docs/OPTICAL-VALIDATION.json). There is no bundling/build step; this is a static application.
 
 ## Physical image geometry and viewer
 
 Output defaults to the sensor aspect ratio (ALEXA Mini: 960×617 for a 960 px width). Disable matching to choose letterbox, a centred sensor crop, or explicit non-square pixel sampling. The viewer supports Fit, cursor zoom, drag-pan, fullscreen, A/B, registered split comparisons, linked navigation and pixel inspection. PNG exports the full original raster with physical pixel metadata, independently of zoom or pan. See [viewer decisions, tests and limitations](docs/IMAGE-VIEWER.md).
+
+## Flare Simulator
+
+The **Flare Simulator** tab now provides a draggable light direction pad, finite/distant emitters, source power and blackbody temperature, 1–21 wavelength presets, sensor selection, spectral-color sensor previews, linear-light photo backplates, PNG/raw exports and independent sampling checks. It traces the existing physical reflection paths; display changes preserve raw power. Sweeps restore each frame's actual configuration, and cancellation also covers spectral image renders and sampling checks. See [usage, numerical checks and model limits](docs/FLARE-SIMULATOR.md). Run `npm run test:flare-simulator` for focused checks.
 
 ## Physical Bokeh Test Bench
 

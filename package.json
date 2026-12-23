@@ -6,6 +6,8 @@
   "scripts": {
     "test:stock-optics": "python3 scripts/stock-optics/check-thorlabs-parser.py && node scripts/stock-optics/check.cjs && node scripts/stock-optics/check-thorlabs.cjs",
     "test": "node scripts/check-all.cjs",
-    "start": "python3 -m http.server 8000"
+    "start": "python3 -m http.server 8000",
+    "test:flare-simulator": "node scripts/spectral-flare/check-simulator.cjs",
+    "test:flare-browser": "node scripts/spectral-flare/simulator-browser.cjs"
   }
 }

@@ -1,0 +1,49 @@
+{
+  "feature": "Flare Simulator",
+  "build": "20261223-flare-simulator",
+  "focusedChecks": {
+    "scripts/spectral-flare/check-simulator.cjs": "passed",
+    "scripts/spectral-flare/check-foundation.cjs": "passed: 7 groups",
+    "scripts/spectral-flare/check-paths.cjs": "passed: 7 groups",
+    "scripts/spectral-flare/check-analysis.cjs": "passed: 9 groups",
+    "scripts/spectral-flare/check-quality.cjs": "passed: 7 groups",
+    "scripts/spectral-flare/check-browser.cjs": "passed: saved browser/Node spectral maps and image parity within 1e-10",
+    "scripts/check.cjs": "passed: JavaScript syntax, dependencies and 5 bundled sample checks",
+    "git diff --check": "passed"
+  },
+  "actualBrowser": {
+    "script": "scripts/spectral-flare/simulator-browser.cjs",
+    "browser": "Chrome 159.0.8154.113",
+    "status": "passed",
+    "pageErrors": [],
+    "failedResponses": [],
+    "checks": [
+      "Spectral sensor projection and global display exposure preserve profile identity",
+      "Light source movement by keyboard and pointer",
+      "Debounced auto trace",
+      "Finite disk emitter, relative source power and blackbody temperature",
+      "Dense 21-wavelength configuration and workload planning",
+      "Local photo backplate and comparison",
+      "Sweep selection restores matching frame configuration",
+      "Independent sampling study through worker",
+      "Cancellation followed by successful new render",
+      "Mobile viewport without horizontal overflow"
+    ]
+  },
+  "newNumericalChecks": [
+    "Controlled two-wavelength detector channel integration",
+    "Physical +y-up display orientation",
+    "Conservation when sensor boundaries intersect numerical cells",
+    "No renormalization of incomplete wavelength sequences",
+    "Primary plus ghost view is an unscaled linear sum",
+    "Analytical bare n=1.5 plate double-reflection power",
+    "Independent seed and doubled sampling without modifying baseline",
+    "Mutation locks and cancellation during verification and spectral image rendering",
+    "Invalid frame selection preserves current profile",
+    "Configuration changes invalidate sweep frames"
+  ],
+  "fullRepositoryTestSuiteRun": false,
+  "physicalLensCalibrationEstablished": false,
+  "measuredCameraColorEstablished": false,
+  "scope": "Supported refracting geometry and configured reflection paths. No new scatter, barrel-reflection, cover-glass geometry, diffraction or coherent thin-film model."
+}
