@@ -1,0 +1,10 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');process.chdir(require('node:path').join(__dirname,'..'));
+const session=require('../js/lens-session.js'),c={};c.window=c;vm.createContext(c);for(const file of ['data/glass.js','data/sample.js','data/helios44.js','js/engine.js'])vm.runInContext(fs.readFileSync(file,'utf8'),c);
+const sample=c.LL_SAMPLES.find(s=>s.file==='Helios-44_59mm_F2.zmx');assert(sample);assert.equal(sample.text,fs.readFileSync('data/helios44-original.zmx','utf8'));
+const lens=c.LLE.parseLens(sample.text,sample.file);assert.equal(c.LLE.buildSystem(lens).errors.length,0);assert(Math.abs(c.LLE.buildSystem(lens).par.efl-58.6002269859)<1e-8);
+const values=new Map(),storage={getItem:k=>values.get(k)||null,setItem:(k,v)=>values.set(k,v),removeItem:k=>values.delete(k)};
+assert.equal(session.load(c.LLE,c.LL_SAMPLES,storage),null);assert(session.save({lens,file:sample.file,sampleFile:sample.file,zoom:0},storage));let restored=session.load(c.LLE,c.LL_SAMPLES,storage);assert.equal(JSON.stringify(restored.lens),JSON.stringify(lens));assert.equal(restored.sample.file,sample.file);
+lens.pupil={type:'FNO',value:4};lens.surfaces[1].t+=.1;session.save({lens,file:'edited-helios.zmx',zoom:0},storage);restored=session.load(c.LLE,c.LL_SAMPLES,storage);assert.equal(restored.file,'edited-helios.zmx');assert.equal(JSON.stringify(restored.lens),JSON.stringify(lens));assert.equal(restored.sample,null);
+storage.setItem(session.key,'{broken');assert.equal(session.load(c.LLE,[],storage),null);assert.equal(storage.getItem(session.key),null);
+assert.equal(session.save({lens},{setItem:()=>{throw Error('Storage disabled');}}),false);assert.equal(session.load(c.LLE,[],{getItem:()=>{throw Error('Storage disabled');}}),null);
+console.log('Original Helios research prescription, model glasses, EFL, full edited-lens restoration, filename/sample identity and corrupt/unavailable storage fallback OK.');
