@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+process.chdir(require('node:path').join(__dirname,'..'));
+const label=require('../js/render-label.js'),c={};c.window=c;vm.createContext(c);
+for(const f of ['data/glass.js','data/sample.js','js/engine.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);
+const lens=c.LLE.parseSeq(c.LL_SAMPLES[0].text),sensor={name:'IMAX',width:70.41,height:52.63};
+const explicit={...lens,title:'Super Speed 50mm T1.3'};
+assert.equal(label.describe(c.LLE,explicit,sensor).lens,explicit.title);
+assert(label.describe(c.LLE,explicit,sensor,0,{apertureChanged:true}).lens.includes('f/'));
+const unnamed={...lens,title:'',fileName:'Test lens.zmx'};const before=JSON.stringify(unnamed);
+const result=label.describe(c.LLE,unnamed,sensor);assert(result.lens.startsWith('Test lens · 35.09mm · f/3.51'));assert(!result.lens.includes('T3.51'));assert.equal(result.sensor,'IMAX · 70.41 × 52.63 mm');assert.equal(JSON.stringify(unnamed),before);
+const imported=c.LLE.parseZmx('VERS 190513\nMODE SEQ\nNAME Super Speed 50mm T1.3\nUNIT MM\nENPD 10\nSURF 0\n DISZ INFINITY\nSURF 1\n CURV 0.02\n DISZ 5\n GLAS N-BK7\n DIAM 10\n STOP\nSURF 2\n CURV -0.02\n DISZ 50\n DIAM 10\nSURF 3\n CURV 0\n DISZ 0');assert.equal(imported.title,'Super Speed 50mm T1.3');assert.equal(label.describe(c.LLE,imported,sensor).lens,imported.title);
+console.log('Imported ZMX title/T-stop, physical sensor dimensions, computed focal length/f-number, aperture override and immutable prescription OK.');
