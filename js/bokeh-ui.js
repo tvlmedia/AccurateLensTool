@@ -1,7 +1,7 @@
 (function(root){
 'use strict';
 function init({engine:E,getLens,getSensor,getZoom}){
- const el=id=>document.getElementById(id),B=root.AccurateLensBokehCore,Scenes=root.AccurateLensBokehScenes,G=root.AccurateLensGeometry,num=id=>Number(el(id).value);
+ const el=id=>document.getElementById(id),B=root.AccurateLensBokehCore,Scenes=root.AccurateLensBokehScenes,G=root.AccurateLensGeometry,Q=root.AccurateLensBokehQuality,num=id=>Number(el(id).value);
  let active=null,last=null,A=null,generation=0,sceneKey=null,metrics=null;
  const mount=el('bkViewerMount'),copy=el('imageViewer').cloneNode(true);for(const node of [copy,...copy.querySelectorAll('[id]')])if(node.id){node.dataset.viewerId=node.id;node.id='bkV'+node.id;}
  mount.append(copy);const ve=id=>mount.querySelector('[data-viewer-id="'+id+'"]'),output=ve('diagCanvas'),reference=ve('simSource');reference.width=reference.height=1;
@@ -12,10 +12,25 @@ function init({engine:E,getLens,getSensor,getZoom}){
  ve('viewerCompare').value='render';ve('viewerCompare').dispatchEvent(new Event('change'));
  function message(t){el('bkStatus').textContent=t;}
  function scene(){const p={scene:el('bkScene').value,seed:num('bkSeed')};for(const [key,id]of Object.entries({cols:'Cols',rows:'Rows',border:'Border',spacingX:'SpacingX',spacingY:'SpacingY',distance:'Distance',diameter:'Diameter',intensity:'Intensity',near:'Near',far:'Far',depthStep:'DepthStep',frontX:'FrontX',backX:'BackX',frontY:'FrontY',backY:'BackY',frontIntensity:'FrontIntensity',backIntensity:'BackIntensity',pointX:'PointX',pointY:'PointY'}))p[key]=num('bk'+id);return p;}
- function configuration(){const sensor=getSensor();if(!sensor)throw Error('Valid shared sensor required');const width=num('bkWidth'),height=num('bkHeight')||Math.round(width*sensor.height/sensor.width),s=scene();let c={width,height,samples:num('bkSamples'),workers:num('bkWorkers'),seed:num('bkSeed'),focusDistance:num('bkFocusDistance'),focusMode:el('bkFocusMode').value,sensorOffset:num('bkSensorOffset'),fNumber:num('bkFNumber')||null,wavelength:num('bkWavelength'),transmission:el('bkTransmission').value,absorb:el('bkAbsorb').checked,sensor:B.clone(sensor),sources:Scenes.sources(s),selected:num('bkSelected'),zoom:getZoom()||0,scene:s};
+ function configuration(){const sensor=getSensor();if(!sensor)throw Error('Valid shared sensor required');const {width,height}=Q.raster(num('bkWidth'),num('bkHeight'),sensor),s=scene();let c={width,height,samples:num('bkSamples'),workers:num('bkWorkers'),seed:num('bkSeed'),focusDistance:num('bkFocusDistance'),focusMode:el('bkFocusMode').value,sensorOffset:num('bkSensorOffset'),fNumber:num('bkFNumber')||null,wavelength:num('bkWavelength'),transmission:el('bkTransmission').value,absorb:el('bkAbsorb').checked,sensor:B.clone(sensor),sources:Scenes.sources(s),selected:num('bkSelected'),zoom:getZoom()||0,scene:s,renderQuality:{resolution:el('bkResolution').value,detail:el('bkQuality').value}};
   if(A){if(el('bkLockScene').checked){c.sources=B.clone(A.configuration.sources);c.scene=B.clone(A.configuration.scene);}if(el('bkLockSeed').checked)c.seed=A.configuration.seed;if(el('bkLockCamera').checked)for(const k of ['focusDistance','focusMode','sensorOffset'])c[k]=A.configuration[k];}
   if(!Number.isInteger(c.selected)||c.selected<0||c.selected>=c.sources.length)throw Error('Selected source index outside scene');return B.validate(c);
  }
+ function renderSettings(applyQuality=false){
+  try{
+   const sensor=getSensor();if(!sensor)return;
+   const raster=Q.raster(num('bkWidth'),num('bkHeight'),sensor);
+   for(const option of el('bkResolution').options){if(!Q.resolutions[option.value])continue;let supported=false;try{supported=Q.raster(Q.resolutions[option.value],0,sensor).supported;}catch{}option.disabled=!supported;}
+   if(applyQuality&&el('bkQuality').value!=='custom')el('bkSamples').value=Q.samples(el('bkQuality').value,raster.width,raster.height);
+   const count=A&&el('bkLockScene').checked?A.configuration.sources.length:Scenes.sources(scene()).length,samples=num('bkSamples');
+   el('bkRenderPlan').textContent=`${raster.width.toLocaleString()} × ${raster.height.toLocaleString()} px · ${sensor.name||'Custom sensor'} · ${samples.toLocaleString()} rays / source · ${count.toLocaleString()} light sources · ${(count*samples).toLocaleString()} total ray attempts.${raster.supported?'':' This resolution exceeds the render memory budget; choose a lower resolution.'}${samples<Q.samples('balanced',raster.width,raster.height)?' Low ray density: choose Balanced or Smooth for cleaner circles.':''}`;
+  }catch(error){el('bkRenderPlan').textContent=error.message;}
+ }
+ el('bkResolution').addEventListener('change',()=>{const width=Q.resolutions[el('bkResolution').value];if(width){el('bkWidth').value=width;el('bkHeight').value=0;}renderSettings(true);});
+ el('bkQuality').addEventListener('change',()=>renderSettings(true));
+ for(const id of ['bkWidth','bkHeight'])el(id).addEventListener('input',()=>{el('bkResolution').value='custom';renderSettings(true);});
+ el('bkSamples').addEventListener('input',()=>{el('bkQuality').value='custom';renderSettings();});
+ for(const type of ['input','change'])el('pane-bokeh').addEventListener(type,()=>renderSettings());
  function gainFor(v){if(A&&el('bkLockExposure').checked)return A.gain;const gain=num('bkGain');if(!(gain>0&&Number.isFinite(gain)))throw Error('Positive display gain required');return gain*(el('bkExposure').value==='auto'?root.AccurateLensRenderCore.exposureGain('auto',v):1);}
  function image(values,width,height,gain,upright){const context=output.getContext('2d'),im=context.createImageData(width,height);for(let i=0;i<values.length;i++){const linear=Math.max(0,values[upright?values.length-1-i:i]*gain),encoded=linear<=.0031308?linear*12.92:1.055*linear**(1/2.4)-.055,b=Math.round(Math.min(1,encoded)*255);im.data[4*i]=im.data[4*i+1]=im.data[4*i+2]=b;im.data[4*i+3]=255;}return im;}
  function draw(){if(!last)return;try{
@@ -50,7 +65,7 @@ function init({engine:E,getLens,getSensor,getZoom}){
  function magnification(){const c=configuration(),P=B.prepare(E,getLens(),c),lens=B.clone(P.lens);lens.surfaces[0].t=num('bkDistance')/P.unit;const S=E.buildSystem(lens);if(S.errors.length)throw Error(S.errors.join('; '));return Math.abs(S.par.mag);}
  el('bkFit').addEventListener('click',()=>{try{if(A&&el('bkLockScene').checked)throw Error('Unlock scene to A before changing geometry');const p=scene(),fit=Scenes.fit(getSensor(),magnification(),p);el('bkSpacingX').value=fit.spacingX;el('bkSpacingY').value=fit.spacingY;message('Physical spacing explicitly fitted to 90% of the sensor using paraxial magnification. Prescription unchanged; off-axis aberrations can alter framing.');}catch(error){message(error.message);}});
  el('bkPlace').addEventListener('click',()=>{try{const sensor=getSensor(),mag=magnification(),p=el('bkPosition').value,xy={center:[0,0],mid:[.5,0],horizontal:[1,0],vertical:[0,1],corner:[1,1]}[p];el('bkPointX').value=xy[0]*sensor.width/2/mag;el('bkPointY').value=xy[1]*sensor.height/2/mag;message('Single-source physical position explicitly set by paraxial projection.');}catch(error){message(error.message);}});
- function update(){const lens=getLens(),sensor=getSensor();el('bkLens').textContent=lens?`${lens.title||'Loaded lens'} · ${sensor?.name||'custom sensor'} ${sensor?.width} × ${sensor?.height} mm · physical geometry never refitted by sensor choice.`:'Load a lens';const key=JSON.stringify({lens,sensor});if(sceneKey&&sceneKey!==key){cancel('Lens/sensor changed; old preview is stale. Render again.');if(last){last.complete=false;el('bkCapture').disabled=true;ve('diagExport').disabled=true;}}sceneKey=key;}
+ function update(){const lens=getLens(),sensor=getSensor();el('bkLens').textContent=lens?`${lens.title||'Loaded lens'} · ${sensor?.name||'custom sensor'} ${sensor?.width} × ${sensor?.height} mm · physical geometry never refitted by sensor choice.`:'Load a lens';const key=JSON.stringify({lens,sensor});if(sceneKey&&sceneKey!==key){cancel('Lens/sensor changed; old preview is stale. Render again.');if(last){last.complete=false;el('bkCapture').disabled=true;ve('diagExport').disabled=true;}}sceneKey=key;renderSettings(true);}
  el('pane-bokeh').addEventListener('input',event=>{if(event.target.closest('#bkViewerMount')||['bkGain','bkExposure','bkOverlay','bkLockExposure'].includes(event.target.id))return;cancel('Settings changed; render again.');if(last){last.complete=false;ve('diagExport').disabled=true;el('bkCapture').disabled=true;}});
  el('pane-bokeh').addEventListener('change',event=>{if(event.target.closest('#bkViewerMount')||['bkGain','bkExposure','bkOverlay','bkLockExposure'].includes(event.target.id))return;cancel('Settings changed; render again.');if(last){last.complete=false;ve('diagExport').disabled=true;el('bkCapture').disabled=true;}});
  document.addEventListener('accuratelens-sensor-change',update);return {update};

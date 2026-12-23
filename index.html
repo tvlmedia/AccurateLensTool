@@ -390,12 +390,20 @@ No, R, d, nd, vd
         <label>F-number override (0 = loaded stop) <input id="bkFNumber" type="number" value="0" min="0" step="0.1"></label><label>Wavelength nm <input id="bkWavelength" type="number" value="587.5618" min="380" max="780" step="0.1"></label>
         <label>Transmission <select id="bkTransmission" class="btn"><option value="none">Ignore Fresnel losses explicitly</option><option value="bare">Bare interfaces · scalar Fresnel</option></select></label><label><input id="bkAbsorb" type="checkbox"> Known glass absorption (missing data stops render)</label>
       </div><p class="small">Uses shared sensor presets/custom dimensions and physical aperture definitions from Lens data. Focus changes the sensor plane in an immutable render copy; no internal lens group movement is invented. Auto openings are frozen from loaded fields before changing conjugates and reported as estimates.</p></fieldset>
-      <fieldset><legend>Render and comparison</legend><div class="tools">
-        <label>Width px <input id="bkWidth" type="number" value="480" min="16" max="6000"></label><label>Height px (0 = sensor aspect) <input id="bkHeight" type="number" value="0" min="0" max="6000"></label><label>Attempts per source <input id="bkSamples" type="number" value="4096" min="16" max="1048576"></label><label>Workers <input id="bkWorkers" type="number" value="2" min="1" max="8"></label><label>Seed <input id="bkSeed" type="number" value="42" min="0" max="4294967295"></label>
+      <fieldset><legend>Render quality</legend>
+      <div class="tools">
+        <label>Resolution preset <select id="bkResolution" class="btn"><option value="draft">Draft · 480 px wide</option><option value="preview" selected>Preview · 960 px wide</option><option value="high">High · 1920 px wide</option><option value="detail">Detail · 2560 px wide</option><option value="ultra">Ultra · 3840 px wide</option><option value="custom">Custom</option></select></label>
+        <label>Bokeh detail <select id="bkQuality" class="btn"><option value="draft">Draft · quick / grainy</option><option value="balanced" selected>Balanced · recommended</option><option value="smooth">Smooth · 4× more rays</option><option value="reference">Maximum · 16× more rays</option><option value="custom">Custom ray count</option></select></label>
         <label>Exposure <select id="bkExposure" class="btn"><option value="auto">Global auto · mean 0.18</option><option value="physical">Relative physical · fixed gain</option></select></label><label>Global gain <input id="bkGain" type="number" value="1" min="0.000000001" step="0.1"></label>
-        <button id="bkRun" class="btn primary">Render bokeh</button><button id="bkCancel" class="btn" disabled>Cancel</button><button id="bkCapture" class="btn" disabled>Store current as A</button><button id="bkConfigExport" class="btn" disabled>Export configuration JSON</button>
-      </div><div class="tools"><label><input id="bkLockExposure" type="checkbox" checked> Lock exposure to A</label><label><input id="bkLockScene" type="checkbox" checked> Lock scene to A</label><label><input id="bkLockSeed" type="checkbox" checked> Lock seed to A</label><label><input id="bkLockCamera" type="checkbox"> Lock focus/camera position to A</label></div>
-      <p class="small">A stores the complete prescription, source geometry, camera, sensor, sampling, wavelength, transmission, raw image and display gain. Locks apply when starting B and are reported. Exposure is global; sources are never normalized individually.</p></fieldset>
+      </div>
+      <p id="bkRenderPlan" class="small" role="status"></p>
+      <p class="muted small">Resolution controls pixel detail; Bokeh detail controls grain. Ray counts automatically increase with output area, keeping a higher resolution from spreading the same few rays over more pixels. Choose Smooth for cleaner circles. Higher detail takes longer; large or strongly clipped circles may need Maximum. The sensor aspect ratio is preserved by each resolution preset.</p>
+      <details><summary>Custom resolution &amp; sampling</summary><div class="tools">
+        <label>Width px <input id="bkWidth" type="number" value="960" min="16" max="6000"></label><label>Height px (0 = sensor aspect) <input id="bkHeight" type="number" value="0" min="0" max="6000"></label><label>Ray attempts per source <input id="bkSamples" type="number" value="262144" min="16" max="16777216"></label><label>Workers <input id="bkWorkers" type="number" value="2" min="1" max="8"></label><label>Seed <input id="bkSeed" type="number" value="42" min="0" max="4294967295"></label>
+      </div><p class="small">Bokeh traces rays per light source, rather than samples per image pixel. The exact ray count and total workload are shown above. Manual ray counts select Custom detail.</p></details>
+      <div class="tools"><button id="bkRun" class="btn primary">Render bokeh</button><button id="bkCancel" class="btn" disabled>Cancel</button><button id="bkCapture" class="btn" disabled>Store current as A</button><button id="bkConfigExport" class="btn" disabled>Export configuration JSON</button></div>
+      <details><summary>A/B comparison locks</summary><div class="tools"><label><input id="bkLockExposure" type="checkbox" checked> Lock exposure to A</label><label><input id="bkLockScene" type="checkbox" checked> Lock scene to A</label><label><input id="bkLockSeed" type="checkbox" checked> Lock seed to A</label><label><input id="bkLockCamera" type="checkbox"> Lock focus/camera position to A</label></div>
+      <p class="small">A stores the complete prescription, source geometry, camera, sensor, sampling, wavelength, transmission, raw image and display gain. Locks apply when starting B and are reported. Exposure is global; sources are never normalized individually.</p></details></fieldset>
       <progress id="bkProgress" max="100" value="0" style="width:100%" aria-label="Bokeh render progress"></progress><p id="bkStats" class="small"></p><p id="bkStatus" role="status">No bokeh render yet.</p><p id="bkWarnings" class="note"></p>
       <div id="bkViewerMount"></div>
       <fieldset><legend>Source diagnostics</legend><div class="tools"><label>Source index (zero-based) <input id="bkSelected" type="number" value="0" min="0"></label><label><input id="bkOverlay" type="checkbox"> Selected-source centroid / covariance ellipse overlay</label></div><p class="small">Selected-source isolation and pupil samples are accumulated during rendering. Change the source index and render again. Overlay is separate from the linear buffer and PNG.</p><pre id="bkMetrics" style="white-space:pre-wrap"></pre><canvas id="bkPupil" width="420" height="300" aria-label="Selected source pupil visibility"></canvas><p class="small">Object-side directional pupil visibility: ray intersections with the first-surface vertex plane, in mm. Green = transmitted, red = rejected. This is a sampled visibility map, not a physical stop silhouette or exact pupil conjugate; out-of-plot samples are counted.</p><canvas id="bkProfile" width="420" height="180" aria-label="Selected source radial intensity profile"></canvas></fieldset>
@@ -493,12 +501,13 @@ No, R, d, nd, vd
 <script src="js/image-simulation.js?v=20261222-colour"></script>
 <script src="js/apertures.js?v=20261216-physical13"></script>
 <script src="js/aperture-ui.js?v=20261216-physical13"></script>
-<script src="js/bokeh-core.js?v=20261216-physical13"></script>
+<script src="js/bokeh-core.js?v=20261223-quality"></script>
 <script src="js/bokeh-scenes.js?v=20261216-physical13"></script>
-<script src="js/bokeh-pool.js?v=20261216-physical13"></script>
+<script src="js/bokeh-pool.js?v=20261223-quality"></script>
 <script src="js/bokeh-metrics.js?v=20261216-physical13"></script>
 <script src="js/bokeh-export.js?v=20261216-physical13"></script>
-<script src="js/bokeh-ui.js?v=20261222-label"></script>
+<script src="js/bokeh-quality.js?v=20261223-quality"></script>
+<script src="js/bokeh-ui.js?v=20261223-quality"></script>
 <script src="js/optical-dna-dashboard/charts.js?v=20261216-physical13"></script>
 <script src="js/optical-dna-dashboard/response-view.js?v=20261216-physical13"></script>
 <link rel="stylesheet" href="js/spectral-flare/style.css?v=20261216-physical13">

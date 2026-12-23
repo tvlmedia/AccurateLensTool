@@ -3,7 +3,7 @@
 'use strict';
 const clone=x=>JSON.parse(JSON.stringify(x));
 function validate(c){
- for(const [key,min,max]of [['width',16,6000],['height',16,6000],['samples',16,1048576],['workers',1,8],['seed',0,4294967295]])if(!Number.isInteger(c[key])||c[key]<min||c[key]>max)throw Error('Invalid '+key);
+ for(const [key,min,max]of [['width',16,6000],['height',16,6000],['samples',16,16777216],['workers',1,8],['seed',0,4294967295]])if(!Number.isInteger(c[key])||c[key]<min||c[key]>max)throw Error('Invalid '+key);
  for(const key of ['focusDistance','wavelength'])if(!(Number.isFinite(c[key])&&c[key]>0))throw Error('Invalid '+key);
  if(!Number.isFinite(c.sensorOffset)||!['current','paraxial','best','manual'].includes(c.focusMode)||!['none','bare'].includes(c.transmission))throw Error('Invalid focus/transmission');
  if(!c.sensor||![c.sensor.width,c.sensor.height].every(v=>Number.isFinite(v)&&v>0&&v<=1000))throw Error('Invalid sensor');
