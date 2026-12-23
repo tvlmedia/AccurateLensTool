@@ -6,6 +6,7 @@
     {id:'mini-lf',name:'ARRI ALEXA Mini LF · Open Gate',width:36.70,height:25.54},
     {id:'gfx',name:'Fujifilm GFX · Full sensor',width:43.8,height:32.9},
     {id:'venice',name:'Sony VENICE · Full frame (nominal)',width:36,height:24},
+    {id:'venice65',name:'Sony VENICE 2 / RIALTO 65 · Full sensor',width:53.75,height:35.83},
     {id:'alexa65',name:'ARRI ALEXA 65 · Open Gate',width:54.12,height:25.58},
     {id:'imax',name:'IMAX · 65mm 15-perf camera gate',width:70.41,height:52.63}
   ];

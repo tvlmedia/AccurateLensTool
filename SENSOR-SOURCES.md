@@ -10,6 +10,7 @@ The preview compares the selected gate with a dashed 36 × 24 mm frame. It is no
 - ALEXA Mini LF Open Gate: **36.70 × 25.54 mm**, [ARRI specifications](https://www.arri.com/largeformat).
 - Fujifilm GFX full sensor: **43.8 × 32.9 mm**, [Fujifilm GFX System](https://www.fujifilm.com/us/en/consumer/digitalcameras/gfx). Specific models and video modes may crop this area.
 - Sony VENICE nominal full frame: **36 × 24 mm**, [Sony VENICE](https://pro.sony/en_IE/products/digital-cinema-cameras/venice). Sony also lists physical sensor dimensions of 36.2 × 24.1 mm in some specifications; this preset deliberately uses the nominal imaging format, not the physical silicon or an individual recording mode.
+- Sony VENICE 2 / RIALTO 65 full sensor: **53.75 × 35.83 mm**, 3:2, approximately 64.60 mm diagonal. [Sony development announcement, 3 June 2026](https://www.sony.eu/presscentre/development-of-rialto-65-an-image-sensor-block). Announced dimensions; recording crops and any later production revisions are not represented.
 - ARRI ALEXA 65 Open Gate: **54.12 × 25.58 mm**, [ARRI Formats and Resolutions Overview](https://www.arri.com/resource/blob/390890/0ecfdcb70ea22c5fc489f0fb7267aa30/2025-11-arri-formatsandresolutionsoverview-v6-1-data.pdf).
 - IMAX 65 mm 15-perf camera aperture: **70.41 × 52.63 mm**, [American Cinematographer Manual, film-format tables](https://www.gouastudio.com/amcinman.pdf). This is a film gate, not a digital sensor or a projection aperture; individual camera gates may vary.
 
