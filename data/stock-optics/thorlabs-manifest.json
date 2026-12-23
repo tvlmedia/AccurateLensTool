@@ -1,0 +1,2593 @@
+{
+  "schemaVersion": "stock-optics/1",
+  "supplier": "Thorlabs",
+  "source": "https://www.thorlabs.com/optical-lenses",
+  "scope": "Public Optical Lenses breadcrumb tree, including mounted variants and related products actually listed in these families; excludes other marketplace branches",
+  "categoryCount": 34,
+  "discoveredFamilyCount": 187,
+  "importedFamilyCount": 187,
+  "recordCount": 4918,
+  "metadataCount": 4918,
+  "openZmxCount": 4619,
+  "completeForDiscoveredFamilies": true,
+  "failures": [],
+  "categories": [
+    {
+      "url": "https://www.thorlabs.com/optical-lenses",
+      "targets": [
+        "/spherical-singlet-lenses",
+        "/aspheric-lenses-molded-precision-polished",
+        "/achromatic-lenses",
+        "/air-spaced-doublets",
+        "/cylindrical-lenses",
+        "/tunable-lenses-in-16-mm-or-30-mm-cage-plates",
+        "/powell-lenses",
+        "/pigtailed-ferrules-loose-grin-lenses",
+        "/transmission-sphere-for-fizeau-interferometers",
+        "/axicons",
+        "/optical-systems",
+        "/fused-silica-microlens-arrays",
+        "/pmma-microlens-arrays",
+        "/optics-kits",
+        "/lens-tutorial"
+      ],
+      "sha256": "f4547316308c2c0c8f1cb7b70673a1f4d973cff8e487e0b0702953fa9128ed94",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/achromatic-lenses",
+      "targets": [
+        "/cemented-achromatic-doublets",
+        "/cemented-achromatic-triplets",
+        "/achromatic-doublets-essentials-kits",
+        "/achromatic-pairs",
+        "/air-spaced-achromatic-doublets",
+        "/cylindrical-achromatic-doublets"
+      ],
+      "sha256": "41f07a3cc9c8088976ba45698b07eb2626515859692ff61a1334b4f35f3ab697",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/aspheric-lenses-molded-precision-polished",
+      "targets": [
+        "/molded-aspheric-lenses",
+        "/precision-polished-aspheric-lenses",
+        "/diffraction-limited-high-precision-aspheres-mrf-polished",
+        "/mounted-diffraction-limited-high-precision-aspheres-mrf-polished",
+        "/aspheric-condenser-lenses",
+        "/aspheric-condenser-lenses-with-diffuser-surface",
+        "/acylindrical-lenses",
+        "/fresnel-lenses",
+        "/thermal-imaging-lenses",
+        "/optics-capabilities",
+        "/optical-coatings"
+      ],
+      "sha256": "92dda204a0099a93ccdc0e8609b63ec8d405c9164f84d89eefe51b9ad8ffa767",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/air-spaced-doublets",
+      "targets": [
+        "/uv-air-spaced-achromatic-doublets-ar-coated-245---400-nm",
+        "/visible-air-spaced-achromatic-doublets-ar-coated-350---700-nm",
+        "/nir-air-spaced-achromatic-doublets-ar-coated-650---1050-nm",
+        "/ir-air-spaced-achromatic-doublets-optimized-for-1.65---3.0-m",
+        "/mwir-achromatic-doublets-optimized-for-3---5-m",
+        "/air-spaced-doublets-532-nm-and-1064-nm"
+      ],
+      "sha256": "160d2e0f5e61e396b07e5e74c9ab8ed652581fc4fb3583ae715bbbebe20d2f21",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/axicons",
+      "targets": [
+        "/mounted-axicons-uv-fused-silica",
+        "/axicons-uv-fused-silica",
+        "/axicons-zinc-selenide"
+      ],
+      "sha256": "c3ad52dca7032d75533f4c7063c5e539974a2068d1bbc30b45921a662a1de36f",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/cylindrical-lenses",
+      "targets": [
+        "/plano-convex-cylindrical-lenses-n-bk7-uncoated",
+        "/plano-convex-cylindrical-lenses-n-bk7-ar-coated-350-700-nm",
+        "/plano-convex-cylindrical-lenses-n-bk7-ar-coated-650-1050-nm",
+        "/plano-convex-cylindrical-lenses-n-bk7-ar-coated-1050-1700-nm",
+        "/mounted-plano-convex-round-cylindrical-lenses-n-bk7",
+        "/plano-concave-cylindrical-lenses-n-bk7-uncoated",
+        "/plano-concave-cylindrical-lenses-n-bk7-ar-coating-350-700-nm",
+        "/plano-concave-cylindrical-lenses-n-bk7-ar-coating-650-1050-nm",
+        "/plano-concave-cylindrical-lenses-n-bk7-ar-coating-1050-1700-nm",
+        "/mounted-plano-concave-round-cylindrical-lenses-n-bk7",
+        "/uv-fused-silica-plano-convex-cylindrical-lenses",
+        "/mounted-plano-convex-round-cylindrical-lenses-uv-fused-silica",
+        "/uv-fused-silica-plano-concave-cylindrical-lenses",
+        "/mounted-plano-concave-round-cylindrical-lenses-uv-fused-silica"
+      ],
+      "sha256": "bc57bebf0f00bce2af77a6a9cbc6e9d95fac46f78ea0b47b88221d7c36838650",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/spherical-singlet-lenses",
+      "targets": [
+        "/plano-convex-spherical-lenses",
+        "/bi-convex-spherical-lenses",
+        "/plano-concave-spherical-lenses",
+        "/bi-concave-spherical-lenses",
+        "/best-form-lenses",
+        "/positive-meniscus-lenses",
+        "/negative-meniscus-lenses"
+      ],
+      "sha256": "a2e2f3ba51e8f2827d57412ac66d7d855432cb87d3f8b2ade0fad3fe1145ddbe",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/air-spaced-achromatic-doublets",
+      "targets": [
+        "/uv-air-spaced-achromatic-doublets-ar-coated-245---400-nm",
+        "/visible-air-spaced-achromatic-doublets-ar-coated-350---700-nm",
+        "/nir-air-spaced-achromatic-doublets-ar-coated-650---1050-nm",
+        "/ir-air-spaced-achromatic-doublets-optimized-for-1.65---3.0-m",
+        "/mwir-achromatic-doublets-optimized-for-3---5-m"
+      ],
+      "sha256": "cba81149b02c01e94060cfad8deb6b78c90d9a74c9ad251aeee0900b462bd900",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/achromatic-pairs",
+      "targets": [
+        "/achromatic-doublet-pairs-ar-coated-400---700-nm",
+        "/achromatic-doublet-pairs-ar-coated-650---1050-nm"
+      ],
+      "sha256": "685c49b691614b48129da9b8a7c1a2f6c06ebc68efb4826cbae5d2d4f7ad0029",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/bi-convex-spherical-lenses",
+      "targets": [
+        "/n-bk7-bi-convex-spherical-lenses",
+        "/uv-fused-silica-bi-convex-spherical-lenses",
+        "/caf-bi-convex-spherical-lenses",
+        "/zinc-selenide-bi-convex-lenses-ar-coated-7---12-m"
+      ],
+      "sha256": "423fac59041fc22d651f625dea294b4a0248f9e4e274e43bda54e3559330f7fa",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/bi-concave-spherical-lenses",
+      "targets": [
+        "/n-bk7-and-n-sf11-bi-concave-spherical-lenses",
+        "/uv-fused-silica-bi-concave-spherical-lenses",
+        "/calcium-fluoride-bi-concave-lenses",
+        "/1-inch-zinc-selenide-bi-concave-lenses-ar-coated-7---12-m"
+      ],
+      "sha256": "08f2539e319cf8a2de45fb5a1860fcf999ae61e7ce1317427b9b5482d5185c31",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/best-form-lenses",
+      "targets": [
+        "/1-inch-n-bk7-best-form-spherical-lenses-uncoated",
+        "/1-inch-n-bk7-best-form-spherical-lenses-ar-coating-350-700-nm",
+        "/1-inch-n-bk7-best-form-spherical-lenses-ar-coating-650-1050-nm",
+        "/1-inch-n-bk7-best-form-spherical-lenses-ar-coating-1050-1700-nm",
+        "/1-inch-uv-fused-silica-best-form-spherical-lenses-uncoated",
+        "/1-inch-uv-fused-silica-best-form-spherical-lenses-ar-coating-245---400-nm",
+        "/1-inch-uv-fused-silica-best-form-spherical-lenses-ar-coating-350---700-nm",
+        "/1-inch-uv-fused-silica-best-form-spherical-lenses-ar-coating-400---1100-nm",
+        "/1-inch-uv-fused-silica-best-form-spherical-lenses-ar-coating-650---1050-nm",
+        "/1-inch-uv-fused-silica-best-form-spherical-lenses-ar-coating-1050---1700-nm"
+      ],
+      "sha256": "83566372283688ff46a8e059ef98fb65d7da9577407b9d0d8cbe585b7115e563",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/cemented-achromatic-doublets",
+      "targets": [
+        "/unmounted-achromatic-doublets-ar-coated-400---700-nm",
+        "/unmounted-achromatic-doublets-ar-coated-400---1100-nm",
+        "/unmounted-achromatic-doublets-ar-coated-650---1050-nm",
+        "/unmounted-achromatic-doublets-ar-coated-1050---1700-nm",
+        "/mounted-achromatic-doublets-ar-coated-400---700-nm",
+        "/mounted-achromatic-doublets-ar-coated-400---1100-nm",
+        "/mounted-achromatic-doublets-ar-coated-650---1050-nm",
+        "/mounted-achromatic-doublets-ar-coated-1050---1700-nm",
+        "/cylindrical-achromatic-doublets"
+      ],
+      "sha256": "93a93b8b02d6d2910fe95e11cb185576b3d645e5aaa0d05a442d3badcdf4406d",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/cemented-achromatic-triplets",
+      "targets": [
+        "/steinheil-triplet-achromatic-lenses",
+        "/hastings-triplet-achromatic-lenses"
+      ],
+      "sha256": "a7c77f78f98ec6d35f9fff3af89a9399e967506757e2bedc6ec835a0a4381d4a",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/molded-aspheric-lenses",
+      "targets": [
+        "/molded-glass-aspheric-lenses-uncoated",
+        "/molded-glass-aspheric-lenses-350---700-nm-ar-coating",
+        "/molded-glass-aspheric-lenses-400---1100-nm-ar-coating",
+        "/molded-glass-aspheric-lenses-600---1050-or-650---1050-nm-ar-coating",
+        "/molded-glass-aspheric-lenses-1050---1620-nm-or-1050---1700-nm-ar-coating",
+        "/molded-glass-aspheric-lenses-405-nm-or-1064-nm-ar-coating",
+        "/molded-ir-aspheric-lenses",
+        "/molded-glass-aspheric-lenses-finite-conjugate-uncoated",
+        "/glass-aspheric-lens-kits",
+        "/aspheric-lens-pairs",
+        "/molded-plastic-aspheres",
+        "/molded-plastic-aspheric-lenses-uncoated",
+        "/molded-plastic-aspheric-lenses-ar-coating-400---700-nm",
+        "/tpx-plano-convex-aspheric-terahertz-lenses",
+        "/mounted-terahertz-lenses"
+      ],
+      "sha256": "375b87cb431c5694f2b3d51ce3085fc4a976acc084751a21293f5fd1dc05a8e2",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/negative-meniscus-lenses",
+      "targets": [
+        "/1-inch-n-bk7-negative-meniscus-lenses",
+        "/1-inch-uv-fused-silica-negative-meniscus-lenses",
+        "/calcium-fluoride-negative-meniscus-lenses-uncoated",
+        "/calcium-fluoride-negative-meniscus-lenses-ar-coating-2---5-m",
+        "/zinc-selenide-negative-meniscus-lenses-ar-coated-8---12-m"
+      ],
+      "sha256": "c9029bc5a9328e2234aaa5678fe9b1c8ecbfcd946ab193faabd3d3d43cca3665",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/plano-concave-spherical-lenses",
+      "targets": [
+        "/n-bk7-plano-concave-spherical-lenses",
+        "/uv-fused-silica-plano-concave-spherical-lenses",
+        "/n-sf11-plano-concave-spherical-lenses",
+        "/caf-plano-concave-spherical-lenses",
+        "/znse-plano-concave-spherical-lenses"
+      ],
+      "sha256": "8b4c2df29cd777bfd7973eca632a05cfb8ad133254e6b74ba5eb147c2c3e04c8",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/plano-convex-spherical-lenses",
+      "targets": [
+        "/n-bk7-plano-convex-spherical-lenses",
+        "/uv-fused-silica-plano-convex-spherical-lenses",
+        "/n-sf11-plano-convex-lenses",
+        "/caf-plano-convex-spherical-lenses",
+        "/magnesium-fluoride-plano-convex-lenses-uncoated",
+        "/si-plano-convex-lenses-ar-coated-2---5-m",
+        "/barium-fluoride-plano-convex-lenses-ar-coated-2---5-m",
+        "/znse-plano-convex-spherical-lenses",
+        "/chalcogenide-plano-convex-lenses-ar-coated-7---12-m",
+        "/germanium-plano-convex-lenses-ar-coated-7---12-m"
+      ],
+      "sha256": "bc4458dd9dfec04c72131ba19ae43088377b3f8ae419a835c8b369a47868b0c5",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/precision-polished-aspheric-lenses",
+      "targets": [
+        "/high-precision-aspheres-cnc-polished-uv-fused-silica-substrate",
+        "/high-na-aspheres-cnc-polished-uv-fused-silica-substrate",
+        "/high-precision-aspheres-cnc-polished-n-bk7-or-s-lah64-substrate",
+        "/mounted-high-precision-aspheres-cnc-polished-n-bk7-or-s-lah64-substrate",
+        "/zinc-selenide-znse-aspheres"
+      ],
+      "sha256": "2191b34e933fe5e2ad01d05ac832ac4d3d0d9c6ee0121a933cc593158eb3d4b7",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/positive-meniscus-lenses",
+      "targets": [
+        "/n-bk7-positive-meniscus-lenses",
+        "/uv-fused-silica-positive-meniscus-lenses-uncoated",
+        "/uv-fused-silica-positive-meniscus-lenses-uv-ar-coated",
+        "/calcium-fluoride-positive-meniscus-lenses-uncoated",
+        "/calcium-fluoride-positive-meniscus-lenses-ar-coated-2---5-m",
+        "/zinc-selenide-positive-meniscus-lenses-ar-coated-7---12-m"
+      ],
+      "sha256": "b62d69558ae36cd6ea21035f3c6f0d246a95b7be1387f44e0c38d8f504355721",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/caf-bi-convex-spherical-lenses",
+      "targets": [
+        "/calcium-fluoride-bi-convex-lenses-uncoated",
+        "/calcium-fluoride-bi-convex-lenses-ar-coated-2---5-m"
+      ],
+      "sha256": "4c3c96d0a01be0d08a7f07a1cd2a14e72659ebeb10930d60a5d84ed23037a902",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/caf-plano-concave-spherical-lenses",
+      "targets": [
+        "/calcium-fluoride-plano-concave-lenses-uncoated",
+        "/calcium-fluoride-plano-concave-lenses-ar-coated-2---5-m"
+      ],
+      "sha256": "3e7bbc281fecbc30036e49fe12dc33a6f719731deeda6e580b32a72d57e862a0",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/caf-plano-convex-spherical-lenses",
+      "targets": [
+        "/calcium-fluoride-plano-convex-lenses-uncoated",
+        "/calcium-fluoride-plano-convex-lenses-ar-coated-1.65---3.0-m",
+        "/calcium-fluoride-plano-convex-lenses-ar-coated-2---5-m"
+      ],
+      "sha256": "e4e1e06079f31d47517248b8c72a9133513b7f7861edbfb504215b4c1e081e2c",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/n-bk7-plano-concave-spherical-lenses",
+      "targets": [
+        "/n-bk7-plano-concave-lenses-uncoated",
+        "/mounted-n-bk7-plano-concave-lenses-uncoated",
+        "/n-bk7-plano-concave-lenses-ar-coating-350---700-nm",
+        "/mounted-n-bk7-plano-concave-lenses-ar-coating-350---700-nm",
+        "/n-bk7-plano-concave-lenses-ar-coating-650---1050-nm",
+        "/mounted-n-bk7-plano-concave-lenses-ar-coating-650---1050-nm",
+        "/n-bk7-plano-concave-lenses-ar-coating-1050---1700-nm",
+        "/mounted-n-bk7-plano-concave-lenses-ar-coating-1050---1700-nm"
+      ],
+      "sha256": "59d84f6ed619793ed023177092f10af5b60828e2821cc144e7b20b6fd3e9ec51",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/n-bk7-and-n-sf11-bi-concave-spherical-lenses",
+      "targets": [
+        "/n-bk7-and-n-sf11-bi-concave-lenses-uncoated",
+        "/mounted-n-bk7-bi-concave-lenses-uncoated",
+        "/n-bk7-and-n-sf11-bi-concave-lenses-ar-coating-350---700-nm",
+        "/mounted-n-bk7-bi-concave-lenses-ar-coating-350---700-nm",
+        "/mounted-n-bk7-bi-concave-lenses-ar-coating-650---1050-nm",
+        "/n-bk7-and-n-sf11-bi-concave-lenses-ar-coating-650---1050-nm",
+        "/n-bk7-and-n-sf11-bi-concave-lenses-ar-coating-1050---1700-nm",
+        "/mounted-n-bk7-bi-concave-lenses-ar-coating-1050---1700-nm"
+      ],
+      "sha256": "d7487459de7f6f74d56e9e400446dfead3cf3f0192ca3be79ea7bf367ab71d87",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/n-bk7-bi-convex-spherical-lenses",
+      "targets": [
+        "/n-bk7-bi-convex-lenses-uncoated",
+        "/mounted-n-bk7-bi-convex-lenses-uncoated",
+        "/n-bk7-bi-convex-lenses-ar-coating-350---700-nm",
+        "/mounted-n-bk7-bi-convex-lenses-ar-coating-350---700-nm",
+        "/n-bk7-bi-convex-lenses-ar-coating-400---1100-nm",
+        "/n-bk7-bi-convex-lenses-ar-coating-650---1050-nm",
+        "/mounted-n-bk7-bi-convex-lenses-ar-coating-650---1050-nm",
+        "/n-bk7-bi-convex-lenses-ar-coating-1050---1700-nm",
+        "/mounted-n-bk7-bi-convex-lenses-ar-coating-1050---1700-nm"
+      ],
+      "sha256": "d4fe39cbf8e924e1b214e0d646193d1c9c7b9947b0f64d0f196cc70527fdff95",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/n-bk7-plano-convex-spherical-lenses",
+      "targets": [
+        "/n-bk7-plano-convex-lenses-uncoated",
+        "/mounted-n-bk7-plano-convex-lenses-uncoated",
+        "/n-bk7-plano-convex-lenses-ar-coating-350---700-nm",
+        "/mounted-n-bk7-plano-convex-lenses-ar-coating-350---700-nm",
+        "/n-bk7-plano-convex-lenses-ar-coating-400---1100-nm",
+        "/mounted-n-bk7-plano-convex-lenses-ar-coating-400---1100-nm",
+        "/n-bk7-plano-convex-lenses-ar-coating-650---1050-nm",
+        "/mounted-n-bk7-plano-convex-lenses-ar-coating-650---1050-nm",
+        "/n-bk7-plano-convex-lenses-ar-coating-1050---1700-nm",
+        "/mounted-n-bk7-plano-convex-lenses-ar-coating-1050---1700-nm",
+        "/n-bk7-plano-convex-lenses-ar-coating-1.65---3.0-m"
+      ],
+      "sha256": "7a2eec0181f4300bbd23eb919e3142b2cdac25bae0ab0d5f30874a38c7aa4882",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/n-sf11-plano-concave-spherical-lenses",
+      "targets": [
+        "/n-sf11-plano-concave-lenses-uncoated",
+        "/n-sf11-plano-concave-lenses-ar-coated-for-350---700-nm",
+        "/n-sf11-plano-concave-lenses-ar-coated-650---1050-nm",
+        "/n-sf11-plano-concave-lenses-ar-coated-1050---1700-nm"
+      ],
+      "sha256": "490c7e516f182f16fef6a9e364596ba0902570472de0cf0280baa9d81cae392d",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/uv-fused-silica-bi-concave-spherical-lenses",
+      "targets": [
+        "/uv-fused-silica-bi-concave-lenses-uncoated",
+        "/uv-fused-silica-bi-concave-lenses-uv-ar-coated"
+      ],
+      "sha256": "d2d1b74086b2e2780570e0554fa2949cf7b32aaf165a745692eb601118b4b727",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-concave-spherical-lenses",
+      "targets": [
+        "/uv-fused-silica-plano-concave-lenses-uncoated",
+        "/uv-fused-silica-plano-concave-lenses-uv-ar-coated",
+        "/uv-fused-silica-plano-concave-lenses-ar-coating-350---700-nm",
+        "/uv-fused-silica-plano-concave-lenses-ar-coating-400---1100-nm",
+        "/uv-fused-silica-plano-concave-textured-broadband-antireflective-lenses",
+        "/uv-fused-silica-plano-concave-lenses-ar-coating-650---1050-nm",
+        "/uv-fused-silica-plano-concave-lenses-ar-coating-1050---1700-nm",
+        "/uv-fused-silica-plano-concave-lenses-v-coated-532-nm",
+        "/uv-fused-silica-plano-concave-lenses-v-coated-5321064-nm",
+        "/uv-fused-silica-plano-concave-lenses-v-coated-1064-nm",
+        "/uv-fused-silica-plano-concave-lenses-v-coated-1550-nm"
+      ],
+      "sha256": "35c7d284a69337418083bd3d7162f60920a1f0939bbdff4c32c4bd4bb74e0777",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-convex-spherical-lenses",
+      "targets": [
+        "/uv-fused-silica-plano-convex-lenses-uncoated",
+        "/mounted-uv-fused-silica-plano-convex-lenses-uncoated",
+        "/uv-fused-silica-plano-convex-lenses-uv-ar-coated",
+        "/mounted-uv-fused-silica-plano-convex-lenses-uv-ar-coated",
+        "/uv-fused-silica-plano-convex-lenses-ar-coated-350---700-nm",
+        "/mounted-uv-fused-silica-plano-convex-lenses-ar-coated-350---700-nm",
+        "/uv-fused-silica-plano-convex-lenses-ar-coated-400---1100-nm",
+        "/mounted-uv-fused-silica-plano-convex-lenses-ar-coated-400---1100-nm",
+        "/uv-fused-silica-plano-convex-textured-broadband-antireflective-lenses",
+        "/uv-fused-silica-plano-convex-lenses-ar-coated-650---1050-nm",
+        "/mounted-uv-fused-silica-plano-convex-lenses-ar-coated-650---1050-nm",
+        "/uv-fused-silica-plano-convex-lenses-ar-coated-1050---1700-nm",
+        "/mounted-uv-fused-silica-plano-convex-lenses-ar-coated-1050---1700-nm",
+        "/uv-fused-silica-plano-convex-lenses-v-coated-405-nm"
+      ],
+      "sha256": "f6f93f066411ee2f341ab1e19235fc1d5ea3b1ab1d9ccc6610ef464e57e20ff6",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/uv-fused-silica-bi-convex-spherical-lenses",
+      "targets": [
+        "/uv-fused-silica-bi-convex-lenses-uncoated",
+        "/uv-fused-silica-bi-convex-lenses-uv-ar-coated",
+        "/uv-fused-silica-bi-convex-lenses-ar-coated-350---700-nm",
+        "/uv-fused-silica-bi-convex-lenses-ar-coated-400---1100-nm",
+        "/mounted-uv-fused-silica-bi-convex-lenses-ar-coated-400---1100-nm",
+        "/uv-fused-silica-bi-convex-lenses-ar-coated-650---1050-nm",
+        "/uv-fused-silica-bi-convex-lenses-ar-coated-1050---1700-nm",
+        "/uv-fused-silica-bi-convex-lenses-v-coated-1064-nm",
+        "/uv-fused-silica-bi-convex-lenses-v-coated-532-nm",
+        "/uv-fused-silica-bi-convex-lenses-v-coated-532-1064-nm",
+        "/uv-fused-silica-bi-convex-lenses-v-coated-1550-nm"
+      ],
+      "sha256": "cebd6376804a9d43d56ebad54acb1d9d31d60d8e10b6be728f89a5aea8220400",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/znse-plano-convex-spherical-lenses",
+      "targets": [
+        "/zinc-selenide-plano-convex-lenses-ar-coated-2---13-m",
+        "/zinc-selenide-plano-convex-lenses-ar-coated-4.5---7.5-m",
+        "/zinc-selenide-plano-convex-lenses-ar-coated-7---12-m"
+      ],
+      "sha256": "32aae77f4ec291dfa403a464ffd33543df7e44afa9d33f3dbb46d3fc0c0fb5fa",
+      "retrievedOn": "2026-12-23"
+    },
+    {
+      "url": "https://www.thorlabs.com/znse-plano-concave-spherical-lenses",
+      "targets": [
+        "/zinc-selenide-plano-concave-lenses-ar-coated-2---13-m",
+        "/1-inch-zinc-selenide-plano-concave-lenses-ar-coated-4.5---7.5-m",
+        "/1-inch-zinc-selenide-plano-concave-lenses-ar-coated-7---12-m"
+      ],
+      "sha256": "459dc015021fea85fab5bd033674b25aa05c32bd031033767304e3feafb0c102",
+      "retrievedOn": "2026-12-23"
+    }
+  ],
+  "families": [
+    {
+      "id": "265673",
+      "url": "https://www.thorlabs.com/mounted-achromatic-doublets-ar-coated-400---700-nm",
+      "name": "Mounted Achromatic Doublets, AR Coated: 400 - 700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-be898d57d30a3735.json",
+      "sha256": "a8e49fe0474128a4dbbb55469a72b22edbddc85cabd46f3f2b8d63642355965b",
+      "retrievedOn": "2026-12-23",
+      "parts": 44,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "486.1 nm, 587.6 nm, 656.3 nm"
+    },
+    {
+      "id": "266063",
+      "url": "https://www.thorlabs.com/plano-concave-cylindrical-lenses-n-bk7-uncoated",
+      "name": "Plano-Concave Cylindrical Lenses, N-BK7, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-82ef248788e585da.json",
+      "sha256": "d3bc8ead10dc06dd35f69a9937ec470eb1ddf6d94b4434cecbbd448268192e33",
+      "retrievedOn": "2026-12-23",
+      "parts": 32,
+      "clearApertureStatement": ">90% of Surface Dimensions",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "266086",
+      "url": "https://www.thorlabs.com/plano-convex-cylindrical-lenses-n-bk7-ar-coated-350-700-nm",
+      "name": "Plano-Convex Cylindrical Lenses, N-BK7, AR-Coated: 350-700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-ecbdfb8cfd2450da.json",
+      "sha256": "21ee9e7c13dea2f8f7914026e2fa1abcfd0914ac7f27e698e78a81af5a322e5b",
+      "retrievedOn": "2026-12-23",
+      "parts": 75,
+      "clearApertureStatement": ">90% of Surface Dimensions",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "266116",
+      "url": "https://www.thorlabs.com/plano-convex-cylindrical-lenses-n-bk7-ar-coated-650-1050-nm",
+      "name": "Plano-Convex Cylindrical Lenses, N-BK7, AR-Coated: 650-1050 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-dc64e8bc5b16c7bb.json",
+      "sha256": "b6c84bf37d1e368262c4dbffdcace816b1217988eb7b96674b7c18699e60defd",
+      "retrievedOn": "2026-12-23",
+      "parts": 75,
+      "clearApertureStatement": ">90% of Surface Dimensions",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "266145",
+      "url": "https://www.thorlabs.com/plano-convex-cylindrical-lenses-n-bk7-ar-coated-1050-1700-nm",
+      "name": "Plano-Convex Cylindrical Lenses, N-BK7, AR-Coated: 1050-1700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-8839a05e5ebcdf45.json",
+      "sha256": "d5920883a831015b3ff19b2f6dac793ca40bc4de2d8bdeb52256c91a32eb69e1",
+      "retrievedOn": "2026-12-23",
+      "parts": 75,
+      "clearApertureStatement": ">90% of Surface Dimensions",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "266173",
+      "url": "https://www.thorlabs.com/plano-concave-cylindrical-lenses-n-bk7-ar-coating-1050-1700-nm",
+      "name": "Plano-Concave Cylindrical Lenses, N-BK7, AR Coating: 1050-1700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-9d9bad62cd963067.json",
+      "sha256": "0312f822c1d4f2f59d01fbb1d5c9795e295cb766385f5b840294eb8c90e2d175",
+      "retrievedOn": "2026-12-23",
+      "parts": 31,
+      "clearApertureStatement": ">90% of Surface Dimensions",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "266198",
+      "url": "https://www.thorlabs.com/plano-concave-cylindrical-lenses-n-bk7-ar-coating-650-1050-nm",
+      "name": "Plano-Concave Cylindrical Lenses, N-BK7, AR Coating: 650-1050 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-083df6950676ff23.json",
+      "sha256": "976050c3ad713f35f5c5ab11db3513c4b11b97a08cc9bcf3aa7a2cd33b97474a",
+      "retrievedOn": "2026-12-23",
+      "parts": 32,
+      "clearApertureStatement": ">90% of Surface Dimensions",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "266223",
+      "url": "https://www.thorlabs.com/plano-concave-cylindrical-lenses-n-bk7-ar-coating-350-700-nm",
+      "name": "Plano-Concave Cylindrical Lenses, N-BK7, AR Coating: 350-700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-c27badc8d0ad1806.json",
+      "sha256": "be3e8be399ba8e9e16154bfac49a59de66c8b1a3049e9744b8c8380441049d55",
+      "retrievedOn": "2026-12-23",
+      "parts": 32,
+      "clearApertureStatement": ">90% of Surface Dimensions",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "266248",
+      "url": "https://www.thorlabs.com/plano-convex-cylindrical-lenses-n-bk7-uncoated",
+      "name": "Plano-Convex Cylindrical Lenses, N-BK7, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-c8ee8b33e1739ec9.json",
+      "sha256": "6aa2a20af6d35b3f366e6ec0bb84e7455073b0b5f104e59f1e6e22d8885d6ced",
+      "retrievedOn": "2026-12-23",
+      "parts": 74,
+      "clearApertureStatement": ">90% of Surface Dimensions",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "267036",
+      "url": "https://www.thorlabs.com/n-bk7-bi-convex-lenses-uncoated",
+      "name": "N-BK7 Bi-Convex Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-395aa31e07ac4acb.json",
+      "sha256": "52ce2e73161995788924b0a83fbc2b8a0bc723700d8da333d8af29f3b04c8830",
+      "retrievedOn": "2026-12-23",
+      "parts": 42,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "267064",
+      "url": "https://www.thorlabs.com/n-bk7-bi-convex-lenses-ar-coating-350---700-nm",
+      "name": "N-BK7 Bi-Convex Lenses (AR Coating: 350 - 700 nm)",
+      "sourcePath": "output/thorlabs-stock-source/page-244c7aa21e9eef91.json",
+      "sha256": "cbeac16f650d5fccbf53e436158233c72de46a10b06f9b50785cf16f6b46f934",
+      "retrievedOn": "2026-12-23",
+      "parts": 42,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "267093",
+      "url": "https://www.thorlabs.com/n-bk7-bi-convex-lenses-ar-coating-650---1050-nm",
+      "name": "N-BK7 Bi-Convex Lenses (AR Coating: 650 - 1050 nm)",
+      "sourcePath": "output/thorlabs-stock-source/page-db634f009499e4e4.json",
+      "sha256": "2f3944e80e9a64a020b93de3de8516004cab575db6c6661c37259539d5ab3272",
+      "retrievedOn": "2026-12-23",
+      "parts": 42,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "267122",
+      "url": "https://www.thorlabs.com/n-bk7-bi-convex-lenses-ar-coating-1050---1700-nm",
+      "name": "N-BK7 Bi-Convex Lenses (AR Coating: 1050 - 1700 nm)",
+      "sourcePath": "output/thorlabs-stock-source/page-3ce38bb8e6f39de9.json",
+      "sha256": "3265e10d1ba8239c894a17b7c98f35f57f11c4ddf91c01ba831350809ec79f09",
+      "retrievedOn": "2026-12-23",
+      "parts": 42,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "267152",
+      "url": "https://www.thorlabs.com/1-inch-n-bk7-best-form-spherical-lenses-ar-coating-350-700-nm",
+      "name": "Ø1\" N-BK7 Best Form Spherical Lenses, AR Coating: 350-700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-ca5fa3cfa9969911.json",
+      "sha256": "d0525329687b613d4de157b4cac557197ccc3244052d44ff4777fe7d26cdfe58",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": "≥90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "267174",
+      "url": "https://www.thorlabs.com/1-inch-n-bk7-best-form-spherical-lenses-ar-coating-650-1050-nm",
+      "name": "Ø1\" N-BK7 Best Form Spherical Lenses, AR Coating: 650-1050 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-420a7ab6bb9db389.json",
+      "sha256": "db409f34e8590c39f62eac7cba9a6f81056a73a3bfb0c1d1328250914e12cc05",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": "≥90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "267196",
+      "url": "https://www.thorlabs.com/1-inch-n-bk7-best-form-spherical-lenses-ar-coating-1050-1700-nm",
+      "name": "Ø1\" N-BK7 Best Form Spherical Lenses, AR Coating: 1050-1700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-230744fc045fab18.json",
+      "sha256": "83ffcabd101a43ce7007cc78199144e344544ed7a4b6288f717ce0752ba0f494",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": "≥90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "268640",
+      "url": "https://www.thorlabs.com/molded-ir-aspheric-lenses",
+      "name": "Molded IR Aspheric Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-102d9e54c928c588.json",
+      "sha256": "cd953e48618ec4b390aa349808339f1a97edef77bf78930a5cd56124563d0fb5",
+      "retrievedOn": "2026-12-23",
+      "parts": 27,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "268992",
+      "url": "https://www.thorlabs.com/mwir-achromatic-doublets-optimized-for-3---5-m",
+      "name": "MWIR Achromatic Doublets Optimized for 3 - 5 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-8f8c2a3a9c13dfa0.json",
+      "sha256": "0b3ad0315b8aab1052d2f6cc091a066d0c2a4dace77b575b1cfa60b257b96278",
+      "retrievedOn": "2026-12-23",
+      "parts": 3,
+      "clearApertureStatement": "Ø20 mm",
+      "designWavelengthStatement": "3 µm, 4 µm, and 5 µm"
+    },
+    {
+      "id": "269029",
+      "url": "https://www.thorlabs.com/calcium-fluoride-positive-meniscus-lenses-uncoated",
+      "name": "Calcium Fluoride Positive Meniscus Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-b0ac230b7805208c.json",
+      "sha256": "6d5a4f507372ab830613a0469a109d454cd4136c7eb95d3ff77acfd476b48ffa",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "4 μm"
+    },
+    {
+      "id": "269325",
+      "url": "https://www.thorlabs.com/n-bk7-plano-convex-lenses-uncoated",
+      "name": "N-BK7 Plano-Convex Lenses (Uncoated)",
+      "sourcePath": "output/thorlabs-stock-source/page-09fc67a1f2d5837a.json",
+      "sha256": "29568dd1cd7fb1fe9ad114927ca7dae51abd4b89ecca17d76d48506c82585e65",
+      "retrievedOn": "2026-12-23",
+      "parts": 106,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "269436",
+      "url": "https://www.thorlabs.com/unmounted-achromatic-doublets-ar-coated-400---700-nm",
+      "name": "Unmounted Achromatic Doublets, AR Coated: 400 - 700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-1520f27c7afa164d.json",
+      "sha256": "bb3bb91845f2c68c1329ccdbc5691dd077abda42ebf0cdc51e1d93507e160f08",
+      "retrievedOn": "2026-12-23",
+      "parts": 55,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "486.1 nm, 587.6 nm, and 656.3 nm"
+    },
+    {
+      "id": "269470",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-convex-lenses-uncoated",
+      "name": "UV Fused Silica Plano-Convex Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-2012f623dd91948c.json",
+      "sha256": "2457aaf72d4c326c2631dc34f352b33fac1409043e21461ed659b602aa6bc3fd",
+      "retrievedOn": "2026-12-23",
+      "parts": 81,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "271746",
+      "url": "https://www.thorlabs.com/calcium-fluoride-negative-meniscus-lenses-uncoated",
+      "name": "Calcium Fluoride Negative Meniscus Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-0f5cb2d46bbc70d6.json",
+      "sha256": "31f83c12cacba53de8b32a5b21e42cc85fc6f0ec3cd88a8e6cda6dd98d49c37e",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "4 μm"
+    },
+    {
+      "id": "272200",
+      "url": "https://www.thorlabs.com/mounted-plano-convex-round-cylindrical-lenses-n-bk7",
+      "name": "Mounted Plano-Convex Round Cylindrical Lenses, N-BK7",
+      "sourcePath": "output/thorlabs-stock-source/page-ed96e169def2ea87.json",
+      "sha256": "9d55184c5237f0063125a419e2ffabb5966d4713f2fc7afbc0c055913995ef17",
+      "retrievedOn": "2026-12-23",
+      "parts": 40,
+      "clearApertureStatement": ">21.0 mm",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "272227",
+      "url": "https://www.thorlabs.com/mounted-plano-concave-round-cylindrical-lenses-n-bk7",
+      "name": "Mounted Plano-Concave Round Cylindrical Lenses, N-BK7",
+      "sourcePath": "output/thorlabs-stock-source/page-c547aff950afb41b.json",
+      "sha256": "9bc1dbeedc70fafebebad500e700761b52fefa00317d4749aaf007b77a3ad733",
+      "retrievedOn": "2026-12-23",
+      "parts": 28,
+      "clearApertureStatement": ">21.0 mm",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "272755",
+      "url": "https://www.thorlabs.com/unmounted-achromatic-doublets-ar-coated-1050---1700-nm",
+      "name": "Unmounted Achromatic Doublets, AR Coated: 1050 - 1700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-c127204da7927f27.json",
+      "sha256": "7420d8d134cc53db5cef9978d0fc1622f342817cf5b5aae49baefeb333e4ee1b",
+      "retrievedOn": "2026-12-23",
+      "parts": 45,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "1016 nm, 1330 nm, and 1550 nm"
+    },
+    {
+      "id": "272789",
+      "url": "https://www.thorlabs.com/1-inch-n-bk7-best-form-spherical-lenses-uncoated",
+      "name": "Ø1\" N-BK7 Best Form Spherical Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-aef4a65a796f4ea5.json",
+      "sha256": "12b1115c70a295b5d304eccb27b0cd2af8603c2d7e86240b78535f925814e443",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": "≥90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "272810",
+      "url": "https://www.thorlabs.com/magnesium-fluoride-plano-convex-lenses-uncoated",
+      "name": "Magnesium Fluoride Plano-Convex Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-0fbfbe29242e7b99.json",
+      "sha256": "30200a16c083f8c926585164de994f6c41369efcd2d28c5fd063d986b5e4c036",
+      "retrievedOn": "2026-12-23",
+      "parts": 8,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "272829",
+      "url": "https://www.thorlabs.com/1-inch-n-bk7-negative-meniscus-lenses",
+      "name": "Ø1\" N-BK7 Negative Meniscus Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-3bf9130ae8bb776b.json",
+      "sha256": "4f381db57ad07721d2e3a8a7ff86a1e2ebc9eac60bea7a305ac381ed5f6d1ded",
+      "retrievedOn": "2026-12-23",
+      "parts": 28,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "273104",
+      "url": "https://www.thorlabs.com/molded-plastic-aspheric-lenses-uncoated",
+      "name": "Molded Plastic Aspheric Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-122a1ac7f037e410.json",
+      "sha256": "155973f2e7d56a368c6ae675cf6ee71e9638e425af53e280d45f8bb808b813dc",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": "Ø3.7 mm / Ø3.4 / Ø3.9 mm (S1 / S2) / Ø4.1 mm / Ø4.3 mm",
+      "designWavelengthStatement": "670 nm / 785 nm"
+    },
+    {
+      "id": "277272",
+      "url": "https://www.thorlabs.com/achromatic-doublet-pairs-ar-coated-400---700-nm",
+      "name": "Achromatic Doublet Pairs, AR Coated: 400 - 700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-eac1df4d895793f6.json",
+      "sha256": "1b10dcb616c89daa069ae72a0358d1f9ac5b26f0efa0efdcd64d5aeeee4fdd29",
+      "retrievedOn": "2026-12-23",
+      "parts": 17,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": "486.1, 587.6, and 656.3 nm"
+    },
+    {
+      "id": "277413",
+      "url": "https://www.thorlabs.com/germanium-plano-convex-lenses-ar-coated-7---12-m",
+      "name": "Germanium Plano-Convex Lenses, AR Coated: 7 - 12 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-d12e99ee2d06204e.json",
+      "sha256": "0a95056830ea31cda29935201cbf526929aaefe46140616f90eca6bf4471df68",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": ">Ø10.16 mm (Ø1/2\" Lenses) >Ø20.32 mm (Ø1\" Lenses)",
+      "designWavelengthStatement": "10.6 μm"
+    },
+    {
+      "id": "277440",
+      "url": "https://www.thorlabs.com/zinc-selenide-plano-convex-lenses-ar-coated-7---12-m",
+      "name": "Zinc Selenide Plano-Convex Lenses, AR Coated: 7 - 12 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-a8e2bd7c83bc3e14.json",
+      "sha256": "cac5e5523d66bfe64dfc0caed7a8b19235f53976806b7fea6870019dface46b2",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø10.16 mm Ø1\" Lenses: >Ø20.32 mm",
+      "designWavelengthStatement": "10.6 μm"
+    },
+    {
+      "id": "278169",
+      "url": "https://www.thorlabs.com/n-bk7-plano-concave-lenses-uncoated",
+      "name": "N-BK7 Plano-Concave Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-51501c6a5590771c.json",
+      "sha256": "9eee48db309718bb4d5e865d613d4f107e5065ebef24dcc6231846d99955f396",
+      "retrievedOn": "2026-12-23",
+      "parts": 14,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm (Except Ø25 mm Lenses) 632.8 nm (Ø25 mm Lenses)"
+    },
+    {
+      "id": "279059",
+      "url": "https://www.thorlabs.com/cylindrical-achromatic-doublets",
+      "name": "Cylindrical Achromatic Doublets",
+      "sourcePath": "output/thorlabs-stock-source/page-a410a72018fa5f7d.json",
+      "sha256": "812973ce42d387b1358e3d00d54941e0008eb0929ce086f6861e05108ec2c028",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": "Ø21 mm",
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "279490",
+      "url": "https://www.thorlabs.com/axicons-uv-fused-silica",
+      "name": "Axicons, UV Fused Silica",
+      "sourcePath": "output/thorlabs-stock-source/page-9605307c9c62df80.json",
+      "sha256": "7e4487dbe35d77ba7865376a4496370d2127c891cc331659bfb2317a06352ef6",
+      "retrievedOn": "2026-12-23",
+      "parts": 65,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "279580",
+      "url": "https://www.thorlabs.com/calcium-fluoride-bi-convex-lenses-uncoated",
+      "name": "Calcium Fluoride Bi-Convex Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-f1ce331f1d12a791.json",
+      "sha256": "60df3e9ca2bae6d3b198ea8db24c606ed463c2b148073e83c09926f178ff849e",
+      "retrievedOn": "2026-12-23",
+      "parts": 8,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "588 nm"
+    },
+    {
+      "id": "279695",
+      "url": "https://www.thorlabs.com/zinc-selenide-positive-meniscus-lenses-ar-coated-7---12-m",
+      "name": "Zinc Selenide Positive Meniscus Lenses, AR Coated: 7 - 12 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-2ba58988992fea7b.json",
+      "sha256": "925896b806bca354aea88b42f2311c8bdca497659970f6c852b3c560cc552cb7",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": "80% of Diameter",
+      "designWavelengthStatement": "10.6 μm"
+    },
+    {
+      "id": "279720",
+      "url": "https://www.thorlabs.com/zinc-selenide-negative-meniscus-lenses-ar-coated-8---12-m",
+      "name": "Zinc Selenide Negative Meniscus Lenses, AR Coated: 8 - 12 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-2db360e57307fd13.json",
+      "sha256": "8d83b40d29c6728b265fa279a6a62e9f5c1b08ef610ff8ecd9de37a685c60ad1",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": "80% of Diameter",
+      "designWavelengthStatement": "10.6 μm"
+    },
+    {
+      "id": "279743",
+      "url": "https://www.thorlabs.com/mounted-plano-convex-round-cylindrical-lenses-uv-fused-silica",
+      "name": "Mounted Plano-Convex Round Cylindrical Lenses, UV Fused Silica",
+      "sourcePath": "output/thorlabs-stock-source/page-43454b0685d82c82.json",
+      "sha256": "31c3aea22ed802bda73140ffaecdb23a79a4a82888eb962313488e4282afa750",
+      "retrievedOn": "2026-12-23",
+      "parts": 50,
+      "clearApertureStatement": ">Ø21 mm",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "280240",
+      "url": "https://www.thorlabs.com/calcium-fluoride-bi-concave-lenses",
+      "name": "Calcium Fluoride Bi-Concave Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-c96ae3d65c9d99bb.json",
+      "sha256": "efe73c4bc668bda19601790425b09ad1eb26373ae0d3e26d4f5630a521d6e6a7",
+      "retrievedOn": "2026-12-23",
+      "parts": 8,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "588 nm"
+    },
+    {
+      "id": "280264",
+      "url": "https://www.thorlabs.com/calcium-fluoride-plano-concave-lenses-uncoated",
+      "name": "Calcium Fluoride Plano-Concave Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-53225da139eb9ec0.json",
+      "sha256": "84e1c7c21777cd3565c8fe71ea7e5b3108fbe641fd964050f292742810f262aa",
+      "retrievedOn": "2026-12-23",
+      "parts": 7,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "588 nm"
+    },
+    {
+      "id": "280287",
+      "url": "https://www.thorlabs.com/calcium-fluoride-positive-meniscus-lenses-ar-coated-2---5-m",
+      "name": "Calcium Fluoride Positive Meniscus Lenses, AR Coated: 2 - 5 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-201aa409b64b95c9.json",
+      "sha256": "75e8e5cc5754b15c8ea8acd7a7eefb8703fc58b9ac54435111f73ad98b9a1b67",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "4.0 μm"
+    },
+    {
+      "id": "280311",
+      "url": "https://www.thorlabs.com/calcium-fluoride-negative-meniscus-lenses-ar-coating-2---5-m",
+      "name": "Calcium Fluoride Negative Meniscus Lenses, AR Coating: 2 - 5&nbsp;µm",
+      "sourcePath": "output/thorlabs-stock-source/page-bf93e1b6f128d2b6.json",
+      "sha256": "ec1bfdb14a01ba21327d11307b1fa0ebcd76e96c45f15250c24b8018b46fdeb6",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "4 μm"
+    },
+    {
+      "id": "282299",
+      "url": "https://www.thorlabs.com/fresnel-lenses",
+      "name": "Fresnel Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-987db5e9eaab89ca.json",
+      "sha256": "8f94f882379b236849a640b3510bf3112f955ef2e617908c14518c7f94c916be",
+      "retrievedOn": "2026-12-23",
+      "parts": 8,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "588 nm / 589.3 nm"
+    },
+    {
+      "id": "282370",
+      "url": "https://www.thorlabs.com/uv-fused-silica-positive-meniscus-lenses-uncoated",
+      "name": "UV Fused Silica Positive Meniscus Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-8bbf8d9881927a5b.json",
+      "sha256": "f1663136e6f33f65b2f501bac8fc8c420e87388a23930a01686df1213106178c",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">90% of Dia.",
+      "designWavelengthStatement": "588 nm"
+    },
+    {
+      "id": "283203",
+      "url": "https://www.thorlabs.com/si-plano-convex-lenses-ar-coated-2---5-m",
+      "name": "Si Plano-Convex Lenses, AR Coated: 2 - 5 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-ad5030c428be9df7.json",
+      "sha256": "02696b22e889f6f9058d47fbaff45a8ae86239fb51ce35d26307d85923d91dab",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "4 μm"
+    },
+    {
+      "id": "283332",
+      "url": "https://www.thorlabs.com/n-bk7-and-n-sf11-bi-concave-lenses-uncoated",
+      "name": "N-BK7 and N-SF11 Bi-Concave Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-4933b5ee5516774f.json",
+      "sha256": "f5abc436c35cea63146db780cb1944c4680cf27a7a73afcaecf0aa39d050e5cc",
+      "retrievedOn": "2026-12-23",
+      "parts": 8,
+      "clearApertureStatement": "≥90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "283356",
+      "url": "https://www.thorlabs.com/uv-fused-silica-bi-concave-lenses-uncoated",
+      "name": "UV Fused Silica Bi-Concave Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-e213e98cb2f4ece4.json",
+      "sha256": "610223a1642b4f09de3cfa051ea0a5cc88012700f46f77e9691a23aa4fd2df64",
+      "retrievedOn": "2026-12-23",
+      "parts": 10,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "588 nm"
+    },
+    {
+      "id": "283380",
+      "url": "https://www.thorlabs.com/unmounted-achromatic-doublets-ar-coated-650---1050-nm",
+      "name": "Unmounted Achromatic Doublets, AR Coated: 650 - 1050 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-fdbd7d85b3e724ec.json",
+      "sha256": "9e6220222a2a26641d2e794c35d8ec2dfc9be536785077ae54a83603db2fbc06",
+      "retrievedOn": "2026-12-23",
+      "parts": 54,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "706.5 nm, 855 nm, and 1015 nm"
+    },
+    {
+      "id": "283414",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-concave-cylindrical-lenses",
+      "name": "UV Fused Silica Plano-Concave Cylindrical Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-7ad096acf89ef52e.json",
+      "sha256": "9102dcd5d504149dcc17ad629bee087042ca19bec06696638a736eb8e0df9a05",
+      "retrievedOn": "2026-12-23",
+      "parts": 55,
+      "clearApertureStatement": ">90% of Surface Dimensions",
+      "designWavelengthStatement": "546 nm"
+    },
+    {
+      "id": "283544",
+      "url": "https://www.thorlabs.com/aspheric-lens-pairs",
+      "name": "Aspheric Lens Pairs",
+      "sourcePath": "output/thorlabs-stock-source/page-a63b8a85ddcfb929.json",
+      "sha256": "e5f2d57b84e5160dd579749dd8a7f39b6ec59f095916bf0ad7d6dfc7a746f762",
+      "retrievedOn": "2026-12-23",
+      "parts": 11,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "283871",
+      "url": "https://www.thorlabs.com/uv-fused-silica-bi-convex-lenses-uncoated",
+      "name": "UV Fused Silica Bi-Convex Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-a9bf26c0b6dea817.json",
+      "sha256": "3267119fbdd1d4f03d1fc496e79b1be1d7c40a104eb449d60283b286408bb176",
+      "retrievedOn": "2026-12-23",
+      "parts": 30,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "588 nm"
+    },
+    {
+      "id": "283893",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-concave-lenses-uncoated",
+      "name": "UV Fused Silica Plano-Concave Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-74891120b8e6ac64.json",
+      "sha256": "75e61c6ab11f83b374f1e9267f704135499e2c56a7f5a43ced0d854e965b399d",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "588 nm"
+    },
+    {
+      "id": "283916",
+      "url": "https://www.thorlabs.com/n-bk7-positive-meniscus-lenses",
+      "name": "N-BK7 Positive Meniscus Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-f529af25a3f9cfc0.json",
+      "sha256": "289f2bae2f7bd893874e6799a009ba9a4d16a0e246839da875336d02b4fbb8ee",
+      "retrievedOn": "2026-12-23",
+      "parts": 40,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "283941",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-convex-cylindrical-lenses",
+      "name": "UV Fused Silica Plano-Convex Cylindrical Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-d7d4430fc5ec905e.json",
+      "sha256": "dc68a0bbffcec2dbbb8ad4c38371c33e0961400421d8f7ec7ea6b7d264e39445",
+      "retrievedOn": "2026-12-23",
+      "parts": 55,
+      "clearApertureStatement": ">90% of Surface Dimensions",
+      "designWavelengthStatement": "546 nm"
+    },
+    {
+      "id": "287897",
+      "url": "https://www.thorlabs.com/fused-silica-microlens-arrays",
+      "name": "Fused Silica Microlens Arrays",
+      "sourcePath": "output/thorlabs-stock-source/page-9156fd8f075d2348.json",
+      "sha256": "6db2a0d4a255bf09e96dfb1b47971b6a6426188b0247e45bb0ce024acb6cb6bc",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "288754",
+      "url": "https://www.thorlabs.com/high-precision-aspheres-cnc-polished-uv-fused-silica-substrate",
+      "name": "High-Precision Aspheres: CNC Polished, UV Fused Silica Substrate",
+      "sourcePath": "output/thorlabs-stock-source/page-a601b9f2d68e48bf.json",
+      "sha256": "3db8e0c5c1e50693ca493110eb8d0c966b3971baa706438d59b455a1358383a1",
+      "retrievedOn": "2026-12-23",
+      "parts": 14,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "291098",
+      "url": "https://www.thorlabs.com/n-bk7-plano-convex-lenses-ar-coating-350---700-nm",
+      "name": "N-BK7 Plano-Convex Lenses (AR Coating: 350 - 700 nm)",
+      "sourcePath": "output/thorlabs-stock-source/page-ad8cb6147f803549.json",
+      "sha256": "d088830277dca14684212c13e29bb905c8e3fe1f03c8a5f5a33d7b557f4aa391",
+      "retrievedOn": "2026-12-23",
+      "parts": 106,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "291135",
+      "url": "https://www.thorlabs.com/n-bk7-plano-convex-lenses-ar-coating-650---1050-nm",
+      "name": "N-BK7 Plano-Convex Lenses (AR Coating: 650 - 1050 nm)",
+      "sourcePath": "output/thorlabs-stock-source/page-4ac80a32cdbd93f5.json",
+      "sha256": "4cec837fdd6f81fef82431a870cf26a15693c1817bb3ad145e1ca78cb3ed907e",
+      "retrievedOn": "2026-12-23",
+      "parts": 106,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "291172",
+      "url": "https://www.thorlabs.com/n-bk7-plano-convex-lenses-ar-coating-1050---1700-nm",
+      "name": "N-BK7 Plano-Convex Lenses (AR Coating: 1050 - 1700 nm)",
+      "sourcePath": "output/thorlabs-stock-source/page-a9334734d1191077.json",
+      "sha256": "74449760c3ca8e4b6ed82877951e8126d4ddffff33b661562fb1472fb09a70d4",
+      "retrievedOn": "2026-12-23",
+      "parts": 106,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "291416",
+      "url": "https://www.thorlabs.com/nir-air-spaced-achromatic-doublets-ar-coated-650---1050-nm",
+      "name": "NIR Air-Spaced Achromatic Doublets, AR Coated: 650 - 1050 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-f553ec754aaa7f76.json",
+      "sha256": "c110023ead8a2c4a0bc457700f94280eea2c602e77eaceab56910bf55883dec0",
+      "retrievedOn": "2026-12-23",
+      "parts": 7,
+      "clearApertureStatement": "Ø20 mm",
+      "designWavelengthStatement": "706.5, 855, 1015 nm"
+    },
+    {
+      "id": "291789",
+      "url": "https://www.thorlabs.com/uv-fused-silica-bi-convex-lenses-uv-ar-coated",
+      "name": "UV Fused Silica Bi-Convex Lenses, UV AR Coated",
+      "sourcePath": "output/thorlabs-stock-source/page-0a370205b555757d.json",
+      "sha256": "b802d948ffc7f26ac9e52a089e641b0695aa799872095f84715b3132bd77f4e1",
+      "retrievedOn": "2026-12-23",
+      "parts": 30,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "588 nm"
+    },
+    {
+      "id": "291816",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-concave-lenses-uv-ar-coated",
+      "name": "UV Fused Silica Plano-Concave Lenses, UV AR-Coated",
+      "sourcePath": "output/thorlabs-stock-source/page-aa704432d9fbde14.json",
+      "sha256": "aaf356ea905c61b4aa7c9f4a97b52ed1d70e7959c3ed5b7b610e5e03e91c5b9e",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": "588 nm"
+    },
+    {
+      "id": "291842",
+      "url": "https://www.thorlabs.com/uv-fused-silica-bi-concave-lenses-uv-ar-coated",
+      "name": "UV Fused Silica Bi-Concave Lenses, UV AR Coated",
+      "sourcePath": "output/thorlabs-stock-source/page-cc6fcc7b286579cd.json",
+      "sha256": "65a7ec2b18d082f71eb28bb7545238b299293cdaae0891f1c389668c81b3f7dd",
+      "retrievedOn": "2026-12-23",
+      "parts": 10,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": "588 nm"
+    },
+    {
+      "id": "291868",
+      "url": "https://www.thorlabs.com/uv-fused-silica-positive-meniscus-lenses-uv-ar-coated",
+      "name": "UV Fused Silica Positive Meniscus Lenses, UV AR-Coated",
+      "sourcePath": "output/thorlabs-stock-source/page-35fb56c910e06991.json",
+      "sha256": "6ea895e8cae700b901cde72702dd9f1950fbf4955a746a88e528d39ecd59fdbb",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": "588 nm"
+    },
+    {
+      "id": "291893",
+      "url": "https://www.thorlabs.com/1-inch-uv-fused-silica-negative-meniscus-lenses",
+      "name": "Ø1\" UV Fused Silica Negative Meniscus Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-b78f8e9356e93e2e.json",
+      "sha256": "b45cd9ac692f4e84777abc344a209580fb1cecd51f8035c0f9ccecb4258c569d",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">Ø22.86 mm",
+      "designWavelengthStatement": "546 nm"
+    },
+    {
+      "id": "291917",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-convex-lenses-uv-ar-coated",
+      "name": "UV Fused Silica Plano-Convex Lenses, UV AR-Coated",
+      "sourcePath": "output/thorlabs-stock-source/page-137b8990fd31e781.json",
+      "sha256": "ec287c37df417e8c2b46fcd3430a08e74cb310287bbf8241e75153152b6855d9",
+      "retrievedOn": "2026-12-23",
+      "parts": 77,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "292104",
+      "url": "https://www.thorlabs.com/mounted-achromatic-doublets-ar-coated-650---1050-nm",
+      "name": "Mounted Achromatic Doublets, AR Coated: 650 - 1050 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-718f753f17e3c7df.json",
+      "sha256": "ce908279ed568c06c5238c81511ad316178297eb6b90fc48585269753ac0a165",
+      "retrievedOn": "2026-12-23",
+      "parts": 43,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "706.5 nm, 855 nm, and 1015 nm"
+    },
+    {
+      "id": "292909",
+      "url": "https://www.thorlabs.com/molded-glass-aspheric-lenses-uncoated",
+      "name": "Molded Glass Aspheric Lenses: Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-ea2647f6827e1a8a.json",
+      "sha256": "226bc87aadaa6c2d287728bc82c599dd9fa62c2c66777495bfeb6b5e3b1bc55e",
+      "retrievedOn": "2026-12-23",
+      "parts": 59,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "292946",
+      "url": "https://www.thorlabs.com/molded-glass-aspheric-lenses-350---700-nm-ar-coating",
+      "name": "Molded Glass Aspheric Lenses: 350 - 700 nm AR Coating",
+      "sourcePath": "output/thorlabs-stock-source/page-201c0c0a995e0daf.json",
+      "sha256": "1223a6fc753550efa422d43fab658c2455abf6fce9c8900061b5dc4f644fbdc0",
+      "retrievedOn": "2026-12-23",
+      "parts": 68,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "292982",
+      "url": "https://www.thorlabs.com/molded-glass-aspheric-lenses-600---1050-or-650---1050-nm-ar-coating",
+      "name": "Molded Glass Aspheric Lenses: 600 - 1050 or 650 - 1050 nm AR Coating",
+      "sourcePath": "output/thorlabs-stock-source/page-a27fe805a1c23195.json",
+      "sha256": "d4babba2d0f55f5d62ff8fc77ff956e9d2be435573eee54fa8cb47497e84ca47",
+      "retrievedOn": "2026-12-23",
+      "parts": 72,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "293018",
+      "url": "https://www.thorlabs.com/molded-glass-aspheric-lenses-1050---1620-nm-or-1050---1700-nm-ar-coating",
+      "name": "Molded Glass Aspheric Lenses: 1050 - 1620 nm or 1050 - 1700 nm AR Coating",
+      "sourcePath": "output/thorlabs-stock-source/page-4d468aac38174a9d.json",
+      "sha256": "d368212f415c3c986c74d42d4bc9dd997c2c30bbab2a27bd4bd555bba5bd26bf",
+      "retrievedOn": "2026-12-23",
+      "parts": 61,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "293112",
+      "url": "https://www.thorlabs.com/aspheric-condenser-lenses",
+      "name": "Aspheric Condenser Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-f5f72ed23c1db313.json",
+      "sha256": "2f43711f76c0c909ae12444fe5a13f52d1ff029b3ee1a4d11a5688d1dfc5f29b",
+      "retrievedOn": "2026-12-23",
+      "parts": 39,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": "633 nm"
+    },
+    {
+      "id": "293172",
+      "url": "https://www.thorlabs.com/n-sf11-plano-concave-lenses-uncoated",
+      "name": "N-SF11 Plano-Concave Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-38eecc1995e31023.json",
+      "sha256": "2688db47aacc170e3e18b783c1c3bf4f90f35548af844b1ad33ce6107088f296",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "294589",
+      "url": "https://www.thorlabs.com/mounted-achromatic-doublets-ar-coated-1050---1700-nm",
+      "name": "Mounted Achromatic Doublets, AR Coated: 1050 - 1700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-26e69e7a5c81381e.json",
+      "sha256": "01b02439681f6bd84c62c3cf42b3a714804ab41f89b6848fb2275bd5af4d9db4",
+      "retrievedOn": "2026-12-23",
+      "parts": 41,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "1016 nm, 1330 nm, and 1550 nm"
+    },
+    {
+      "id": "296483",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-concave-lenses-ar-coating-350---700-nm",
+      "name": "UV Fused Silica Plano-Concave Lenses, AR Coating 350 - 700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-ee2578960900df62.json",
+      "sha256": "330173edb03a76285b20277180003398baa475c4e1ba8471675f8eee29845455",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "296508",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-concave-lenses-ar-coating-650---1050-nm",
+      "name": "UV Fused Silica Plano-Concave Lenses, AR Coating 650 - 1050 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-5f041c107985e9f8.json",
+      "sha256": "a1e967d639c5e5e76593954ca80440eaed85c4a1ab6036d15109fc94a2e4e83e",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "296545",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-concave-lenses-ar-coating-1050---1700-nm",
+      "name": "UV Fused Silica Plano-Concave Lenses, AR Coating 1050 - 1700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-d6970c2aa377bc76.json",
+      "sha256": "4628d583f2c52ecfd495d2d74aaf76a09be14f91d5fc2c0027fc99e534174f41",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "296582",
+      "url": "https://www.thorlabs.com/calcium-fluoride-bi-convex-lenses-ar-coated-2---5-m",
+      "name": "Calcium Fluoride Bi-Convex Lenses, AR Coated: 2 - 5 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-8b80ac07921a7085.json",
+      "sha256": "731c9e07fb3470af3e76f57a4b826f721af8aabe4c7f0ada5d543f2b3a535483",
+      "retrievedOn": "2026-12-23",
+      "parts": 8,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "588 nm"
+    },
+    {
+      "id": "296701",
+      "url": "https://www.thorlabs.com/1-inch-zinc-selenide-plano-concave-lenses-ar-coated-7---12-m",
+      "name": "Ø1\" Zinc Selenide Plano-Concave Lenses, AR Coated: 7 - 12 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-5cf5533c7d0ee5f2.json",
+      "sha256": "b281286cb7230a526d6a2becedf64ef8e67d24af80d2ea65145d7ef2e2f7f4e9",
+      "retrievedOn": "2026-12-23",
+      "parts": 5,
+      "clearApertureStatement": ">Ø20.3 mm",
+      "designWavelengthStatement": "10.6 μm"
+    },
+    {
+      "id": "296723",
+      "url": "https://www.thorlabs.com/1-inch-zinc-selenide-bi-concave-lenses-ar-coated-7---12-m",
+      "name": "Ø1\" Zinc Selenide Bi-Concave Lenses, AR Coated: 7 - 12 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-f1ecf1153adf706e.json",
+      "sha256": "1fba9a22c309fcc742a590b247838cabc789baca8945bc6f10716aacbcbedda3",
+      "retrievedOn": "2026-12-23",
+      "parts": 5,
+      "clearApertureStatement": ">Ø20.3 mm",
+      "designWavelengthStatement": "10.6 μm"
+    },
+    {
+      "id": "296747",
+      "url": "https://www.thorlabs.com/zinc-selenide-bi-convex-lenses-ar-coated-7---12-m",
+      "name": "Zinc Selenide Bi-Convex Lenses, AR Coated: 7 - 12 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-c86b33be390437ba.json",
+      "sha256": "3e03b8257f0ebc3624a122e420f303f6aa48632a416f40ac551ce7c9fadafc24",
+      "retrievedOn": "2026-12-23",
+      "parts": 8,
+      "clearApertureStatement": ">80% of Diameter",
+      "designWavelengthStatement": "10.6 μm"
+    },
+    {
+      "id": "296917",
+      "url": "https://www.thorlabs.com/mounted-plano-concave-round-cylindrical-lenses-uv-fused-silica",
+      "name": "Mounted Plano-Concave Round Cylindrical Lenses, UV Fused Silica",
+      "sourcePath": "output/thorlabs-stock-source/page-38bdaee02de52186.json",
+      "sha256": "c1c74d743d6281bb6e674929982f2f9931dc6268afc8ccd4ffe01e873b274cff",
+      "retrievedOn": "2026-12-23",
+      "parts": 35,
+      "clearApertureStatement": ">Ø21 mm",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "296943",
+      "url": "https://www.thorlabs.com/uv-fused-silica-bi-convex-lenses-ar-coated-350---700-nm",
+      "name": "UV Fused Silica Bi-Convex Lenses, AR Coated: 350 - 700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-1ac62a6bc8059dc4.json",
+      "sha256": "5287fe25f02ba1f831331bb3a29bf5d603b170a4769f91c136beef94a6735f14",
+      "retrievedOn": "2026-12-23",
+      "parts": 30,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "296969",
+      "url": "https://www.thorlabs.com/uv-fused-silica-bi-convex-lenses-ar-coated-650---1050-nm",
+      "name": "UV Fused Silica Bi-Convex Lenses, AR Coated: 650 - 1050 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-f9d8f3f699f1c091.json",
+      "sha256": "4a76bc8b1f650aee2ea0aeed46bff7186051f6aaf25b4ea08f3b6ac3534d5ab5",
+      "retrievedOn": "2026-12-23",
+      "parts": 30,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "296995",
+      "url": "https://www.thorlabs.com/uv-fused-silica-bi-convex-lenses-ar-coated-1050---1700-nm",
+      "name": "UV Fused Silica Bi-Convex Lenses, AR Coated: 1050 - 1700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-a22a18d19baf9f14.json",
+      "sha256": "c8ac119ec793a5c64c8d870ac9a6aa88ecf26b16f6cfa8a3e280d62e2acb8adc",
+      "retrievedOn": "2026-12-23",
+      "parts": 30,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "298122",
+      "url": "https://www.thorlabs.com/calcium-fluoride-plano-convex-lenses-ar-coated-2---5-m",
+      "name": "Calcium Fluoride Plano-Convex Lenses, AR Coated: 2 - 5 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-b13d381ab16c2be8.json",
+      "sha256": "29e5c92efcc20b72931a1bbe8d1aada7f265e2cc92282e9701ddde9a31761379",
+      "retrievedOn": "2026-12-23",
+      "parts": 13,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "588 nm"
+    },
+    {
+      "id": "298347",
+      "url": "https://www.thorlabs.com/mounted-high-precision-aspheres-cnc-polished-n-bk7-or-s-lah64-substrate",
+      "name": "Mounted High-Precision Aspheres: CNC Polished, N-BK7 or S-LAH64 Substrate",
+      "sourcePath": "output/thorlabs-stock-source/page-d5cac3201524a03c.json",
+      "sha256": "7a9715c0f717b5d8e1a9b1c161ec4a98ce85179b3898c541992f4bb14e014b7e",
+      "retrievedOn": "2026-12-23",
+      "parts": 24,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": "780 nm"
+    },
+    {
+      "id": "298566",
+      "url": "https://www.thorlabs.com/barium-fluoride-plano-convex-lenses-ar-coated-2---5-m",
+      "name": "Barium Fluoride Plano-Convex Lenses, AR Coated: 2 - 5 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-3bb66de788448416.json",
+      "sha256": "c1dd23e6706afe2ed453faed3a5104b3e224ecb17b4b564eb5b1df7d9eab9dcb",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "4 μm"
+    },
+    {
+      "id": "298629",
+      "url": "https://www.thorlabs.com/calcium-fluoride-plano-convex-lenses-uncoated",
+      "name": "Calcium Fluoride Plano-Convex Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-926ce80b32fb447d.json",
+      "sha256": "18a1998a97a97b22c68fa31fd147c17742268bcac47e0d20be9c513ccc92081b",
+      "retrievedOn": "2026-12-23",
+      "parts": 38,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "588 nm"
+    },
+    {
+      "id": "299808",
+      "url": "https://www.thorlabs.com/achromatic-doublet-pairs-ar-coated-650---1050-nm",
+      "name": "Achromatic Doublet Pairs, AR Coated: 650 - 1050 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-ae3873948d2a0009.json",
+      "sha256": "afce4bce8401ceb1840739618a993862180608a0a97883caf490a7c8ee9719ca",
+      "retrievedOn": "2026-12-23",
+      "parts": 17,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": "706.5, 855, and 1015 nm"
+    },
+    {
+      "id": "300516",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-convex-lenses-ar-coated-350---700-nm",
+      "name": "UV Fused Silica Plano-Convex Lenses, AR Coated: 350 - 700&nbsp;nm",
+      "sourcePath": "output/thorlabs-stock-source/page-8902d3a77149ca7a.json",
+      "sha256": "cc523efcb19931ee07e14d0c23d6a544669c380cbc5e60c3e86b43143a50da1d",
+      "retrievedOn": "2026-12-23",
+      "parts": 81,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "300546",
+      "url": "https://www.thorlabs.com/n-bk7-plano-concave-lenses-ar-coating-350---700-nm",
+      "name": "N-BK7 Plano-Concave Lenses, AR Coating 350 - 700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-091b83aa3ea29161.json",
+      "sha256": "de5028c7bf97b50b976242b3e359c1e64d12bac78992f365d7026adfd3ffdd8f",
+      "retrievedOn": "2026-12-23",
+      "parts": 14,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm (Except Ø25 mm Lenses) 632.8 nm (Ø25 mm Lenses)"
+    },
+    {
+      "id": "300574",
+      "url": "https://www.thorlabs.com/n-bk7-plano-concave-lenses-ar-coating-650---1050-nm",
+      "name": "N-BK7 Plano-Concave Lenses, AR Coating 650 - 1050 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-bf25e0e03cf64ed4.json",
+      "sha256": "098cbecbc38455d960e7e27f95bde76c5e9527c0e8778f3baca4fa68c2a6c9d0",
+      "retrievedOn": "2026-12-23",
+      "parts": 14,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm (Except Ø25 mm Lenses) 632.8 nm (Ø25 mm Lenses)"
+    },
+    {
+      "id": "300602",
+      "url": "https://www.thorlabs.com/n-bk7-plano-concave-lenses-ar-coating-1050---1700-nm",
+      "name": "N-BK7 Plano-Concave Lenses, AR Coating 1050 - 1700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-285a1020c85fc9d5.json",
+      "sha256": "70f9a424cecad6860e5f535aa511f44f9a4d456f046455d93b3f582bf1721a7f",
+      "retrievedOn": "2026-12-23",
+      "parts": 14,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm (Except Ø25 mm Lenses) 632.8 nm (Ø25 mm Lenses)"
+    },
+    {
+      "id": "300630",
+      "url": "https://www.thorlabs.com/calcium-fluoride-plano-concave-lenses-ar-coated-2---5-m",
+      "name": "Calcium Fluoride Plano-Concave Lenses, AR-Coated: 2 - 5 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-e8f8998e76fbb450.json",
+      "sha256": "b71127ee43681029f5f209735daf348859348fd9c4d0d53d74e2f93670eb8077",
+      "retrievedOn": "2026-12-23",
+      "parts": 7,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "588 nm"
+    },
+    {
+      "id": "300652",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-convex-lenses-ar-coated-650---1050-nm",
+      "name": "UV Fused Silica Plano-Convex Lenses, AR Coated: 650 - 1050&nbsp;nm",
+      "sourcePath": "output/thorlabs-stock-source/page-bce8168e7be7af17.json",
+      "sha256": "a2a77bd4f8430e86e8862b104961d833e0e484bfd13f759ce1dfd380909e6e84",
+      "retrievedOn": "2026-12-23",
+      "parts": 81,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "300681",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-convex-lenses-ar-coated-1050---1700-nm",
+      "name": "UV Fused Silica Plano-Convex Lenses, AR Coated: 1050 - 1700&nbsp;nm",
+      "sourcePath": "output/thorlabs-stock-source/page-dd6fe6304901e2d9.json",
+      "sha256": "0e664da95997858fb3d3b0643c8d8fc661bf5bb8fa39da878784e7159f1b9c38",
+      "retrievedOn": "2026-12-23",
+      "parts": 81,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "300781",
+      "url": "https://www.thorlabs.com/n-sf11-plano-concave-lenses-ar-coated-for-350---700-nm",
+      "name": "N-SF11 Plano-Concave Lenses, AR Coated for 350 - 700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-9434ecd3aef5a10f.json",
+      "sha256": "7e8bc7f7889af095ec660f2c36f0d653acef40d3d70a9a3ada83728beebef3eb",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "300885",
+      "url": "https://www.thorlabs.com/n-sf11-plano-concave-lenses-ar-coated-650---1050-nm",
+      "name": "N-SF11 Plano-Concave Lenses, AR Coated 650 - 1050 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-20ac9c043ec7a16a.json",
+      "sha256": "fc7f0b37227495f322328ce9b1f40f5273a178a3ccd80fe789e77498bff4aa0e",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "300908",
+      "url": "https://www.thorlabs.com/n-sf11-plano-concave-lenses-ar-coated-1050---1700-nm",
+      "name": "N-SF11 Plano-Concave Lenses, AR Coated 1050 - 1700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-2bd74dc3ab9f441f.json",
+      "sha256": "0b660c36ee52bf588ec328acac7f20cd6c71dfd23986661f03648165b4a650b5",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "302706",
+      "url": "https://www.thorlabs.com/zinc-selenide-znse-aspheres",
+      "name": "Zinc Selenide (ZnSe) Aspheres",
+      "sourcePath": "output/thorlabs-stock-source/page-797f6dc48a09ed02.json",
+      "sha256": "828155c346e118498a314a855dd545d17135b9c0a9901fc1f1740ee0e65cd38e",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "303186",
+      "url": "https://www.thorlabs.com/aspheric-condenser-lenses-with-diffuser-surface",
+      "name": "Aspheric Condenser Lenses with Diffuser Surface",
+      "sourcePath": "output/thorlabs-stock-source/page-ce8f2030d148c135.json",
+      "sha256": "614c86093b1a4ed3ff0bd38ff0e8615a67629aded9abe82e15945510f5c0615f",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": "633 nm"
+    },
+    {
+      "id": "303536",
+      "url": "https://www.thorlabs.com/hastings-triplet-achromatic-lenses",
+      "name": "Hastings Triplet Achromatic Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-6758c075b3af9d4c.json",
+      "sha256": "47fe770d15b879a2ebdf3dfe3379c646fdf354f2f9a438c541dcddc91a417ae1",
+      "retrievedOn": "2026-12-23",
+      "parts": 5,
+      "clearApertureStatement": ">90% of Lens Diameter",
+      "designWavelengthStatement": "486.1 nm, 587.6 nm, 656.3 nm"
+    },
+    {
+      "id": "303559",
+      "url": "https://www.thorlabs.com/steinheil-triplet-achromatic-lenses",
+      "name": "Steinheil Triplet Achromatic Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-2390bc94eebd1119.json",
+      "sha256": "366a5090aaedfe3caf97c809d0757edf6f51cfa21cd48910993a48f53837ffa9",
+      "retrievedOn": "2026-12-23",
+      "parts": 5,
+      "clearApertureStatement": ">90% of Lens Diameter",
+      "designWavelengthStatement": "486.1 nm, 587.6 nm, 656.3 nm"
+    },
+    {
+      "id": "304681",
+      "url": "https://www.thorlabs.com/calcium-fluoride-plano-convex-lenses-ar-coated-1.65---3.0-m",
+      "name": "Calcium Fluoride Plano-Convex Lenses, AR Coated: 1.65 - 3.0 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-48c60a9c825f5720.json",
+      "sha256": "55201eb41a132288ec10767ca877fb95cb7089cef969f7930a9fb5df59b4b9d7",
+      "retrievedOn": "2026-12-23",
+      "parts": 13,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "588 nm"
+    },
+    {
+      "id": "304707",
+      "url": "https://www.thorlabs.com/air-spaced-doublets-532-nm-and-1064-nm",
+      "name": "Air-Spaced Doublets, 532 nm and 1064 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-8b1f5861ce4110fe.json",
+      "sha256": "2bb427f4d4cf85b14e27d09edc4a0770b1a430b064567329a20d3cb7b6b1cf9e",
+      "retrievedOn": "2026-12-23",
+      "parts": 14,
+      "clearApertureStatement": "Ø18 mm",
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "305091",
+      "url": "https://www.thorlabs.com/n-bk7-plano-convex-lenses-ar-coating-1.65---3.0-m",
+      "name": "N-BK7 Plano-Convex Lenses (AR Coating: 1.65 - 3.0 µm)",
+      "sourcePath": "output/thorlabs-stock-source/page-5d204660ecd291b0.json",
+      "sha256": "0bac5fa631ccd628d7f89212af3e6827df3cddf3710af2f4444e30f9655bb318",
+      "retrievedOn": "2026-12-23",
+      "parts": 8,
+      "clearApertureStatement": ">Ø11.43 mm (Ø1/2\" Lenses) >Ø22.86 mm (Ø1\" Lenses)",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "307181",
+      "url": "https://www.thorlabs.com/acylindrical-lenses",
+      "name": "Acylindrical Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-22370ccb362581ef.json",
+      "sha256": "c281003ae7ae4617eaecce92727004293a3b06c5d70c25660763e98c86cd9878",
+      "retrievedOn": "2026-12-23",
+      "parts": 18,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": "780 nm"
+    },
+    {
+      "id": "307425",
+      "url": "https://www.thorlabs.com/visible-air-spaced-achromatic-doublets-ar-coated-350---700-nm",
+      "name": "Visible Air-Spaced Achromatic Doublets, AR Coated: 350 - 700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-10b7ec9f6478f343.json",
+      "sha256": "f67e7dd169092e403746a7610779e806f793e408bccbafd990151a2b3c8c0baa",
+      "retrievedOn": "2026-12-23",
+      "parts": 7,
+      "clearApertureStatement": "Ø20 mm",
+      "designWavelengthStatement": "486.1, 587.6, 656.3 nm"
+    },
+    {
+      "id": "307605",
+      "url": "https://www.thorlabs.com/molded-plastic-aspheres",
+      "name": "Molded Plastic Aspheres",
+      "sourcePath": "output/thorlabs-stock-source/page-051d51dd532f2f73.json",
+      "sha256": "102e7123e61365b0ad6d4c1c1fc1629fa7c0cb67e34843eee23f9320edb4fa54",
+      "retrievedOn": "2026-12-23",
+      "parts": 18,
+      "clearApertureStatement": "Ø2.0 mm / Ø5.0 mm",
+      "designWavelengthStatement": "633 nm"
+    },
+    {
+      "id": "308977",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-plano-convex-lenses-uncoated",
+      "name": "Mounted N-BK7 Plano-Convex Lenses (Uncoated)",
+      "sourcePath": "output/thorlabs-stock-source/page-275219be02c8955d.json",
+      "sha256": "0e35b3be651f13908c599946f73798717cc3cfa8bc5e017e2e8ff2a6d812e91e",
+      "retrievedOn": "2026-12-23",
+      "parts": 44,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.05 mm Ø1\" Lenses: >Ø22.86 mm Ø1.5\" Lenses: >Ø34.29 mm Ø2\" Lenses: >Ø45.72 mm",
+      "designWavelengthStatement": "587.6 nm or 633 nm"
+    },
+    {
+      "id": "309002",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-plano-convex-lenses-ar-coating-350---700-nm",
+      "name": "Mounted N-BK7 Plano-Convex Lenses (AR Coating: 350 - 700 nm)",
+      "sourcePath": "output/thorlabs-stock-source/page-d3c2378cb75b2d79.json",
+      "sha256": "d6142254864cd54f2aec246ef10cb0f3baeeda79bd1010dcc30b4292c38f2efb",
+      "retrievedOn": "2026-12-23",
+      "parts": 72,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.05 mm Ø1\" Lenses: >Ø22.86 mm Ø1.5\" Lenses: >Ø34.29 mm Ø2\" Lenses: >Ø45.72 mm",
+      "designWavelengthStatement": "587.6 nm or 633 nm"
+    },
+    {
+      "id": "309029",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-plano-convex-lenses-ar-coating-650---1050-nm",
+      "name": "Mounted N-BK7 Plano-Convex Lenses (AR Coating: 650 - 1050 nm)",
+      "sourcePath": "output/thorlabs-stock-source/page-19fa3c251c1803e6.json",
+      "sha256": "d01d6644afbd8de222b43026583db87a979bdec5ed2a4672cc99c5c65195e720",
+      "retrievedOn": "2026-12-23",
+      "parts": 72,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.05 mm Ø1\" Lenses: >Ø22.86 mm Ø1.5\" Lenses: >Ø34.29 mm Ø2\" Lenses: >Ø45.72 mm",
+      "designWavelengthStatement": "587.6 nm or 633 nm"
+    },
+    {
+      "id": "309056",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-plano-convex-lenses-ar-coating-1050---1700-nm",
+      "name": "Mounted N-BK7 Plano-Convex Lenses (AR Coating: 1050 - 1700&nbsp;nm)",
+      "sourcePath": "output/thorlabs-stock-source/page-d36235f64bbe81c9.json",
+      "sha256": "747270985d983e7a7dba53a7e4abf55f5935505bd1801b2ff7a47a26a281880e",
+      "retrievedOn": "2026-12-23",
+      "parts": 72,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.05 mm Ø1\" Lenses: >Ø22.86 mm Ø1.5\" Lenses: >Ø34.29 mm Ø2\" Lenses: >Ø45.72 mm",
+      "designWavelengthStatement": "587.6 nm or 633 nm"
+    },
+    {
+      "id": "309083",
+      "url": "https://www.thorlabs.com/mounted-uv-fused-silica-plano-convex-lenses-uncoated",
+      "name": "Mounted UV Fused Silica Plano-Convex Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-736ff90b92a2ce3e.json",
+      "sha256": "f63cbacfb8637ff800feda9c92f5fed84b9efbc53b7b47c34512aaf98b3975eb",
+      "retrievedOn": "2026-12-23",
+      "parts": 72,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø10.92 mm or >Ø11.04 mm Ø1\" Lenses: >Ø22.86 mm Ø2\" Lenses: >Ø45.72 mm Ø75 mm Lenses: >Ø67.50 mm",
+      "designWavelengthStatement": "546 nm or 587.6 nm"
+    },
+    {
+      "id": "309107",
+      "url": "https://www.thorlabs.com/mounted-uv-fused-silica-plano-convex-lenses-uv-ar-coated",
+      "name": "Mounted UV Fused Silica Plano-Convex Lenses, UV AR-Coated",
+      "sourcePath": "output/thorlabs-stock-source/page-1788d5eb7bcfc7c0.json",
+      "sha256": "4f3e8f69777bee63ed5983d48ac09ecbd03ab5f6dca076887e775b920b7c2874",
+      "retrievedOn": "2026-12-23",
+      "parts": 72,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.05 mm or >Ø11.43 mm Ø1\" Lenses: >Ø22.86 mm Ø2\" Lenses: >Ø45.72 mm Ø75 mm Lenses: >Ø67.50 mm",
+      "designWavelengthStatement": "546 nm or 587.6 nm"
+    },
+    {
+      "id": "309133",
+      "url": "https://www.thorlabs.com/high-precision-aspheres-cnc-polished-n-bk7-or-s-lah64-substrate",
+      "name": "High-Precision Aspheres: CNC Polished, N-BK7 or S-LAH64 Substrate",
+      "sourcePath": "output/thorlabs-stock-source/page-4f1f19c43299df5c.json",
+      "sha256": "f2931129cfb26df299b980a67c4355397a92a2abbc604436e8ded7dc41e2faf7",
+      "retrievedOn": "2026-12-23",
+      "parts": 64,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "309922",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-bi-convex-lenses-uncoated",
+      "name": "Mounted N-BK7 Bi-Convex Lenses (Uncoated)",
+      "sourcePath": "output/thorlabs-stock-source/page-8a8ee0dd3a807b5e.json",
+      "sha256": "3c94efabac6ebb4a8c8472ee200949f7df92b68ee0c8f52475c6c13642aa2ab1",
+      "retrievedOn": "2026-12-23",
+      "parts": 21,
+      "clearApertureStatement": "Ø1/2\" lenses: >Ø11.04 mm Ø1\" lenses: >Ø22.86 mm",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "309943",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-bi-convex-lenses-ar-coating-350---700-nm",
+      "name": "Mounted N-BK7 Bi-Convex Lenses (AR Coating: 350 - 700 nm)",
+      "sourcePath": "output/thorlabs-stock-source/page-da0f768b8919bf66.json",
+      "sha256": "4fa21351c5020e2ed3da74a1112bd4e3adf97953424849a87d1e700f7e888996",
+      "retrievedOn": "2026-12-23",
+      "parts": 21,
+      "clearApertureStatement": "Ø1/2\" lenses: >Ø11.04 mm Ø1\" lenses: >Ø22.86 mm",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "309966",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-bi-convex-lenses-ar-coating-650---1050-nm",
+      "name": "Mounted N-BK7 Bi-Convex Lenses (AR Coating: 650 - 1050 nm)",
+      "sourcePath": "output/thorlabs-stock-source/page-dbe38238c6ba2dbf.json",
+      "sha256": "b273436f7b26f1f4a72b372ed6af9b83bfa8bde6644afe5069f0417a35a6c50b",
+      "retrievedOn": "2026-12-23",
+      "parts": 21,
+      "clearApertureStatement": "Ø1/2\" lenses: >Ø11.04 mm Ø1\" lenses: >Ø22.86 mm",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "309989",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-bi-convex-lenses-ar-coating-1050---1700-nm",
+      "name": "Mounted N-BK7 Bi-Convex Lenses (AR Coating: 1050 - 1700 nm)",
+      "sourcePath": "output/thorlabs-stock-source/page-d7e2bc01c7a5aab3.json",
+      "sha256": "e440be2e4cc4f067e2d4aec2cc8235f5d42d4592a32f3cb242b6959e3610b4b4",
+      "retrievedOn": "2026-12-23",
+      "parts": 21,
+      "clearApertureStatement": "Ø1/2\" lenses: >Ø11.04 mm Ø1\" lenses: >Ø22.86 mm",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "311551",
+      "url": "https://www.thorlabs.com/uv-air-spaced-achromatic-doublets-ar-coated-245---400-nm",
+      "name": "UV Air-Spaced Achromatic Doublets, AR-Coated: 245 - 400 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-cc2301c33e6cee2e.json",
+      "sha256": "f436e13e38878a44c8474897fb80b08d867a23ea1fbd0f7bccb90f77e2f2a63e",
+      "retrievedOn": "2026-12-23",
+      "parts": 3,
+      "clearApertureStatement": "Ø18 mm",
+      "designWavelengthStatement": "282.5, 325.0, and 367.5 nm"
+    },
+    {
+      "id": "312137",
+      "url": "https://www.thorlabs.com/diffraction-limited-high-precision-aspheres-mrf-polished",
+      "name": "Diffraction-Limited, High-Precision Aspheres: MRF Polished",
+      "sourcePath": "output/thorlabs-stock-source/page-290933c20dfc343b.json",
+      "sha256": "b6914c5a483d30793e53d5ff80a091351dce37068f46a47d321aa81650d82aad",
+      "retrievedOn": "2026-12-23",
+      "parts": 40,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "313051",
+      "url": "https://www.thorlabs.com/mounted-terahertz-lenses",
+      "name": "Mounted Terahertz Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-3b0d0c6ca881b7ed.json",
+      "sha256": "c82765a63e70684b97520e9505e09b2187ace2610a1325240afd5a268b6d69ef",
+      "retrievedOn": "2026-12-23",
+      "parts": 0,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "314842",
+      "url": "https://www.thorlabs.com/mounted-uv-fused-silica-bi-convex-lenses-ar-coated-400---1100-nm",
+      "name": "Mounted UV Fused Silica Bi-Convex Lenses, AR Coated: 400 - 1100 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-095cf52ce2bbe97f.json",
+      "sha256": "96946c0c40619b769554bd3b07f3e9082bf10fdaa200a3b4e00cba0799afc0b3",
+      "retrievedOn": "2026-12-23",
+      "parts": 26,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "315181",
+      "url": "https://www.thorlabs.com/molded-glass-aspheric-lenses-405-nm-or-1064-nm-ar-coating",
+      "name": "Molded Glass Aspheric Lenses, 405 nm or 1064 nm AR Coating",
+      "sourcePath": "output/thorlabs-stock-source/page-9297614bd116e276.json",
+      "sha256": "38eb36a70504d21f7e16b03797f738194b413aea15cc20d8fe745453f987e03c",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "316474",
+      "url": "https://www.thorlabs.com/molded-plastic-aspheric-lenses-ar-coating-400---700-nm",
+      "name": "Molded Plastic Aspheric Lenses (AR Coating: 400 - 700 nm)",
+      "sourcePath": "output/thorlabs-stock-source/page-b8294c5e7fb43367.json",
+      "sha256": "070b7f2be6988d4f21e5bdac99bc3c11ec7f79d908616c16aa3cc0e1b5dd3cb4",
+      "retrievedOn": "2026-12-23",
+      "parts": 5,
+      "clearApertureStatement": "Ø3.7 mm / Ø3.4 mm / Ø3.9 mm (S1 / S2) / Ø4.1 mm / Ø4.3 mm",
+      "designWavelengthStatement": "670 nm / 785 nm"
+    },
+    {
+      "id": "320866",
+      "url": "https://www.thorlabs.com/mounted-uv-fused-silica-plano-convex-lenses-ar-coated-350---700-nm",
+      "name": "Mounted UV Fused Silica Plano-Convex Lenses, AR Coated: 350 - 700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-78f2dc0c48f29c0f.json",
+      "sha256": "fc69ff73901d160ae04678750815c7a3246220d32375aeb0e73e40b11b7d99cb",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.05 mm Ø1\" Lenses: >Ø22.86 mm",
+      "designWavelengthStatement": "546 nm"
+    },
+    {
+      "id": "320889",
+      "url": "https://www.thorlabs.com/mounted-uv-fused-silica-plano-convex-lenses-ar-coated-650---1050-nm",
+      "name": "Mounted UV Fused Silica Plano-Convex Lenses, AR Coated: 650 - 1050 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-a91e8be5ce8b9b26.json",
+      "sha256": "5e48510d956e80a8ffe6254a9fbfff30f8a7c0c57b5c0825dd6a6f79155a7737",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.05 mm Ø1\" Lenses: >Ø22.86 mm",
+      "designWavelengthStatement": "546 nm"
+    },
+    {
+      "id": "320912",
+      "url": "https://www.thorlabs.com/mounted-uv-fused-silica-plano-convex-lenses-ar-coated-1050---1700-nm",
+      "name": "Mounted UV Fused Silica Plano-Convex Lenses, AR Coated: 1050 - 1700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-bf1f03330bb5cea4.json",
+      "sha256": "0e5593d2c3eceba17cad9e95b719ee2067e0b706e9a9c72d9fcb4f85575559a8",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.05 mm Ø1\" Lenses: >Ø22.86 mm",
+      "designWavelengthStatement": "546 nm"
+    },
+    {
+      "id": "321053",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-bi-concave-lenses-uncoated",
+      "name": "Mounted N-BK7 Bi-Concave Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-093f6f9f74ecbdb9.json",
+      "sha256": "4f920678888aa8f004ce6884cee0e798d3fc274c5b9cd104df01352b50981005",
+      "retrievedOn": "2026-12-23",
+      "parts": 4,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.0 mm Ø1\" Lenses: >Ø22.86 mm",
+      "designWavelengthStatement": "633 nm"
+    },
+    {
+      "id": "321073",
+      "url": "https://www.thorlabs.com/n-bk7-and-n-sf11-bi-concave-lenses-ar-coating-350---700-nm",
+      "name": "N-BK7 and N-SF11 Bi-Concave Lenses, AR Coating 350 - 700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-0c70270b30fb13f5.json",
+      "sha256": "8d40ba87c6b0e8f1b4d257d4188ba98927b7600299cfcc1c9bd721f77271ca0d",
+      "retrievedOn": "2026-12-23",
+      "parts": 8,
+      "clearApertureStatement": "≥90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "321098",
+      "url": "https://www.thorlabs.com/n-bk7-and-n-sf11-bi-concave-lenses-ar-coating-650---1050-nm",
+      "name": "N-BK7 and N-SF11 Bi-Concave Lenses, AR Coating 650 - 1050 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-e3ec127433c93359.json",
+      "sha256": "97dd4b44d402910447ece0930f7ed773a23793f5eba0210d7c3380027d84e162",
+      "retrievedOn": "2026-12-23",
+      "parts": 8,
+      "clearApertureStatement": "≥90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "321123",
+      "url": "https://www.thorlabs.com/n-bk7-and-n-sf11-bi-concave-lenses-ar-coating-1050---1700-nm",
+      "name": "N-BK7 and N-SF11 Bi-Concave Lenses, AR Coating 1050 - 1700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-29c0c9a8be232235.json",
+      "sha256": "aea5b0020b17c3ae6f7234e78d41189fe4ad074a7ffe3c9ef276141ecd85fae2",
+      "retrievedOn": "2026-12-23",
+      "parts": 8,
+      "clearApertureStatement": "≥90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "321186",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-bi-concave-lenses-ar-coating-350---700-nm",
+      "name": "Mounted N-BK7 Bi-Concave Lenses, AR Coating 350 - 700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-9e59f76224fbb2b7.json",
+      "sha256": "fe7f1b374fcf37480cde996d41f236ac1f93de8a34facd477ac26ab5ab52f4c2",
+      "retrievedOn": "2026-12-23",
+      "parts": 4,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.0 mm Ø1\" Lenses: >Ø22.86 mm",
+      "designWavelengthStatement": "633 nm"
+    },
+    {
+      "id": "321208",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-bi-concave-lenses-ar-coating-650---1050-nm",
+      "name": "Mounted N-BK7 Bi-Concave Lenses, AR Coating 650 - 1050 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-896d309be244466e.json",
+      "sha256": "f1e98f99dc7edfb176e3f33b02c04ed028023d116cd0e58c31def05a9a02b5fb",
+      "retrievedOn": "2026-12-23",
+      "parts": 4,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.0 mm Ø1\" Lenses: >Ø22.86 mm",
+      "designWavelengthStatement": "633 nm"
+    },
+    {
+      "id": "321230",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-bi-concave-lenses-ar-coating-1050---1700-nm",
+      "name": "Mounted N-BK7 Bi-Concave Lenses, AR Coating 1050 - 1700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-8b99808e4826c99d.json",
+      "sha256": "b12945e87d2e27e3ae461746beed0476279399b92d0845c1e20b8b92c4fdf070",
+      "retrievedOn": "2026-12-23",
+      "parts": 4,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.0 mm Ø1\" Lenses: >Ø22.86 mm",
+      "designWavelengthStatement": "633 nm"
+    },
+    {
+      "id": "322133",
+      "url": "https://www.thorlabs.com/ir-air-spaced-achromatic-doublets-optimized-for-1.65---3.0-m",
+      "name": "IR Air-Spaced Achromatic Doublets Optimized for 1.65 - 3.0 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-95dd81f8e33fee41.json",
+      "sha256": "a349b42d4a36465cbe3044dea62ffb2191f9f23b56a6bd91f687bd1a4479cd53",
+      "retrievedOn": "2026-12-23",
+      "parts": 5,
+      "clearApertureStatement": ">Ø20 mm",
+      "designWavelengthStatement": "1.65 µm, 2.3 µm, and 3.0 µm"
+    },
+    {
+      "id": "323079",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-plano-concave-lenses-uncoated",
+      "name": "Mounted N-BK7 Plano-Concave Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-f564202ee78c7256.json",
+      "sha256": "8a08ad6035087107e77f5469989f91c16ddb7843cf1eaf2b5e47e406180a274d",
+      "retrievedOn": "2026-12-23",
+      "parts": 9,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.0 mm Ø1\" Lenses: >Ø22.86 mm Ø2\" Lenses: >Ø45.72 mm",
+      "designWavelengthStatement": "633 nm"
+    },
+    {
+      "id": "323100",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-plano-concave-lenses-ar-coating-350---700-nm",
+      "name": "Mounted N-BK7 Plano-Concave Lenses, AR Coating 350 - 700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-65b7c3264d994cb4.json",
+      "sha256": "591ce14d4f305bdacd52924c6cf255410d2698b24c8b13b62e11ccc98068683c",
+      "retrievedOn": "2026-12-23",
+      "parts": 9,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.0 mm Ø1\" Lenses: >Ø22.86 mm Ø2\" Lenses: >Ø45.72 mm",
+      "designWavelengthStatement": "633 nm"
+    },
+    {
+      "id": "323123",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-plano-concave-lenses-ar-coating-650---1050-nm",
+      "name": "Mounted N-BK7 Plano-Concave Lenses, AR Coating 650 - 1050 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-37ae676a9cd4ab2b.json",
+      "sha256": "2aa2a9199c486e8d6e5cf0be7928ca4601d8c0213a8418fd2d2ca0b34746c155",
+      "retrievedOn": "2026-12-23",
+      "parts": 9,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.0 mm Ø1\" Lenses: >Ø22.86 mm Ø2\" Lenses: >Ø45.72 mm",
+      "designWavelengthStatement": "633 nm"
+    },
+    {
+      "id": "323146",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-plano-concave-lenses-ar-coating-1050---1700-nm",
+      "name": "Mounted N-BK7 Plano-Concave Lenses, AR Coating 1050 - 1700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-f1030fa27ca615c4.json",
+      "sha256": "b87c55eb08e3f4c899e9a2429de9d12a67d9928efc5c7ee498a601502a5017cf",
+      "retrievedOn": "2026-12-23",
+      "parts": 9,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.0 mm Ø1\" Lenses: >Ø22.86 mm Ø2\" Lenses: >Ø45.72 mm",
+      "designWavelengthStatement": "633 nm"
+    },
+    {
+      "id": "327893",
+      "url": "https://www.thorlabs.com/tpx-plano-convex-aspheric-terahertz-lenses",
+      "name": "TPX Plano-Convex Aspheric Terahertz Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-9d05b1dfec676b39.json",
+      "sha256": "7024e13e722ce2b8580e02a4a2e5745bc043bdd9a0bda887953b0eb24d542cfa",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "328096",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-concave-lenses-v-coated-5321064-nm",
+      "name": "UV Fused Silica Plano-Concave Lenses, V-Coated: 532/1064 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-7166c9b09e686da0.json",
+      "sha256": "be7a789366bff3ff04c5545a82bfffe3515e7b0dcbd068be81d661166b52c562",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "328379",
+      "url": "https://www.thorlabs.com/pmma-microlens-arrays",
+      "name": "PMMA Microlens Arrays",
+      "sourcePath": "output/thorlabs-stock-source/page-b65b1e92b78d5b0e.json",
+      "sha256": "c644ac32b66112b86ff2227e5bfcc52d58a12a09668cc82e9a27ed718f4e8cb8",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "328482",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-convex-textured-broadband-antireflective-lenses",
+      "name": "UV Fused Silica Plano-Convex Textured Broadband Antireflective Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-c7f973e8659e0a75.json",
+      "sha256": "a8523fc0852bec702ad9a455b6f3d4235e601835f15d20d558d15463c517c28d",
+      "retrievedOn": "2026-12-23",
+      "parts": 20,
+      "clearApertureStatement": ">Ø22.86 mm (Item #s LA4148T1 & LA4148T1-ML) >Ø20.32 mm (All Other Item #s)",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "330606",
+      "url": "https://www.thorlabs.com/powell-lenses",
+      "name": "Powell Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-d930510f03281c51.json",
+      "sha256": "5d7f8fe61f9f1a8f223977df443325babfa2edee010f598435941c6ee0623bef",
+      "retrievedOn": "2026-12-23",
+      "parts": 4,
+      "clearApertureStatement": ">Ø4.0 mm",
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "331132",
+      "url": "https://www.thorlabs.com/mounted-axicons-uv-fused-silica",
+      "name": "Mounted Axicons, UV Fused Silica",
+      "sourcePath": "output/thorlabs-stock-source/page-974b6f763f35fb9f.json",
+      "sha256": "3f6bb1791cce17cca9814455b0e7152bd8bb1f898db4890ab83aa4baea1b2ecd",
+      "retrievedOn": "2026-12-23",
+      "parts": 64,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "331399",
+      "url": "https://www.thorlabs.com/mounted-achromatic-doublets-ar-coated-400---1100-nm",
+      "name": "Mounted Achromatic Doublets, AR Coated: 400 - 1100 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-39e0edc1102f9e85.json",
+      "sha256": "4bb007fbb68bd618cd8ef2522de48e818972b65f82367c2ceb57a707acc2f1e1",
+      "retrievedOn": "2026-12-23",
+      "parts": 34,
+      "clearApertureStatement": "90% of Lens Diameter",
+      "designWavelengthStatement": "488 nm, 707 nm, and 1064 nm"
+    },
+    {
+      "id": "332014",
+      "url": "https://www.thorlabs.com/uv-fused-silica-bi-convex-lenses-v-coated-532-nm",
+      "name": "UV Fused Silica Bi-Convex Lenses, V-Coated: 532 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-4ad53caba02b7755.json",
+      "sha256": "9336f4c5f19e49a5e3cc168fa95fef628d726d32b34bdc0858cae5117c5cec32",
+      "retrievedOn": "2026-12-23",
+      "parts": 30,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "332671",
+      "url": "https://www.thorlabs.com/high-na-aspheres-cnc-polished-uv-fused-silica-substrate",
+      "name": "High-NA Aspheres: CNC Polished, UV Fused Silica Substrate",
+      "sourcePath": "output/thorlabs-stock-source/page-2a8f36a42625409b.json",
+      "sha256": "b34eb8b18c78d35c70614d46dbfed8ab9bbc003c6e709598215ebbea713a5911",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": "405 nm"
+    },
+    {
+      "id": "333169",
+      "url": "https://www.thorlabs.com/zinc-selenide-plano-convex-lenses-ar-coated-4.5---7.5-m",
+      "name": "Zinc Selenide Plano-Convex Lenses, AR Coated: 4.5 - 7.5 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-fbc7c4339053f64b.json",
+      "sha256": "3a94b32487dd4d05ba24bcf997502f6b22c023a7047b2f43babf2021bff4a7f4",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø10.2 mm Ø1\" Lenses: >Ø20.3 mm",
+      "designWavelengthStatement": "10.6 μm"
+    },
+    {
+      "id": "333191",
+      "url": "https://www.thorlabs.com/unmounted-achromatic-doublets-ar-coated-400---1100-nm",
+      "name": "Unmounted Achromatic Doublets, AR Coated: 400 - 1100 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-cb17ece8a8ddc0d8.json",
+      "sha256": "fd2a5baf1816feef13d829002371a6cea1c36bc6651a70ee36107264aa6c0aa1",
+      "retrievedOn": "2026-12-23",
+      "parts": 34,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "488 nm, 707 nm, and 1064 nm"
+    },
+    {
+      "id": "333215",
+      "url": "https://www.thorlabs.com/1-inch-zinc-selenide-plano-concave-lenses-ar-coated-4.5---7.5-m",
+      "name": "Ø1\" Zinc Selenide Plano-Concave Lenses, AR Coated: 4.5 - 7.5 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-ecdf883ab358cb09.json",
+      "sha256": "913b9288abc44e488bb943ec6cd6f7d08a6df215ac37837f570dea36c40f818d",
+      "retrievedOn": "2026-12-23",
+      "parts": 5,
+      "clearApertureStatement": "80% of Diameter",
+      "designWavelengthStatement": "10.6 μm"
+    },
+    {
+      "id": "333384",
+      "url": "https://www.thorlabs.com/mounted-n-bk7-plano-convex-lenses-ar-coating-400---1100-nm",
+      "name": "Mounted N-BK7 Plano-Convex Lenses <br>(AR Coating: 400 - 1100 nm)",
+      "sourcePath": "output/thorlabs-stock-source/page-e94a81586ae9e270.json",
+      "sha256": "5b0a2555fe3dcf8276f13064d25869604b603da74f5e84522cee4e5da86a9c28",
+      "retrievedOn": "2026-12-23",
+      "parts": 46,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm or 633 nm"
+    },
+    {
+      "id": "334550",
+      "url": "https://www.thorlabs.com/1-inch-uv-fused-silica-best-form-spherical-lenses-uncoated",
+      "name": "Ø1\" UV Fused Silica Best Form Spherical Lenses, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-bc8fd478dd044ae8.json",
+      "sha256": "7be5144eedf6d59bfe8b55cd6e20f49811a4bbb24d796224a31aaef9115ac90f",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "334571",
+      "url": "https://www.thorlabs.com/1-inch-uv-fused-silica-best-form-spherical-lenses-ar-coating-245---400-nm",
+      "name": "Ø1\" UV Fused Silica Best Form Spherical Lenses, AR Coating: 245 - 400 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-de46c9f648d896bd.json",
+      "sha256": "af4cb6a95c70f789db2c4c9ead12af36b0c3e5d111dbfbb10219dd2ba8da68dc",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "334593",
+      "url": "https://www.thorlabs.com/1-inch-uv-fused-silica-best-form-spherical-lenses-ar-coating-350---700-nm",
+      "name": "Ø1\" UV Fused Silica Best Form Spherical Lenses, AR Coating: 350 - 700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-776063da01b70126.json",
+      "sha256": "b17687cfd56811bf03a059e6c1972e7e80b18adf500ade36b50227751bc7087d",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "334615",
+      "url": "https://www.thorlabs.com/1-inch-uv-fused-silica-best-form-spherical-lenses-ar-coating-400---1100-nm",
+      "name": "Ø1\" UV Fused Silica Best Form Spherical Lenses, AR Coating: 400 - 1100 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-40849981304b23b3.json",
+      "sha256": "a5503588659a1b0c97863e068af56303d6990a52d724e90c8cf67bb47750077a",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "334641",
+      "url": "https://www.thorlabs.com/1-inch-uv-fused-silica-best-form-spherical-lenses-ar-coating-650---1050-nm",
+      "name": "Ø1\" UV Fused Silica Best Form Spherical Lenses, AR Coating: 650 - 1050 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-f1dd8a61b5efe7a1.json",
+      "sha256": "db384a4a11fe953eb5f8a67d6f84d825ec56abaf27220e5417ee7a046b428873",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "334663",
+      "url": "https://www.thorlabs.com/1-inch-uv-fused-silica-best-form-spherical-lenses-ar-coating-1050---1700-nm",
+      "name": "Ø1\" UV Fused Silica Best Form Spherical Lenses, AR Coating: 1050 - 1700 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-eaceb1395a4e3f8c.json",
+      "sha256": "18581f0ea2e5074239d32fb1119323a4d54ad525a6d11de42130bffdc4c52d68",
+      "retrievedOn": "2026-12-23",
+      "parts": 6,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "335273",
+      "url": "https://www.thorlabs.com/molded-glass-aspheric-lenses-finite-conjugate-uncoated",
+      "name": "Molded Glass Aspheric Lenses: Finite Conjugate, Uncoated",
+      "sourcePath": "output/thorlabs-stock-source/page-30b82608de4865e8.json",
+      "sha256": "f1970c3cd14f240b95f4916ad1e6809858474592801fd9f804ffae49999ca9d7",
+      "retrievedOn": "2026-12-23",
+      "parts": 13,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "335669",
+      "url": "https://www.thorlabs.com/tunable-lenses-in-16-mm-or-30-mm-cage-plates",
+      "name": "Tunable Lenses in 16 mm or 30 mm Cage Plates",
+      "sourcePath": "output/thorlabs-stock-source/page-5e897d229de9887b.json",
+      "sha256": "11d43c95607933c5d9a0545b5f22d6de3f8613824c4f7b89fc43bf0026415c3b",
+      "retrievedOn": "2026-12-23",
+      "parts": 8,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "336024",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-concave-textured-broadband-antireflective-lenses",
+      "name": "UV Fused Silica Plano-Concave Textured Broadband Antireflective Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-42a1c463eccee6ee.json",
+      "sha256": "1f38d06324e7ad8db0416057c34ffcd1685bb36276ef4ea6287b05f400e5f733",
+      "retrievedOn": "2026-12-23",
+      "parts": 1,
+      "clearApertureStatement": "> Ø22.86 mm",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "336173",
+      "url": "https://www.thorlabs.com/uv-fused-silica-bi-convex-lenses-v-coated-1064-nm",
+      "name": "UV Fused Silica Bi-Convex Lenses, V-Coated: 1064 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-a422e830c5b88728.json",
+      "sha256": "0c6dacf30ddb0e6af268067af5e2406f8e4ac136abc1d8d04514af2a239ed77b",
+      "retrievedOn": "2026-12-23",
+      "parts": 30,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "336220",
+      "url": "https://www.thorlabs.com/n-bk7-bi-convex-lenses-ar-coating-400---1100-nm",
+      "name": "N-BK7 Bi-Convex Lenses (AR Coating: 400 - 1100 nm)",
+      "sourcePath": "output/thorlabs-stock-source/page-74acf5482954785d.json",
+      "sha256": "5b8afa311c10ed09bb8a45b9e1beb9136032585bb2cfe19a96ec6bc650020eb3",
+      "retrievedOn": "2026-12-23",
+      "parts": 42,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "336279",
+      "url": "https://www.thorlabs.com/uv-fused-silica-bi-convex-lenses-ar-coated-400---1100-nm",
+      "name": "UV Fused Silica Bi-Convex Lenses, AR Coated: 400 - 1100 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-64aa82c719e051b9.json",
+      "sha256": "a31f2d64fb9699eb943faf0510303c6e0698db201ea92bc024ea80d9fd00cacb",
+      "retrievedOn": "2026-12-23",
+      "parts": 30,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "336553",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-convex-lenses-ar-coated-400---1100-nm",
+      "name": "UV Fused Silica Plano-Convex Lenses, AR Coated: 400 - 1100 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-6c68687672e45e32.json",
+      "sha256": "847afc018d282049c9a8eb6b039b48dd96b1ed0ca95142f19a168ab7e7e5c3a5",
+      "retrievedOn": "2026-12-23",
+      "parts": 77,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "337124",
+      "url": "https://www.thorlabs.com/n-sf11-plano-convex-lenses",
+      "name": "N-SF11 Plano-Convex Lenses",
+      "sourcePath": "output/thorlabs-stock-source/page-76b1105d03c71e0a.json",
+      "sha256": "67ac8785547fc827d7fa603dd623ffd715830132c84fa87226853cb6b4ed37a0",
+      "retrievedOn": "2026-12-23",
+      "parts": 16,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "337352",
+      "url": "https://www.thorlabs.com/axicons-zinc-selenide",
+      "name": "Axicons, Zinc Selenide",
+      "sourcePath": "output/thorlabs-stock-source/page-459c7c897fc51f4e.json",
+      "sha256": "4e60bfdfaea5bf2a6451fee227f098db40b5885b4f888a662504f89b8aee0e52",
+      "retrievedOn": "2026-12-23",
+      "parts": 5,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "337433",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-convex-lenses-v-coated-405-nm",
+      "name": "UV Fused Silica Plano-Convex Lenses, V-Coated: 405 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-75a00606dba74419.json",
+      "sha256": "8bfc9b589c7e907b4b8778968919cb7caa71aba1bad015293117a8e2b1a63efa",
+      "retrievedOn": "2026-12-23",
+      "parts": 20,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "337813",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-concave-lenses-ar-coating-400---1100-nm",
+      "name": "UV Fused Silica Plano-Concave Lenses, AR Coating 400 - 1100 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-928d8a9d6e874e6c.json",
+      "sha256": "c77ab39978fff4127bda51400cd544cd024cf2ed4e6afcdf0a0f1641cbe19608",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "337835",
+      "url": "https://www.thorlabs.com/uv-fused-silica-bi-convex-lenses-v-coated-532-1064-nm",
+      "name": "UV Fused Silica Bi-Convex Lenses, V-Coated: 532 /1064 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-63254630d31991a4.json",
+      "sha256": "9b87242380a26d13fc78fbe7cb1702e6cf8aa230732e8648f2b6dcd9be022e01",
+      "retrievedOn": "2026-12-23",
+      "parts": 30,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "337905",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-concave-lenses-v-coated-1064-nm",
+      "name": "UV Fused Silica Plano-Concave Lenses, V-Coated: 1064 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-331bd1319c4130d2.json",
+      "sha256": "dd9df99727bdc936d36b08f9b492abe12e47c7ca089fcc492ba241cf7a9bab45",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "337962",
+      "url": "https://www.thorlabs.com/uv-fused-silica-bi-convex-lenses-v-coated-1550-nm",
+      "name": "UV Fused Silica Bi-Convex Lenses, V-Coated: 1550 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-a8cc7958b8755ef1.json",
+      "sha256": "53173291e8098e0ba4eb2e2a4b97db50fb93a34fff8804fa583feebd7e30ca02",
+      "retrievedOn": "2026-12-23",
+      "parts": 30,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "338003",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-concave-lenses-v-coated-1550-nm",
+      "name": "UV Fused Silica Plano-Concave Lenses, V-Coated: 1550 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-51d4912e6ad07694.json",
+      "sha256": "41f245108259802e2dee44f42c5b720a2ad9b6b26bdd17e2519b3734def2c8de",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "338076",
+      "url": "https://www.thorlabs.com/mounted-uv-fused-silica-plano-convex-lenses-ar-coated-400---1100-nm",
+      "name": "Mounted UV Fused Silica Plano-Convex Lenses, AR Coated: 400 - 1100 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-211f7615104bc276.json",
+      "sha256": "af1918644a61fc0f26ec05cb96d457b96a9c4ff8811201202028334f2c2690b6",
+      "retrievedOn": "2026-12-23",
+      "parts": 34,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø11.0 mm Ø1\" Lenses: >Ø22.9 mm Ø2\" Lenses: >Ø45.7 mm Ø75 mm Lenses: >Ø67.5 mm",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "338141",
+      "url": "https://www.thorlabs.com/uv-fused-silica-plano-concave-lenses-v-coated-532-nm",
+      "name": "UV Fused Silica Plano-Concave Lenses, V-Coated: 532 nm",
+      "sourcePath": "output/thorlabs-stock-source/page-9435d80bf930112b.json",
+      "sha256": "68c6cd282f599eac594c992d62519a2019f7f6d5a9a9a64f6b70084d01347780",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": ">90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "338320",
+      "url": "https://www.thorlabs.com/n-bk7-plano-convex-lenses-ar-coating-400---1100-nm",
+      "name": "N-BK7 Plano-Convex Lenses (AR Coating: 400 - 1100 nm)",
+      "sourcePath": "output/thorlabs-stock-source/page-2c5b2595a28b7c48.json",
+      "sha256": "9f5127f30d5644988ea7baf8ddf5a6f4116a3bcc9e269dbd340cb9c8791ee086",
+      "retrievedOn": "2026-12-23",
+      "parts": 102,
+      "clearApertureStatement": "≥90% of Diameter",
+      "designWavelengthStatement": "587.6 nm"
+    },
+    {
+      "id": "339725",
+      "url": "https://www.thorlabs.com/zinc-selenide-plano-convex-lenses-ar-coated-2---13-m",
+      "name": "Zinc Selenide Plano-Convex Lenses, AR Coated: 2 - 13 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-e9a1a00a77ba93f1.json",
+      "sha256": "b5bccd61ee21c4614c1e5c0126c2f50703bcff2a40ca6903232c5419b9ca24bc",
+      "retrievedOn": "2026-12-23",
+      "parts": 12,
+      "clearApertureStatement": "Ø1/2\" Lenses: >Ø10.2 mm Ø1\" Lenses: >Ø20.3 mm",
+      "designWavelengthStatement": "10.6 μm"
+    },
+    {
+      "id": "339747",
+      "url": "https://www.thorlabs.com/zinc-selenide-plano-concave-lenses-ar-coated-2---13-m",
+      "name": "Zinc Selenide Plano-Concave Lenses, AR Coated: 2 - 13 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-77deb1fbfe0acfe2.json",
+      "sha256": "ec319358f422cca01eb1d72bde1f8c7b6284e37b3d364f16b480b5ffe182f862",
+      "retrievedOn": "2026-12-23",
+      "parts": 5,
+      "clearApertureStatement": ">Ø20.3 mm",
+      "designWavelengthStatement": "10.6 μm"
+    },
+    {
+      "id": "1048939",
+      "url": "https://www.thorlabs.com/molded-glass-aspheric-lenses-400---1100-nm-ar-coating",
+      "name": "Molded Glass Aspheric Lenses: 400 - 1100 nm AR Coating",
+      "sourcePath": "output/thorlabs-stock-source/page-1fe45f58444c1057.json",
+      "sha256": "4dda0d4de79045b4c25a807c6384c300623d6fc803a3a73f75213cde9bee5a6a",
+      "retrievedOn": "2026-12-23",
+      "parts": 48,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    },
+    {
+      "id": "1055193",
+      "url": "https://www.thorlabs.com/transmission-sphere-for-fizeau-interferometers",
+      "name": "Transmission Sphere for Fizeau Interferometers",
+      "sourcePath": "output/thorlabs-stock-source/page-c74911db06ef7b10.json",
+      "sha256": "52d17e5f7b3f75e937a997fa9c7a30cae209df6cc58c7ff2e77d7bee2a85568e",
+      "retrievedOn": "2026-12-23",
+      "parts": 1,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": "632.8 nm"
+    },
+    {
+      "id": "1122768",
+      "url": "https://www.thorlabs.com/chalcogenide-plano-convex-lenses-ar-coated-7---12-m",
+      "name": "Chalcogenide Glass Plano-Convex Lenses, AR Coated: 7 - 12 µm",
+      "sourcePath": "output/thorlabs-stock-source/page-84529f84017c00ba.json",
+      "sha256": "e82aec0c157aee81743be6d248ebef39d694f07c85cc7c2f1aa4f25b863de65d",
+      "retrievedOn": "2026-12-23",
+      "parts": 7,
+      "clearApertureStatement": ">Ø10.16 mm (Ø1/2\" Lenses) >Ø20.32 mm (Ø1\" Lenses)",
+      "designWavelengthStatement": "10.6 μm"
+    },
+    {
+      "id": "1178430",
+      "url": "https://www.thorlabs.com/mounted-diffraction-limited-high-precision-aspheres-mrf-polished",
+      "name": "Mounted Diffraction-Limited, High-Precision Aspheres: MRF Polished",
+      "sourcePath": "output/thorlabs-stock-source/page-ac14724914f543d2.json",
+      "sha256": "ba6c2c1a3c4ca18dedac87ad0258cae76033f40f32e2920340e85315f52d4028",
+      "retrievedOn": "2026-12-23",
+      "parts": 30,
+      "clearApertureStatement": null,
+      "designWavelengthStatement": null
+    }
+  ],
+  "excludedNavigation": [
+    {
+      "url": "https://www.thorlabs.com/optical-systems",
+      "reason": "Outside the Optical Lenses breadcrumb tree"
+    },
+    {
+      "url": "https://www.thorlabs.com/lens-tutorial",
+      "reason": "Outside the Optical Lenses breadcrumb tree"
+    },
+    {
+      "url": "https://www.thorlabs.com/pigtailed-ferrules-loose-grin-lenses",
+      "reason": "Outside the Optical Lenses breadcrumb tree"
+    },
+    {
+      "url": "https://www.thorlabs.com/optics-kits",
+      "reason": "Outside the Optical Lenses breadcrumb tree"
+    },
+    {
+      "url": "https://www.thorlabs.com/achromatic-doublets-essentials-kits",
+      "reason": "Outside the Optical Lenses breadcrumb tree"
+    },
+    {
+      "url": "https://www.thorlabs.com/optics-capabilities",
+      "reason": "Outside the Optical Lenses breadcrumb tree"
+    },
+    {
+      "url": "https://www.thorlabs.com/optical-coatings",
+      "reason": "Outside the Optical Lenses breadcrumb tree"
+    },
+    {
+      "url": "https://www.thorlabs.com/thermal-imaging-lenses",
+      "reason": "Outside the Optical Lenses breadcrumb tree"
+    },
+    {
+      "url": "https://www.thorlabs.com/glass-aspheric-lens-kits",
+      "reason": "Outside the Optical Lenses breadcrumb tree"
+    }
+  ],
+  "rights": "Supplier data retains supplier rights. No new redistribution license asserted.",
+  "opticalData": "Open public supplier ZMX models converted to fixed spherical component geometry. Unsupported, missing, mounted and discontinued models remain catalog-only. Explicit model openings capped by family clear-aperture statements when available.",
+  "retrievedOn": "2026-12-23",
+  "latestRetrievedOn": "2026-12-23",
+  "generatedOn": "2026-12-23",
+  "normalizer": "normalize-thorlabs/1",
+  "buildableCount": 1799
+}

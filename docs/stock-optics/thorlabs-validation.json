@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "suppliers": [
+    {
+      "name": "Edmund Optics",
+      "records": 8463,
+      "families": 233
+    },
+    {
+      "name": "Thorlabs",
+      "records": 4918,
+      "families": 187
+    }
+  ],
+  "records": 13381,
+  "buildable": 5758,
+  "thorlabsBuildable": 1799,
+  "thorlabsOpenModels": 4619,
+  "mixedDesign": {
+    "eflMm": 57.2836133491182,
+    "pupilMm": 11.63799303540077,
+    "parts": [
+      {
+        "supplier": "Edmund Optics",
+        "sku": "47-641"
+      },
+      {
+        "supplier": "Thorlabs",
+        "sku": "AC254-100-A"
+      }
+    ],
+    "theoreticalWebPriceTotals": {
+      "EUR": 213.66
+    }
+  },
+  "checks": [
+    "All discovered lens families and product metadata present",
+    "Every supported Thorlabs component agrees with native-model EFL in same engine",
+    "Legacy SF5 remains distinct from N-SF5",
+    "Family clear-aperture guarantee caps model opening",
+    "Mounted and unsupported surfaces excluded from builder",
+    "Mixed-supplier optical build, immutable geometry and BOM",
+    "Mixed project save/import and ZMX pupil roundtrip"
+  ],
+  "limitations": [
+    "Coverage is the public Optical Lenses breadcrumb tree, not the entire Thorlabs marketplace or historical ZMF archive",
+    "Same-engine conversion checks, no independent physical validation"
+  ]
+}

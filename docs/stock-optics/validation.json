@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "records": 8463,
+  "families": 233,
+  "buildable": 3959,
+  "supplierFixture": {
+    "source": "https://www.edmundoptics.eu/document/download/389904",
+    "sku": "47-641",
+    "eflMm": 100.03081274181716,
+    "bflMm": 95.95194415183155,
+    "comparison": "Same engine; native supplier prescription vs imported public spreadsheet geometry. Not an independent raytracer validation."
+  },
+  "checkedStops": [
+    {
+      "fraction": 0.1,
+      "pupilMm": 11.58343882173297,
+      "lastGlassBflMm": 95.95194415183155
+    },
+    {
+      "fraction": 0.5,
+      "pupilMm": 20.85018987911935,
+      "lastGlassBflMm": 95.95194415183155
+    },
+    {
+      "fraction": 0.9,
+      "pupilMm": 104.25094939559679,
+      "lastGlassBflMm": 95.95194415183155
+    }
+  ],
+  "tests": [
+    "Unique complete discovered-family coverage, including grid/export row count agreement",
+    "Supplier native ZMX comparison",
+    "Physical pupil/F-number for front and rear iris",
+    "Last-glass focus with iris at multiple rear positions",
+    "Doublet reversal and rigid internal geometry",
+    "Airgap affects system power without changing component data",
+    "Collision, unsupported data and invalid inputs rejected",
+    "Unknown price is not zero",
+    "Project import/export and conflicting source rejection",
+    "ZMX prescription/pupil roundtrip"
+  ],
+  "limitations": [
+    "Coverage is the public Optical Lenses category subtree, not all marketplace products or the ZMF archive",
+    "Rounded nominal data; coatings, tolerances and mechanical qualification remain separate"
+  ]
+}

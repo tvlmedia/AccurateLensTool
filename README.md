@@ -14,6 +14,10 @@ Open http://localhost:8000. Use an HTTP server rather than opening index.html di
 
 Imports CODE V `.seq`, Zemax sequential `.zmx`, and CSV/TSV lens tables. Includes sample designs, lens editing, ray tracing, spot diagrams, MTF, PSF, encircled energy, relative illumination, glass catalogs, and lens export. Calculations run in the browser.
 
+## Stock Lens Builder
+
+The **Stock Lens Builder** tab contains 13,381 catalog articles: 8,463 from Edmund Optics and 4,918 from Thorlabs, across all 420 discovered public Optical Lenses families. It can assemble 5,758 sufficiently documented spherical singlets and achromatic doublets, including mixed-supplier designs, with fixed glass geometry, editable orientation/air gaps, a physical iris and paraxial focus. Filter by supplier or search both together. Other articles remain searchable with explicit support limitations. Includes self-contained projects, ZMX/BOM exports and an independent copy into the optical editor. See [coverage, usage and validation](docs/stock-optics/README.md). Run `npm run test:stock-optics` for the focused checks.
+
 ## GitHub Pages
 
 In repository Settings → Pages, select **Deploy from a branch**, branch **main**, folder **/ (root)**. The expected address is https://tvlmedia.github.io/AccurateLensTool/ once Pages is enabled.

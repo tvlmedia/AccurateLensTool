@@ -1,0 +1,60 @@
+{
+  "status": "passed-bounded-first-order-feasibility",
+  "part": {
+    "supplier": "Edmund Optics",
+    "sku": "47-641",
+    "source": "https://www.edmundoptics.com/p/25mm-dia.-x-100mm-fl-vis-0deg-coated-achromatic-lens/7727/",
+    "provenance": "Manually transcribed public product specifications; rounded nominal geometry",
+    "diameterMm": 25,
+    "clearApertureMm": 24,
+    "radiiMm": [
+      61.47,
+      -44.64,
+      -129.94
+    ],
+    "thicknessesMm": [
+      6,
+      2.5
+    ],
+    "glasses": [
+      "N-BK7",
+      "N-SF5"
+    ],
+    "nominalEflMm": 100,
+    "nominalBflMm": 95.92,
+    "referenceWavelengthNm": 587.6,
+    "listedUnitPrice": {
+      "amount": 127,
+      "currency": "USD",
+      "quantity": "1–5",
+      "checkedOn": "2026-12-23",
+      "status": "Web listing; not a quote or landed EU cost"
+    },
+    "redistributionPermission": "Not established for supplier catalogs"
+  },
+  "forward": {
+    "eflMm": 100.03081274181716,
+    "bflMm": 95.95194415183155,
+    "eflErrorPercent": 0.030812741817154432,
+    "materials": [
+      "NBK7_SCHOTT",
+      "NSF5_SCHOTT"
+    ]
+  },
+  "reversed": {
+    "eflMm": 100.03081274181717,
+    "bflMm": 98.57957005949318,
+    "eflErrorPercent": 0.030812741817176637,
+    "materials": [
+      "NSF5_SCHOTT",
+      "NBK7_SCHOTT"
+    ]
+  },
+  "interpretation": "Existing engine accepts a public-spec cemented doublet with catalog dispersion; inversion preserves EFL.",
+  "limitations": [
+    "Not the downloaded vendor prescription or a full catalog import",
+    "No independent OpticStudio or physical measurement validation",
+    "No polychromatic image-quality, coating, cement, tolerance or mechanical qualification",
+    "No stock-component browser or discrete component optimizer implemented"
+  ]
+}

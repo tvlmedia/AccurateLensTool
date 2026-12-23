@@ -1,0 +1,3005 @@
+{
+  "schemaVersion": "stock-optics/1",
+  "supplier": "Edmund Optics",
+  "generatedOn": "2026-12-23",
+  "retrievedOn": "2026-12-23",
+  "latestRetrievedOn": "2026-12-23",
+  "scope": "All families reachable through the public Optical Lenses category result cards; not the entire marketplace or ZMF archive",
+  "source": "https://www.edmundoptics.eu/c/optical-lenses/603/",
+  "categoryCount": 43,
+  "discoveredFamilyCount": 233,
+  "importedFamilyCount": 233,
+  "recordCount": 8463,
+  "completeForDiscoveredFamilies": true,
+  "failures": [],
+  "categories": [
+    {
+      "url": "https://www.edmundoptics.eu/c/achromatic-cylinder-lenses/1308/",
+      "sha256": "53fac1d3d5aa613d3eb5212562a26d0e594f6349076e777c22e788a65e975f9a",
+      "links": [
+        "/f/achromatic-cylinder-lenses/14286/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/achromatic-lenses/652/",
+      "sha256": "b35ce77f45e67d48b2ec1b5ba9add9aebe2a387821e171e01d3b3999c69b1f25",
+      "links": [
+        "/f/achromatic-lens-kits/11702/",
+        "/f/aspherized-achromatic-lenses/13532/",
+        "/f/broadband-ar-coated-negative-achromatic-lenses/13623/",
+        "/f/c-mount-achromatic-pairs/14736/",
+        "/f/germanium-infrared-ir-hybrid-aspheric-lenses/14182/",
+        "/f/hastings-triplet-achromatic-lenses/11968/",
+        "/f/large-precision-achromatic-lenses/11679/",
+        "/f/mgfsub2sub-coated-achromatic-lenses/12006/",
+        "/f/mgfsub2sub-coated-negative-achromatic-lenses/12271/",
+        "/f/mounted-achromatic-lens-pairs/11663/",
+        "/f/mounted-achromatic-lenses/39579/",
+        "/f/mounted-near-ir-nir-achromatic-lens-pairs/12878/",
+        "/f/mounted-relay-lenses/12291/",
+        "/f/ndyag-air-spaced-achromatic-focusing-doublets/39494/",
+        "/f/near-ir-nir-achromatic-lenses/12292/",
+        "/f/near-uv-nuv-achromatic-lenses/13900/",
+        "/f/plastic-hybrid-aspheric-lenses/13921/",
+        "/f/precision-aspherized-achromatic-lenses/14326/",
+        "/f/steinheil-triplet-achromatic-lenses/12275/",
+        "/f/ultra-broadband-achromatic-lenses/39702/",
+        "/f/uv-to-nir-corrected-triplet-lenses/12902/",
+        "/f/vis-0-coated-achromatic-lenses/13135/",
+        "/f/vis-nir-coated-achromatic-lenses/13536/",
+        "/f/yag-bbar-coated-achromatic-lenses/14990/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/acylinder-lenses/1309/",
+      "sha256": "6884978747263648034722f8a0700886e72288cc88ef73009316ead24c8972e0",
+      "links": [
+        "/f/acylinder-lenses/14810/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/aspheric-laser-lenses/1265/",
+      "sha256": "a6fa609c34c58df01ab5f02fe96622607ee2cc593214797cace6970fc3e0df79",
+      "links": [
+        "/f/best-form-aspheric-lenses/14978/",
+        "/f/high-precision-laser-grade-aspheric-lenses/39540/",
+        "/f/laser-line-coated-aspheric-lenses/14967/",
+        "/f/precision-laser-aspheres/39985/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/aspheric-lenses/653/",
+      "sha256": "4b138b41f831c02245ff3af0bba9bd37f8cebe330d8f1189dcda4714d325cc43",
+      "links": [
+        "/c/cnc-polished/1231/",
+        "/c/color-corrected/1234/",
+        "/c/condenser-lenses/1235/",
+        "/c/glass-molded/1233/",
+        "/c/infrared/1232/",
+        "/c/plastic-molded/1230/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/ball-condenser-lenses/722/",
+      "sha256": "6abb26a2ce18f67aa615dbf3b597d2e6828cc4361c6479ceddee3f9c1efd3a27",
+      "links": [
+        "/f/b270-half-ball-lenses/39873/",
+        "/f/condenser-lenses-731b9cef/12868/",
+        "/f/fused-silica-ball-and-half-ball-lenses/14111/",
+        "/f/high-index-ball-lenses/12703/",
+        "/f/igh-ndex-alf-all-enses/13677/",
+        "/f/isp-optics-hemispherical-lenses/39969/",
+        "/f/large-pcx-condenser-lenses/13572/",
+        "/f/molded-aspheric-condenser-lenses/15109/",
+        "/f/n-bk7-ball-lenses/12436/",
+        "/f/n-bk7-half-ball-lenses/12559/",
+        "/f/sapphire-and-ruby-ball-lenses/12451/",
+        "/f/sapphire-and-ruby-half-ball-lenses/13277/",
+        "/f/techspec-molded-aspheric-condenser-lenses/34725/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/cnc-polished/1231/",
+      "sha256": "ed372b0c7776df1f84b93f247dcf0b57a869e69d066710c09c3430b1bf2f96fb",
+      "links": [
+        "/f/1550nm-precision-near-infrared-nir-aspheric-lenses/39799/",
+        "/f/best-form-aspheric-lenses/14978/",
+        "/f/calibration-grade-aspheric-lenses/14196/",
+        "/f/high-precision-aspheric-lenses/39580/",
+        "/f/high-precision-laser-grade-aspheric-lenses/39540/",
+        "/f/laser-line-coated-aspheric-lenses/14967/",
+        "/f/low-scatter-aspheric-lenses/39865/",
+        "/f/near-infrared-nir-aspheric-lenses/39586/",
+        "/f/precision-aspheric-lenses/13139/",
+        "/f/precision-aspheric-lenses/39674/",
+        "/f/precision-aspherized-achromatic-lenses/14326/",
+        "/f/precision-laser-aspheres/39985/",
+        "/f/rectangular-precision-aspheric-lenses/39767/",
+        "/f/sapphire-aspheric-lenses/40080/",
+        "/f/techspecr-double-sided-aspheric-lenses/39813/",
+        "/f/uv-fused-silica-aspheric-lenses/13433/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/color-corrected/1234/",
+      "sha256": "1ec0585ab8a00fd929f1fce0e8ef2ba0cdc26269571b1d248bb931205a0abeb2",
+      "links": [
+        "/f/aspherized-achromatic-lenses/13532/",
+        "/f/precision-aspherized-achromatic-lenses/14326/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/condenser-lenses/1235/",
+      "sha256": "d89fba9537238fa176bc7756d3902792edd6e00d6943bd82c5e8a2960d67fc0c",
+      "links": [
+        "/c/condenser-lenses/1235/",
+        "/c/optical-diffusers/731/",
+        "/f/condenser-lenses-731b9cef/12868/",
+        "/f/molded-aspheric-condenser-lenses/15109/",
+        "/f/molded-diffuse-aspheric-condenser-lenses/39884/",
+        "/f/techspec-molded-aspheric-condenser-lenses/34725/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/current-driven-liquid-lenses/1419/",
+      "sha256": "59d9b063a5046ae66259675af900db24f48e0ec007bfbcaad2bc898810f9aca8",
+      "links": [
+        "/f/optotune-16mm-clear-aperture-industrial-focus-tunable-lenses/15006/",
+        "/f/optotune-3mm-clear-aperture-focus-tunable-lenses/38450/",
+        "/f/optotune-c-mount-elm-f-focus-tunable-lens-modules/40374/",
+        "/f/optotune-focus-tunable-lenses-12mm-clear-aperture-hirose-connector/40217/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/cylinder-laser-lenses/1266/",
+      "sha256": "ad2b8b269ee8a7bdc7c44fc34ac333396e360697a944b37db9c3f6df129bb687",
+      "links": [
+        "/c/achromatic-cylinder-lenses/1308/",
+        "/c/acylinder-lenses/1309/",
+        "/c/illumination-grade-cylinder-lenses/1305/",
+        "/c/imaging-grade-cylinder-lenses/1306/",
+        "/c/laser-grade-cylinder-lenses/1307/",
+        "/c/specialty-lenses/1310/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/cylinder-lenses/611/",
+      "sha256": "944a643fa891e0c8a8b158278c34345107677247aa9338a0dd7f6828b4e4c670",
+      "links": [
+        "/c/achromatic-cylinder-lenses/1308/",
+        "/c/acylinder-lenses/1309/",
+        "/c/illumination-grade-cylinder-lenses/1305/",
+        "/c/imaging-grade-cylinder-lenses/1306/",
+        "/c/laser-grade-cylinder-lenses/1307/",
+        "/c/specialty-lenses/1310/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/double-concave-dcv-spherical-singlet-lenses/667/",
+      "sha256": "d571f80547e553f3218f53ea8ac2710ff9beb950ba559ea31a6e6c4118aeaf8c",
+      "links": [
+        "/f/VIS-EXT-Coated-Double-Concave-DCV-Lenses/40018",
+        "/f/mgfsub2sub-coated-double-concave-dcv-lenses/13748/",
+        "/f/nir-i-coated-double-concave-dcv-lenses/13500/",
+        "/f/nir-ii-coated-double-concave-dcv-lenses/14103/",
+        "/f/plano-convex-pcx-and-simple-lens-kits/13937/",
+        "/f/uncoated-double-concave-dcv-lenses/12020/",
+        "/f/uv-fused-silica-double-concave-dcv-lenses/12416/",
+        "/f/vis-0-coated-double-concave-dcv-lenses/13192/",
+        "/f/vis-ext-coated-double-concave-dcv-lenses/40018/",
+        "/f/vis-nir-coated-double-concave-dcv-lenses/13540/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/double-convex-dcx-spherical-singlet-lenses/666/",
+      "sha256": "299d26e882d9b8af3810fa1aff76aa12b58f365fe9250653a976c0cbf8c17339",
+      "links": [
+        "/f/Uncoated-Double-Convex-DCX-Lenses/12004",
+        "/f/best-form-spherical-lenses/39942/",
+        "/f/calcium-fluoride-double-convex-dcx-lenses/12695/",
+        "/f/isp-optics-barium-fluoride-baf2-double-convex-dcx-lenses/39970/",
+        "/f/mgfsub2sub-coated-double-convex-dcx-lenses/13795/",
+        "/f/n-k5-lenses/15029/",
+        "/f/nir-i-coated-double-convex-dcx-lenses/13498/",
+        "/f/nir-ii-coated-double-convex-dcx-lenses/14101/",
+        "/f/plano-convex-pcx-and-simple-lens-kits/13937/",
+        "/f/uncoated-double-convex-dcx-lenses/12004/",
+        "/f/uv-fused-silica-double-convex-dcx-lenses/12412/",
+        "/f/vis-0-coated-double-convex-dcx-lenses/12966/",
+        "/f/vis-ext-coated-double-convex-dcx-lenses/15117/",
+        "/f/vis-nir-coated-double-convex-dcx-lenses/13504/",
+        "/f/yag-bbar-coated-double-convex-dcx-lenses/15072/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/focus-tunable-lenses/1418/",
+      "sha256": "bd20009b497d119120fa5ceee773d40606bfdec55d63211fc338f35daff33f22",
+      "links": [
+        "/c/current-driven-liquid-lenses/1419/",
+        "/c/liquid-lens-drivers-accessories/1422/",
+        "/c/liquid-lens-imaging-lenses/1423/",
+        "/c/manually-focus-tunable-liquid-lenses/1421/",
+        "/c/voltage-driven-liquid-lenses/1420/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/fresnel-lenses/730/",
+      "sha256": "76a93f44853b35025378148a5ced4bbd281986f3d1353c98f01f339883ab0957",
+      "links": [
+        "/f/aspherically-contoured-fresnel-lenses/12432/",
+        "/f/conical-groove-plano-concave-pcv-fresnel-lenses/12508/",
+        "/f/cylinder-fresnel-lenses/12513/",
+        "/f/fresnel-lenses/12434/",
+        "/f/infrared-ir-fresnel-lenses/12438/",
+        "/f/lenticular-arrays/12445/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/fused-silica-plano-convex-pcx-lenses/1491/",
+      "sha256": "2951cfa300ce42c12f36843b85e20351743d9c233d16d93816d8c0faab2215ca",
+      "links": [
+        "/f/1064nm-laser-line-coated-fused-silica-pcx-lenses/15062/",
+        "/f/1550nm-laser-line-coated-fused-silica-pcx-lenses/15064/",
+        "/f/405nm-laser-line-coated-fused-silica-pcx-lenses/15040/",
+        "/f/532nm-laser-line-coated-fused-silica-pcx-lenses/15058/",
+        "/f/633nm-laser-line-coated-fused-silica-pcx-lenses/15060/",
+        "/f/785nm-laser-line-coated-fused-silica-pcx-lenses/40035/",
+        "/f/thin-fused-silica-plano-convex-pcx-laser-lenses/39658/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---mgf2-coated/39823/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---nir-i-coated/39822/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---nir-ii-coated/39824/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---uv-ar-coated/39818/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---uv-vis-coated/39819/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---vis-0-coated/39820/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---vis-ext-coated/39826/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---vis-nir-coated/39821/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---yag-bbar-coated/39825/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses/12410/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/glass-molded/1233/",
+      "sha256": "7785c351189a0ec482ef1eb7dbbc13e7dbb1776529e9b528dede84b584cdafff",
+      "links": [
+        "/f/hoya-molded-glass-aspheric-lenses/39588/",
+        "/f/lightpath-blue-laser-collimating-aspheric-lenses/14235/",
+        "/f/lightpath-geltech-molded-aspheric-lenses/14752/",
+        "/f/lightpath-laser-tool-molded-aspheric-lenses/14237/",
+        "/f/precision-molded-aspheric-lenses/39744/",
+        "/f/rochester-precision-optics-rpo-infrared-molded-glass-aspheric-lenses/40209/",
+        "/f/rochester-precision-optics-rpo-visible-molded-glass-aspheric-lenses/40208/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/illumination-grade-cylinder-lenses/1305/",
+      "sha256": "2e159f2d3f8aa7236213a09920ebcf70befdd59a23ecb05138067cb17a00c26e",
+      "links": [
+        "/f/illumination-grade-pcv-cylinder-lenses/12511/",
+        "/f/illumination-grade-pcx-cylinder-lenses/12515/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/imaging-grade-cylinder-lenses/1306/",
+      "sha256": "6455d0f4f3b2c8c63599bd7f37d488092fb6738cc4b4a806c744de9179d0db9e",
+      "links": [
+        "/f/Imaging-grade-pcx-cylinder-lenses/32964",
+        "/f/imaging-grade-pcv-cylinder-lenses/33141/",
+        "/f/imaging-grade-pcx-cylinder-lenses/32964/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/infrared/1232/",
+      "sha256": "6adcd9a177883e1ce37a20bd56f3f3c9a7a371ccd2d9e820c8e1882e9c2b62cb",
+      "links": [
+        "/f/calcium-fluoride-caf2-aspheric-lenses/39654/",
+        "/f/germanium-infrared-ir-aspheric-lenses/14180/",
+        "/f/germanium-infrared-ir-hybrid-aspheric-lenses/14182/",
+        "/f/isp-optics-silicon-si-aspheric-lenses/39976/",
+        "/f/lightpath-mid-wave-and-long-wave-infrared-ir-aspheric-lenses/13931/",
+        "/f/silicon-aspheric-lenses/14930/",
+        "/f/zinc-selenide-znse-aspheric-lenses/39483/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/ir-lenses/655/",
+      "sha256": "c0ffa4fbafc1a359cee010ea4654acfe6a6330b12ec6e453461fa7165c1b4b5d",
+      "links": [
+        "/f/calcium-fluoride-double-convex-dcx-lenses/12695/",
+        "/f/calcium-fluoride-plano-convex-pcx-lenses-9e3e8f92/14808/",
+        "/f/germanium-infrared-ir-aspheric-lenses/14180/",
+        "/f/germanium-infrared-ir-hybrid-aspheric-lenses/14182/",
+        "/f/germanium-meniscus-lenses-d6a8f38e/14775/",
+        "/f/germanium-plano-convex-pcx-lenses/14233/",
+        "/f/infrared-ir-fresnel-lenses/12438/",
+        "/f/isp-optics-barium-fluoride-baf2-double-convex-dcx-lenses/39970/",
+        "/f/isp-optics-barium-fluoride-baf2-plano-convex-pcx-lenses/39971/",
+        "/f/isp-optics-calcium-fluoride-plano-convex-pcx-lenses/39973/",
+        "/f/isp-optics-germanium-ge-meniscus-lenses/39974/",
+        "/f/isp-optics-germanium-ge-plano-convex-pcx-lenses/39975/",
+        "/f/isp-optics-hemispherical-lenses/39969/",
+        "/f/isp-optics-silicon-si-aspheric-lenses/39976/",
+        "/f/isp-optics-zinc-selenide-znse-plano-convex-pcx-lenses/39979/",
+        "/f/lightpath-mid-wave-and-long-wave-infrared-ir-aspheric-lenses/13931/",
+        "/f/lightpathr-thermal-imaging-assemblies/39671/",
+        "/f/mounted-near-ir-nir-achromatic-lens-pairs/12878/",
+        "/f/silicon-aspheric-lenses/14930/",
+        "/f/silicon-plano-convex-pcx-lenses/14248/",
+        "/f/zinc-selenide-plano-convex-lenses/39481/",
+        "/f/zinc-selenide-znse-aspheric-lenses/39483/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/laser-focusing-assemblies/1323/",
+      "sha256": "36fcec66a19487e349ad3d2af77d29482f10b90a73c627f097705d7fe21c4aed",
+      "links": [
+        "/f/ndyag-air-spaced-achromatic-focusing-doublets/39494/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/laser-grade-cylinder-lenses/1307/",
+      "sha256": "3c7005938644d48587ff6cf042ba9307a236d80d3c62ddaf3334dbb7f5b3e360",
+      "links": [
+        "/f/laser-grade-broadband-cylinder-lenses/34735/",
+        "/f/laser-grade-laser-line-cylinder-lenses/39457/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/laser-lenses/758/",
+      "sha256": "fc7208127ab4dabf54f33bda4565448896aabbdc70d981066003def55e6cb0f6",
+      "links": [
+        "/c/aspheric-laser-lenses/1265/",
+        "/c/cylinder-laser-lenses/1266/",
+        "/c/laser-focusing-assemblies/1323/",
+        "/c/plano-convex-pcx-laser-lenses/1264/",
+        "/c/specialty-laser-lenses/1267/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/lens-kits/693/",
+      "sha256": "b321eccd27dd28d304071f10cb8aa32249149d6927711069dbef30573057c708",
+      "links": [
+        "/f/achromatic-lens-kits/11702/",
+        "/f/corningr-variopticr-a-pe-series-variable-focus-liquid-lenses/39908/",
+        "/f/optical-components-kit/12391/",
+        "/f/plano-convex-pcx-and-simple-lens-kits/13937/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/light-pipes-homogenizing-rods/697/",
+      "sha256": "20243c313d4e6e8a67628e2f1d757d0ad9c5753e57ea63048d7e0bade231733d",
+      "links": [
+        "/f/fused-silica-light-pipe-homogenizing-rods/13673/",
+        "/f/light-pipe-homogenizing-rod-mounts/13820/",
+        "/f/n-bk7-light-pipe-homogenizing-rods/13327/",
+        "/f/tapered-light-pipe-homogenizing-rod-mounts/13882/",
+        "/f/tapered-light-pipe-homogenizing-rods/13681/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/liquid-lens-drivers-accessories/1422/",
+      "sha256": "64b0cd1c02975c472842644c78eb726ad16e25606ea4a922f96fb3965975fb71",
+      "links": [
+        "/f/corningr-variopticr-af-explorer-autofocus-board-level-camera-for-liquid-lenses/39898/",
+        "/f/gardasoft-tr-cl180-industrial-lens-controller/39595/",
+        "/f/liquid-lens-12-imaging-lenses/39465/",
+        "/f/liquid-lens-cx-series-fixed-focal-length-lenses/39466/",
+        "/f/optotune-electrical-lens-driver/14769/",
+        "/f/optotune-icc-current-controller/39869/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/liquid-lens-imaging-lenses/1423/",
+      "sha256": "79eff703dabd4e545ca8de55b11c4c7f686a30743f00e6f3380f2ce7682724b1",
+      "links": [
+        "/f/corningr-variopticr-af-explorer-autofocus-board-level-camera-for-liquid-lenses/39898/",
+        "/f/ids-imaging-ueye-le-usb-31-af-autofocus-liquid-lens-board-level-cameras/39609/",
+        "/f/liquid-lens-12-imaging-lenses/39465/",
+        "/f/liquid-lens-cx-series-fixed-focal-length-lenses/39466/",
+        "/f/lt-series-fixed-focal-length-lenses/39676/",
+        "/f/mercurytl-liquid-lens-telecentric-lenses/37273/",
+        "/f/pixelinkr-usb-30-autofocus-liquid-lens-board-level-cameras/39607/",
+        "/f/pixelinkreg-usb-30-autofocus-liquid-lens-cameras/15097/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/manually-focus-tunable-liquid-lenses/1421/",
+      "sha256": "eb5f82c96b429d4184cee1c6253951d215d82301f05d6086d541775d6992de42",
+      "links": [
+        "/f/optotune-manually-tunable-lenses/39526/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/optical-diffusers/731/",
+      "sha256": "1fc405ec680282942ee8fc26e6e727274b002dce0399d56bc0753b7612cfe1eb",
+      "links": [
+        "/f/beam-shaping-diffusers/40062/",
+        "/f/broadband-hybrid-diffusers/34772/",
+        "/f/colored-glass-diffusers/39587/",
+        "/f/commercial-quality-sandblasted-glass/13483/",
+        "/f/flat-top-holographic-diffuser-sets/39849/",
+        "/f/ground-glass-diffusers/12287/",
+        "/f/holographic-diffusers/11481/",
+        "/f/holographic-uv-diffusers/12652/",
+        "/f/holoor-diffractive-diffusers/39660/",
+        "/f/infrared-ir-diffusers/39733/",
+        "/f/ir-calcium-fluoride-caf2-diffusers/39860/",
+        "/f/light-diffusing-film/39769/",
+        "/f/opal-diffusing-glass/11914/",
+        "/f/optopolymerr-diffuse-reflecting-film/39915/",
+        "/f/pre-mix-white-reflectance-coating/11427/",
+        "/f/reflective-diffusers/39546/",
+        "/f/uv-fused-silica-ground-glass-diffusers/13475/",
+        "/f/white-diffusing-glass/15084/",
+        "/f/wide-angle-diffusers/39946/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/optical-lenses/603/",
+      "sha256": "84d47214f8b1cfa0334c42d0f376ef301c731c98b94e8b67c80c3cdafdd4ffed",
+      "links": [
+        "/c/achromatic-lenses/652/",
+        "/c/aspheric-lenses/653/",
+        "/c/ball-condenser-lenses/722/",
+        "/c/cylinder-lenses/611/",
+        "/c/double-concave-dcv-spherical-singlet-lenses/667/",
+        "/c/double-convex-dcx-spherical-singlet-lenses/666/",
+        "/c/focus-tunable-lenses/1418/",
+        "/c/fresnel-lenses/730/",
+        "/c/ir-lenses/655/",
+        "/c/laser-lenses/758/",
+        "/c/lens-kits/693/",
+        "/c/light-pipes-homogenizing-rods/697/",
+        "/c/plano-concave-pcv-spherical-singlet-lenses/657/",
+        "/c/plano-convex-pcx-spherical-singlet-lenses/656/",
+        "/c/specialty-lenses/654/",
+        "/c/uv-lenses/784/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/plano-concave-pcv-spherical-singlet-lenses/657/",
+      "sha256": "530faa110ad4763e12e962263198e89b4fb9286498cbdbd47904c5787d6afb36",
+      "links": [
+        "/f/1064nm-Laser-Line-Coated-UV-Fused-Silica-Plano-Concave-PCV-Lenses/39856",
+        "/f/1064nm-laser-line-coated-uv-fused-silica-plano-concave-pcv-lenses/39856/",
+        "/f/mgfsub2sub-coated-plano-concave-pcv-lenses/13747/",
+        "/f/nir-i-coated-plano-concave-pcv-lenses/13538/",
+        "/f/nir-ii-coated-plano-concave-pcv-lenses/14107/",
+        "/f/plano-convex-pcx-and-simple-lens-kits/13937/",
+        "/f/uncoated-plano-poncave-pcv-lenses/12263/",
+        "/f/uv-fused-silica-plano-concave-pcv-lenses/12414/",
+        "/f/vis-0-coated-plano-concave-pcv-lenses/13190/",
+        "/f/vis-ext-coated-plano-concave-pcv-lenses/40019/",
+        "/f/vis-nir-coated-plano-concave-pcv-lenses/13512/",
+        "/f/yag-bbar-coated-plano-concave-pcv-lenses/39896/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/plano-convex-pcx-laser-lenses/1264/",
+      "sha256": "3549c60c1c74394883f4325c9a62312b6e07094c45680f75a8bb07cd22508f07",
+      "links": [
+        "/f/1064nm-laser-line-coated-fused-silica-pcx-lenses/15062/",
+        "/f/1064nm-laser-line-coated-plano-convex-pcx-lenses/14218/",
+        "/f/1550nm-laser-line-coated-fused-silica-pcx-lenses/15064/",
+        "/f/1550nm-laser-line-coated-plano-convex-pcx-lenses/14309/",
+        "/f/405nm-laser-line-coated-fused-silica-pcx-lenses/15040/",
+        "/f/405nm-laser-line-coated-plano-convex-pcx-lenses/13910/",
+        "/f/532nm-laser-line-coated-fused-silica-pcx-lenses/15058/",
+        "/f/532nm-laser-line-coated-plano-convex-pcx-lenses/14209/",
+        "/f/633nm-laser-line-coated-fused-silica-pcx-lenses/15060/",
+        "/f/633nm-laser-line-coated-plano-convex-pcx-lenses/14211/",
+        "/f/785nm-laser-line-coated-fused-silica-pcx-lenses/40035/",
+        "/f/785nm-laser-line-coated-plano-convex-pcx-lenses/14214/",
+        "/f/980nm-laser-line-coated-plano-convex-pcx-lenses/14216/",
+        "/f/VIS-0-Coated-Plano-Convex-PCX-Lenses/12964/",
+        "/f/laser-grade-plano-convex-pcx-lenses/13942/",
+        "/f/mgfsub2sub-coated-plano-convex-pcx-lenses/13462/",
+        "/f/micro-plano-convex-pcx-lenses/39529/",
+        "/f/nir-i-coated-plano-convex-pcx-lenses/13459/",
+        "/f/nir-ii-coated-plano-convex-pcx-lenses/14105/",
+        "/f/thin-fused-silica-plano-convex-pcx-laser-lenses/39658/",
+        "/f/ultrafast-thin-plano-convex-lenses/39517/",
+        "/f/uncoated-plano-convex-pcx-lenses/12002/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---yag-bbar-coated/39825/",
+        "/f/vis-0-coated-plano-convex-pcx-lenses/12964/",
+        "/f/vis-ext-coated-plano-convex-pcx-lenses/14893/",
+        "/f/vis-nir-coated-plano-convex-pcx-lenses/12278/",
+        "/f/yag-bbar-coated-achromatic-lenses/14990/",
+        "/f/yag-bbar-coated-plano-convex-pcx-lenses/14895/",
+        "/f/zinc-selenide-plano-convex-lenses/39481/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/plano-convex-pcx-spherical-singlet-lenses/656/",
+      "sha256": "59fe4827001125fdcdce97729c4cccdaa76f05b63b1cece20fb6608466c3edee",
+      "links": [
+        "/c/fused-silica-plano-convex-pcx-lenses/1491/",
+        "/c/plano-convex-pcx-laser-lenses/1264/",
+        "/c/standard-plano-convex-pcx-lenses/1490/",
+        "/c/uv-and-ir-plano-convex-pcx-lenses/1492/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/plastic-molded/1230/",
+      "sha256": "e6f94a81919655e57d1e6b11b29a5920073e2d4c776838bcff31d579837ec766",
+      "links": [
+        "/f/artonreg-plastic-aspheric-lenses/14680/",
+        "/f/molded-acrylic-aspheric-lenses/13209/",
+        "/f/plastic-aspheric-lenses/13968/",
+        "/f/plastic-hybrid-aspheric-lenses/13921/",
+        "/f/small-diameter-plastic-aspheric-lenses/33646/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/specialty-laser-lenses/1267/",
+      "sha256": "a256114098ad05625a797433725da5299887dd97548824649b2f936b0a4ef69d",
+      "links": [
+        "/f/best-form-spherical-lenses/39942/",
+        "/f/extended-depth-of-focus-edof-meta-lenses/40261/",
+        "/f/fast-axis-collimators/14738/",
+        "/f/microlens-arrays/13812/",
+        "/f/midel-photonics-3d-top-hat-beam-shapers/40312/",
+        "/f/monolithic-collimator/40096/",
+        "/f/ndyag-air-spaced-achromatic-focusing-doublets/39494/",
+        "/f/slow-axis-collimators/14819/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/specialty-lenses/1310/",
+      "sha256": "76a271f9ac360f4a15dffda9a1840cfce692b4694d7f15555e642240e7201998",
+      "links": [
+        "/f/fast-axis-collimators/14738/",
+        "/f/monolithic-collimator/40096/",
+        "/f/precision-powell-lenses/40103/",
+        "/f/rod-lenses/12500/",
+        "/f/slow-axis-collimators/14819/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/specialty-lenses/654/",
+      "sha256": "d96ec6e1c133b853b746f9999cbc6dd0289b5519c4b93753e51f6989b3efd8c1",
+      "links": [
+        "/f/3d-printed-gradient-index-grin-lens-arrays/39664/",
+        "/f/GRIN-Lens-Grippers-and-Table-Mounts/40235",
+        "/f/cylindrical-microlens-arrays/14569/",
+        "/f/dynamic-optics-deformable-lenses/40051/",
+        "/f/fast-axis-collimators/14738/",
+        "/f/focusable-collimators/14814/",
+        "/f/gradient-index-grin-rod-lenses/13814/",
+        "/f/linear-microlens-arrays/39870/",
+        "/f/lumenflow-surface-mount-optics/40290/",
+        "/f/meniscus-lenses/40150/",
+        "/f/microlens-arrays/13812/",
+        "/f/molded-compound-parabolic-concentrators-cpcs/39788/",
+        "/f/multi-lens-arrays/13719/",
+        "/f/rod-lenses/12500/",
+        "/f/slow-axis-collimators/14819/",
+        "/f/spherical-aberration-compensation-plates/14001/",
+        "/f/uv-degradation-resistant-multi-lens-arrays/40331/",
+        "/f/visible-meta-lens-plate/40268/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/standard-plano-convex-pcx-lenses/1490/",
+      "sha256": "20d8dbf19043d046c1bf7e0be3b894b8a8cbd4b2ad75c4e6a349e79e6aa1f96e",
+      "links": [
+        "/f/YAG-BBAR-Coated-Plano-Convex-PCX-Lenses/14895",
+        "/f/commercial-grade-uncoated-plano-convex-pcx-lenses/14507/",
+        "/f/large-pcx-condenser-lenses/13572/",
+        "/f/mgfsub2sub-coated-plano-convex-pcx-lenses/13462/",
+        "/f/micro-plano-convex-pcx-lenses/39529/",
+        "/f/mounted-mgf2-coated-plano-convex-pcx-lenses/39584/",
+        "/f/n-k5-lenses/15029/",
+        "/f/nir-i-coated-plano-convex-pcx-lenses/13459/",
+        "/f/nir-ii-coated-plano-convex-pcx-lenses/14105/",
+        "/f/plano-convex-pcx-and-simple-lens-kits/13937/",
+        "/f/swir-coated-n-bk7-plano-convex-pcx-lenses/40124/",
+        "/f/uncoated-plano-convex-pcx-lenses/12002/",
+        "/f/vis-0-coated-plano-convex-pcx-lenses/12964/",
+        "/f/vis-ext-coated-plano-convex-pcx-lenses/14893/",
+        "/f/vis-nir-coated-plano-convex-pcx-lenses/12278/",
+        "/f/yag-bbar-coated-plano-convex-pcx-lenses/14895/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/uv-and-ir-plano-convex-pcx-lenses/1492/",
+      "sha256": "6685331f35fbb8533aeb70ba1695ecd3871c58732fafa83425cd0414ea6a2378",
+      "links": [
+        "/f/calcium-fluoride-plano-convex-pcx-lenses-9e3e8f92/14808/",
+        "/f/germanium-plano-convex-pcx-lenses/14233/",
+        "/f/isp-optics-barium-fluoride-baf2-plano-convex-pcx-lenses/39971/",
+        "/f/isp-optics-calcium-fluoride-plano-convex-pcx-lenses/39973/",
+        "/f/isp-optics-germanium-ge-plano-convex-pcx-lenses/39975/",
+        "/f/isp-optics-zinc-selenide-znse-plano-convex-pcx-lenses/39979/",
+        "/f/silicon-plano-convex-pcx-lenses/14248/",
+        "/f/thin-fused-silica-plano-convex-pcx-laser-lenses/39658/",
+        "/f/ultrafast-thin-plano-convex-lenses/39517/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---mgf2-coated/39823/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---uv-ar-coated/39818/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---uv-vis-coated/39819/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses/12410/",
+        "/f/zinc-selenide-plano-convex-lenses/39481/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/uv-lenses/784/",
+      "sha256": "5e0d3a85f6bb2961c229f26e64ddb6fcb4f54354990d06b6754b78991dc187af",
+      "links": [
+        "/f/calcium-fluoride-double-convex-dcx-lenses/12695/",
+        "/f/calcium-fluoride-plano-convex-pcx-lenses-9e3e8f92/14808/",
+        "/f/cylindrical-microlens-arrays/14569/",
+        "/f/fused-silica-ball-and-half-ball-lenses/14111/",
+        "/f/high-precision-laser-grade-aspheric-lenses/39540/",
+        "/f/laser-grade-broadband-cylinder-lenses/34735/",
+        "/f/laser-grade-plano-convex-pcx-lenses/13942/",
+        "/f/laser-line-coated-aspheric-lenses/14967/",
+        "/f/microlens-arrays/13812/",
+        "/f/near-uv-nuv-achromatic-lenses/13900/",
+        "/f/precision-laser-aspheres/39985/",
+        "/f/uv-fused-silica-aspheric-lenses/13433/",
+        "/f/uv-fused-silica-double-concave-dcv-lenses/12416/",
+        "/f/uv-fused-silica-double-convex-dcx-lenses/12412/",
+        "/f/uv-fused-silica-plano-concave-pcv-lenses/12414/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---mgf2-coated/39823/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---nir-i-coated/39822/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---nir-ii-coated/39824/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---uv-ar-coated/39818/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---uv-vis-coated/39819/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---vis-0-coated/39820/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---vis-ext-coated/39826/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---vis-nir-coated/39821/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses---yag-bbar-coated/39825/",
+        "/f/uv-fused-silica-plano-convex-pcx-lenses/12410/",
+        "/f/uv-to-nir-corrected-triplet-lenses/12902/"
+      ]
+    },
+    {
+      "url": "https://www.edmundoptics.eu/c/voltage-driven-liquid-lenses/1420/",
+      "sha256": "1d938defc0f442ed9079e96ba04d32924c396a886c85ae2c4802900e4910a195",
+      "links": [
+        "/f/corning-varioptic-variable-focus-liquid-lenses/15042/",
+        "/f/corningr-variopticr-a-pe-series-liquid-lenses/40333/",
+        "/f/corningr-variopticr-a-pe-series-variable-focus-liquid-lenses/39908/",
+        "/f/corningr-variopticr-af-explorer-autofocus-board-level-camera-for-liquid-lenses/39898/",
+        "/f/corningr-variopticr-c-c-series-c-mount-liquid-lens-evaluation-kits/40322/",
+        "/f/corningr-variopticr-c-c-series-c-mount-variable-focus-liquid-lenses/40321/",
+        "/f/liquid-lens-12-imaging-lenses/39465/",
+        "/f/liquid-lens-cx-series-fixed-focal-length-lenses/39466/"
+      ]
+    }
+  ],
+  "families": [
+    {
+      "id": "11427",
+      "url": "https://www.edmundoptics.eu/f/pre-mix-white-reflectance-coating/11427/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=11427&filterSelections=",
+      "rows": 2,
+      "gridProducts": 2,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "703c57ee790a54f10f535c6df7c976f3bb8fd55d4f68bf56b1c9ddeaae64e97e"
+    },
+    {
+      "id": "11481",
+      "url": "https://www.edmundoptics.eu/f/holographic-diffusers/11481/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=11481&filterSelections=",
+      "rows": 53,
+      "gridProducts": 53,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "91775bc3ab0eff333dbd6d8f414494223c69ebe04f5f4804b0ac63078af0337a"
+    },
+    {
+      "id": "11663",
+      "url": "https://www.edmundoptics.eu/f/mounted-achromatic-lens-pairs/11663/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=11663&filterSelections=",
+      "rows": 32,
+      "gridProducts": 32,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "a1004bd7c881ec4342df53eb808a99e2cfd418e2736f21be9c2ad7fab0f6da63"
+    },
+    {
+      "id": "11679",
+      "url": "https://www.edmundoptics.eu/f/large-precision-achromatic-lenses/11679/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=11679&filterSelections=",
+      "rows": 8,
+      "gridProducts": 8,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "ffc49d7fe8427d97823190f077fa090c8029edec92ee03ec21244cc0360b8baf"
+    },
+    {
+      "id": "11702",
+      "url": "https://www.edmundoptics.eu/f/achromatic-lens-kits/11702/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=11702&filterSelections=",
+      "rows": 6,
+      "gridProducts": 6,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "2b402e9a89d40c77936eafa5a95c74fb3deea571664669d891034645ed401748"
+    },
+    {
+      "id": "11914",
+      "url": "https://www.edmundoptics.eu/f/opal-diffusing-glass/11914/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=11914&filterSelections=",
+      "rows": 12,
+      "gridProducts": 12,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "d851652dd927277ed7be129b2d08456a8e6a867f1b0083d8f1dbaaa0c6aef41b"
+    },
+    {
+      "id": "11968",
+      "url": "https://www.edmundoptics.eu/f/hastings-triplet-achromatic-lenses/11968/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=11968&filterSelections=",
+      "rows": 5,
+      "gridProducts": 5,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "da0319687da2a5e4ec019c464bb15af8552baefed0f3be6f9d6a86d13048c3fb"
+    },
+    {
+      "id": "12002",
+      "url": "https://www.edmundoptics.eu/f/uncoated-plano-convex-pcx-lenses/12002/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12002&filterSelections=",
+      "rows": 240,
+      "gridProducts": 240,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "9fd95094cb51f8f1a0eebfccd4504ede7cb1c9d88b2a160cfea765e3380159b4"
+    },
+    {
+      "id": "12004",
+      "url": "https://www.edmundoptics.eu/f/Uncoated-Double-Convex-DCX-Lenses/12004",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12004&filterSelections=",
+      "rows": 86,
+      "gridProducts": 86,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "33a0e7a200828b14b902519aa2aaffbbc31892ee2e0a54bc5419507cfb578ab4"
+    },
+    {
+      "id": "12006",
+      "url": "https://www.edmundoptics.eu/f/mgfsub2sub-coated-achromatic-lenses/12006/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12006&filterSelections=",
+      "rows": 162,
+      "gridProducts": 162,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "0f8b7f751e06a246c2ffc2dc8f5b4215d8c5d70ec2219865715a3a57dba60ab9"
+    },
+    {
+      "id": "12020",
+      "url": "https://www.edmundoptics.eu/f/uncoated-double-concave-dcv-lenses/12020/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12020&filterSelections=",
+      "rows": 13,
+      "gridProducts": 13,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "bb2606513d505fc636cda82baf4f615d47b58981bf84297c4ae4a074cd8f413f"
+    },
+    {
+      "id": "12263",
+      "url": "https://www.edmundoptics.eu/f/uncoated-plano-poncave-pcv-lenses/12263/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12263&filterSelections=",
+      "rows": 26,
+      "gridProducts": 26,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "a9a3cacff18e484ea626e4c39f77994eb513efbafb255bb711b9d10b5d423fa6"
+    },
+    {
+      "id": "12271",
+      "url": "https://www.edmundoptics.eu/f/mgfsub2sub-coated-negative-achromatic-lenses/12271/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12271&filterSelections=",
+      "rows": 23,
+      "gridProducts": 23,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "7ec582fbb912a4b3272e40a5ac94081c9dc905f8526fdf27c51278b7df9e4c50"
+    },
+    {
+      "id": "12275",
+      "url": "https://www.edmundoptics.eu/f/steinheil-triplet-achromatic-lenses/12275/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12275&filterSelections=",
+      "rows": 4,
+      "gridProducts": 4,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "95621c1f2fa57351ccc69c72404b33bd2eba0794802b83cbdadca436c67d8108"
+    },
+    {
+      "id": "12278",
+      "url": "https://www.edmundoptics.eu/f/vis-nir-coated-plano-convex-pcx-lenses/12278/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12278&filterSelections=",
+      "rows": 232,
+      "gridProducts": 232,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "31f71b20b6ed09f06d55ca865c7d2d6d3dd759100d1c2ef7af82458f12bfd03f"
+    },
+    {
+      "id": "12287",
+      "url": "https://www.edmundoptics.eu/f/ground-glass-diffusers/12287/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12287&filterSelections=",
+      "rows": 44,
+      "gridProducts": 44,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "60488e88edb6f8a6013339dfa678d081d6000939ff3615d0b376403989fc51ac"
+    },
+    {
+      "id": "12291",
+      "url": "https://www.edmundoptics.eu/f/mounted-relay-lenses/12291/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12291&filterSelections=",
+      "rows": 4,
+      "gridProducts": 4,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "6f59f9cdb5929c6012bcccf88b0c7e5968e9772b3f18e8a4e149e8651060d26c"
+    },
+    {
+      "id": "12292",
+      "url": "https://www.edmundoptics.eu/f/near-ir-nir-achromatic-lenses/12292/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12292&filterSelections=",
+      "rows": 47,
+      "gridProducts": 47,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "b3992fd4ae3cff3523ebbbce477b6793e1e0b853ec4f400fdff58fe31835c2d7"
+    },
+    {
+      "id": "12391",
+      "url": "https://www.edmundoptics.eu/f/optical-components-kit/12391/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12391&filterSelections=",
+      "rows": 1,
+      "gridProducts": 1,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "84b0d775d8e96e9e703460aaf319a3da4b7f57e29de6652d76e66dc24ae27172"
+    },
+    {
+      "id": "12410",
+      "url": "https://www.edmundoptics.eu/f/uv-fused-silica-plano-convex-pcx-lenses/12410/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12410&filterSelections=",
+      "rows": 75,
+      "gridProducts": 75,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "22999979aa79c0c7f94c73b9ddec2e7913f56f8823c0895070fa93d1dc958c0f"
+    },
+    {
+      "id": "12412",
+      "url": "https://www.edmundoptics.eu/f/uv-fused-silica-double-convex-dcx-lenses/12412/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12412&filterSelections=",
+      "rows": 245,
+      "gridProducts": 245,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "f130ff066a7139168721e1fad4bb229010446e54b37ee45276cafa38543b66b0"
+    },
+    {
+      "id": "12414",
+      "url": "https://www.edmundoptics.eu/f/uv-fused-silica-plano-concave-pcv-lenses/12414/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12414&filterSelections=",
+      "rows": 68,
+      "gridProducts": 68,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "8b0943a1db87b8b69b0cf9287a3ca546278a3efb219aa6d3afbe4c1856398ba4"
+    },
+    {
+      "id": "12416",
+      "url": "https://www.edmundoptics.eu/f/uv-fused-silica-double-concave-dcv-lenses/12416/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12416&filterSelections=",
+      "rows": 14,
+      "gridProducts": 14,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "e2a2c907080753eda5a9abc94527da194af8edc82d14829275a91b81c3cd8c49"
+    },
+    {
+      "id": "12432",
+      "url": "https://www.edmundoptics.eu/f/aspherically-contoured-fresnel-lenses/12432/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12432&filterSelections=",
+      "rows": 10,
+      "gridProducts": 10,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "a7b68859879e83d200a898556714ca22020feafbe5d0a1e3590cf88c6cef6ec0"
+    },
+    {
+      "id": "12434",
+      "url": "https://www.edmundoptics.eu/f/fresnel-lenses/12434/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12434&filterSelections=",
+      "rows": 37,
+      "gridProducts": 37,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "cb53ac3e733825a4330d707ba20a5df5ff826aceb87a82565ac63df27b2a9d7b"
+    },
+    {
+      "id": "12436",
+      "url": "https://www.edmundoptics.eu/f/n-bk7-ball-lenses/12436/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12436&filterSelections=",
+      "rows": 12,
+      "gridProducts": 12,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "0bd9b1e4ed6c42222a5e990c75944b25c75c9ae9f578c60e94765100feeee575"
+    },
+    {
+      "id": "12438",
+      "url": "https://www.edmundoptics.eu/f/infrared-ir-fresnel-lenses/12438/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12438&filterSelections=",
+      "rows": 9,
+      "gridProducts": 9,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "62e145246ba9be62a6107fb2c3aa42bd5a2c1a11aae45214a93ed6ab757298d1"
+    },
+    {
+      "id": "12445",
+      "url": "https://www.edmundoptics.eu/f/lenticular-arrays/12445/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12445&filterSelections=",
+      "rows": 4,
+      "gridProducts": 4,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "3434d5d69793d18abd36bd562e852f6260b44a0d05264745668ecfd21b87c0af"
+    },
+    {
+      "id": "12451",
+      "url": "https://www.edmundoptics.eu/f/sapphire-and-ruby-ball-lenses/12451/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12451&filterSelections=",
+      "rows": 39,
+      "gridProducts": 39,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "02a203be4a8799a6e805c44df156f63c36b7fc3c47515456143708a7019b2094"
+    },
+    {
+      "id": "12500",
+      "url": "https://www.edmundoptics.eu/f/rod-lenses/12500/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12500&filterSelections=",
+      "rows": 9,
+      "gridProducts": 9,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "58d7bf84700bc2b13963de52dec915656c49e538b7106e66837ff6e73c94b0d1"
+    },
+    {
+      "id": "12508",
+      "url": "https://www.edmundoptics.eu/f/conical-groove-plano-concave-pcv-fresnel-lenses/12508/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12508&filterSelections=",
+      "rows": 3,
+      "gridProducts": 3,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "03538a17e44195e284a4d1429cfb4eea319277563bc85d13ac8bc028b9ba137d"
+    },
+    {
+      "id": "12511",
+      "url": "https://www.edmundoptics.eu/f/illumination-grade-pcv-cylinder-lenses/12511/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12511&filterSelections=",
+      "rows": 105,
+      "gridProducts": 105,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "d66a73cea14ba77c3b8097b4649b02bf59c2856d9f23855bf682dcbbddda2877"
+    },
+    {
+      "id": "12513",
+      "url": "https://www.edmundoptics.eu/f/cylinder-fresnel-lenses/12513/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12513&filterSelections=",
+      "rows": 9,
+      "gridProducts": 9,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "dd026dd4aacb628023f16223f4e3a16cf5bc06f6247a2f8f67283cbf0a3ad9cb"
+    },
+    {
+      "id": "12515",
+      "url": "https://www.edmundoptics.eu/f/illumination-grade-pcx-cylinder-lenses/12515/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12515&filterSelections=",
+      "rows": 226,
+      "gridProducts": 226,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "132ad1f807e2471f3fd44808ca1e88532677385569ac4986876e54454a5c412f"
+    },
+    {
+      "id": "12559",
+      "url": "https://www.edmundoptics.eu/f/n-bk7-half-ball-lenses/12559/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12559&filterSelections=",
+      "rows": 8,
+      "gridProducts": 8,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "1cd5feff5bef58bf508e55288c06c962c79de3456b32dd9543a9bc6ee20d1001"
+    },
+    {
+      "id": "12652",
+      "url": "https://www.edmundoptics.eu/f/holographic-uv-diffusers/12652/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12652&filterSelections=",
+      "rows": 20,
+      "gridProducts": 20,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "d799a32f51bf9ccbeabbd0fd0fac0014921288bc3dff44a2f631f3d2a8da09b0"
+    },
+    {
+      "id": "12695",
+      "url": "https://www.edmundoptics.eu/f/calcium-fluoride-double-convex-dcx-lenses/12695/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12695&filterSelections=",
+      "rows": 3,
+      "gridProducts": 3,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "7bf28d18a541ed936414cd636da65b34420dfc1b9c4aedf268ff6606774f3289"
+    },
+    {
+      "id": "12703",
+      "url": "https://www.edmundoptics.eu/f/high-index-ball-lenses/12703/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12703&filterSelections=",
+      "rows": 6,
+      "gridProducts": 6,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "3e6db86d4f2039920a293ecb89260c66355f32a82b057bb229d169cb4789f2bf"
+    },
+    {
+      "id": "12868",
+      "url": "https://www.edmundoptics.eu/f/condenser-lenses-731b9cef/12868/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12868&filterSelections=",
+      "rows": 102,
+      "gridProducts": 102,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "e26dd992098620178b094f5d6e8195e534ebc46152e1ed41562ab7450ae4b4c3"
+    },
+    {
+      "id": "12878",
+      "url": "https://www.edmundoptics.eu/f/mounted-near-ir-nir-achromatic-lens-pairs/12878/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12878&filterSelections=",
+      "rows": 10,
+      "gridProducts": 10,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "1ec1fd5340a90886744a40996816a7764c46525af89c783e286f981c90603a46"
+    },
+    {
+      "id": "12902",
+      "url": "https://www.edmundoptics.eu/f/uv-to-nir-corrected-triplet-lenses/12902/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12902&filterSelections=",
+      "rows": 10,
+      "gridProducts": 10,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "980660d0c0c2f1aef2ed1013e3f78ab2c48a748e8786448a54578514bbaf5727"
+    },
+    {
+      "id": "12964",
+      "url": "https://www.edmundoptics.eu/f/VIS-0-Coated-Plano-Convex-PCX-Lenses/12964/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12964&filterSelections=",
+      "rows": 232,
+      "gridProducts": 232,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "4ff66a5dcbc817ef076f84bc575a488dac65541fd81125fddf01fcbe93bab925"
+    },
+    {
+      "id": "12966",
+      "url": "https://www.edmundoptics.eu/f/vis-0-coated-double-convex-dcx-lenses/12966/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=12966&filterSelections=",
+      "rows": 85,
+      "gridProducts": 85,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "6035276d4216b24fa89b0bab5fd652c87dd993288490d78d5891a560ba0acfeb"
+    },
+    {
+      "id": "13135",
+      "url": "https://www.edmundoptics.eu/f/vis-0-coated-achromatic-lenses/13135/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13135&filterSelections=",
+      "rows": 154,
+      "gridProducts": 154,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "f479024c6ec981a5a09eaa1b6bc4920cebb01de62a044e35b3f19a7c53749441"
+    },
+    {
+      "id": "13139",
+      "url": "https://www.edmundoptics.eu/f/precision-aspheric-lenses/13139/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13139&filterSelections=",
+      "rows": 109,
+      "gridProducts": 109,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "bcdcc2539e03b0eccf287ad7f47a08fb7096a12a9a2d43d0d775450459ac3877"
+    },
+    {
+      "id": "13190",
+      "url": "https://www.edmundoptics.eu/f/vis-0-coated-plano-concave-pcv-lenses/13190/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13190&filterSelections=",
+      "rows": 26,
+      "gridProducts": 26,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "e3639781e6db6c13941fb42f74d885000a54b3dce4fbd066abd94dc4de5e3cfb"
+    },
+    {
+      "id": "13192",
+      "url": "https://www.edmundoptics.eu/f/vis-0-coated-double-concave-dcv-lenses/13192/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13192&filterSelections=",
+      "rows": 13,
+      "gridProducts": 13,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "a13a96e4c08d1a08fbec4398de17914443271df70a369d1aade3923e68e0d620"
+    },
+    {
+      "id": "13209",
+      "url": "https://www.edmundoptics.eu/f/molded-acrylic-aspheric-lenses/13209/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13209&filterSelections=",
+      "rows": 37,
+      "gridProducts": 37,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "cd7bb497e54e19e49ff8705eab9b7aacfba503c4adc5bdc2ca1bc25834f152c5"
+    },
+    {
+      "id": "13277",
+      "url": "https://www.edmundoptics.eu/f/sapphire-and-ruby-half-ball-lenses/13277/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13277&filterSelections=",
+      "rows": 21,
+      "gridProducts": 21,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "fa3f25ba2bc330238bd6df1a0ef539fc7e43e43616d80680e0bd4f4bb8516e60"
+    },
+    {
+      "id": "13327",
+      "url": "https://www.edmundoptics.eu/f/n-bk7-light-pipe-homogenizing-rods/13327/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13327&filterSelections=",
+      "rows": 50,
+      "gridProducts": 50,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "2e4e1c4c6aedfe51224e863be7f458eef9af18ac5877564856a7cdf5a89e27fa"
+    },
+    {
+      "id": "13433",
+      "url": "https://www.edmundoptics.eu/f/uv-fused-silica-aspheric-lenses/13433/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13433&filterSelections=",
+      "rows": 109,
+      "gridProducts": 109,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "81f17c7cb73931cb05aa103b7c7b0e2d775ecc1bcbcabe7afbcdf5fb1aa8acae"
+    },
+    {
+      "id": "13459",
+      "url": "https://www.edmundoptics.eu/f/nir-i-coated-plano-convex-pcx-lenses/13459/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13459&filterSelections=",
+      "rows": 242,
+      "gridProducts": 242,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "1e2f692963ab85f3c2a795843940d680d06d5f1733a98120d809f518a22523ff"
+    },
+    {
+      "id": "13462",
+      "url": "https://www.edmundoptics.eu/f/mgfsub2sub-coated-plano-convex-pcx-lenses/13462/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13462&filterSelections=",
+      "rows": 236,
+      "gridProducts": 236,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "9f92f1b48d7ba4c687abdbb9fdc1b50c1fbd530e59dbdbb7c49ce80fd389e43c"
+    },
+    {
+      "id": "13475",
+      "url": "https://www.edmundoptics.eu/f/uv-fused-silica-ground-glass-diffusers/13475/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13475&filterSelections=",
+      "rows": 12,
+      "gridProducts": 12,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "62061773efed70aa5049e32eb003ce3103933ca58d6cdf6315400c43a386bea4"
+    },
+    {
+      "id": "13483",
+      "url": "https://www.edmundoptics.eu/f/commercial-quality-sandblasted-glass/13483/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13483&filterSelections=",
+      "rows": 8,
+      "gridProducts": 8,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "0ce25afdb32f87483c3f82d3e8d39833bbba4731e8d51fa738edcc7700a9c101"
+    },
+    {
+      "id": "13498",
+      "url": "https://www.edmundoptics.eu/f/nir-i-coated-double-convex-dcx-lenses/13498/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13498&filterSelections=",
+      "rows": 85,
+      "gridProducts": 85,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "61a6a08832bcadc8b0538f96cd45e3f6383455e4731743526ec02e265941f9c5"
+    },
+    {
+      "id": "13500",
+      "url": "https://www.edmundoptics.eu/f/nir-i-coated-double-concave-dcv-lenses/13500/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13500&filterSelections=",
+      "rows": 13,
+      "gridProducts": 13,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "2f6a07bac6931910ed56ed8d37d0cbfd6f773fd93d9504d0f3fc2c9c5dce9ce0"
+    },
+    {
+      "id": "13504",
+      "url": "https://www.edmundoptics.eu/f/vis-nir-coated-double-convex-dcx-lenses/13504/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13504&filterSelections=",
+      "rows": 85,
+      "gridProducts": 85,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "3561199571879aad876566481cc3a4edd13fd4ae8a33375f7777fe69822e785c"
+    },
+    {
+      "id": "13512",
+      "url": "https://www.edmundoptics.eu/f/vis-nir-coated-plano-concave-pcv-lenses/13512/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13512&filterSelections=",
+      "rows": 26,
+      "gridProducts": 26,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "0410aa96cf828bc4a4c935c09fd96ebcc2aabc40fa90a4f7b0bda5291c8e4f3c"
+    },
+    {
+      "id": "13532",
+      "url": "https://www.edmundoptics.eu/f/aspherized-achromatic-lenses/13532/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13532&filterSelections=",
+      "rows": 8,
+      "gridProducts": 8,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "d06123e8798445c7ebab7db93a63b34954d665a1141c255e520503956a2ffa1c"
+    },
+    {
+      "id": "13536",
+      "url": "https://www.edmundoptics.eu/f/vis-nir-coated-achromatic-lenses/13536/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13536&filterSelections=",
+      "rows": 144,
+      "gridProducts": 144,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "f32b9d0716b5d5e41f430c90af2aaf76e85300f4d214d091e092759b5a0a72be"
+    },
+    {
+      "id": "13538",
+      "url": "https://www.edmundoptics.eu/f/nir-i-coated-plano-concave-pcv-lenses/13538/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13538&filterSelections=",
+      "rows": 26,
+      "gridProducts": 26,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "7c747cbb60c191c2da861100b747bb9e0894fc2d712d88c9f598c8c7bf0d1acd"
+    },
+    {
+      "id": "13540",
+      "url": "https://www.edmundoptics.eu/f/vis-nir-coated-double-concave-dcv-lenses/13540/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13540&filterSelections=",
+      "rows": 13,
+      "gridProducts": 13,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "724faca0773c4173b1070bcdb77eb958d6a4615f949de72e7d4704a76eede921"
+    },
+    {
+      "id": "13572",
+      "url": "https://www.edmundoptics.eu/f/large-pcx-condenser-lenses/13572/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13572&filterSelections=",
+      "rows": 30,
+      "gridProducts": 30,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "2588bbe72507be16f34403ae9ed571ce7b41d7bc76616bf4c16e8c99b1d1d57c"
+    },
+    {
+      "id": "13623",
+      "url": "https://www.edmundoptics.eu/f/broadband-ar-coated-negative-achromatic-lenses/13623/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13623&filterSelections=",
+      "rows": 13,
+      "gridProducts": 13,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "2726daa30c741ced7960c264b6096b102d8d555b328b95285a0ba301994225fe"
+    },
+    {
+      "id": "13673",
+      "url": "https://www.edmundoptics.eu/f/fused-silica-light-pipe-homogenizing-rods/13673/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13673&filterSelections=",
+      "rows": 86,
+      "gridProducts": 86,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "778620eea65385a4ab93ddf87cac4b314cbd83df84c277b439b88468120d4897"
+    },
+    {
+      "id": "13677",
+      "url": "https://www.edmundoptics.eu/f/igh-ndex-alf-all-enses/13677/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13677&filterSelections=",
+      "rows": 2,
+      "gridProducts": 2,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "87c7d5a1af5f1876fad3c9039a7ac0c4c3aa1bb1e7f06fc5f97b3fe78857e59e"
+    },
+    {
+      "id": "13681",
+      "url": "https://www.edmundoptics.eu/f/tapered-light-pipe-homogenizing-rods/13681/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13681&filterSelections=",
+      "rows": 8,
+      "gridProducts": 8,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "0ced7f284772075451d3b392bb24c0a8f449a9c28481a44bcfb8848a8ebe03e6"
+    },
+    {
+      "id": "13719",
+      "url": "https://www.edmundoptics.eu/f/multi-lens-arrays/13719/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13719&filterSelections=",
+      "rows": 4,
+      "gridProducts": 4,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "37c165a22ed979d4cbe1564f165949d85be95f79663c508fc0b394859f5c0b4f"
+    },
+    {
+      "id": "13747",
+      "url": "https://www.edmundoptics.eu/f/mgfsub2sub-coated-plano-concave-pcv-lenses/13747/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13747&filterSelections=",
+      "rows": 26,
+      "gridProducts": 26,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "1dc5668a54b5bb9ee3b13982c434d23576ce3bc99d039f79edbfc80f80509783"
+    },
+    {
+      "id": "13748",
+      "url": "https://www.edmundoptics.eu/f/mgfsub2sub-coated-double-concave-dcv-lenses/13748/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13748&filterSelections=",
+      "rows": 13,
+      "gridProducts": 13,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "ee3de371c307364ad5baded4f91da71e68960c61a8da13e1870f11c01dffb71c"
+    },
+    {
+      "id": "13795",
+      "url": "https://www.edmundoptics.eu/f/mgfsub2sub-coated-double-convex-dcx-lenses/13795/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13795&filterSelections=",
+      "rows": 87,
+      "gridProducts": 87,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "823e134f19c8718d1800be2b68a52c81fce6158c44893dd9ecf8c2eaaec39d17"
+    },
+    {
+      "id": "13812",
+      "url": "https://www.edmundoptics.eu/f/microlens-arrays/13812/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13812&filterSelections=",
+      "rows": 47,
+      "gridProducts": 47,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "28318d314feeb55570c64ee037643273b3b9e9dd4400f631c55e1e31aa4243c3"
+    },
+    {
+      "id": "13814",
+      "url": "https://www.edmundoptics.eu/f/gradient-index-grin-rod-lenses/13814/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13814&filterSelections=",
+      "rows": 25,
+      "gridProducts": 25,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "0fa825d92158a2b3b93dd5668b5b0227153bbc0abc3a210335ece9c7a8aec8cf"
+    },
+    {
+      "id": "13820",
+      "url": "https://www.edmundoptics.eu/f/light-pipe-homogenizing-rod-mounts/13820/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13820&filterSelections=",
+      "rows": 18,
+      "gridProducts": 18,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "ba1c0762ee67c14a7729f964bf6dd00496d5ed5c82e625f1bb5cc27851ac6893"
+    },
+    {
+      "id": "13882",
+      "url": "https://www.edmundoptics.eu/f/tapered-light-pipe-homogenizing-rod-mounts/13882/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13882&filterSelections=",
+      "rows": 6,
+      "gridProducts": 6,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "034432cb7e5e27c5b7af180b7bc2f9ec3496fe3fc6de7d1d4908435956b1bbcd"
+    },
+    {
+      "id": "13900",
+      "url": "https://www.edmundoptics.eu/f/near-uv-nuv-achromatic-lenses/13900/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13900&filterSelections=",
+      "rows": 18,
+      "gridProducts": 18,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "a6909b5e888b2b6c8db3462d9a7b7fc53b89ab9fc8ad406d9c606a9121eedf7d"
+    },
+    {
+      "id": "13910",
+      "url": "https://www.edmundoptics.eu/f/405nm-laser-line-coated-plano-convex-pcx-lenses/13910/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13910&filterSelections=",
+      "rows": 102,
+      "gridProducts": 102,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "04528bba3dad4de35b36b2572dc1a5828ebf211ad6103e636ddabaf0a58bc9c1"
+    },
+    {
+      "id": "13921",
+      "url": "https://www.edmundoptics.eu/f/plastic-hybrid-aspheric-lenses/13921/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13921&filterSelections=",
+      "rows": 16,
+      "gridProducts": 16,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "4cf4135851306693d1384ef2f6537cfcab3d5b286e9b29889abe01a0ff996e56"
+    },
+    {
+      "id": "13931",
+      "url": "https://www.edmundoptics.eu/f/lightpath-mid-wave-and-long-wave-infrared-ir-aspheric-lenses/13931/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13931&filterSelections=",
+      "rows": 13,
+      "gridProducts": 13,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "8049da1a753d1b9ad9153891bb654aabfc4a109fea27ddcbc4e07cfcef72cce0"
+    },
+    {
+      "id": "13937",
+      "url": "https://www.edmundoptics.eu/f/plano-convex-pcx-and-simple-lens-kits/13937/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13937&filterSelections=",
+      "rows": 25,
+      "gridProducts": 25,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "acfe58450e5aa1ba83f4823d1febe490abc7ff49484dbc6f819c31ddf70115ae"
+    },
+    {
+      "id": "13942",
+      "url": "https://www.edmundoptics.eu/f/laser-grade-plano-convex-pcx-lenses/13942/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13942&filterSelections=",
+      "rows": 195,
+      "gridProducts": 195,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "c1dd05823c323adab15c5ecd5162a69dd2aa9aad14cac420ab10d3b20a365b9b"
+    },
+    {
+      "id": "13968",
+      "url": "https://www.edmundoptics.eu/f/plastic-aspheric-lenses/13968/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=13968&filterSelections=",
+      "rows": 35,
+      "gridProducts": 35,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "ca7fb357cdea627ccb865f708285acccbe381fc8c935021f4a05d8c75ba6993f"
+    },
+    {
+      "id": "14001",
+      "url": "https://www.edmundoptics.eu/f/spherical-aberration-compensation-plates/14001/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14001&filterSelections=",
+      "rows": 12,
+      "gridProducts": 12,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "a0d12f51231667eb67c881e733582fca53ac57db5257224e7989bf8c2f5f775b"
+    },
+    {
+      "id": "14101",
+      "url": "https://www.edmundoptics.eu/f/nir-ii-coated-double-convex-dcx-lenses/14101/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14101&filterSelections=",
+      "rows": 85,
+      "gridProducts": 85,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "8d1806baf07768ce570e3c933c41c719b66ccab5a82c6ef8a484d604b62271ec"
+    },
+    {
+      "id": "14103",
+      "url": "https://www.edmundoptics.eu/f/nir-ii-coated-double-concave-dcv-lenses/14103/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14103&filterSelections=",
+      "rows": 13,
+      "gridProducts": 13,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "0fa4e63cf09a5601d19707432554fe61bdb0ffe05c912ff71da8df6400bd98d7"
+    },
+    {
+      "id": "14105",
+      "url": "https://www.edmundoptics.eu/f/nir-ii-coated-plano-convex-pcx-lenses/14105/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14105&filterSelections=",
+      "rows": 242,
+      "gridProducts": 242,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "dc9fe959eef4fd258e57d35db0c8907341181f2ecd8b9e533951303f3f3dc463"
+    },
+    {
+      "id": "14107",
+      "url": "https://www.edmundoptics.eu/f/nir-ii-coated-plano-concave-pcv-lenses/14107/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14107&filterSelections=",
+      "rows": 26,
+      "gridProducts": 26,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "eca6200a18402badb7bfe35559baed388c3c1ce17c6477a09481aa526cf3abe9"
+    },
+    {
+      "id": "14111",
+      "url": "https://www.edmundoptics.eu/f/fused-silica-ball-and-half-ball-lenses/14111/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14111&filterSelections=",
+      "rows": 18,
+      "gridProducts": 18,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "56a0cdc0556cca6ed09bd75a7bcbca07a6c305988d3f681bbd4580b779875792"
+    },
+    {
+      "id": "14180",
+      "url": "https://www.edmundoptics.eu/f/germanium-infrared-ir-aspheric-lenses/14180/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14180&filterSelections=",
+      "rows": 28,
+      "gridProducts": 28,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "19a62b4bc825d8fdb3457e136c27913acc268e8a11fee5b1556d20438a061b53"
+    },
+    {
+      "id": "14182",
+      "url": "https://www.edmundoptics.eu/f/germanium-infrared-ir-hybrid-aspheric-lenses/14182/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14182&filterSelections=",
+      "rows": 8,
+      "gridProducts": 8,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "d6dd8f87e3ec51e222bcb17d6f3ccdc7ea9b5428f0717950991ce92731d3a12e"
+    },
+    {
+      "id": "14196",
+      "url": "https://www.edmundoptics.eu/f/calibration-grade-aspheric-lenses/14196/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14196&filterSelections=",
+      "rows": 3,
+      "gridProducts": 3,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "0291c1271bcc2d2bf83edda8ad42f017a4d538ca566dd9b8f591e994600df307"
+    },
+    {
+      "id": "14209",
+      "url": "https://www.edmundoptics.eu/f/532nm-laser-line-coated-plano-convex-pcx-lenses/14209/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14209&filterSelections=",
+      "rows": 102,
+      "gridProducts": 102,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "5dcfacfba9da3f3d7ccb2f0773d34a91e50e2f32a71dc42b6300e78887b1574d"
+    },
+    {
+      "id": "14211",
+      "url": "https://www.edmundoptics.eu/f/633nm-laser-line-coated-plano-convex-pcx-lenses/14211/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14211&filterSelections=",
+      "rows": 102,
+      "gridProducts": 102,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "e761f08dad98601d2d7931c802ac2cceecb9c5df88b907a01df5d24d78642772"
+    },
+    {
+      "id": "14214",
+      "url": "https://www.edmundoptics.eu/f/785nm-laser-line-coated-plano-convex-pcx-lenses/14214/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14214&filterSelections=",
+      "rows": 102,
+      "gridProducts": 102,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "df92b10aec87f42955fbc9763f79754e48d2c0b2b753f9c3e8a6194553a1db40"
+    },
+    {
+      "id": "14216",
+      "url": "https://www.edmundoptics.eu/f/980nm-laser-line-coated-plano-convex-pcx-lenses/14216/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14216&filterSelections=",
+      "rows": 9,
+      "gridProducts": 9,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "b4718f1ca64893050e63a3873ff95f8e42739a00cd6c7ccab64ecb03b9aed40c"
+    },
+    {
+      "id": "14218",
+      "url": "https://www.edmundoptics.eu/f/1064nm-laser-line-coated-plano-convex-pcx-lenses/14218/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14218&filterSelections=",
+      "rows": 102,
+      "gridProducts": 102,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "e951469a4e851ac5ac4a6b8ab8216cf5ba36070e5ea94994c766bf84c3d8e005"
+    },
+    {
+      "id": "14233",
+      "url": "https://www.edmundoptics.eu/f/germanium-plano-convex-pcx-lenses/14233/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14233&filterSelections=",
+      "rows": 52,
+      "gridProducts": 52,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "b09acc056064007d3f1568aa8464a4798632d7982b45aad0d7a7db3135d088ce"
+    },
+    {
+      "id": "14235",
+      "url": "https://www.edmundoptics.eu/f/lightpath-blue-laser-collimating-aspheric-lenses/14235/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14235&filterSelections=",
+      "rows": 3,
+      "gridProducts": 3,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "e024130c3b9d7d7f08611e00f43f39026a8d3c0fb2290f5b38e0b5283971efda"
+    },
+    {
+      "id": "14237",
+      "url": "https://www.edmundoptics.eu/f/lightpath-laser-tool-molded-aspheric-lenses/14237/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14237&filterSelections=",
+      "rows": 14,
+      "gridProducts": 14,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "0412bdf31f3bf146a6b18853da492c991c73bbb4c7f7d06635d74843564c145c"
+    },
+    {
+      "id": "14248",
+      "url": "https://www.edmundoptics.eu/f/silicon-plano-convex-pcx-lenses/14248/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14248&filterSelections=",
+      "rows": 27,
+      "gridProducts": 27,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "51a3b145a52873d4ffee02d47b7ec6cc6f1c075503422e893c03fd2fa6a376e9"
+    },
+    {
+      "id": "14286",
+      "url": "https://www.edmundoptics.eu/f/achromatic-cylinder-lenses/14286/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14286&filterSelections=",
+      "rows": 1,
+      "gridProducts": 1,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "316aa75cf531b9a62646b1aa52233a6ea904d72c59f178ddd970bf7393eedd87"
+    },
+    {
+      "id": "14309",
+      "url": "https://www.edmundoptics.eu/f/1550nm-laser-line-coated-plano-convex-pcx-lenses/14309/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14309&filterSelections=",
+      "rows": 102,
+      "gridProducts": 102,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "cf221f30686d83020fa1c1680fda8af05d2fae62fe5e11fd28d0f5f2d1dd0c23"
+    },
+    {
+      "id": "14326",
+      "url": "https://www.edmundoptics.eu/f/precision-aspherized-achromatic-lenses/14326/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14326&filterSelections=",
+      "rows": 2,
+      "gridProducts": 2,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "d1cec03d4128d4fa1254256be5f009a5cfb70ecd0e6e55b24aed630c8ab23929"
+    },
+    {
+      "id": "14507",
+      "url": "https://www.edmundoptics.eu/f/commercial-grade-uncoated-plano-convex-pcx-lenses/14507/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14507&filterSelections=",
+      "rows": 3,
+      "gridProducts": 3,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "e29f17b3f8fc85d1385d8f250f1e1fbbc03deec57ca119671b02bd3f05ebbde2"
+    },
+    {
+      "id": "14569",
+      "url": "https://www.edmundoptics.eu/f/cylindrical-microlens-arrays/14569/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14569&filterSelections=",
+      "rows": 33,
+      "gridProducts": 33,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "5e01b31c5c318f92597b1f39a79549018f312959b28ad027522a7190bbe2d331"
+    },
+    {
+      "id": "14680",
+      "url": "https://www.edmundoptics.eu/f/artonreg-plastic-aspheric-lenses/14680/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14680&filterSelections=",
+      "rows": 5,
+      "gridProducts": 5,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "50496328dd4a963c186501d11eb49aa982993c5b50c7fb3cedffa93b8ebf133a"
+    },
+    {
+      "id": "14736",
+      "url": "https://www.edmundoptics.eu/f/c-mount-achromatic-pairs/14736/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14736&filterSelections=",
+      "rows": 8,
+      "gridProducts": 8,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "3561067296070cb94230488a28d591c0c7a6ad8fbf7ad28b923917e89a5cba35"
+    },
+    {
+      "id": "14738",
+      "url": "https://www.edmundoptics.eu/f/fast-axis-collimators/14738/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14738&filterSelections=",
+      "rows": 5,
+      "gridProducts": 5,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "448f89fde720e0dfd37975cdcf2d845b8cb745200050ca747c8cfc9cd4b2174b"
+    },
+    {
+      "id": "14752",
+      "url": "https://www.edmundoptics.eu/f/lightpath-geltech-molded-aspheric-lenses/14752/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14752&filterSelections=",
+      "rows": 73,
+      "gridProducts": 73,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "6cc5cda2e9566bf768647a43ed0d2a71f2b032dcdc5365c798e1df85932f36f9"
+    },
+    {
+      "id": "14769",
+      "url": "https://www.edmundoptics.eu/f/optotune-electrical-lens-driver/14769/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14769&filterSelections=",
+      "rows": 1,
+      "gridProducts": 1,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "15847084db57d6e3a71d7c264a04f94ba788176d629ad7d14547f4d233ff3882"
+    },
+    {
+      "id": "14775",
+      "url": "https://www.edmundoptics.eu/f/germanium-meniscus-lenses-d6a8f38e/14775/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14775&filterSelections=",
+      "rows": 7,
+      "gridProducts": 7,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "50a5823b3d919aa6d46aab2f490c4a2c1a510b19299f447fd284cd476d043646"
+    },
+    {
+      "id": "14808",
+      "url": "https://www.edmundoptics.eu/f/calcium-fluoride-plano-convex-pcx-lenses-9e3e8f92/14808/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14808&filterSelections=",
+      "rows": 30,
+      "gridProducts": 30,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "ef4af51791ad0478ed379beccadb44afc19089b8a03f05092b63016fabb05aaf"
+    },
+    {
+      "id": "14810",
+      "url": "https://www.edmundoptics.eu/f/acylinder-lenses/14810/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14810&filterSelections=",
+      "rows": 8,
+      "gridProducts": 8,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "d7abcfba63aea82c05d824bb69be3a0c122a318e0ce07819fb5d9727168c0e02"
+    },
+    {
+      "id": "14814",
+      "url": "https://www.edmundoptics.eu/f/focusable-collimators/14814/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14814&filterSelections=",
+      "rows": 19,
+      "gridProducts": 19,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "360275775b096c3dd97ba1d86e189c75ae23c854d9745e532f90b03ae0629865"
+    },
+    {
+      "id": "14819",
+      "url": "https://www.edmundoptics.eu/f/slow-axis-collimators/14819/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14819&filterSelections=",
+      "rows": 3,
+      "gridProducts": 3,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "73f8ccbdd0bffd53df2291e36d9961f7c6cdfa35722ff4a6bdc26821abf9e0b4"
+    },
+    {
+      "id": "14893",
+      "url": "https://www.edmundoptics.eu/f/vis-ext-coated-plano-convex-pcx-lenses/14893/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14893&filterSelections=",
+      "rows": 234,
+      "gridProducts": 234,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "ee1429669112f45fc7eb93f18a735e0f3446e1a22582c45968f5be4704dc2281"
+    },
+    {
+      "id": "14895",
+      "url": "https://www.edmundoptics.eu/f/YAG-BBAR-Coated-Plano-Convex-PCX-Lenses/14895",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14895&filterSelections=",
+      "rows": 234,
+      "gridProducts": 234,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "ad0c32ed05fe80857a3613cf84864927d4451e11b7abf2955444f1d56fd9d447"
+    },
+    {
+      "id": "14930",
+      "url": "https://www.edmundoptics.eu/f/silicon-aspheric-lenses/14930/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14930&filterSelections=",
+      "rows": 9,
+      "gridProducts": 9,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "b05946590277ffdd66cbe58c5f0f5353f16bb211742bf405b7d0ea7a631ec073"
+    },
+    {
+      "id": "14967",
+      "url": "https://www.edmundoptics.eu/f/laser-line-coated-aspheric-lenses/14967/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14967&filterSelections=",
+      "rows": 12,
+      "gridProducts": 12,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "f4a2101703ab6cf6195ff4a3a1a1f4c299c8fbd9b7a10f7d55a5759759cf11b1"
+    },
+    {
+      "id": "14978",
+      "url": "https://www.edmundoptics.eu/f/best-form-aspheric-lenses/14978/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14978&filterSelections=",
+      "rows": 8,
+      "gridProducts": 8,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "cead738fa1ad461c4c1484ce30187c989542d35b3f81dba4d5e4c7ac0eac13ab"
+    },
+    {
+      "id": "14990",
+      "url": "https://www.edmundoptics.eu/f/yag-bbar-coated-achromatic-lenses/14990/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=14990&filterSelections=",
+      "rows": 20,
+      "gridProducts": 20,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "49e07c7e07c826f383100387aad212c2e1958f0daa2b0a2e673c2aea9b314b23"
+    },
+    {
+      "id": "15006",
+      "url": "https://www.edmundoptics.eu/f/optotune-16mm-clear-aperture-industrial-focus-tunable-lenses/15006/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=15006&filterSelections=",
+      "rows": 8,
+      "gridProducts": 8,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "ba88955e3444759a00f36e4bec1f8cff166fc95927c2a2042d8683d2ff033145"
+    },
+    {
+      "id": "15029",
+      "url": "https://www.edmundoptics.eu/f/n-k5-lenses/15029/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=15029&filterSelections=",
+      "rows": 6,
+      "gridProducts": 6,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "35c24567a3e198adc2ca021f556fe760d949fd098a2f7fd5db1f8c68253fb53d"
+    },
+    {
+      "id": "15040",
+      "url": "https://www.edmundoptics.eu/f/405nm-laser-line-coated-fused-silica-pcx-lenses/15040/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=15040&filterSelections=",
+      "rows": 31,
+      "gridProducts": 31,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "d6b3a7e5bd71e021e56dd2c35e6198f33af02081f6e0ecf21602c10418b2a930"
+    },
+    {
+      "id": "15042",
+      "url": "https://www.edmundoptics.eu/f/corning-varioptic-variable-focus-liquid-lenses/15042/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=15042&filterSelections=",
+      "rows": 14,
+      "gridProducts": 14,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "4ef90f07481083c4ec460b0fc938835dc1941fabdc06d5ee29aba1f738088e59"
+    },
+    {
+      "id": "15058",
+      "url": "https://www.edmundoptics.eu/f/532nm-laser-line-coated-fused-silica-pcx-lenses/15058/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=15058&filterSelections=",
+      "rows": 31,
+      "gridProducts": 31,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "abcdc6aecf7f8a9de5107e27e92a2335be4d6b5477f55b335faad82ac54e24b6"
+    },
+    {
+      "id": "15060",
+      "url": "https://www.edmundoptics.eu/f/633nm-laser-line-coated-fused-silica-pcx-lenses/15060/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=15060&filterSelections=",
+      "rows": 31,
+      "gridProducts": 31,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "8243aac402d4982aa63daea161bf9f65005fc6652b9772fbcd85eb871ed6959f"
+    },
+    {
+      "id": "15062",
+      "url": "https://www.edmundoptics.eu/f/1064nm-laser-line-coated-fused-silica-pcx-lenses/15062/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=15062&filterSelections=",
+      "rows": 31,
+      "gridProducts": 31,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "a0b8b167eda6c28d249a04da4a52ac4f0c99516425fae53ac017a15c2de5242b"
+    },
+    {
+      "id": "15064",
+      "url": "https://www.edmundoptics.eu/f/1550nm-laser-line-coated-fused-silica-pcx-lenses/15064/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=15064&filterSelections=",
+      "rows": 31,
+      "gridProducts": 31,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "0430989a6b487f5cf2d611f738a659bb75ec0cfb9c8d5019a421f524bacf72d7"
+    },
+    {
+      "id": "15072",
+      "url": "https://www.edmundoptics.eu/f/yag-bbar-coated-double-convex-dcx-lenses/15072/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=15072&filterSelections=",
+      "rows": 85,
+      "gridProducts": 85,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "b9ece26527661b3e3cb3aa2cf3293973739fcba2cf337d9b46ac7631339e4675"
+    },
+    {
+      "id": "15084",
+      "url": "https://www.edmundoptics.eu/f/white-diffusing-glass/15084/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=15084&filterSelections=",
+      "rows": 26,
+      "gridProducts": 26,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "799b8065bcd1396882216f0e2b517961d8c4e8dcc9c42db0392814b513e5638b"
+    },
+    {
+      "id": "15097",
+      "url": "https://www.edmundoptics.eu/f/pixelinkreg-usb-30-autofocus-liquid-lens-cameras/15097/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=15097&filterSelections=",
+      "rows": 15,
+      "gridProducts": 15,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "4ee8e3efa41e5562dddd99a5acef86eeab23eb6ed80b1431f175514c03349a84"
+    },
+    {
+      "id": "15109",
+      "url": "https://www.edmundoptics.eu/f/molded-aspheric-condenser-lenses/15109/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=15109&filterSelections=",
+      "rows": 88,
+      "gridProducts": 88,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "0ef969fc5b8cbb95939b4d1a369f68f8d75c9fd6637596589916bd11118043a1"
+    },
+    {
+      "id": "15117",
+      "url": "https://www.edmundoptics.eu/f/vis-ext-coated-double-convex-dcx-lenses/15117/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=15117&filterSelections=",
+      "rows": 85,
+      "gridProducts": 85,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "c7767f8c891b36b9b4eb0e7b2d4520a8fe5e42cc115f296e6c229ef324690a76"
+    },
+    {
+      "id": "32964",
+      "url": "https://www.edmundoptics.eu/f/Imaging-grade-pcx-cylinder-lenses/32964",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=32964&filterSelections=",
+      "rows": 44,
+      "gridProducts": 44,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "7821c59214a00e7dbb78ce70f9ad4352f84254e8f919d31565f0b0c40dabf578"
+    },
+    {
+      "id": "33141",
+      "url": "https://www.edmundoptics.eu/f/imaging-grade-pcv-cylinder-lenses/33141/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=33141&filterSelections=",
+      "rows": 44,
+      "gridProducts": 44,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "1a6f09969db1cc87e898bde1837887201641a8a553954605bc9b6860255cf88b"
+    },
+    {
+      "id": "33646",
+      "url": "https://www.edmundoptics.eu/f/small-diameter-plastic-aspheric-lenses/33646/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=33646&filterSelections=",
+      "rows": 10,
+      "gridProducts": 10,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "b097e29ba4a8351dfe55563d99103e6f34c4efb24dee7f87447c680c989518a2"
+    },
+    {
+      "id": "34725",
+      "url": "https://www.edmundoptics.eu/f/techspec-molded-aspheric-condenser-lenses/34725/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=34725&filterSelections=",
+      "rows": 36,
+      "gridProducts": 36,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "e4ca887d77e164857de0df992fec7dd42446eb6f32b1af848d862e1d9c002aaa"
+    },
+    {
+      "id": "34735",
+      "url": "https://www.edmundoptics.eu/f/laser-grade-broadband-cylinder-lenses/34735/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=34735&filterSelections=",
+      "rows": 31,
+      "gridProducts": 31,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "ebc73baf217f86ca51e2c4c37c9747c78f082e0dea1fad9a27a10308d5f24230"
+    },
+    {
+      "id": "34772",
+      "url": "https://www.edmundoptics.eu/f/broadband-hybrid-diffusers/34772/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=34772&filterSelections=",
+      "rows": 25,
+      "gridProducts": 25,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "3851d074bbc0f2bb3b024788b239c2d30ff8579a01861d611970e6e69915fc8d"
+    },
+    {
+      "id": "37273",
+      "url": "https://www.edmundoptics.eu/f/mercurytl-liquid-lens-telecentric-lenses/37273/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=37273&filterSelections=",
+      "rows": 2,
+      "gridProducts": 2,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "256f06938784ecff7ab0401d83b5ad4a7908a2427d4abaa261494fbf388e79c3"
+    },
+    {
+      "id": "38450",
+      "url": "https://www.edmundoptics.eu/f/optotune-3mm-clear-aperture-focus-tunable-lenses/38450/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=38450&filterSelections=",
+      "rows": 2,
+      "gridProducts": 2,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "3bd253e056e726e4332433a1741203b83b02f01cf2dfc7cde141f9b02fedd3ff"
+    },
+    {
+      "id": "39457",
+      "url": "https://www.edmundoptics.eu/f/laser-grade-laser-line-cylinder-lenses/39457/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39457&filterSelections=",
+      "rows": 31,
+      "gridProducts": 31,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "0c8572337507423587c7a16b9c58317636314cba3f79f5e8ffe300164ce2a104"
+    },
+    {
+      "id": "39465",
+      "url": "https://www.edmundoptics.eu/f/liquid-lens-12-imaging-lenses/39465/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39465&filterSelections=",
+      "rows": 4,
+      "gridProducts": 4,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "c1349f641f4334a904c7216c9a9a02878e578f2579f43785a809b0b07bd2c175"
+    },
+    {
+      "id": "39466",
+      "url": "https://www.edmundoptics.eu/f/liquid-lens-cx-series-fixed-focal-length-lenses/39466/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39466&filterSelections=",
+      "rows": 6,
+      "gridProducts": 6,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "cc534df8f3b317332a978be1143fcb95a17e6d5dcee042a3333fe4c467d47213"
+    },
+    {
+      "id": "39481",
+      "url": "https://www.edmundoptics.eu/f/zinc-selenide-plano-convex-lenses/39481/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39481&filterSelections=",
+      "rows": 51,
+      "gridProducts": 51,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "11fd4b2edf0bb6fd7fc9c03e562eea88aa505136df68c01bbaf7e4057f712da7"
+    },
+    {
+      "id": "39483",
+      "url": "https://www.edmundoptics.eu/f/zinc-selenide-znse-aspheric-lenses/39483/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39483&filterSelections=",
+      "rows": 14,
+      "gridProducts": 14,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "4aa0a8b2a084aa9a560ee87f2adb69d274f9673265e4d80b827f7346e0ab49f0"
+    },
+    {
+      "id": "39494",
+      "url": "https://www.edmundoptics.eu/f/ndyag-air-spaced-achromatic-focusing-doublets/39494/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39494&filterSelections=",
+      "rows": 3,
+      "gridProducts": 3,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "fab089678abdc61e861d3b9805ef8e3494f2bbb186445daadc953e96e3965f33"
+    },
+    {
+      "id": "39517",
+      "url": "https://www.edmundoptics.eu/f/ultrafast-thin-plano-convex-lenses/39517/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39517&filterSelections=",
+      "rows": 133,
+      "gridProducts": 133,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "53754e37fc4246aef6293f3b4e8b49508a441dcffc31c1ec6ffc7592d8c5c636"
+    },
+    {
+      "id": "39526",
+      "url": "https://www.edmundoptics.eu/f/optotune-manually-tunable-lenses/39526/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39526&filterSelections=",
+      "rows": 1,
+      "gridProducts": 1,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "d17b5665916520bf07aff892c7d6fa489c21c4770d139bdd6aeafac9af3d75e3"
+    },
+    {
+      "id": "39529",
+      "url": "https://www.edmundoptics.eu/f/micro-plano-convex-pcx-lenses/39529/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39529&filterSelections=",
+      "rows": 238,
+      "gridProducts": 238,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "102f426f5e2e4823fd82a9dd7c86858c0ff29151391e6a81ef4d913780dd073a"
+    },
+    {
+      "id": "39540",
+      "url": "https://www.edmundoptics.eu/f/high-precision-laser-grade-aspheric-lenses/39540/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39540&filterSelections=",
+      "rows": 6,
+      "gridProducts": 6,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "74138669f0debc159197795df0b95c594b263ab205483e69d20f734d33e10a31"
+    },
+    {
+      "id": "39546",
+      "url": "https://www.edmundoptics.eu/f/reflective-diffusers/39546/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39546&filterSelections=",
+      "rows": 12,
+      "gridProducts": 12,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "71610b96a2a5ecb963e5522986da64a7191a267a84d2298f351eb68a00c140cb"
+    },
+    {
+      "id": "39579",
+      "url": "https://www.edmundoptics.eu/f/mounted-achromatic-lenses/39579/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39579&filterSelections=",
+      "rows": 1,
+      "gridProducts": 1,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "8960a20932763c2f0d9c14e3d447d68900d75dc51853f396c2621ba11874afe0"
+    },
+    {
+      "id": "39580",
+      "url": "https://www.edmundoptics.eu/f/high-precision-aspheric-lenses/39580/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39580&filterSelections=",
+      "rows": 33,
+      "gridProducts": 33,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "f9f95a25d9b9a97696e12a3ea0050172a7519c2a498fec242cbcca370cfdd4f5"
+    },
+    {
+      "id": "39584",
+      "url": "https://www.edmundoptics.eu/f/mounted-mgf2-coated-plano-convex-pcx-lenses/39584/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39584&filterSelections=",
+      "rows": 0,
+      "gridProducts": 0,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "01b0e7040671233100b661400aaac6f1305f8ef2517325240bc49fbd2481e70a"
+    },
+    {
+      "id": "39586",
+      "url": "https://www.edmundoptics.eu/f/near-infrared-nir-aspheric-lenses/39586/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39586&filterSelections=",
+      "rows": 75,
+      "gridProducts": 75,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "79de44ece724151f05d7037810142e027f245e386a65f1ef0cab48078206405b"
+    },
+    {
+      "id": "39587",
+      "url": "https://www.edmundoptics.eu/f/colored-glass-diffusers/39587/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39587&filterSelections=",
+      "rows": 2,
+      "gridProducts": 2,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "fed270e3d7b98692aa9aec815d8f6f259415fa6f2a61732d4083905ac5e9b844"
+    },
+    {
+      "id": "39588",
+      "url": "https://www.edmundoptics.eu/f/hoya-molded-glass-aspheric-lenses/39588/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39588&filterSelections=",
+      "rows": 7,
+      "gridProducts": 7,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "7e8ba82541a80fca014a314c1d4fd8c32d479ede15afe0b35b4e5920185f53fb"
+    },
+    {
+      "id": "39595",
+      "url": "https://www.edmundoptics.eu/f/gardasoft-tr-cl180-industrial-lens-controller/39595/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39595&filterSelections=",
+      "rows": 1,
+      "gridProducts": 1,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "66179133ba4988bb8b563f2aa63d048664ad44631bb4c97d9383cad971f93c78"
+    },
+    {
+      "id": "39607",
+      "url": "https://www.edmundoptics.eu/f/pixelinkr-usb-30-autofocus-liquid-lens-board-level-cameras/39607/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39607&filterSelections=",
+      "rows": 8,
+      "gridProducts": 8,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "f2dfff6fdf9a67747114cd64f54a26f3843bda7f7c9e995b7c63e49a57862b62"
+    },
+    {
+      "id": "39609",
+      "url": "https://www.edmundoptics.eu/f/ids-imaging-ueye-le-usb-31-af-autofocus-liquid-lens-board-level-cameras/39609/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39609&filterSelections=",
+      "rows": 16,
+      "gridProducts": 16,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "bd380745630ca479e22c69a1213a186d6e3b4b226bf2cdb7fc45cd86e61608cc"
+    },
+    {
+      "id": "39654",
+      "url": "https://www.edmundoptics.eu/f/calcium-fluoride-caf2-aspheric-lenses/39654/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39654&filterSelections=",
+      "rows": 6,
+      "gridProducts": 6,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "4650dcf5da0c1617141476727e1becd81c657f661b1f3bc9b3c87e5c633d51a5"
+    },
+    {
+      "id": "39658",
+      "url": "https://www.edmundoptics.eu/f/thin-fused-silica-plano-convex-pcx-laser-lenses/39658/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39658&filterSelections=",
+      "rows": 114,
+      "gridProducts": 114,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "35e61ce07e22cf7dcdd0c1dcde6191eaf958c25e88992528485b55ea759beca6"
+    },
+    {
+      "id": "39660",
+      "url": "https://www.edmundoptics.eu/f/holoor-diffractive-diffusers/39660/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39660&filterSelections=",
+      "rows": 3,
+      "gridProducts": 3,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "4f8c98a2706d5f37be702c4f206c18ec77115935a60a1569234d701d4d61d354"
+    },
+    {
+      "id": "39664",
+      "url": "https://www.edmundoptics.eu/f/3d-printed-gradient-index-grin-lens-arrays/39664/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39664&filterSelections=",
+      "rows": 1,
+      "gridProducts": 1,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "bb7ae0f4aeb229707648dc85eef1f6240d88339b8f2bc40dead076dbc59f6da3"
+    },
+    {
+      "id": "39671",
+      "url": "https://www.edmundoptics.eu/f/lightpathr-thermal-imaging-assemblies/39671/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39671&filterSelections=",
+      "rows": 5,
+      "gridProducts": 5,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "1be67daa0e765bde56b0205547cf904acdae64be6ddb89aebf65199f52b5efa9"
+    },
+    {
+      "id": "39674",
+      "url": "https://www.edmundoptics.eu/f/precision-aspheric-lenses/39674/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39674&filterSelections=",
+      "rows": 132,
+      "gridProducts": 132,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "2b24531ef2ee9a6b617a69e69661f55ee30b32692dfc51ba7b7e0322effd4f6e"
+    },
+    {
+      "id": "39676",
+      "url": "https://www.edmundoptics.eu/f/lt-series-fixed-focal-length-lenses/39676/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39676&filterSelections=",
+      "rows": 3,
+      "gridProducts": 3,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "4b3a10c4f7af7f4ff7a800ae48c533ea355dff8d5f4953dd45f5e1ffe24b575b"
+    },
+    {
+      "id": "39702",
+      "url": "https://www.edmundoptics.eu/f/ultra-broadband-achromatic-lenses/39702/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39702&filterSelections=",
+      "rows": 1,
+      "gridProducts": 1,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "65ca3bd357cc1dccc13d605d740ce23773987b3ea3d93de6b473c60f148c05d2"
+    },
+    {
+      "id": "39733",
+      "url": "https://www.edmundoptics.eu/f/infrared-ir-diffusers/39733/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39733&filterSelections=",
+      "rows": 1,
+      "gridProducts": 1,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "f6031fbf9cbca6cc84fbff040089b98db25ce3e5c3f17a07c6b84e7ff440c932"
+    },
+    {
+      "id": "39744",
+      "url": "https://www.edmundoptics.eu/f/precision-molded-aspheric-lenses/39744/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39744&filterSelections=",
+      "rows": 4,
+      "gridProducts": 4,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "58d30a718211f8b036c25d4206ce2edb5c1815ee5eb30e9185a693e47c0616e0"
+    },
+    {
+      "id": "39767",
+      "url": "https://www.edmundoptics.eu/f/rectangular-precision-aspheric-lenses/39767/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39767&filterSelections=",
+      "rows": 10,
+      "gridProducts": 10,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "99169ab66167e368bce738e61b242ccfa7fcfc1c2e352a77e127efb6e5e730cf"
+    },
+    {
+      "id": "39769",
+      "url": "https://www.edmundoptics.eu/f/light-diffusing-film/39769/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39769&filterSelections=",
+      "rows": 13,
+      "gridProducts": 13,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "4d989f45f2dca3faf96eece70cdac8def60ad86d8d936be2cf1c4beddfc088ce"
+    },
+    {
+      "id": "39788",
+      "url": "https://www.edmundoptics.eu/f/molded-compound-parabolic-concentrators-cpcs/39788/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39788&filterSelections=",
+      "rows": 2,
+      "gridProducts": 2,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "1fff757d6077de83e9d21c97c9dd117702526ac313fbf8cf6d7d039ec7e69f67"
+    },
+    {
+      "id": "39799",
+      "url": "https://www.edmundoptics.eu/f/1550nm-precision-near-infrared-nir-aspheric-lenses/39799/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39799&filterSelections=",
+      "rows": 18,
+      "gridProducts": 18,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "fa1b35e789f2e7234978381fb0de39b33c4f411139bdc9db4a2bbb3f87abea81"
+    },
+    {
+      "id": "39813",
+      "url": "https://www.edmundoptics.eu/f/techspecr-double-sided-aspheric-lenses/39813/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39813&filterSelections=",
+      "rows": 4,
+      "gridProducts": 4,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "0579666d080d08c7e21172a35b7a6de3a26a16bdc2ce9728e82073cba5660e44"
+    },
+    {
+      "id": "39818",
+      "url": "https://www.edmundoptics.eu/f/uv-fused-silica-plano-convex-pcx-lenses---uv-ar-coated/39818/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39818&filterSelections=",
+      "rows": 75,
+      "gridProducts": 75,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "3b41f389c6d9cdeb14859a89f741e2998b2f5e9716406923a695251650f9b8e3"
+    },
+    {
+      "id": "39819",
+      "url": "https://www.edmundoptics.eu/f/uv-fused-silica-plano-convex-pcx-lenses---uv-vis-coated/39819/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39819&filterSelections=",
+      "rows": 75,
+      "gridProducts": 75,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "9fb4ff5655db9d69d78ba25745e131c9119ed881c39ae688d2a2f4e5c6efa947"
+    },
+    {
+      "id": "39820",
+      "url": "https://www.edmundoptics.eu/f/uv-fused-silica-plano-convex-pcx-lenses---vis-0-coated/39820/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39820&filterSelections=",
+      "rows": 75,
+      "gridProducts": 75,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "25151cce7f60b203c6487af6d147b5dba3fd1b6fd72d0bbbd4701fc2e094a3da"
+    },
+    {
+      "id": "39821",
+      "url": "https://www.edmundoptics.eu/f/uv-fused-silica-plano-convex-pcx-lenses---vis-nir-coated/39821/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39821&filterSelections=",
+      "rows": 75,
+      "gridProducts": 75,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "604a1d575e56424049f1681f18412b3c1024080e8776ceee688b85d53bc4929b"
+    },
+    {
+      "id": "39822",
+      "url": "https://www.edmundoptics.eu/f/uv-fused-silica-plano-convex-pcx-lenses---nir-i-coated/39822/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39822&filterSelections=",
+      "rows": 58,
+      "gridProducts": 58,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "c50c34d20d77a54e5d006920551727547626de2cadb56cb77dd797e8d53c1f54"
+    },
+    {
+      "id": "39823",
+      "url": "https://www.edmundoptics.eu/f/uv-fused-silica-plano-convex-pcx-lenses---mgf2-coated/39823/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39823&filterSelections=",
+      "rows": 31,
+      "gridProducts": 31,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "4b4d2d49173ac507d05b3a58485346f350cfe789fd86c95d290d798fc3ece68a"
+    },
+    {
+      "id": "39824",
+      "url": "https://www.edmundoptics.eu/f/uv-fused-silica-plano-convex-pcx-lenses---nir-ii-coated/39824/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39824&filterSelections=",
+      "rows": 51,
+      "gridProducts": 51,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "3db251a6a63873391b48a18c9e615976988ead20005b2a1261a48c8d71667b9c"
+    },
+    {
+      "id": "39825",
+      "url": "https://www.edmundoptics.eu/f/uv-fused-silica-plano-convex-pcx-lenses---yag-bbar-coated/39825/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39825&filterSelections=",
+      "rows": 51,
+      "gridProducts": 51,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "fa34047fb8ec51c64f9b9e290a01d8c5889c4840198e62767e88ffcb65b60657"
+    },
+    {
+      "id": "39826",
+      "url": "https://www.edmundoptics.eu/f/uv-fused-silica-plano-convex-pcx-lenses---vis-ext-coated/39826/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39826&filterSelections=",
+      "rows": 58,
+      "gridProducts": 58,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "9b66769603a8b7abbff8c94b6a592ae7885045d3c21993d08a1c4737b721b584"
+    },
+    {
+      "id": "39849",
+      "url": "https://www.edmundoptics.eu/f/flat-top-holographic-diffuser-sets/39849/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39849&filterSelections=",
+      "rows": 2,
+      "gridProducts": 2,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "6d2b87f4616dbf447f9c98b11f5a7a59183c0e5d6040bfb9f9abc48919fe6cea"
+    },
+    {
+      "id": "39856",
+      "url": "https://www.edmundoptics.eu/f/1064nm-Laser-Line-Coated-UV-Fused-Silica-Plano-Concave-PCV-Lenses/39856",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39856&filterSelections=",
+      "rows": 17,
+      "gridProducts": 17,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "8dd324909720bd8b53c4469302a4c87bc81d3abed9b84ac921f7be307c47747f"
+    },
+    {
+      "id": "39860",
+      "url": "https://www.edmundoptics.eu/f/ir-calcium-fluoride-caf2-diffusers/39860/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39860&filterSelections=",
+      "rows": 12,
+      "gridProducts": 12,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "a2c8e91e3357d174c98f15b1e17fb9630f245d4e65bb6e8bfb21b76f4f8a0e5b"
+    },
+    {
+      "id": "39865",
+      "url": "https://www.edmundoptics.eu/f/low-scatter-aspheric-lenses/39865/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39865&filterSelections=",
+      "rows": 1,
+      "gridProducts": 1,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "d1078f2d90d6943027a5ef0fa87a5f020709ae0cea12f8bd3cbf89557e8bb858"
+    },
+    {
+      "id": "39869",
+      "url": "https://www.edmundoptics.eu/f/optotune-icc-current-controller/39869/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39869&filterSelections=",
+      "rows": 2,
+      "gridProducts": 2,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "30e200f583349d35e82c80dae4e8f8c8b1a4a992d020d57ef96d807026408957"
+    },
+    {
+      "id": "39870",
+      "url": "https://www.edmundoptics.eu/f/linear-microlens-arrays/39870/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39870&filterSelections=",
+      "rows": 6,
+      "gridProducts": 6,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "79719cc0c058f2e18ed5fbff72c92828eb292d2ea5b69740fc588c8f7d19d80b"
+    },
+    {
+      "id": "39873",
+      "url": "https://www.edmundoptics.eu/f/b270-half-ball-lenses/39873/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39873&filterSelections=",
+      "rows": 12,
+      "gridProducts": 12,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "32c61c1f72dc648eea6f2b83eb906ef81f06ce755f2679129c01f548d23fdf34"
+    },
+    {
+      "id": "39884",
+      "url": "https://www.edmundoptics.eu/f/molded-diffuse-aspheric-condenser-lenses/39884/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39884&filterSelections=",
+      "rows": 12,
+      "gridProducts": 12,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "9e4a45f0b9746ee0362b6b3126b62505164d1adbcdb970ec00419044d081344a"
+    },
+    {
+      "id": "39896",
+      "url": "https://www.edmundoptics.eu/f/yag-bbar-coated-plano-concave-pcv-lenses/39896/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39896&filterSelections=",
+      "rows": 26,
+      "gridProducts": 26,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "f7c7520ac6e1d772e1f55b5286d2a5ce99cfded369fb9692705c60111a5dee2c"
+    },
+    {
+      "id": "39898",
+      "url": "https://www.edmundoptics.eu/f/corningr-variopticr-af-explorer-autofocus-board-level-camera-for-liquid-lenses/39898/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39898&filterSelections=",
+      "rows": 1,
+      "gridProducts": 1,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "140d1eb1130f712e586d9b0cff0c7fe4bfdea5fb8f53a2edf0dae0a37eb629ec"
+    },
+    {
+      "id": "39908",
+      "url": "https://www.edmundoptics.eu/f/corningr-variopticr-a-pe-series-variable-focus-liquid-lenses/39908/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39908&filterSelections=",
+      "rows": 11,
+      "gridProducts": 11,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "822d4d9c13df2ba83eda90129be3f9125db8524c0058959a7d6f7311697dfacd"
+    },
+    {
+      "id": "39915",
+      "url": "https://www.edmundoptics.eu/f/optopolymerr-diffuse-reflecting-film/39915/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39915&filterSelections=",
+      "rows": 3,
+      "gridProducts": 3,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "a60abb93e3368eba75aa9d11e98a2f74e5ea51ff00cba395b89702e978c9c502"
+    },
+    {
+      "id": "39942",
+      "url": "https://www.edmundoptics.eu/f/best-form-spherical-lenses/39942/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39942&filterSelections=",
+      "rows": 8,
+      "gridProducts": 8,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "16e3e8fbdca2d4228fabd5d7ee60dd3d0b0b7b6225b0d28814d73e55484c30af"
+    },
+    {
+      "id": "39946",
+      "url": "https://www.edmundoptics.eu/f/wide-angle-diffusers/39946/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39946&filterSelections=",
+      "rows": 2,
+      "gridProducts": 2,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "93b23c0479e756a6ac5b7fc4bc5dbc02bbc95f49eaf6fd1865eaa79c01b6c8eb"
+    },
+    {
+      "id": "39969",
+      "url": "https://www.edmundoptics.eu/f/isp-optics-hemispherical-lenses/39969/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39969&filterSelections=",
+      "rows": 4,
+      "gridProducts": 4,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "d92ee6a2b8ba76357b37b359065ae5634484d546b7ceeb195fa32a91953bac9f"
+    },
+    {
+      "id": "39970",
+      "url": "https://www.edmundoptics.eu/f/isp-optics-barium-fluoride-baf2-double-convex-dcx-lenses/39970/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39970&filterSelections=",
+      "rows": 2,
+      "gridProducts": 2,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "b8de118bf5a7058d326eac931118d689244b98b7e2bfba40c2ecc2434b90ffd3"
+    },
+    {
+      "id": "39971",
+      "url": "https://www.edmundoptics.eu/f/isp-optics-barium-fluoride-baf2-plano-convex-pcx-lenses/39971/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39971&filterSelections=",
+      "rows": 2,
+      "gridProducts": 2,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "557ba7b33b73966019d17b1f2d1c0fe601309dd0035152132ed89cf8404ade48"
+    },
+    {
+      "id": "39973",
+      "url": "https://www.edmundoptics.eu/f/isp-optics-calcium-fluoride-plano-convex-pcx-lenses/39973/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39973&filterSelections=",
+      "rows": 4,
+      "gridProducts": 4,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "5054189154202492d77985910db74521400033402f558c96e72aa474182bba49"
+    },
+    {
+      "id": "39974",
+      "url": "https://www.edmundoptics.eu/f/isp-optics-germanium-ge-meniscus-lenses/39974/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39974&filterSelections=",
+      "rows": 13,
+      "gridProducts": 13,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "656e5c3625f9ec3bac578fe87e765b6d6bb070cbec6d2f5ddcde58d471688dea"
+    },
+    {
+      "id": "39975",
+      "url": "https://www.edmundoptics.eu/f/isp-optics-germanium-ge-plano-convex-pcx-lenses/39975/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39975&filterSelections=",
+      "rows": 16,
+      "gridProducts": 16,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "fdfce8a3eef6be4ce4efe3ff04e66d6cdd76da9fb5c8248360008738bce9228f"
+    },
+    {
+      "id": "39976",
+      "url": "https://www.edmundoptics.eu/f/isp-optics-silicon-si-aspheric-lenses/39976/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39976&filterSelections=",
+      "rows": 2,
+      "gridProducts": 2,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "799de7e39c3b2d4bcfaf86257578006d6e6fc00571a75a5756437542de27d170"
+    },
+    {
+      "id": "39979",
+      "url": "https://www.edmundoptics.eu/f/isp-optics-zinc-selenide-znse-plano-convex-pcx-lenses/39979/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39979&filterSelections=",
+      "rows": 2,
+      "gridProducts": 2,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "960f1b03b7dc9b64cb66d4eb8243ad91f1f60ad98a47e2706e7b1fe1735a1477"
+    },
+    {
+      "id": "39985",
+      "url": "https://www.edmundoptics.eu/f/precision-laser-aspheres/39985/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=39985&filterSelections=",
+      "rows": 12,
+      "gridProducts": 12,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "a4e1541d067e5fac0e09d7d0e9a719839bb894adae77774ba720e51da0511cca"
+    },
+    {
+      "id": "40018",
+      "url": "https://www.edmundoptics.eu/f/VIS-EXT-Coated-Double-Concave-DCV-Lenses/40018",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40018&filterSelections=",
+      "rows": 7,
+      "gridProducts": 7,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "2b428f3eb058be4111852aa624abe247d7bd600bd3f866faac1135b0d269b085"
+    },
+    {
+      "id": "40019",
+      "url": "https://www.edmundoptics.eu/f/vis-ext-coated-plano-concave-pcv-lenses/40019/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40019&filterSelections=",
+      "rows": 12,
+      "gridProducts": 12,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "09ed2d35d11547d338cb950420176648f241427b5b2080a16de74ae5ccdddeb1"
+    },
+    {
+      "id": "40035",
+      "url": "https://www.edmundoptics.eu/f/785nm-laser-line-coated-fused-silica-pcx-lenses/40035/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40035&filterSelections=",
+      "rows": 31,
+      "gridProducts": 31,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "d1a9b2fd46253e5174af57e36079875bd8c43e5bef1b8ede5208d5c398cf32ee"
+    },
+    {
+      "id": "40051",
+      "url": "https://www.edmundoptics.eu/f/dynamic-optics-deformable-lenses/40051/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40051&filterSelections=",
+      "rows": 3,
+      "gridProducts": 3,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "e3dbe3a9bc3878955bc1877cf6bc7a49d3d089e8e29dd8654980ddec915c23ac"
+    },
+    {
+      "id": "40062",
+      "url": "https://www.edmundoptics.eu/f/beam-shaping-diffusers/40062/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40062&filterSelections=",
+      "rows": 22,
+      "gridProducts": 22,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "e788fb1688998825e19a0e3eda04ec3d6d212dd49a576f607d067c1268254aff"
+    },
+    {
+      "id": "40080",
+      "url": "https://www.edmundoptics.eu/f/sapphire-aspheric-lenses/40080/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40080&filterSelections=",
+      "rows": 6,
+      "gridProducts": 6,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "00fffbcd788c51536f5d4871ac5e7ea7ded9976d9b0653fbe9f749f1ec45b4c4"
+    },
+    {
+      "id": "40096",
+      "url": "https://www.edmundoptics.eu/f/monolithic-collimator/40096/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40096&filterSelections=",
+      "rows": 1,
+      "gridProducts": 1,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "79c9bbd1f05c75c9eaa6c46dbf9c7ee9ba85d9e653ea4197278045ba73ec1061"
+    },
+    {
+      "id": "40103",
+      "url": "https://www.edmundoptics.eu/f/precision-powell-lenses/40103/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40103&filterSelections=",
+      "rows": 17,
+      "gridProducts": 17,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "e518f452a2ff234aab5a91ed8a0f98fcba9c54050e7e7ea4bcf715f2757bf8e1"
+    },
+    {
+      "id": "40124",
+      "url": "https://www.edmundoptics.eu/f/swir-coated-n-bk7-plano-convex-pcx-lenses/40124/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40124&filterSelections=",
+      "rows": 15,
+      "gridProducts": 15,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "5aeecc9c7adb39fe616140add60cdecba7694fb30ad5bd6b2a9a09a349321ab0"
+    },
+    {
+      "id": "40150",
+      "url": "https://www.edmundoptics.eu/f/meniscus-lenses/40150/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40150&filterSelections=",
+      "rows": 5,
+      "gridProducts": 5,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "5baad912a737f8652bb3e16b5070e656e3fa3de20741c32f8b08d7ef7901f2a3"
+    },
+    {
+      "id": "40208",
+      "url": "https://www.edmundoptics.eu/f/rochester-precision-optics-rpo-visible-molded-glass-aspheric-lenses/40208/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40208&filterSelections=",
+      "rows": 4,
+      "gridProducts": 4,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "748305f42e5da957a6f6ce5f108ccd72c703d9b8fa19d391eba92886e673afa3"
+    },
+    {
+      "id": "40209",
+      "url": "https://www.edmundoptics.eu/f/rochester-precision-optics-rpo-infrared-molded-glass-aspheric-lenses/40209/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40209&filterSelections=",
+      "rows": 2,
+      "gridProducts": 2,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "217f7a7ee31f897e24ff9aa3cc9ecd914a5088429b876047c2b9a7df546825f7"
+    },
+    {
+      "id": "40217",
+      "url": "https://www.edmundoptics.eu/f/optotune-focus-tunable-lenses-12mm-clear-aperture-hirose-connector/40217/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40217&filterSelections=",
+      "rows": 2,
+      "gridProducts": 2,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "c125e9a934247383b46bff6b1ffd519f6c330f6ef03af53a95ef2d53de55211c"
+    },
+    {
+      "id": "40235",
+      "url": "https://www.edmundoptics.eu/f/GRIN-Lens-Grippers-and-Table-Mounts/40235",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40235&filterSelections=",
+      "rows": 11,
+      "gridProducts": 11,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "9c5c20a1f412d8cece1365992a6d7a4d134fbfa605999f34e1a078846a57b792"
+    },
+    {
+      "id": "40261",
+      "url": "https://www.edmundoptics.eu/f/extended-depth-of-focus-edof-meta-lenses/40261/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40261&filterSelections=",
+      "rows": 3,
+      "gridProducts": 3,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "df01aa94831a55338022b5cfdbba19a35d1823c78d0813765009160b27bf1947"
+    },
+    {
+      "id": "40268",
+      "url": "https://www.edmundoptics.eu/f/visible-meta-lens-plate/40268/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40268&filterSelections=",
+      "rows": 4,
+      "gridProducts": 4,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "4a1705048c5c7626dc288a8f548265e12dca72a8d0eaa931b052adf4914f7bf1"
+    },
+    {
+      "id": "40290",
+      "url": "https://www.edmundoptics.eu/f/lumenflow-surface-mount-optics/40290/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40290&filterSelections=",
+      "rows": 10,
+      "gridProducts": 10,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "a436195d293a5ffa3031de8b1e3b95c3385e36284ec1378648f9466addfec77b"
+    },
+    {
+      "id": "40312",
+      "url": "https://www.edmundoptics.eu/f/midel-photonics-3d-top-hat-beam-shapers/40312/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40312&filterSelections=",
+      "rows": 9,
+      "gridProducts": 9,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "bae22724c85d6992a15fe5a383d178599b5ba5f4c8d24ea72fb076f0ade32bb3"
+    },
+    {
+      "id": "40321",
+      "url": "https://www.edmundoptics.eu/f/corningr-variopticr-c-c-series-c-mount-variable-focus-liquid-lenses/40321/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40321&filterSelections=",
+      "rows": 4,
+      "gridProducts": 4,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "bb318cba20e7086cbd2633fb8259dfdb0202b46d75f94b9c05cee0712ab153b5"
+    },
+    {
+      "id": "40322",
+      "url": "https://www.edmundoptics.eu/f/corningr-variopticr-c-c-series-c-mount-liquid-lens-evaluation-kits/40322/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40322&filterSelections=",
+      "rows": 4,
+      "gridProducts": 4,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "dc14ded6dd1a577d72cf40e61efb7d388d1bb2c39afdaf8957a4dfb624cf1774"
+    },
+    {
+      "id": "40331",
+      "url": "https://www.edmundoptics.eu/f/uv-degradation-resistant-multi-lens-arrays/40331/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40331&filterSelections=",
+      "rows": 1,
+      "gridProducts": 1,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "1f7178e866795d6329440ee90489f9f695b2837c1f0a282b08b9b12595ddd680"
+    },
+    {
+      "id": "40333",
+      "url": "https://www.edmundoptics.eu/f/corningr-variopticr-a-pe-series-liquid-lenses/40333/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40333&filterSelections=",
+      "rows": 10,
+      "gridProducts": 10,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "2bf0c791c100982bb80256de818fc6ba8d93ca722e40553e8462fa60e9ce2464"
+    },
+    {
+      "id": "40374",
+      "url": "https://www.edmundoptics.eu/f/optotune-c-mount-elm-f-focus-tunable-lens-modules/40374/",
+      "exportUrl": "https://www.edmundoptics.eu/Catalog/productfamily/exportproductgridtoexcel?productFamilyID=40374&filterSelections=",
+      "rows": 9,
+      "gridProducts": 9,
+      "retrievedOn": "2026-12-23",
+      "gridRetrievedOn": "2026-12-23",
+      "sha256": "ddc75c25b2ef0a5202cdbfa47080558bd6cb21a8e4bc0a5a2231ea2e6ce1217f"
+    }
+  ],
+  "rights": "Supplier specifications retain supplier rights; no new redistribution license asserted.",
+  "opticalData": "Public Excel specifications; rounded nominal geometry. No ZMF payloads decoded.",
+  "commercialData": "Dated public EU grid listing. Stock and prices must be checked before purchase."
+}

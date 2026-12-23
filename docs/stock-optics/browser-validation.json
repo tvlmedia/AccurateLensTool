@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "browser": "159.0.8154.113",
+  "counts": "13.381artikelen geïmporteerd420productfamilies5.758bouwbaar7.623alleen catalogusgegevens",
+  "pageErrors": [],
+  "checks": [
+    "Lazy full catalog load",
+    "Search, supported filter, diameter filter and pagination",
+    "Add, reverse, gap edit and invalidation",
+    "Physical stop selection and calculation",
+    "Save/open self-contained project",
+    "BOM and ZMX download",
+    "Apply independent copy to Lens Lab and native layout",
+    "Supplier filter and mixed-supplier design / project / BOM",
+    "Mobile workspace width"
+  ]
+}
