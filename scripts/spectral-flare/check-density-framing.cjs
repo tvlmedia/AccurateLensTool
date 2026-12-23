@@ -1,0 +1,17 @@
+'use strict';
+const assert=require('node:assert/strict'),Density=require('../../js/spectral-flare/density'),Frame=require('../../js/spectral-flare/framing'),SF=require('../../js/spectral-flare'),F=require('./fixtures.cjs');
+const close=(a,b)=>assert(Math.abs(a-b)<1e-10*Math.max(1,Math.abs(a),Math.abs(b)),`${a} != ${b}`),sum=a=>a.reduce((s,v)=>s+v,0);
+(async()=>{
+ const raw=new Float64Array(64*64);for(let y=16;y<48;y+=2)for(let x=16;x<48;x+=2)raw[y*64+x]=4;
+ const smooth=Density.reconstruct(raw,64,64,1.25);close(sum(raw),sum(smooth));assert(smooth.every(v=>Number.isFinite(v)&&v>=0));let before=0,after=0;for(let y=22;y<42;y++)for(let x=22;x<42;x++){before+=(raw[y*64+x]-1)**2;after+=(smooth[y*64+x]-1)**2;}assert(after<before*.01,'Uniform irradiance should reconstruct without salt-and-pepper holes');
+ const edge=new Float64Array(64);edge[0]=1;edge[63]=2;close(sum(Density.reconstruct(edge,8,8,2.5)),3);
+ const response={directMoments:{covarianceMm2:[[25,0],[0,25]]}},sensor={width:64,height:64};assert(Density.bandwidth(response,{effectiveOpticalSamples:4096},sensor,64,64)<Density.bandwidth(response,{effectiveOpticalSamples:64},sensor,64,64));assert.equal(Density.bandwidth({directMoments:{covarianceMm2:[[0,0],[0,0]]}},{effectiveOpticalSamples:100},sensor,64,64),0);
+ const lens=SF.freezeApertures(F.D.restore(F.load('helios').prescriptionSnapshot)).lens,c=SF.Configuration.create({sensor:{width:36.7,height:25.54},wavelengthsNm:[550],weights:[1],sampling:{rays:512,mapWidth:32,mapHeight:32},source:{angleDeg:[-18.9,21.7]}}),p=await SF.evaluate(lens,c),hash=p.profileHash,plain=SF.Preview.project(p,{width:64}),reconstructed=SF.Preview.project(p,{width:64,reconstruction:'density'});
+ for(let k=0;k<3;k++)close(plain.rgb.filter((_,i)=>i%3===k).reduce((a,b)=>a+b,0),reconstructed.rgb.filter((_,i)=>i%3===k).reduce((a,b)=>a+b,0));assert.equal(p.profileHash,hash);assert.equal(reconstructed.reconstruction.changesRawMeasurements,false);
+ const frame=Frame.frame(lens,c);assert.equal(frame.method,'real-chief-sensor-boundary');assert.equal(frame.boundaryDeg.length,32);assert(frame.maxResidualMm<1e-7);assert(Frame.contains(frame.boundaryDeg,[0,0]));assert(Frame.contains(frame.boundaryDeg,[0,12]));assert(!Frame.contains(frame.boundaryDeg,[-18.9,21.7]));assert(!Frame.contains(frame.boundaryDeg,[40,0]));
+ const east=SF.Analysis.fieldConfiguration(lens,c,[1,0]).source.angleDeg;assert(Frame.contains(frame.boundaryDeg,east));
+ const wide=Frame.frame(lens,SF.Configuration.create({...SF.Configuration.input(c),sensor:{width:50,height:35}}));assert(Math.max(...wide.boundaryDeg.map(p=>p[0]))>Math.max(...frame.boundaryDeg.map(p=>p[0])));
+ const longer=JSON.parse(JSON.stringify(lens));for(let i=1;i<longer.surfaces.length;i++){const s=longer.surfaces[i];for(const k of ['r','t','cir','rex','rey','edg'])if(Number.isFinite(s[k]))s[k]*=2;}const narrow=Frame.frame(longer,c);assert(Math.max(...narrow.boundaryDeg.map(p=>p[0]))<Math.max(...frame.boundaryDeg.map(p=>p[0])));
+ const finite=Frame.frame(lens,SF.Configuration.create({...SF.Configuration.input(c),source:{kind:'finite',distanceMm:1000}}));assert.equal(finite.method,'real-chief-sensor-boundary');assert(Frame.contains(finite.boundaryDeg,[0,0]));
+ console.log('Density/framing: conservation, positivity, uniform-field reconstruction error, bandwidth, unchanged raw measurements, actual Helios chief boundary, finite source and sensor dependence passed.');
+})().catch(e=>{console.error(e);process.exit(1);});

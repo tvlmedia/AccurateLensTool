@@ -1,0 +1,21 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs');
+const {chromium}=require(process.env.FLARE_PLAYWRIGHT||'/private/tmp/zeiss50-browser/node_modules/playwright-core');
+(async()=>{
+ const browser=await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:true}),page=await browser.newPage({viewport:{width:1500,height:1100}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ try{
+  await page.goto(process.env.FLARE_URL||'http://127.0.0.1:33024/',{waitUntil:'networkidle'});await page.locator('[data-tab="spectral-flare"]').click();await page.waitForFunction(()=>window.__spectralFlareTest?.ready);await page.locator('#sfAllAdvanced > summary').click();await page.locator('#sfHelios').click();await page.waitForFunction(()=>window.__spectralFlareTest.state.source?.name==='Original Helios copy');
+  await page.locator('#sfAdvanced > summary').click();
+  await page.locator('#sfConfig').evaluate(el=>{const c=JSON.parse(el.value);c.sensor={width:36.7,height:25.54};c.sampling.rays=32768;c.sampling.mapWidth=c.sampling.mapHeight=128;c.sampling.boundsMm=[-18.35,-12.77,18.35,12.77];c.source.angleDeg=[-18.9,21.7];el.value=JSON.stringify(c);});await page.locator('#sfApplyJSON').click();await page.waitForFunction(()=>window.__spectralFlareTest.state.configuration.source.angleDeg[0]===-18.9);await page.waitForFunction(()=>document.querySelector('#sfLightFrameStatus').dataset.inside==='no');
+  await page.locator('#sfTrace').click();await page.waitForFunction(()=>window.__spectralFlareTest.state.profile?.completionStatus==='complete',{timeout:120000});await page.waitForFunction(()=>document.querySelector('#sfPreviewCaption').textContent.includes('irradiance'));
+  const metrics=await page.evaluate(async()=>{
+   const t=window.__spectralFlareTest,raw=await t.rpc('preview',{width:128,mode:'ghost',reconstruction:'none'}),dense=await t.rpc('preview',{width:128,mode:'ghost',reconstruction:'density'});
+   function stats(v){let power=0,tv=0;const lum=[];for(let i=0;i<v.width*v.height;i++){lum[i]=.2126*v.rgb[3*i]+.7152*v.rgb[3*i+1]+.0722*v.rgb[3*i+2];power+=lum[i]*v.cellAreaMm2;}for(let y=0;y<v.height;y++)for(let x=0;x<v.width;x++){const i=y*v.width+x;if(x+1<v.width)tv+=Math.abs(lum[i]-lum[i+1]);if(y+1<v.height)tv+=Math.abs(lum[i]-lum[i+v.width]);}return {power,variation:tv,zeroCells:lum.filter(v=>v===0).length};}
+   return {raw:stats(raw),density:stats(dense),reconstruction:dense.reconstruction,frame:t.frame,profileHash:t.state.profile.profileHash,runtimeMs:t.state.profile.runtimeMs};
+  });
+  assert(Math.abs(metrics.raw.power-metrics.density.power)<1e-10*Math.max(1,metrics.raw.power));assert(metrics.density.variation<metrics.raw.variation*.6);assert(metrics.density.zeroCells<metrics.raw.zeroCells);assert.equal(metrics.frame.method,'real-chief-sensor-boundary');assert(metrics.frame.maxResidualMm<1e-7);
+  const out=process.env.FLARE_ARTIFACTS||'/private/tmp/flare-density-review';fs.mkdirSync(out,{recursive:true});await page.locator('#sfReconstruction').selectOption('none');await page.waitForTimeout(200);await page.locator('#sfCanvas').screenshot({path:out+'/raw.png'});await page.locator('#sfReconstruction').selectOption('density');await page.waitForTimeout(200);await page.locator('#sfCanvas').screenshot({path:out+'/reconstructed.png'});await page.locator('#sfAllAdvanced').evaluate(e=>e.open=false);await page.locator('#sfLightPad').scrollIntoViewIfNeeded();await page.screenshot({path:out+'/camera-frame.png'});
+  await page.locator('#sfCenter').click();assert.equal(await page.locator('#sfLightFrameStatus').getAttribute('data-inside'),'yes');assert((await page.locator('#sfSimpleResult').textContent()).includes('press Render'));
+  assert.equal(await page.evaluate(()=>window.__spectralFlareTest.state.profile.profileHash),metrics.profileHash);assert.deepEqual(errors,[]);fs.writeFileSync(out+'/metrics.json',JSON.stringify({...metrics,pageErrors:errors},null,2));console.log(JSON.stringify({status:'passed',raw:metrics.raw,density:metrics.density,frameMethod:metrics.frame.method,frameResidualMm:metrics.frame.maxResidualMm,runtimeMs:metrics.runtimeMs,artifacts:out,pageErrors:errors},null,2));
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exit(1);});
