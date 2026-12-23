@@ -161,7 +161,17 @@ No, R, d, nd, vd
 
     <div class="pane" id="pane-layout" role="tabpanel">
       <div class="tools" id="apertureLayoutControls"><label><input id="apertureGeometry" type="checkbox" checked> Optical geometry</label><label><input id="apertureRequiredOverlay" type="checkbox"> Required outlines (dashed)</label><label><input id="apertureMechanical" type="checkbox"> Defined mechanical edges</label><label><input id="apertureFootprints" type="checkbox"> Layout-ray footprints</label><label><input id="apertureBlocked" type="checkbox" checked> Blocked rays (red)</label><label><input id="apertureSensor" type="checkbox"> Sensor boundary</label><label><input id="apertureAxis" type="checkbox" checked> Optical axis</label><label><input id="apertureStop" type="checkbox" checked> Aperture stop</label><label><input id="apertureScale" type="checkbox"> Lock Layout Scale</label></div>
+      <section id="layoutViewer" style="background:var(--panel)">
+      <div class="tools" aria-label="Lens diagram navigation">
+        <label><input id="layoutFlange" type="checkbox" checked> PL flange · 52 mm</label>
+        <button id="layoutZoomOut" class="btn" type="button" aria-label="Zoom out">−</button>
+        <label>Zoom % <input id="layoutZoom" type="number" value="100" min="10" max="3200" step="10" style="width:90px"></label>
+        <button id="layoutZoomIn" class="btn" type="button" aria-label="Zoom in">+</button>
+        <button id="layoutFit" class="btn" type="button">Fit viewport</button><button id="layoutReset" class="btn" type="button">Reset view</button><button id="layoutFullscreen" class="btn" type="button">Fullscreen</button>
+      </div>
       <canvas class="plot" id="cvLayout" height="380"></canvas>
+      <p class="muted small">Scroll to zoom around the pointer; drag to move. Double-click to fit. Dashed PL flange reference: 52 mm in front of the prescribed image plane; a drawing reference, not a measured mount or a change to the lens.</p>
+      </section>
       <div class="legend" id="layoutLegend"></div>
       <div style="margin-top:14px" class="tbl-wrap"><table class="data" id="fieldTable"></table></div>
     </div>
@@ -525,6 +535,7 @@ No, R, d, nd, vd
 <script src="js/optical-dna-comparator/ui.js?v=20261216-physical13"></script>
 <script src="js/optical-dna-dashboard/ui.js?v=20261216-physical13"></script>
 <script src="js/optical-dna-ui.js?v=20261216-physical13"></script>
-<script src="js/app.js?v=20261216-physical13"></script>
+<script src="js/layout-view.js?v=20261223-layout"></script>
+<script src="js/app.js?v=20261223-layout"></script>
 
 </html>
