@@ -20,6 +20,14 @@ The cyan outline shows the selected sensor's field mapped back into source direc
 
 The boundary is computed from 32 unclipped native chief rays through the actual lens, including finite-distance point-source geometry when configured. The aiming residual is checked. If the native boundary cannot be resolved, a dashed approximate rectilinear boundary is used and labeled approximate; if no valid fallback exists, the frame is unavailable. The outline represents image framing, not a guarantee of illumination or full-emitter visibility. Off-frame lights can still generate ghosts. The indicator describes the center of an extended emitter.
 
+## Automatic budget for complex lenses
+
+Render counts the requested double-reflection paths before execution and adjusts its preview budget automatically. For example, 25 refractive interfaces have 300 possible surface pairs; this previously exceeded the default cap of 128 and stopped rendering. The simple Render flow now includes all 300. It supports up to 1,024 requested paths, without silently selecting a subset.
+
+To bound resource use, the automatic flow can reduce detector-map dimensions and ray count for more complex systems. Adjustments are recorded in the workload panel, while the path count, ray count and map size are shown below the preview. This reduces preview cost and can reduce spatial precision; it is not a convergence guarantee. The total path-map allocation estimate is bounded at 128 MiB, and the original execution/time limits remain in force. Explicit advanced path selections are preserved. Direct API plan/evaluate calls still use their explicit limits.
+
+A completed sampling pass does not mean every native intersection resolved: unresolved ray branches remain in the quality/energy accounting and produce a visible preview-only note.
+
 ## Advanced experiments
 
 The detailed controls remain available. Change the wavelength grid, source geometry/power, illuminant, sensor, aperture or sampling, then render. Coating/material tables must cover the selected wavelengths. A distant source uses total incident power through an axial reference disk; a finite source uses radiant intensity and solid-angle weighting. Equal numeric power across those conventions does not imply equal irradiance at the lens. Default RGB sensitivities and coating presets are illustrative unless replaced by measured data with provenance.

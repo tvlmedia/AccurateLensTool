@@ -1,6 +1,6 @@
 {
   "feature": "Flare Simulator",
-  "build": "20261223-flare-density",
+  "build": "20261225-flare-paths",
   "focusedChecks": {
     "scripts/spectral-flare/check-simulator.cjs": "passed",
     "scripts/spectral-flare/check-foundation.cjs": "passed: 7 groups",
@@ -10,7 +10,8 @@
     "scripts/spectral-flare/check-browser.cjs": "passed: saved browser/Node spectral maps and image parity within 1e-10",
     "scripts/check.cjs": "passed: JavaScript syntax, dependencies and 5 bundled sample checks",
     "git diff --check": "passed",
-    "scripts/spectral-flare/check-density-framing.cjs": "passed: reconstruction conservation/positivity, uniform-field error, unchanged raw flux, verified Helios/finite-source chief boundaries, lens/sensor changes"
+    "scripts/spectral-flare/check-density-framing.cjs": "passed: reconstruction conservation/positivity, uniform-field error, unchanged raw flux, verified Helios/finite-source chief boundaries, lens/sensor changes",
+    "scripts/spectral-flare/check-render-budget.cjs": "passed: 325-path synthetic regression, energy conservation, bounded memory/work, no omitted paths, explicit subsets preserved"
   },
   "actualBrowser": {
     "script": "scripts/spectral-flare/simulator-browser.cjs",
@@ -101,5 +102,45 @@
     "renderRuntimeMs": 23970,
     "pageErrors": [],
     "scope": "Conservation and visual noise check; reduced adjacent-cell variation does not establish physical accuracy or fine-detail convergence."
+  },
+  "complexLensRegression": {
+    "completion": "complete",
+    "selected": 300,
+    "all": 300,
+    "omitted": 0,
+    "rays": 2048,
+    "map": 64,
+    "ledger": true,
+    "numericalErrors": 100,
+    "adjustments": [
+      {
+        "setting": "paths.maximumPairs",
+        "from": 128,
+        "to": 300,
+        "reason": "Include every requested supported reflection path"
+      },
+      {
+        "setting": "sampling.mapDimensions",
+        "from": [
+          128,
+          128
+        ],
+        "to": [
+          64,
+          64
+        ],
+        "reason": "Bound memory while preserving all reflection paths"
+      },
+      {
+        "setting": "sampling.rays",
+        "from": 32768,
+        "to": 2048,
+        "reason": "Bound preview work for a more complex lens; convergence is not implied"
+      }
+    ],
+    "caption": "Optical preview \u00b7 300 paths \u00b7 2.048 rays/\u03bb \u00b7 64-cell map \u00b7 unresolved ray branches; preview only",
+    "runtimeMs": 3269,
+    "pageErrors": [],
+    "scope": "Local 22.8mm / 200mm-focus lens used only for regression; its prescription is not published. Completion is not physical validation or numerical qualification of unresolved branches."
   }
 }

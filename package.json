@@ -7,8 +7,9 @@
     "test:stock-optics": "python3 scripts/stock-optics/check-thorlabs-parser.py && node scripts/stock-optics/check.cjs && node scripts/stock-optics/check-thorlabs.cjs",
     "test": "node scripts/check-all.cjs",
     "start": "python3 -m http.server 8000",
-    "test:flare-simulator": "node scripts/spectral-flare/check-simulator.cjs && node scripts/spectral-flare/check-density-framing.cjs",
+    "test:flare-simulator": "node scripts/spectral-flare/check-simulator.cjs && node scripts/spectral-flare/check-density-framing.cjs && node scripts/spectral-flare/check-render-budget.cjs",
     "test:flare-browser": "node scripts/spectral-flare/simulator-browser.cjs",
-    "test:flare-density-browser": "node scripts/spectral-flare/render-density-browser.cjs"
+    "test:flare-density-browser": "node scripts/spectral-flare/render-density-browser.cjs",
+    "test:flare-budget-browser": "node scripts/spectral-flare/render-budget-browser.cjs"
   }
 }
