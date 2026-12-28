@@ -2,6 +2,12 @@
 
 Ten experimental designs (11.8,18,22.8,28,38,48,58,68,88,108mm) are shown against the original digital Helios R3 58mm reference. The new58mm is a separate design. This public review preserves the existing numerical summaries and full1920px visual renders.
 
+## Slide, side by side and A/B flip
+
+Open the image comparison at the top. Choose any lens for A and B, select a shared aperture and pick a full scene or a detail view. Drag the divider, zoom/pan both images together, switch to side by side or A/B flip, go fullscreen, or copy a link to the current comparison. The slider supports mouse, touch and keyboard. Single bokeh offers common-mm size comparison and a separately labelled shape view.
+
+See [comparison controls and interpretation](COMPARISON_VIEWER.md). Existing source images and PDFs are unchanged.
+
 ## Quick visual PDF
 
 - `output/pdf/OMIT_Visual_Overview_NL.pdf`: Dutch, four A1 portrait pages.

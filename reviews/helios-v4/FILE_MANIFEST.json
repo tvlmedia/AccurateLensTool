@@ -1,10 +1,20 @@
 {
-  "createdUtc": "2026-12-28T07:53:27.003331+00:00",
+  "createdUtc": "2026-12-28T08:40:31.827759+00:00",
   "files": [
     {
       "file": ".gitattributes",
       "bytes": 26,
       "sha256": "9618185d97a7b73972851bc179ac276080c298f79adbc1847951e647f4254c27"
+    },
+    {
+      "file": "COMPARISON_UI_VALIDATION.json",
+      "bytes": 844,
+      "sha256": "5a48d305a62a9d72912b5cb0043b6a0053d5c4e2cc2a27af67ef9321a1909a74"
+    },
+    {
+      "file": "COMPARISON_VIEWER.md",
+      "bytes": 3542,
+      "sha256": "9fe4535f7b8c0403935ebb8c53310443a521bd217006fd556e111d5b47fae02b"
     },
     {
       "file": "DETAILS_DATA.json",
@@ -33,8 +43,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 3324,
-      "sha256": "258a274711baa263f8df1cec09ed8181022f9379b336dbc1587e8d42fa289292"
+      "bytes": 3883,
+      "sha256": "ec984b63ba7f4e1525c93bbcf1fc61391f0d66bbbc88be96a8d7c85506116430"
     },
     {
       "file": "RENDER_LIMITS.json",
@@ -45,6 +55,16 @@
       "file": "VALIDATION.json",
       "bytes": 699,
       "sha256": "96af32dba2f67c9903c1e0e0a4e2a2edd5f0acbf83d7a1498a7298e22639fa92"
+    },
+    {
+      "file": "comparison-viewer.css",
+      "bytes": 5458,
+      "sha256": "4e94c0aadede46788bf2f9b02874533842afc8ed65ace20b293c2cd82f6de869"
+    },
+    {
+      "file": "comparison-viewer.js",
+      "bytes": 25663,
+      "sha256": "eb735610e2001f942e3323f28cabbd7371b2503e18eaa12ec53bce45400cf92c"
     },
     {
       "file": "datasheets/108.html",
@@ -2278,8 +2298,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 17871961,
-      "sha256": "2f8e8c85ce7c269aee43d901ee140aa04cf6f1ff7dee191cce694370b875b123"
+      "bytes": 17872065,
+      "sha256": "ef7a0ac1efa53b367de22f3ffa04a7c6d0a35a75b93883f626638a9d89e05835"
     },
     {
       "file": "output/pdf/OMIT_Visual_Overview_EN.pdf",
@@ -2293,23 +2313,23 @@
     },
     {
       "file": "qa/browser/bokeh-details.png",
-      "bytes": 302767,
-      "sha256": "6a19b61f6512fad32312e88d78e0a60fbf9a33cae57e7fcc5d278a2c671568f9"
+      "bytes": 302725,
+      "sha256": "6bce5aee094a570e607e5cd4f3289439aec0743912cf2d5e09b325cbabdaeedf"
     },
     {
       "file": "qa/browser/desktop.png",
-      "bytes": 170605,
-      "sha256": "cbae77bf612c58f33560442d89ca9d8379825351eadf2a299d79801fcd74280f"
+      "bytes": 158900,
+      "sha256": "d3958008ee7c9ee184d13e19927da0649ace08dccf3ec6803515c26da30050d5"
     },
     {
       "file": "qa/browser/focus-details.png",
-      "bytes": 526702,
-      "sha256": "c95661a3620eca5d3ce6a92aef7d840d9a71b207bf90d5de35ec1e730e77b4cd"
+      "bytes": 526881,
+      "sha256": "29faabcec3fce77a49f43491e2b8b4a7e6944bcfe5a5025657b49fed1775f2b7"
     },
     {
       "file": "qa/browser/mobile.png",
-      "bytes": 63521,
-      "sha256": "73624d1f5d60e938085b908457e297945a8b275545dd3e2546b0c7984359870b"
+      "bytes": 63666,
+      "sha256": "35d93373375344e1c14d0953cd364533e6767234147662d36993a3c379f20ee2"
     },
     {
       "file": "renders/bokeh/common-F2/108/background-display-minus2ev.png",
@@ -3522,9 +3542,10 @@
       "sha256": "39ae9b53ff11f03c6c5bea702e7a726e08422f1a454d8bfa8a88397106238784"
     }
   ],
-  "fileCount": 704,
-  "totalBytes": 491927725,
+  "fileCount": 708,
+  "totalBytes": 491952472,
   "publicTechnicalPayload": false,
   "publicNativePrescriptions": false,
-  "publicScope": "Visual renders, readable numerical summaries, four-page overview PDFs and public-safe setup metadata."
+  "publicScope": "Visual renders, readable numerical summaries, four-page overview PDFs and public-safe setup metadata.",
+  "comparisonViewer": "Wipe, side by side, A/B flip, synchronized pan/zoom, fullscreen and shareable state; stored evidence only"
 }

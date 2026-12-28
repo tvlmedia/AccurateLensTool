@@ -1,0 +1,29 @@
+{
+  "createdUtc": "2026-12-28T08:40:30.627855+00:00",
+  "passed": true,
+  "imageModes": 220,
+  "lensPairs": 242,
+  "singleModes": 12,
+  "legacyNumericalModes": 240,
+  "legacyImageExposureModes": 220,
+  "touchDivider": true,
+  "keyboardDivider": true,
+  "synchronizedPanZoom": true,
+  "shareRoundTrip": true,
+  "fullscreen": true,
+  "printWaitsForViewer": true,
+  "mobile": {
+    "width": 390,
+    "inner": 390
+  },
+  "preservedEvidence": {
+    "createdUtc": "2026-12-28T08:39:37.055059+00:00",
+    "passed": true,
+    "unchangedVisualAndPdfFiles": 592,
+    "newRayAttempts": 0,
+    "opticalPrescriptionsModified": false,
+    "originalResearchModified": false,
+    "pdfFilesRegenerated": false
+  },
+  "scope": "Interface and stored-source identity checks. Screen captures and self-comparison pixels verify the interface, not optical physics."
+}
