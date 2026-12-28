@@ -1,5 +1,5 @@
 /* Dedicated experimental throughput worker; existing analysis workers untouched. */
-importScripts('../data/glass.js','../data/absorb.js','engine.js?v=20261211-timos1','spectral.js?v=20261222-colour','image-geometry.js','render-core.js?v=20261222-colour','image-simulation.js?v=20261222-colour','chart-render.js?v=20261222-colour');
+importScripts('../data/glass.js','../data/absorb.js','engine.js?v=20261228-imgana1','spectral.js?v=20261222-colour','image-geometry.js','render-core.js?v=20261222-colour','image-simulation.js?v=20261228-imgana1','chart-render.js?v=20261228-imgana1');
 let system=null,texture=null,kind="diagnostic",mode="monochromatic";
 self.onmessage=event=>{
  const m=event.data;

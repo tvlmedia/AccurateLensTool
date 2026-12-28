@@ -24,23 +24,99 @@ function planeUV(origin,direction,plane){
  const delta=origin.map((x,i)=>x+t*direction[i]-center[i]);const U=.5+dot(delta,u)/width,V=.5-dot(delta,v)/height;
  return {u:U,v:V,inside:U>=0&&U<=1&&V>=0&&V<=1,t};
 }
+// Derive paraxial focus and chart magnification from two physical meridians.
+function frontSystem(E,raw,key,mm,zoom=0){
+ const lens=JSON.parse(JSON.stringify(raw)),scale={M:1,C:10,I:25.4}[lens.dim]||1;
+ if(!positive(mm))throw Error('Enter a positive finite object distance');
+ const B=root.AccurateLensBokehCore;
+ root.AccurateLensApertures.lock(E,lens,zoom);
+ const D=mm/scale;
+ lens.surfaces[0].t=D;
+ lens.fieldType='OB';lens.fields=[{x:0,y:0,wt:1,vux:0,vlx:0,vuy:0,vly:0}];
+ const adapter=B.frontAdapter(E,lens,{stockPair:B.stockPairs[key]?key:null,frontSqueeze:Number(key),focusDistance:mm,wavelength:lens.wl[lens.ref]},scale);
+ for(const i of [1,3])if(lens.surfaces[i].ff)lens.surfaces[i].imageFrontQuadratic=true;
+ const sys=E.buildSystem(lens,{zoom});
+ if(sys.errors.length)throw Error(sys.errors.join('; '));
+ const a=.01/scale/D;
+ const axial=E.traceRay(sys,sys.ref,0,0,-D,0,Math.sin(a),Math.cos(a),0,{clip:true});
+ const defocus=-axial.y*axial.N/axial.M;
+ if(!axial.ok||!Number.isFinite(defocus)||sys.t[sys.N-1]+defocus<=0)throw Error('No real focus at this distance');
+ const mags=[0,1].map(axis=>{
+  const x=.01/scale;
+  const r=E.traceRay(sys,sys.ref,axis?0:x,axis?x:0,-D,0,0,1,0,{clip:true,defocus});
+  if(!r.ok)throw Error('Cannot compute image magnification');
+  return (axis?r.y:r.x)/x;
+ });
+ const front={...adapter,magX:mags[0],magY:mags[1],offset:defocus*scale};
+ return {sys,scale,lens,front};
+}
 function init({engine,getLens,getSensor,setAperture}){
  const el=id=>document.getElementById(id);let image=null,summary=null,sequence=0,lastDistanceUnit='m',diagnostics=null,cachedTexture=null,focusToken=0,sourceChartId=null;
  const number=id=>Number(el(id).value),distance=()=>number('simDistance')*(el('simDistanceUnit').value==='m'?1000:1);
+ const zoom=()=>el('simTaking')?.value==='helios'?0:Number(el('zoomSel').value)||0;
+ const frontKey=()=>el('simFront')?.value||'1';
+ let preset=null;
+ function taking(){
+  if(el('simTaking')?.value!=='helios')return getLens();
+  if(!preset){
+   const file=root.LL_SAMPLES.find(s=>s.file==='Helios-44_59mm_F2.zmx');
+   preset=engine.parseZmx(file.text,file.file);
+  }
+  return preset;
+ }
+ function renderingLens(){return frontKey()==='1'?taking():lensAtDistance().lens;}
+ function offset(p){return p.front?p.front.offset:(p.sys.par.imgDist-p.sys.par.imgZ)*p.scale;}
+ if(el('simFront')){
+  for(const name of ['Front','Taking'])el('sim'+name).innerHTML=el('bk'+name).innerHTML;
+  function viewLayout(){document.querySelector('[data-tab="layout"]').click();showFront();el('layoutHelios').scrollIntoView({block:'nearest'});}
+  el('simShowLayout').onclick=viewLayout;
+  el('layoutSim').onclick=showFront;
+  el('layoutHelios').onclick=()=>el('simHeliosDemo').click();
+  el('diagRun').addEventListener('click',showFront);
+  function changed(){
+   update();showFront();
+   if(image)el('simFit').click();
+   if(diagnostics)diagnostics.invalidate();
+  }
+  for(const id of ['simFront','simTaking'])el(id).addEventListener('change',changed);
+  el('simHeliosDemo').onclick=()=>{
+   preset=null;el('simTaking').value='helios';el('simFront').value='wide';
+   el('simFocus').value='paraxial';el('simApproach').value='chart';el('diagView').value='image';
+   el('simDistance').value=el('simDistanceUnit').value==='m'?2:2000;
+   el('simAspect').checked=true;
+   changed();
+   el('simMessage').textContent='Helios 59 mm F2 · 2× front · 2 m. Click Render for the desqueezed image and raw sensor view.';
+  };
+ }
+ function showFront(){
+  if(!el('simFront'))return;
+  const info=el('simAdapterInfo'),pane=el('frontLayout');
+  pane.hidden=frontKey()==='1';
+  el('layoutFrontState').textContent=pane.hidden?'Image Simulation · front adapter off':'Image Simulation · X / Y';
+  el('simApertureApply').textContent=el('simTaking').value==='helios'?'Apply to Helios preset':'Apply aperture to lens';
+  if(el('simTaking').value==='helios')el('simOptics').textContent='Helios 44-2 · GOI 59 mm model · approximate glasses. The main editor stays unchanged.';
+  if(pane.hidden){info.textContent='Front adapter off.';return;}
+  try{
+   const p=lensAtDistance(),f=p.front;
+   info.textContent=Number(f.ratio.toFixed(3))+'× nominal · '+Math.abs(f.magY/f.magX).toFixed(3)+'× at focus · '+f.gap.toFixed(2)+' mm air gap · 12 mm behind adapter';
+   root.AccurateLensFrontLayout.draw(engine,p,number('simFocusOffset'),getSensor());
+  }catch(e){info.textContent=e.message;el('frontDiagram').replaceChildren();el('frontCaption').textContent=e.message;}
+ }
  function rasterGeometry(){return root.AccurateLensGeometry.frame(getSensor(),number('simResX'),number('simResY'),{match:el('simMatchSensor').checked,mode:el('simRasterMode').value});}
  function syncRaster(){
   el('simResY').disabled=el('simMatchSensor').checked;el('simRasterMode').disabled=el('simMatchSensor').checked;
   try{const f=rasterGeometry();if(f.match)el('simResY').value=f.height;el('simPixelGeometry').textContent=`${f.width} × ${f.height} px · gate ${f.gateWidth.toFixed(3)} × ${f.gateHeight.toFixed(3)} mm · physical pixel ${f.pitchX.toFixed(6)} × ${f.pitchY.toFixed(6)} mm · pixel aspect ${f.pixelAspect.toFixed(6)} · ${f.mode}`;}catch(error){el('simPixelGeometry').textContent=error.message;}
  }
- function configuration(){if(el('simFocus').dataset.pending==='true')throw Error('Best focus is being measured. Wait for the focus result before rendering.');const geometry=rasterGeometry();return {sourceVersion:sequence,distance:distance(),width:number('simWidth'),height:number('simHeight'),offsetX:number('simX'),offsetY:number('simY'),tiltX:number('simTiltX'),tiltY:number('simTiltY'),overscan:number('simOverscan'),background:el('simBackground').value,sensor:getSensor(),resolution:{width:geometry.width,height:geometry.height},sensorOffset:number('simFocusOffset'),render:{resolution:el('simResolution').value,width:geometry.width,height:geometry.height,geometry,samples:number('simSamples'),spectral:el('simSpectral').value,exposure:el('simExposure').value,seed:number('simSeed')}};}
+ function configuration(){if(el('simFocus').dataset.pending==='true')throw Error('Best focus is being measured. Wait for the focus result before rendering.');const geometry=rasterGeometry();return {zoom:zoom(),front:frontKey()!=="1"?lensAtDistance().front:null,sourceVersion:sequence,distance:distance(),width:number('simWidth'),height:number('simHeight'),offsetX:number('simX'),offsetY:number('simY'),tiltX:number('simTiltX'),tiltY:number('simTiltY'),overscan:number('simOverscan'),background:el('simBackground').value,sensor:getSensor(),resolution:{width:geometry.width,height:geometry.height},sensorOffset:number('simFocusOffset'),render:{resolution:el('simResolution').value,width:geometry.width,height:geometry.height,geometry,samples:number('simSamples'),spectral:el('simSpectral').value,exposure:el('simExposure').value,seed:number('simSeed')}};}
 
- function lensAtDistance(){const lens=getLens();if(!lens)throw Error('Load a lens first');const copy=JSON.parse(JSON.stringify(lens)),scale={M:1,C:10,I:25.4}[copy.dim]||1;if(!positive(distance()))throw Error('Enter a positive finite object distance');copy.surfaces[0].t=distance()/scale;const sys=engine.buildSystem(copy,{zoom:Number(el('zoomSel').value)||0,firstOrderOnly:true});if(sys.errors.length)throw Error(sys.errors.join('; '));return {sys,scale};}
- function refreshParaxial(){if(el('simFocus').value==='paraxial'){try{const {sys,scale}=lensAtDistance();el('simFocusOffset').value=((sys.par.imgDist-sys.par.imgZ)*scale).toFixed(6);}catch(error){el('simMessage').textContent=error.message;}}}
+ function lensAtDistance(){const lens=taking();if(frontKey()!=="1")return frontSystem(engine,lens,frontKey(),distance(),zoom());if(!lens)throw Error('Load a lens first');const copy=JSON.parse(JSON.stringify(lens)),scale={M:1,C:10,I:25.4}[copy.dim]||1;if(!positive(distance()))throw Error('Enter a positive finite object distance');copy.surfaces[0].t=distance()/scale;const sys=engine.buildSystem(copy,{zoom:zoom(),firstOrderOnly:true});if(sys.errors.length)throw Error(sys.errors.join('; '));return {sys,scale};}
+ function refreshParaxial(){if(el('simFocus').value==='paraxial'){try{el('simFocusOffset').value=offset(lensAtDistance()).toFixed(6);}catch(error){el('simMessage').textContent=error.message;}}}
  function update(){syncRaster();focusToken++;el('simFocus').dataset.pending='false';el('simSweep').disabled=false;el('simSweepCancel').disabled=true;if(diagnostics)diagnostics.invalidate();refreshParaxial();
   const sensor=getSensor();el('simSensorSummary').textContent=sensor?`${sensor.name}: ${sensor.width} × ${sensor.height} mm`:'Select a valid sensor in Lens data → Sensor mode.';
   el('simOptics').textContent=summary?`Current prescription: EFL ${summary.efl.toFixed(3)} lens units · f/${summary.fno.toFixed(2)}. Object setup below is independent of the loaded focus.`:'Load a valid lens.';
   el('simFit').disabled=!image||!sensor;el('simSourceInfo').textContent=image?`${image.width} × ${image.height} px · original source preview`:'Loading Timo’s Lens Lab chart V4, or import your own image.';
-  if(el('simFocus').value==='best'&&getLens())runSweep(true);
+  if(!el('frontLayout')||!el('layoutFrontState').textContent.startsWith('Bokeh'))showFront();
+  if(el('simFocus').value==='best'&&taking())runSweep(true);
  }
  async function installSource(blob,name,chartId=null){
   const token=++sequence,bitmap=await createImageBitmap(blob);if(token!==sequence){bitmap.close();return false;}
@@ -64,16 +140,16 @@ function init({engine,getLens,getSensor,setAperture}){
  el('simFile').addEventListener('change',async()=>{const file=el('simFile').files[0];if(!file)return;try{if(!['image/jpeg','image/png','image/webp'].includes(file.type))throw Error('Use JPEG, PNG or WebP');await installSource(file,file.name);}catch(error){el('simMessage').textContent=error.message;}});
  for(const id of ['simWidth','simHeight'])el(id).addEventListener('input',()=>{if(!image||!el('simAspect').checked)return;if(id==='simWidth')el('simHeight').value=(number(id)*image.height/image.width).toFixed(4);else el('simWidth').value=(number(id)*image.width/image.height).toFixed(4);});
  el('simAspect').addEventListener('change',()=>{if(image&&el('simAspect').checked)el('simHeight').value=(number('simWidth')*image.height/image.width).toFixed(4);});
- el('simFit').addEventListener('click',()=>{try{const {sys}=lensAtDistance();const gate=rasterGeometry();const size=fitChart({width:gate.gateWidth,height:gate.gateHeight},el('simAspect').checked?image.width/image.height:number('simWidth')/number('simHeight'),sys.par.mag,number('simOverscan'),sourceChartId==='timos-lens-lab/v4'?'height':'cover');el('simWidth').value=size.width.toFixed(4);el('simHeight').value=size.height.toFixed(4);el('simMessage').textContent='Chart fitted '+(sourceChartId==='timos-lens-lab/v4'?'to fill the full sensor height without an added margin':'to cover the sensor')+' using paraxial magnification at the specified distance. Distortion, tilt and offsets can affect edge framing. Lens prescription unchanged.';}catch(e){el('simMessage').textContent=e.message;}});
- el('simFocus').addEventListener('change',()=>{if(el('simFocus').value==='best'){runSweep(true);return;}cancelFocus();try{if(el('simFocus').value==='current')el('simFocusOffset').value=0;else if(el('simFocus').value==='paraxial'){const {sys,scale}=lensAtDistance();el('simFocusOffset').value=((sys.par.imgDist-sys.par.imgZ)*scale).toFixed(6);}el('simMessage').textContent='Focus sets a pending sensor-plane offset in mm; no lens elements were moved and no image was rendered.';}catch(e){el('simMessage').textContent=e.message;}});
+ el('simFit').addEventListener('click',()=>{try{const {sys,front}=lensAtDistance();const gate=rasterGeometry();const size=fitChart({width:gate.gateWidth*(front?Math.abs(front.magY/front.magX):1),height:gate.gateHeight},el('simAspect').checked?image.width/image.height:number('simWidth')/number('simHeight'),front?.magY??sys.par.mag,number('simOverscan'),sourceChartId==='timos-lens-lab/v4'?'height':'cover');el('simWidth').value=size.width.toFixed(4);el('simHeight').value=size.height.toFixed(4);el('simMessage').textContent='Chart fitted '+(sourceChartId==='timos-lens-lab/v4'?'to fill the full sensor height without an added margin':'to cover the sensor')+' using paraxial magnification at the specified distance. Distortion, tilt and offsets can affect edge framing. Lens prescription unchanged.';}catch(e){el('simMessage').textContent=e.message;}});
+ el('simFocus').addEventListener('change',()=>{if(el('simFocus').value==='best'){runSweep(true);return;}cancelFocus();try{if(el('simFocus').value==='current')el('simFocusOffset').value=0;else if(el('simFocus').value==='paraxial'){el('simFocusOffset').value=offset(lensAtDistance()).toFixed(6);}el('simMessage').textContent='Focus sets a pending sensor-plane offset in mm; no lens elements were moved and no image was rendered.';}catch(e){el('simMessage').textContent=e.message;}});
  el('simDistanceUnit').addEventListener('change',()=>{const unit=el('simDistanceUnit').value;const mm=number('simDistance')*(lastDistanceUnit==='m'?1000:1);el('simDistance').value=mm/(unit==='m'?1000:1);lastDistanceUnit=unit;refreshParaxial();});
  el('simDistance').addEventListener('input',()=>{focusToken++;el('simFocus').dataset.pending='false';el('simSweep').disabled=false;el('simSweepCancel').disabled=true;refreshParaxial();});
  el('simDistance').addEventListener('change',()=>{if(el('simFocus').value==='best')runSweep(true);});
  async function runSweep(applyBest){
   const token=++focusToken;el('simFocus').dataset.pending=String(applyBest);el('simSweep').disabled=true;el('simSweepCancel').disabled=false;el('simSweepResults').textContent='Offset mm / on-axis geometric RMS (mm)';
-  try{const {sys,scale}=lensAtDistance();const centerMm=applyBest?(sys.par.imgDist-sys.par.imgZ)*scale:number('simFocusOffset');
-   const result=await root.AccurateLensFocus.scan(engine,getLens(),{distanceMm:distance(),zoom:Number(el('zoomSel').value)||0,centerMm,rangeMm:number('simFocusRange'),refine:applyBest,cancelled:()=>focusToken!==token,onSample:row=>{el('simSweepResults').textContent+='\n'+row.offsetMm.toFixed(5)+' / '+row.rmsMm.toFixed(6);}});
-   if(result.cancelled)return;el('simFocus').dataset.pending='false';if(applyBest){el('simFocusOffset').value=result.best.offsetMm.toFixed(6);if(diagnostics)diagnostics.invalidate();}
+  try{const centerMm=applyBest?offset(lensAtDistance()):number('simFocusOffset');
+   const result=await root.AccurateLensFocus.scan(engine,renderingLens(),{distanceMm:distance(),zoom:zoom(),centerMm,rangeMm:number('simFocusRange'),refine:applyBest,cancelled:()=>focusToken!==token,onSample:row=>{el('simSweepResults').textContent+='\n'+row.offsetMm.toFixed(5)+' / '+row.rmsMm.toFixed(6);}});
+   if(result.cancelled)return;el('simFocus').dataset.pending='false';if(applyBest){el('simFocusOffset').value=result.best.offsetMm.toFixed(6);showFront();if(diagnostics)diagnostics.invalidate();}
    el('simMessage').textContent=`Best sampled on-axis sensor offset: ${result.best.offsetMm.toFixed(5)} mm.${result.boundary?' Minimum is at sweep boundary; enlarge range.':''} Lens elements unchanged.`;
   }catch(error){el('simMessage').textContent=error.message;}finally{if(token===focusToken){el('simFocus').dataset.pending='false';el('simSweep').disabled=false;el('simSweepCancel').disabled=true;}}
  }
@@ -81,16 +157,19 @@ function init({engine,getLens,getSensor,setAperture}){
  function cancelFocus(){focusToken++;el('simFocus').dataset.pending='false';el('simSweep').disabled=false;el('simSweepCancel').disabled=true;}
  el('simSweepCancel').addEventListener('click',()=>{cancelFocus();el('simFocus').value='manual';});
  el('simFocusOffset').addEventListener('input',()=>{cancelFocus();el('simFocus').value='manual';});
- el('simApertureApply').addEventListener('click',()=>{const value=number('simAperture');if(!positive(value)){el('simMessage').textContent='Enter a positive f-number';return;}try{setAperture(value);}catch(error){el('simMessage').textContent=error.message;return;}el('simMessage').textContent='The prescription aperture specification was changed through the existing lens editor. Undo is available in Lens data. Explicit fixed clear apertures still apply.';});
+ el('simApertureApply').addEventListener('click',()=>{const value=number('simAperture');if(!positive(value)){el('simMessage').textContent='Enter a positive f-number';return;}try{if(el('simTaking')?.value==='helios'){
+   root.AccurateLensFocus.setAperture(engine,taking(),value,0);update();el('simMessage').textContent='Applied to Image Simulation Helios only.';return;
+  }setAperture(value);}catch(error){el('simMessage').textContent=error.message;return;}el('simMessage').textContent='The prescription aperture specification was changed through the existing lens editor. Undo is available in Lens data. Explicit fixed clear apertures still apply.';});
  el('simResolution').addEventListener('change',()=>{const width=root.AccurateLensGeometry.widths[el('simResolution').value];if(width)el('simResX').value=width;syncRaster();});
  for(const id of ['simResX','simResY'])el(id).addEventListener('input',()=>{el('simResolution').value='custom';syncRaster();});
  for(const id of ['simMatchSensor','simRasterMode'])el(id).addEventListener('change',syncRaster);
  el('simSamplesPreset').addEventListener('change',()=>{if(el('simSamplesPreset').value!=='custom')el('simSamples').value=el('simSamplesPreset').value;});
  el('simSamples').addEventListener('input',()=>el('simSamplesPreset').value='custom');
- diagnostics=root.AccurateLensDiagnostics.init({getLens,getConfiguration:configuration,getTexture});
+ for(const id of ['simFocus','simDistance','simDistanceUnit','simFocusOffset','simSweepCancel'])el(id).addEventListener('change',showFront);
+ diagnostics=root.AccurateLensDiagnostics.init({getLens:renderingLens,getConfiguration:configuration,getTexture});
  document.addEventListener('accuratelens-sensor-change',update);update();
  fetch(root.AccurateLensDefaultChart.current.source.file).then(response=>{if(!response.ok)throw Error('Default chart could not be loaded');return response.blob();}).then(async blob=>{if(!image&&sequence===0){const installed=await installSource(blob,'Timo’s Lens Lab chart V4 (default)',root.AccurateLensDefaultChart.current.chartId);if(!installed)return;if(getLens()&&getSensor())el('simFit').click();}}).catch(error=>{el('simMessage').textContent=error.message;});
  return {update(value){summary=value;update();},configuration};
 }
-const api={sensorPixel,fitChart,planeUV,init};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.AccurateLensImageSetup=api;
+const api={frontSystem,sensorPixel,fitChart,planeUV,init};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.AccurateLensImageSetup=api;
 })(typeof window!=='undefined'?window:globalThis);

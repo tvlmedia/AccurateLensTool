@@ -118,6 +118,22 @@ function init({engine:E,getLens,getSensor,getZoom}){
  lens.surfaces[0].t=num('bkDistance')/P.unit;const S=E.buildSystem(lens);if(S.errors.length)throw Error(S.errors.join('; '));return [Math.abs(S.par.mag),Math.abs(S.par.mag)];}
  el('bkFit').addEventListener('click',()=>{try{if(A&&el('bkLockScene').checked)throw Error('Unlock scene to A before changing geometry');const p=scene(),mag=magnification(),fit=Scenes.fit(getSensor(),mag[0],p);el('bkSpacingX').value=fit.spacingX;el('bkSpacingY').value=Scenes.fit(getSensor(),mag[1],p).spacingY;message('Physical spacing explicitly fitted to 90% of the sensor using paraxial magnification. Prescription unchanged; off-axis aberrations can alter framing.');}catch(error){message(error.message);}});
  el('bkPlace').addEventListener('click',()=>{try{const sensor=getSensor(),mag=magnification(),p=el('bkPosition').value,xy={center:[0,0],mid:[.5,0],horizontal:[1,0],vertical:[0,1],corner:[1,1]}[p];el('bkPointX').value=xy[0]*sensor.width/2/mag[0];el('bkPointY').value=xy[1]*sensor.height/2/mag[1];message('Single-source physical position explicitly set by paraxial projection.');}catch(error){message(error.message);}});
+ function bokehLayout(){
+  const pane=el('frontLayout');if(!pane)return;
+  pane.hidden=el('bkFront').value==='1';
+  el('layoutFrontState').textContent=pane.hidden?'Bokeh · front adapter off':'Bokeh · X / Y';
+  if(pane.hidden)return;
+  try{
+   const c=configuration(),p=B.prepare(E,takingLens(),c);
+   root.AccurateLensFrontLayout.draw(E,{sys:p.S,scale:p.unit,front:p.adapter},c.sensorOffset,c.sensor,'Bokeh');
+  }catch(e){el('frontDiagram').replaceChildren();el('frontCaption').textContent=e.message;}
+ }
+ el('pane-bokeh').addEventListener('change',event=>{
+  if(['bkTaking','bkFront','bkFocusMode','bkFocusDistance','bkSensorOffset','bkFNumber','bkWavelength'].includes(event.target.id))bokehLayout();
+ });
+ el('bkRun').addEventListener('click',bokehLayout);
+ el('layoutBk')?.addEventListener('click',bokehLayout);
+ el('bkShowLayout')?.addEventListener('click',()=>{document.querySelector('[data-tab="layout"]').click();bokehLayout();el('layoutHelios').scrollIntoView({block:'nearest'});});
  el('bkTaking').addEventListener('change',update);
  function update(){const lens=takingLens(),sensor=getSensor();el('bkLens').textContent=lens?`${lens.title||'Loaded lens'} · ${sensor?.name||'custom sensor'} ${sensor?.width} × ${sensor?.height} mm · physical geometry never refitted by sensor choice.`:'Load a lens';const key=JSON.stringify({lens,sensor});if(sceneKey&&sceneKey!==key){cancel('Lens/sensor changed; old preview is stale. Render again.');if(last){last.complete=false;el('bkWideSave').disabled=true;el('bkWide').hidden=true;el('bkCapture').disabled=true;ve('diagExport').disabled=true;}}sceneKey=key;renderSettings(true);}
  el('pane-bokeh').addEventListener('input',event=>{if(event.target.closest('#bkViewerMount')||['bkGain','bkExposure','bkOverlay','bkLockExposure'].includes(event.target.id))return;cancel('Settings changed; render again.');if(last){last.complete=false;el('bkWideSave').disabled=true;el('bkWide').hidden=true;ve('diagExport').disabled=true;el('bkCapture').disabled=true;}});

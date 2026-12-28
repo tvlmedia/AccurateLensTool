@@ -36,7 +36,7 @@ function tile(engine,S,job,texture){
    const q=C.sample(pixel,n,seed),point=job.geometry?root.AccurateLensGeometry.sensorPoint(job.geometry,px+q[0],py+q[1]):[((px+q[0])/width-.5)*sensor.width,(.5-(py+q[1])/height)*sensor.height];
    if(!point){attempted++;continue;}
    const origin=[point[0]/scale,point[1]/scale,S.zpos[S.N]+sensorOffset/scale];
-   const mag=S.par.mag,idealHit=Number.isFinite(mag)&&Math.abs(mag)>1e-12?P.planeUV([0,0,0],[point[0]/mag,point[1]/mag,-plane.distance],plane):null;
+   const mag=plane.front?.magY??S.par.mag,idealHit=Number.isFinite(mag)&&Math.abs(mag)>1e-12?P.planeUV([0,0,0],[point[0]/(plane.front?.magX??mag),point[1]/mag,-plane.distance],plane):null;
    ideal+=idealHit?bilinear(texture,idealHit.u,idealHit.v,job.backgroundRadiance||0):0;
    const h=lensDirection(engine,S,origin,q[2],q[3]);attempted++;
    if(h.direction[2]>=0)continue;

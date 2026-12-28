@@ -24,7 +24,9 @@ function traceBackward(system, wavelengthIndex, origin, direction, options = {})
   const S = system, w = wavelengthIndex;
   const fail = (why, k) => ({ok:false, why, k});
   if (!S || S.errors.length) return fail('invalid-system');
-  if (S.rel || S.refl.some(Boolean) || S.dif || S.asp.some(a => a && a.ff))
+  if (S.rel || S.refl.some(Boolean) || S.dif || S.asp.some((a,i) => a && a.ff && !(
+    (i===1||i===3) && S.lens.surfaces[i].imageFrontQuadratic &&
+    S.lens.surfaces[i].ff?.type==='XYP' && Object.keys(S.lens.surfaces[i].ff.c).join(',')==='4')))
     return fail('unsupported-system');
   if (!Number.isInteger(w) || w < 0 || w >= S.nw) return fail('invalid-wavelength');
   if (!Array.isArray(origin) || !Array.isArray(direction) || origin.length !== 3 || direction.length !== 3 || !origin.concat(direction).every(Number.isFinite))

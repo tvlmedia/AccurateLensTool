@@ -133,6 +133,6 @@ function deposit(sum,sourceSum,result){for(let i=0;i<result.pixels.length;i++){s
 function values(sum,attemptsPerSource,pixelArea){return Float64Array.from(sum,x=>x/attemptsPerSource/pixelArea);}
 // Thin-lens paraxial reference only, never used to generate the rendered rays.
 function thinDiameter(f,pupil,focus,source){const image=s=>1/(1/f-1/s);return Math.abs(pupil*(1-image(focus)/image(source)));}
-const api={stockPairs,validate,prepare,direction,sourceSample,trace,batch,deposit,values,thinDiameter,clone};
+const api={frontAdapter,stockPairs,validate,prepare,direction,sourceSample,trace,batch,deposit,values,thinDiameter,clone};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.AccurateLensBokehCore=api;
 })(typeof self!=='undefined'?self:globalThis);

@@ -6,6 +6,15 @@ function init({getLens,getConfiguration,getTexture}){
  const viewer=root.AccurateLensImageViewer.init({output:el('diagCanvas'),source:el('simSource'),inspect:(x,y)=>{if(!last)return 'No render buffer';const rawX=el('diagUpright').checked?last.width-1-x:x,rawY=el('diagUpright').checked?last.height-1-y:y;const point=last.geometry?root.AccurateLensGeometry.sensorPoint(last.geometry,rawX+.5,rawY+.5):null;const value=last.values[rawY*last.width+rawX];return `Pixel ${x}, ${y} · raw sensor pixel ${rawX}, ${rawY} · ${point?`sensor ${point[0].toFixed(4)}, ${point[1].toFixed(4)} mm`:'letterbox / no sensor coordinate'} · linear relative luminance ${value.toPrecision(6)}`;}});
  function message(text){el('diagStatus').textContent=text;}
  function cancel(){if(active||preparing){if(active)active.cancel();active=null;preparing=false;sequence++;el('diagCancel').disabled=true;el('diagRun').disabled=false;message('Cancelled. Any preview is incomplete.');}}
+ function clearWide(){if(el('simWide')){el('simWide').hidden=true;el('simWideSave').disabled=true;}}
+ el('simWideSave')?.addEventListener('click',()=>{
+  if(!last?.complete||!last.front)return;
+  const name='Lens-Lab-'+Number(last.front.ratio.toFixed(3))+'x-desqueezed.png';
+  el('simWideCanvas').toBlob(blob=>{
+   if(!blob)return;
+   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+  });
+ });
  function draw(){
   if(!last)return;el('diagAssumptions').textContent=(last.warnings||[]).join(' ');const view=el('diagView').value,C=root.AccurateLensRenderCore;
   const values=view==='acceptance'?last.acceptance:view==='convergence'?last.standardError:view==='irradiance'?last.throughput:last.values;
@@ -24,6 +33,14 @@ function init({getLens,getConfiguration,getTexture}){
    const byte=Math.round(Math.min(1,encoded)*255);for(let c=0;c<3;c++){const v=view==='image'&&last.rgb?Math.max(0,last.rgb[sourceIndex*3+c]*gain):linear;image.data[4*i+c]=Math.round(Math.min(1,root.AccurateLensSpectral.linearToSrgb(v))*255);}image.data[4*i+3]=255;
   }
   context.putImageData(image,0,0);
+  if(last.front&&last.kind==='chart'&&view==='image'&&!last.stale){
+   const f=last.front,wide=el('simWideCanvas'),aspect=last.width/last.height*last.geometry.pixelAspect*f.ratio;
+   const height=Math.min(last.height,8192/aspect,Math.sqrt(24000000/aspect));
+   wide.width=Math.max(1,Math.round(height*aspect));wide.height=Math.max(1,Math.round(height));
+   wide.getContext('2d').drawImage(cv,0,0,wide.width,wide.height);
+   el('simWideTitle').textContent=Number(f.ratio.toFixed(3))+'× desqueeze · '+aspect.toFixed(2)+':1 · '+wide.width+' × '+wide.height+(last.complete?'':' · preview');
+   el('simWide').hidden=false;el('simWideSave').disabled=!last.complete;
+  }else clearWide();
   root.AccurateLensRenderLabel.draw(cv,last.label);
   const referenceImage=context.createImageData(cv.width,cv.height);
   for(let i=0;i<values.length;i++){const j=el('diagUpright').checked?values.length-1-i:i,v=Math.max(0,last.reference?.[j]||0),e=v<=.0031308?12.92*v:1.055*Math.pow(v,1/2.4)-.055,b=Math.round(Math.min(1,e)*255);for(let c=0;c<3;c++)referenceImage.data[i*4+c]=last.referenceRGB?Math.round(Math.min(1,root.AccurateLensSpectral.linearToSrgb(Math.max(0,last.referenceRGB[j*3+c])))*255):b;referenceImage.data[i*4+3]=255;}
@@ -40,20 +57,20 @@ function init({getLens,getConfiguration,getTexture}){
   try{
    const configuration=getConfiguration(),lens=getLens();if(!lens||!configuration.sensor)throw Error('Load a valid lens and sensor');
    const settings=root.AccurateLensRenderCore.settings(configuration.render);lastFingerprint=JSON.stringify({lens,configuration,transmission:el('diagTransmission').value});
-   const label=root.AccurateLensRenderLabel.describe(root.LLE,lens,configuration.sensor,Number(el('zoomSel').value)||0);
+   const label=root.AccurateLensRenderLabel.describe(root.LLE,lens,configuration.sensor,configuration.zoom??(Number(el('zoomSel').value)||0));
    const kind=el('simApproach').value==='chart'?'chart':'diagnostic';
    if(!Number.isFinite(configuration.distance)||configuration.distance<=0||!Number.isFinite(configuration.sensorOffset))throw Error('Invalid object distance or sensor offset');
    const copy=JSON.parse(JSON.stringify(lens)),scale={M:1,C:10,I:25.4}[copy.dim]||1;copy.surfaces[0].t=configuration.distance/scale;
-   el('diagRun').disabled=true;el('diagCancel').disabled=false;el('diagProgress').value=0;last=null;el('diagExport').disabled=true;el('diagCanvas').getContext('2d').clearRect(0,0,el('diagCanvas').width,el('diagCanvas').height);
+   el('diagRun').disabled=true;el('diagCancel').disabled=false;el('diagProgress').value=0;last=null;clearWide();el('diagExport').disabled=true;el('diagCanvas').getContext('2d').clearRect(0,0,el('diagCanvas').width,el('diagCanvas').height);
    viewer.begin();
    message(kind==='chart'?'Preparing the source in linear light…':'Tracing a uniform monochromatic source…');
    preparing=kind==='chart';const texture=kind==='chart'?await getTexture():null;preparing=false;if(token!==sequence)return;
-   active=root.AccurateLensRenderPool.startDiagnostic({...settings,kind,texture,plane:configuration,backgroundRadiance:background(configuration.background),backgroundRGB:[1,3,5].map(i=>root.AccurateLensSpectral.srgbToLinear(parseInt(configuration.background.slice(i,i+2),16)/255)),lens:copy,zoom:Number(el('zoomSel').value)||0,catalogs:readCatalogs(),sensor:configuration.sensor,sensorOffset:configuration.sensorOffset,objectZ:-configuration.distance/scale,transmission:el('diagTransmission').value,
-    onPass:pass=>{if(token!==sequence)return;last={...pass,label,kind,geometry:settings.geometry,exposure:settings.exposure,complete:false};draw();}},p=>{
+   active=root.AccurateLensRenderPool.startDiagnostic({...settings,kind,texture,plane:configuration,backgroundRadiance:background(configuration.background),backgroundRGB:[1,3,5].map(i=>root.AccurateLensSpectral.srgbToLinear(parseInt(configuration.background.slice(i,i+2),16)/255)),lens:copy,zoom:configuration.zoom??(Number(el('zoomSel').value)||0),catalogs:readCatalogs(),sensor:configuration.sensor,sensorOffset:configuration.sensorOffset,objectZ:-configuration.distance/scale,transmission:el('diagTransmission').value,
+    onPass:pass=>{if(token!==sequence)return;last={...pass,front:configuration.front,label,kind,geometry:settings.geometry,exposure:settings.exposure,complete:false};draw();}},p=>{
      if(token!==sequence)return;el('diagProgress').value=p.progress;el('diagStats').textContent=`${p.progress.toFixed(1)}% · ${Math.round(p.raysPerSecond).toLocaleString()} ray attempts/s · ${p.attempted.toLocaleString()} attempts · ETA ${p.etaSeconds===null?'—':p.etaSeconds.toFixed(1)+' s'}`;
     });
    const result=await active.promise;if(token!==sequence)return;active=null;
-   if(!result.cancelled){last={...result,label,kind,geometry:settings.geometry,exposure:settings.exposure,complete:true};draw();message(kind==='chart'?'Geometric chart render complete. No diffraction; RGB/spectral colour uses an approximate channel response. Accuracy is limited to the supported lens model.':'Uniform-source diagnostic complete.');}
+   if(!result.cancelled){last={...result,front:configuration.front,label,kind,geometry:settings.geometry,exposure:settings.exposure,complete:true};draw();message(kind==='chart'?'Geometric chart render complete. No diffraction; RGB/spectral colour uses an approximate channel response. Accuracy is limited to the supported lens model.':'Uniform-source diagnostic complete.');}
   }catch(error){if(token===sequence)message(error.message);}
   finally{if(token===sequence){active=null;preparing=false;el('diagRun').disabled=false;el('diagCancel').disabled=true;}}
  });
@@ -63,9 +80,9 @@ function init({getLens,getConfiguration,getTexture}){
  document.addEventListener('input',event=>{if(event.target.closest('#pane-simulation')&&!event.target.closest('#diagnosticOutput'))invalidate();});
  document.addEventListener('change',event=>{if(event.target.closest('#pane-simulation')&&!event.target.closest('#diagnosticOutput'))invalidate();});
  function invalidate(){
-  let fingerprint;try{fingerprint=JSON.stringify({lens:getLens(),configuration:getConfiguration(),transmission:el('diagTransmission').value});}catch(error){cancel();message(error.message);return;}
+  let fingerprint;try{fingerprint=JSON.stringify({lens:getLens(),configuration:getConfiguration(),transmission:el('diagTransmission').value});}catch(error){cancel();clearWide();if(last)last.stale=true;message(error.message);return;}
   if(fingerprint===lastFingerprint)return;
-  cancel();if(last){last.complete=false;el('diagExport').disabled=true;message('Settings changed; the shown image is stale. Render again.');}
+  cancel();clearWide();if(last){last.stale=true;last.complete=false;el('diagExport').disabled=true;message('Settings changed; the shown image is stale. Render again.');}
   if(el('diagAuto').checked){clearTimeout(autoTimer);autoTimer=setTimeout(()=>{if(!active&&!preparing)el('diagRun').click();},750);}
  }
  return {invalidate,sourceChanged:()=>viewer.sourceChanged()};
