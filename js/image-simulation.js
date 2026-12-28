@@ -12,6 +12,27 @@ function fitChart(sensor,aspect,magnification,overscan=0,mode='cover'){
  const width=(mode==='height'?sensor.height*aspect:mode==='contain'?.94*Math.min(sensor.width,sensor.height*aspect):Math.max(sensor.width,sensor.height*aspect))/Math.abs(magnification)*(1+overscan/100);
  return {width,height:width/aspect};
 }
+// Trace the horizontal edge back through the real glass. Anamorphic distortion
+// can move this intercept substantially beyond the first-order field.
+function fitFrontWidth(E,p,gate,aspect,overscan=0){
+ const {sys:S,front,scale}=p,k=S.N-1;
+ const r=S.ap[k]?.r||S.ap[k]?.rex||S.semiDia[k],half=gate.gateWidth/2/scale;
+ const originZ=S.zpos[S.N]+front.offset/scale;
+ if(!positive(aspect)||!positive(half)||!Number.isFinite(overscan)||overscan<0)throw Error('Invalid chart size or overscan');
+ let span=0,edge=false;
+ for(const fraction of [1,.99,.96,.9,.8,.65]){
+  const x=half*fraction;
+  for(let i=-256;i<=256;i++){
+   const h=i*r/256,z=S.zpos[k]+E.sag(S,k,h,0);
+   if(!Number.isFinite(z))continue;
+   const hit=E.traceBackward(S,S.ref,[x,0,originZ],[h-x,0,z-originZ],{objectZ:-S.t0,record:false});
+   if(hit.ok)span=Math.max(span,Math.abs(hit.x)*scale);
+  }
+  if(span>0){edge=fraction===1;span/=fraction;break;}
+ }
+ const width=2*(span||half*scale/Math.abs(front.magX))*(1+overscan/100);
+ return {width,height:width/aspect,edge};
+}
 // Rotated planar chart, +V down in the source image, normal nominally +Z.
 function planeUV(origin,direction,plane){
  const {distance,width,height,offsetX=0,offsetY=0,tiltX=0,tiltY=0}=plane;
@@ -92,6 +113,7 @@ function init({engine,getLens,getSensor,setAperture}){
   if(!el('simFront'))return;
   const info=el('simAdapterInfo'),pane=el('frontLayout');
   pane.hidden=frontKey()==='1';
+  el('simFit').textContent=pane.hidden?'Fit chart to sensor':'Fit chart to width';
   el('layoutFrontState').textContent=pane.hidden?'Image Simulation · front adapter off':'Image Simulation · X / Y';
   el('simApertureApply').textContent=el('simTaking').value==='helios'?'Apply to Helios preset':'Apply aperture to lens';
   if(el('simTaking').value==='helios')el('simOptics').textContent='Helios 44-2 · GOI 59 mm model · approximate glasses. The main editor stays unchanged.';
@@ -123,7 +145,7 @@ function init({engine,getLens,getSensor,setAperture}){
   if(image)image.close();image=bitmap;cachedTexture=null;sourceChartId=chartId;
   const cv=el('simSource');cv.width=bitmap.width;cv.height=bitmap.height;cv.getContext('2d').drawImage(bitmap,0,0,cv.width,cv.height);
   if(el('simAspect').checked)el('simHeight').value=(number('simWidth')*image.height/image.width).toFixed(4);
-  el('simMessage').textContent=name+' loaded locally.';update();if(diagnostics)diagnostics.sourceChanged();return true;
+  el('simMessage').textContent=name+' loaded locally.';update();if(diagnostics)diagnostics.sourceChanged();if(frontKey()!=='1'&&!chartId){manualSize=false;fitSource();}return true;
  }
  async function getTexture(){
   if(cachedTexture)return cachedTexture;if(!image)throw Error('Import a source image first');
@@ -140,7 +162,26 @@ function init({engine,getLens,getSensor,setAperture}){
  el('simFile').addEventListener('change',async()=>{const file=el('simFile').files[0];if(!file)return;try{if(!['image/jpeg','image/png','image/webp'].includes(file.type))throw Error('Use JPEG, PNG or WebP');await installSource(file,file.name);}catch(error){el('simMessage').textContent=error.message;}});
  for(const id of ['simWidth','simHeight'])el(id).addEventListener('input',()=>{if(!image||!el('simAspect').checked)return;if(id==='simWidth')el('simHeight').value=(number(id)*image.height/image.width).toFixed(4);else el('simWidth').value=(number(id)*image.width/image.height).toFixed(4);});
  el('simAspect').addEventListener('change',()=>{if(image&&el('simAspect').checked)el('simHeight').value=(number('simWidth')*image.height/image.width).toFixed(4);});
- el('simFit').addEventListener('click',()=>{try{const {sys,front}=lensAtDistance();const gate=rasterGeometry();const size=fitChart({width:gate.gateWidth*(front?Math.abs(front.magY/front.magX):1),height:gate.gateHeight},el('simAspect').checked?image.width/image.height:number('simWidth')/number('simHeight'),front?.magY??sys.par.mag,number('simOverscan'),sourceChartId==='timos-lens-lab/v4'?'height':'cover');el('simWidth').value=size.width.toFixed(4);el('simHeight').value=size.height.toFixed(4);el('simMessage').textContent='Chart fitted '+(sourceChartId==='timos-lens-lab/v4'?'to fill the full sensor height without an added margin':'to cover the sensor')+' using paraxial magnification at the specified distance. Distortion, tilt and offsets can affect edge framing. Lens prescription unchanged.';}catch(e){el('simMessage').textContent=e.message;}});
+ let manualSize=false;
+ function fitSource(){
+  if(!image||!getSensor())return;
+  try{
+   const p=lensAtDistance(),gate=rasterGeometry(),v4=sourceChartId==='timos-lens-lab/v4';
+   const aspect=el('simAspect').checked?image.width/image.height:number('simWidth')/number('simHeight');
+   const size=p.front?fitFrontWidth(engine,p,gate,aspect,number('simOverscan')):
+    fitChart({width:gate.gateWidth,height:gate.gateHeight},aspect,p.sys.par.mag,number('simOverscan'),v4?'height':'cover');
+   el('simWidth').value=size.width.toFixed(4);el('simHeight').value=size.height.toFixed(4);
+   el('simMessage').textContent=p.front?
+    'Chart fitted to the horizontal field. Top and bottom crop with wide framing.'+(size.edge?'':' Optical clipping at the edge. Width estimated from the inner field.'):
+    (v4?'Chart fitted to fill the full sensor height without an added margin.':'Chart fitted to cover the sensor.');
+   diagnostics?.invalidate();
+  }catch(e){el('simMessage').textContent=e.message;}
+ }
+ el('simFit').addEventListener('click',()=>{manualSize=false;fitSource();});
+ for(const id of ['simWidth','simHeight'])el(id).addEventListener('input',()=>{manualSize=true;});
+ for(const id of ['simDistance','simOverscan','simMatchSensor','simResX','simResY','simRasterMode','simResolution','simAspect'])
+  el(id).addEventListener('change',()=>{if(frontKey()!=='1'&&!manualSize)fitSource();});
+ document.addEventListener('accuratelens-sensor-change',()=>{if(frontKey()!=='1'&&!manualSize)fitSource();});
  el('simFocus').addEventListener('change',()=>{if(el('simFocus').value==='best'){runSweep(true);return;}cancelFocus();try{if(el('simFocus').value==='current')el('simFocusOffset').value=0;else if(el('simFocus').value==='paraxial'){el('simFocusOffset').value=offset(lensAtDistance()).toFixed(6);}el('simMessage').textContent='Focus sets a pending sensor-plane offset in mm; no lens elements were moved and no image was rendered.';}catch(e){el('simMessage').textContent=e.message;}});
  el('simDistanceUnit').addEventListener('change',()=>{const unit=el('simDistanceUnit').value;const mm=number('simDistance')*(lastDistanceUnit==='m'?1000:1);el('simDistance').value=mm/(unit==='m'?1000:1);lastDistanceUnit=unit;refreshParaxial();});
  el('simDistance').addEventListener('input',()=>{focusToken++;el('simFocus').dataset.pending='false';el('simSweep').disabled=false;el('simSweepCancel').disabled=true;refreshParaxial();});
@@ -171,5 +212,5 @@ function init({engine,getLens,getSensor,setAperture}){
  fetch(root.AccurateLensDefaultChart.current.source.file).then(response=>{if(!response.ok)throw Error('Default chart could not be loaded');return response.blob();}).then(async blob=>{if(!image&&sequence===0){const installed=await installSource(blob,'Timo’s Lens Lab chart V4 (default)',root.AccurateLensDefaultChart.current.chartId);if(!installed)return;if(getLens()&&getSensor())el('simFit').click();}}).catch(error=>{el('simMessage').textContent=error.message;});
  return {update(value){summary=value;update();},configuration};
 }
-const api={frontSystem,sensorPixel,fitChart,planeUV,init};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.AccurateLensImageSetup=api;
+const api={fitFrontWidth,frontSystem,sensorPixel,fitChart,planeUV,init};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.AccurateLensImageSetup=api;
 })(typeof window!=='undefined'?window:globalThis);
