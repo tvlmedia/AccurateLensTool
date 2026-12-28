@@ -1,5 +1,5 @@
 {
-  "createdUtc": "2026-12-28T08:40:31.827759+00:00",
+  "createdUtc": "2026-12-28T08:47:06.993556+00:00",
   "files": [
     {
       "file": ".gitattributes",
@@ -58,8 +58,8 @@
     },
     {
       "file": "comparison-viewer.css",
-      "bytes": 5458,
-      "sha256": "4e94c0aadede46788bf2f9b02874533842afc8ed65ace20b293c2cd82f6de869"
+      "bytes": 5433,
+      "sha256": "86b3c5ccd0119646436a08aeb83a3f5dd3d3f131fadb45c6bcbeadb11b9d5bc8"
     },
     {
       "file": "comparison-viewer.js",
@@ -2299,7 +2299,7 @@
     {
       "file": "index.html",
       "bytes": 17872065,
-      "sha256": "ef7a0ac1efa53b367de22f3ffa04a7c6d0a35a75b93883f626638a9d89e05835"
+      "sha256": "08c623f7cddbb1d8353d70db9d6ef7ff75f7a9a7b52716c1865cf18a7da2770a"
     },
     {
       "file": "output/pdf/OMIT_Visual_Overview_EN.pdf",
@@ -3543,7 +3543,7 @@
     }
   ],
   "fileCount": 708,
-  "totalBytes": 491952472,
+  "totalBytes": 491952447,
   "publicTechnicalPayload": false,
   "publicNativePrescriptions": false,
   "publicScope": "Visual renders, readable numerical summaries, four-page overview PDFs and public-safe setup metadata.",
