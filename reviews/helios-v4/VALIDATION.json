@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "executedNewVisualRayAttempts": 2214592512,
+  "pointSources": 132,
+  "operatingStatesChecked": 44,
+  "repeatQualification": {
+    "qualified-coarse-detector": 132
+  },
+  "originalIndexAndReportsUnchanged": true,
+  "nativeInputsUnchanged": 11,
+  "overviewPdfPages": {
+    "NL": 4,
+    "EN": 4
+  },
+  "imagesEmbeddedPerPdfPage": 44,
+  "fullTechnicalPayloadPublic": false,
+  "publicNativePrescriptions": false,
+  "scope": "New visual point-source acquisition at frozen scene states; no optimization. Crop pixel identity checked bybuilder. Old numerical studies and native inputs preserved. Public output contains visual material and existing readable numerical summaries only."
+}

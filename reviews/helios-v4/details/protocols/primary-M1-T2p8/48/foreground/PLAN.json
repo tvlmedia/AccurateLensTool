@@ -1,0 +1,218 @@
+{
+  "task": {
+    "condition": "primary-M1-T2p8",
+    "id": "48",
+    "branch": "foreground"
+  },
+  "parentFile": "renders/bokeh/primary-M1-T2p8/48/foreground-PLAN.json",
+  "parentSha256": "6bafc61eee709f17fa28811bf88fc0c32e929dcb03d5faa2cf27ef7fac10d046",
+  "parentContentHash": "2b6baca67170514aac387fbfb6bda2be9e4535e321df77156181f36ebce6b5aa",
+  "seeds": [
+    113,
+    991
+  ],
+  "samplesPerSeed": 8388608,
+  "mapWidth": 256,
+  "method": "Native front-plane importance sampler, full unclipped optical support; point emitters. Fixed saved sensor and iris. No denoising, interpolation, diffraction, coating or optimization.",
+  "operatingHash": "fe3353b9cd1e492712359b369312ea1dcaa913ce0fd85dc064c383a2049b9af0",
+  "prescriptionHash": "a4c56d4b3b69056e73f14b149235a51288a045f02c1f81de4245cf5fe0e00645",
+  "configuration": {
+    "width": 1920,
+    "height": 1336,
+    "samples": 8388608,
+    "seed": 113,
+    "workers": 1,
+    "sensor": {
+      "height": 25.54,
+      "width": 36.7
+    },
+    "focusDistance": 960,
+    "focusMode": "current",
+    "sensorOffset": 0,
+    "wavelength": 589.3,
+    "fNumber": null,
+    "transmission": "none",
+    "absorb": false,
+    "selected": 0,
+    "sources": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0,
+        "distance": 480,
+        "diameter": 0,
+        "intensity": 1
+      },
+      {
+        "id": 1,
+        "x": -91.18436292845286,
+        "y": -63.456365918056996,
+        "distance": 480,
+        "diameter": 0,
+        "intensity": 1
+      },
+      {
+        "id": 2,
+        "x": -183.0023994412079,
+        "y": -127.35371339859545,
+        "distance": 480,
+        "diameter": 0,
+        "intensity": 1
+      }
+    ],
+    "zoom": 0
+  },
+  "aiming": [
+    {
+      "id": 0,
+      "field": {
+        "azimuthDeg": null,
+        "id": "center",
+        "imageHeightMm": 0,
+        "normalization": "u=x/(width/2); v=y/(height/2); diagonal u=v=p; physical sensor target (RI), not field angle",
+        "normalizedHalfDiagonal": 0,
+        "normalizedSensor": [
+          0,
+          0
+        ],
+        "sensorMm": [
+          0,
+          0
+        ]
+      },
+      "distanceMm": 480,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          0,
+          0
+        ],
+        "initialParameters": {
+          "xo": 0,
+          "yo": 0,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": true,
+          "residualMm": 0,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-08,
+        "method": "existing LLE RI aiming",
+        "fallback": null,
+        "classification": "verified_legacy_root",
+        "physicallyMeaningfulSolution": "unclipped chief mapping verified; physical clipping evaluated separately",
+        "finalStopResidualMm": 0,
+        "finalResidualMm": 0,
+        "fieldAngleDeg": 0,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      }
+    },
+    {
+      "id": 1,
+      "field": {
+        "azimuthDeg": 34.83455115814083,
+        "id": "midfield",
+        "imageHeightMm": 11.178052155899076,
+        "normalization": "u=x/(width/2); v=y/(height/2); diagonal u=v=p; physical sensor target (RI), not field angle",
+        "normalizedHalfDiagonal": 0.5,
+        "normalizedSensor": [
+          0.5,
+          0.5
+        ],
+        "sensorMm": [
+          9.175,
+          6.385
+        ]
+      },
+      "distanceMm": 480,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          9.175,
+          6.385
+        ],
+        "initialParameters": {
+          "xo": -86.38797947938758,
+          "yo": -60.11850125077816,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": true,
+          "residualMm": 7.236948399063602e-13,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-08,
+        "method": "existing LLE RI aiming",
+        "fallback": null,
+        "classification": "verified_legacy_root",
+        "physicallyMeaningfulSolution": "unclipped chief mapping verified; physical clipping evaluated separately",
+        "finalStopResidualMm": 1.2889833424144874e-12,
+        "finalResidualMm": 7.236948399063602e-13,
+        "fieldAngleDeg": 12.511617354616961,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      }
+    },
+    {
+      "id": 2,
+      "field": {
+        "azimuthDeg": 34.83455115814083,
+        "id": "corner",
+        "imageHeightMm": 22.356104311798152,
+        "normalization": "u=x/(width/2); v=y/(height/2); diagonal u=v=p; physical sensor target (RI), not field angle",
+        "normalizedHalfDiagonal": 1,
+        "normalizedSensor": [
+          1,
+          1
+        ],
+        "sensorMm": [
+          18.35,
+          12.77
+        ]
+      },
+      "distanceMm": 480,
+      "diagnostics": {
+        "definitionVersion": "source-aiming/1.0.0",
+        "targetSensorMm": [
+          18.35,
+          12.77
+        ],
+        "initialParameters": {
+          "xo": -172.77595895877516,
+          "yo": -120.23700250155632,
+          "incomingAx": null,
+          "incomingAy": null
+        },
+        "legacy": {
+          "available": true,
+          "residualMm": 1.7763568394002505e-13,
+          "iterationCount": null,
+          "iterationCountReason": "Legacy internal solver does not expose a counter; finite RI Newton limit30, axis bracketing limits60/100"
+        },
+        "toleranceMm": 1e-08,
+        "method": "existing LLE RI aiming",
+        "fallback": null,
+        "classification": "verified_legacy_root",
+        "physicallyMeaningfulSolution": "unclipped chief mapping verified; physical clipping evaluated separately",
+        "finalStopResidualMm": 1.5211270961449541e-13,
+        "finalResidualMm": 1.7763568394002505e-13,
+        "fieldAngleDeg": 23.935852500800106,
+        "physicalChief": {
+          "accepted": true,
+          "firstRejection": null
+        }
+      }
+    }
+  ],
+  "nativePrescription": "Preserved privately; not included in this visual publication."
+}

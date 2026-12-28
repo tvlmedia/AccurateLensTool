@@ -1,0 +1,180 @@
+{
+  "version": "chart-v4-20f-isolated-points/1",
+  "condition": "common-F2",
+  "id": "38",
+  "branch": "foreground",
+  "parentFile": "renders/bokeh/common-F2/38/foreground-PLAN.json",
+  "parentContentHash": "fbad627e6bd82f1fec006efd4593778c04d058532a57328d27c202699da709ad",
+  "operatingHash": "6ebda5d3205ae50e49801e7266f90e4691c092b8eec0580efcd854ee5bda99d1",
+  "prescriptionHash": "c4534cb980dbf92813d16bbef2022310dfab8dd2aebe3218987d82ca7cdf15f2",
+  "focusDistanceMm": 760,
+  "sourceDistanceMm": 380,
+  "nominalFNumber": 2,
+  "seeds": [
+    113,
+    991
+  ],
+  "samplesPerSeed": 8388608,
+  "fields": {
+    "center": {
+      "file": "center.f32",
+      "sha256": "1dc5cadd633aba307d7ed993fe68b5904250f61066a3d0e60d43ac7381e5a388",
+      "width": 256,
+      "height": 256,
+      "boundsMm": [
+        -0.39879398248384773,
+        -0.39879987675610024,
+        0.3987437432248015,
+        0.39876390996427985
+      ],
+      "pitchMm": [
+        0.003115381741049411,
+        0.0031154835418764847
+      ],
+      "sensorMm": [
+        0,
+        0
+      ],
+      "source": {
+        "id": 0,
+        "x": 0,
+        "y": 0,
+        "distance": 380,
+        "diameter": 0,
+        "intensity": 1
+      },
+      "ledgers": [
+        {
+          "seed": 113,
+          "attempted": 8388608,
+          "accepted": 1779391,
+          "outsideSensor": 0
+        },
+        {
+          "seed": 991,
+          "attempted": 8388608,
+          "accepted": 1779380,
+          "outsideSensor": 0
+        }
+      ],
+      "repeat": {
+        "status": "qualified-coarse-detector",
+        "grid": 64,
+        "totalVariation": 0.003126355236573243,
+        "relativePowerDifference": 0.000006179866139241377,
+        "tvTolerance": 0.06,
+        "powerTolerance": 0.03,
+        "scope": "Repeat check only at64x64 and integrated weight; not full256x256 convergence or physical validation."
+      },
+      "rowConvention": "row0=ymin; positivey increases withrow",
+      "weighting": "Native uncalibrated source importance weights perattempt, integrated percell; whole optical support including outside physical sensor"
+    },
+    "midfield": {
+      "file": "midfield.f32",
+      "sha256": "f1b51fb9a9e9301bbea0317ba060773d3eed1bffd1f8ec31064f5163169281d7",
+      "width": 256,
+      "height": 256,
+      "boundsMm": [
+        8.723375543726972,
+        5.927889966499338,
+        9.625547131243978,
+        6.838562427109581
+      ],
+      "pitchMm": [
+        0.0035241077637383073,
+        0.0035573142992587625
+      ],
+      "sensorMm": [
+        9.175,
+        6.385
+      ],
+      "source": {
+        "id": 1,
+        "x": -105.617541714889,
+        "y": -73.50059987461289,
+        "distance": 380,
+        "diameter": 0,
+        "intensity": 1
+      },
+      "ledgers": [
+        {
+          "seed": 113,
+          "attempted": 8388608,
+          "accepted": 1828451,
+          "outsideSensor": 0
+        },
+        {
+          "seed": 991,
+          "attempted": 8388608,
+          "accepted": 1828429,
+          "outsideSensor": 0
+        }
+      ],
+      "repeat": {
+        "status": "qualified-coarse-detector",
+        "grid": 64,
+        "totalVariation": 0.003361694012602152,
+        "relativePowerDifference": 0.000011811717415111856,
+        "tvTolerance": 0.06,
+        "powerTolerance": 0.03,
+        "scope": "Repeat check only at64x64 and integrated weight; not full256x256 convergence or physical validation."
+      },
+      "rowConvention": "row0=ymin; positivey increases withrow",
+      "weighting": "Native uncalibrated source importance weights perattempt, integrated percell; whole optical support including outside physical sensor"
+    },
+    "corner": {
+      "file": "corner.f32",
+      "sha256": "8bd8770daba8d253ca7eed4593eb80860eed478a63dd1a31ce0ad01d80ef6722",
+      "width": 256,
+      "height": 256,
+      "boundsMm": [
+        17.953725017693333,
+        12.327821610130034,
+        18.88278819544709,
+        13.281966203965084
+      ],
+      "pitchMm": [
+        0.003629153038100616,
+        0.0037271273196681637
+      ],
+      "sensorMm": [
+        18.35,
+        12.77
+      ],
+      "source": {
+        "id": 2,
+        "x": -213.38552250385095,
+        "y": -148.49771784055446,
+        "distance": 380,
+        "diameter": 0,
+        "intensity": 1
+      },
+      "ledgers": [
+        {
+          "seed": 113,
+          "attempted": 8388608,
+          "accepted": 1678810,
+          "outsideSensor": 1318383
+        },
+        {
+          "seed": 991,
+          "attempted": 8388608,
+          "accepted": 1678832,
+          "outsideSensor": 1318402
+        }
+      ],
+      "repeat": {
+        "status": "qualified-coarse-detector",
+        "grid": 64,
+        "totalVariation": 0.003893138642391561,
+        "relativePowerDifference": 0.000012917300704422483,
+        "tvTolerance": 0.06,
+        "powerTolerance": 0.03,
+        "scope": "Repeat check only at64x64 and integrated weight; not full256x256 convergence or physical validation."
+      },
+      "rowConvention": "row0=ymin; positivey increases withrow",
+      "weighting": "Native uncalibrated source importance weights perattempt, integrated percell; whole optical support including outside physical sensor"
+    }
+  },
+  "executedRayAttempts": 50331648
+}

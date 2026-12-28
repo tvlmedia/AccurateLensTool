@@ -1,0 +1,20 @@
+{
+  "version": "chart-v4-raster-interpretation/1",
+  "widthPixels": 1920,
+  "heightPixels": 1336,
+  "sensorWidthMm": 36.7,
+  "sensorHeightMm": 25.54,
+  "pixelPitchMm": [
+    0.019114583333333334,
+    0.01911676646706587
+  ],
+  "nyquistLpMm": [
+    26.158038147138964,
+    26.15505090054816
+  ],
+  "chartSource": "Timos Lens LabV4 canonical6000x4000 ideal raster",
+  "printedPatternLabels": "Design labels only; not a certified lp/mm or ISO resolution calibration.",
+  "waveMtf": "Separate complex-pupil autocorrelation at5/10/20/40/80lp/mm; per-field pupil-grid/phase qualification retained. Frequencies above detectorNyquistcannotbejudgedbythe1920full-gatechartimage.",
+  "stimulusPhysicalFraming": "Same physical source plane and actual central framing; native field distortion and blur retained.",
+  "annotation": "Text is a separately identified readability overlay, never optical sharpness evidence."
+}

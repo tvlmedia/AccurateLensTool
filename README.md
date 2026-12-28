@@ -2,6 +2,11 @@
 
 Browser-based optical lens analysis, copied from [LightOn Plus Lab Lens](https://lens.lightonpluslab.com/) with the maker’s permission as reported by the repository owner.
 
+
+## Helios / OMIT family review
+
+[Open the bilingual visual comparison](https://tvlmedia.github.io/AccurateLensTool/reviews/helios-v4/) for ten experimental designs against the original Helios R3 reference, full-resolution chart/bokeh images, isolated bokeh spots, focus details, numerical summaries and Dutch/English four-page overview PDFs. Calculation aperture settings are not measured physical T-stops.
+
 ## Run locally
 
 ```sh

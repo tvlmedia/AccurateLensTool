@@ -1,0 +1,229 @@
+{
+  "version": "chart-v4-native-distance-convention/1",
+  "createdUtc": "2026-12-27T22:50:11.613361+00:00",
+  "definition": "Native object/source plane distances are axial distances from first optical vertex. Sensor-to-subject/source adds the saved first-vertex-to-sensor-plane distance. This is separate from sensor-referenced cine focus markings and from off-axis slant distance.",
+  "twentyFBenchmark": "20\u00d7nominal focal length from the first vertex, not20\u00d7fromthecamera-sensorplane. Original scenes,focusandprescriptionsarenotchangedbythisclarification.",
+  "savedExamples": [
+    {
+      "id": "68",
+      "condition": "primary-M1-T2p8",
+      "nativeFirstVertexToSubjectMm": 1360,
+      "firstVertexToSensorMm": 93.63968303937183,
+      "sensorToSubjectMm": 1453.639683039372,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10093.639683039371,
+      "planHash": "619676e39d27cc5124534174c8bc334c1827452da49bf440d5b7c1e30bf3ba7f"
+    },
+    {
+      "id": "58",
+      "condition": "primary-M1-T2p8",
+      "nativeFirstVertexToSubjectMm": 1160,
+      "firstVertexToSensorMm": 79.88821133592127,
+      "sensorToSubjectMm": 1239.8882113359214,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10079.888211335921,
+      "planHash": "c2980160a3ed78d1f111ef5989d5147369b8ad91de4ac032f694d4be5519f346"
+    },
+    {
+      "id": "58-reference",
+      "condition": "primary-M1-T2p8",
+      "nativeFirstVertexToSubjectMm": 1160,
+      "firstVertexToSensorMm": 80.74630794272639,
+      "sensorToSubjectMm": 1240.7463079427264,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10080.746307942727,
+      "planHash": "63a1c3707c52b7af2d86cd316cfa59586b1fd5d9ec7b4169072bc0e4096a20f9"
+    },
+    {
+      "id": "11p8",
+      "condition": "primary-M1-T2p8",
+      "nativeFirstVertexToSubjectMm": 236,
+      "firstVertexToSensorMm": 168.62863782244162,
+      "sensorToSubjectMm": 404.62863782244165,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10168.628637822441,
+      "planHash": "408acb68d9ba0d2ac3acbb61c88a41a87f5762bcf5eaab1b18ec6f41f515dafc"
+    },
+    {
+      "id": "18",
+      "condition": "primary-M1-T2p8",
+      "nativeFirstVertexToSubjectMm": 360,
+      "firstVertexToSensorMm": 141.53158697349755,
+      "sensorToSubjectMm": 501.53158697349755,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10141.531586973497,
+      "planHash": "3231e6df5c6a9c049d257dca28bfc2a50f7d593fd1492f988255609e77c9f13c"
+    },
+    {
+      "id": "28",
+      "condition": "primary-M1-T2p8",
+      "nativeFirstVertexToSubjectMm": 560,
+      "firstVertexToSensorMm": 212.37677081297792,
+      "sensorToSubjectMm": 772.376770812978,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10212.376770812978,
+      "planHash": "34b2de9ac05b0539ca673703bd76d41aeda86f5ceaac46123065f92473f88cf3"
+    },
+    {
+      "id": "88",
+      "condition": "primary-M1-T2p8",
+      "nativeFirstVertexToSubjectMm": 1760,
+      "firstVertexToSensorMm": 122.22590642342685,
+      "sensorToSubjectMm": 1882.2259064234267,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10122.225906423428,
+      "planHash": "8de820dcd83a5ca4d15349fc2c3f6d0b4895ae2bd2ce603a484e5282ebaeaaf2"
+    },
+    {
+      "id": "38",
+      "condition": "primary-M1-T2p8",
+      "nativeFirstVertexToSubjectMm": 760,
+      "firstVertexToSensorMm": 287.81484559091643,
+      "sensorToSubjectMm": 1047.8148455909163,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10287.814845590916,
+      "planHash": "92ce4b0eb268f6bccd8d34f80034d0e9f02c27aa5a13c81f526eed52ce8a3749"
+    },
+    {
+      "id": "108",
+      "condition": "primary-M1-T2p8",
+      "nativeFirstVertexToSubjectMm": 2160,
+      "firstVertexToSensorMm": 150.0040442469329,
+      "sensorToSubjectMm": 2310.004044246933,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10150.004044246933,
+      "planHash": "507bd05007cbcf15c497d79949b6286c47dce72cf91c50062e7c48a6246606a9"
+    },
+    {
+      "id": "48",
+      "condition": "primary-M1-T2p8",
+      "nativeFirstVertexToSubjectMm": 960,
+      "firstVertexToSensorMm": 66.4476047783335,
+      "sensorToSubjectMm": 1026.4476047783335,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10066.447604778334,
+      "planHash": "b3b082f051ed9e55da753ac1992d0efabefb228abc7d26fcf060dab138fd94ca"
+    },
+    {
+      "id": "22p8",
+      "condition": "primary-M1-T2p8",
+      "nativeFirstVertexToSubjectMm": 456,
+      "firstVertexToSensorMm": 172.67871048086567,
+      "sensorToSubjectMm": 628.6787104808657,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10172.678710480866,
+      "planHash": "a3ad2e22ce33386e2c830b29f04cac68371f416446776855776594c1d4faf228"
+    },
+    {
+      "id": "68",
+      "condition": "common-F2",
+      "nativeFirstVertexToSubjectMm": 1360,
+      "firstVertexToSensorMm": 93.65068303937184,
+      "sensorToSubjectMm": 1453.6506830393719,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10093.650683039372,
+      "planHash": "b158ce6c74aea25c2c1b6669588caad73d96919f579974ccc6f59d5f59e96a65"
+    },
+    {
+      "id": "58",
+      "condition": "common-F2",
+      "nativeFirstVertexToSubjectMm": 1160,
+      "firstVertexToSensorMm": 79.8967113359213,
+      "sensorToSubjectMm": 1239.8967113359213,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10079.896711335921,
+      "planHash": "1577e5bd2110749f905d53ef7816328354aded64d963b112f25c71dd0ee1c724"
+    },
+    {
+      "id": "58-reference",
+      "condition": "common-F2",
+      "nativeFirstVertexToSubjectMm": 1160,
+      "firstVertexToSensorMm": 80.7518079427264,
+      "sensorToSubjectMm": 1240.7518079427264,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10080.751807942726,
+      "planHash": "ea3d1eb5117b7d670ed60c22649da30e099a34b198a01c561b1db35812b080c0"
+    },
+    {
+      "id": "11p8",
+      "condition": "common-F2",
+      "nativeFirstVertexToSubjectMm": 236,
+      "firstVertexToSensorMm": 168.7301378224416,
+      "sensorToSubjectMm": 404.73013782244163,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10168.730137822442,
+      "planHash": "ae6ff08c1f5b7c74b734c66e1780b7a05f898587ab6eb7c657b9cf319cba0ae8"
+    },
+    {
+      "id": "18",
+      "condition": "common-F2",
+      "nativeFirstVertexToSubjectMm": 360,
+      "firstVertexToSensorMm": 141.55908697349756,
+      "sensorToSubjectMm": 501.55908697349753,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10141.559086973497,
+      "planHash": "99bab2f1333d18aba8d9458375b150a62318b84247b8e9d025065dd5e3ca1975"
+    },
+    {
+      "id": "28",
+      "condition": "common-F2",
+      "nativeFirstVertexToSubjectMm": 560,
+      "firstVertexToSensorMm": 212.3802708129779,
+      "sensorToSubjectMm": 772.3802708129779,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10212.380270812979,
+      "planHash": "d7a6c5de400127b0972592153843be89845139852f40c60e7b2d9dd5a6264654"
+    },
+    {
+      "id": "88",
+      "condition": "common-F2",
+      "nativeFirstVertexToSubjectMm": 1760,
+      "firstVertexToSensorMm": 122.30790642342683,
+      "sensorToSubjectMm": 1882.3079064234269,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10122.307906423426,
+      "planHash": "6cda9dcb45b25d7b9ba02ce7a6e6f656c700f3b8b8e9bc60b948804fc459b1f9"
+    },
+    {
+      "id": "38",
+      "condition": "common-F2",
+      "nativeFirstVertexToSubjectMm": 760,
+      "firstVertexToSensorMm": 287.81834559091646,
+      "sensorToSubjectMm": 1047.8183455909166,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10287.818345590917,
+      "planHash": "7f0f52a83b87494030b38eede8c3fdaa0e4d1077ec9703642453c2180c14f374"
+    },
+    {
+      "id": "108",
+      "condition": "common-F2",
+      "nativeFirstVertexToSubjectMm": 2160,
+      "firstVertexToSensorMm": 150.10554424693296,
+      "sensorToSubjectMm": 2310.105544246933,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10150.105544246933,
+      "planHash": "d7ae0fc9abe89f6cb1789da502f22752526bd66aa8abe7aa81af9b0b16bfd295"
+    },
+    {
+      "id": "48",
+      "condition": "common-F2",
+      "nativeFirstVertexToSubjectMm": 960,
+      "firstVertexToSensorMm": 66.4296047783335,
+      "sensorToSubjectMm": 1026.4296047783334,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10066.429604778334,
+      "planHash": "7a41e297872a4cde0021787f58a2e9d4a1fb5a470846d7f52dbb53ed88e38128"
+    },
+    {
+      "id": "22p8",
+      "condition": "common-F2",
+      "nativeFirstVertexToSubjectMm": 456,
+      "firstVertexToSensorMm": 172.6802104808657,
+      "sensorToSubjectMm": 628.6802104808658,
+      "nativeFirstVertexToBackgroundMm": 10000,
+      "sensorToBackgroundMm": 10172.680210480865,
+      "planHash": "f15fe6814e2cfd0cb6c84d009b768f501959b0a7b53235a095baf5660c5c1401"
+    }
+  ],
+  "scope": "Derived coordinate-convention explanation from immutable plans; no new lens design or rendering."
+}
