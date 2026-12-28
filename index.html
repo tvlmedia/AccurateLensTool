@@ -162,6 +162,16 @@ No, R, d, nd, vd
     <script>(function () { var e = document.getElementById('stats'), w = e.clientWidth - 28; if (matchMedia('(max-width: 640px)').matches || w <= 0) return; var r = Math.ceil(9 / Math.max(1, Math.floor((w + 6) / 100))); e.style.gridTemplateColumns = 'repeat(' + Math.ceil(9 / r) + ', minmax(0, 1fr))'; })();</script>
 
     <div class="pane" id="pane-layout" role="tabpanel">
+      <div class="tools"><button id="layoutHelios" type="button" class="btn">Helios 59 mm + Thorlabs 2×</button>
+        <button id="layoutSim" type="button" class="btn">Image Simulation setup</button>
+        <button id="layoutBk" type="button" class="btn">Bokeh setup</button>
+        <span class="small" id="layoutFrontState">Front adapter off</span></div>
+      <section id="frontLayout" hidden>
+        <h3>Front anamorphic · assembled lens</h3>
+        <p id="frontCaption"></p><div id="frontDiagram"></div>
+        <p class="small">Clear optical sections · transmitted rays at 0° and ±3° where available. The editor diagram and first-order statistics below refer to the original prescription.</p>
+        <h3>Lens editor · original layout</h3>
+      </section>
       <div class="tools" id="apertureLayoutControls"><label><input id="apertureGeometry" type="checkbox" checked> Optical geometry</label><label><input id="apertureRequiredOverlay" type="checkbox"> Required outlines (dashed)</label><label><input id="apertureMechanical" type="checkbox"> Defined mechanical edges</label><label><input id="apertureFootprints" type="checkbox"> Layout-ray footprints</label><label><input id="apertureBlocked" type="checkbox" checked> Blocked rays (red)</label><label><input id="apertureSensor" type="checkbox"> Sensor boundary</label><label><input id="apertureAxis" type="checkbox" checked> Optical axis</label><label><input id="apertureStop" type="checkbox" checked> Aperture stop</label><label><input id="apertureScale" type="checkbox"> Lock Layout Scale</label></div>
       <section id="layoutViewer" style="background:var(--panel)">
       <div class="tools" aria-label="Lens diagram navigation">
@@ -296,6 +306,16 @@ No, R, d, nd, vd
     <div class="pane" id="pane-simulation" role="tabpanel" hidden>
       <h2>Image Simulation · Setup</h2>
       <p class="note">Geometric monochrome / colour chart rendering uses the loaded optical prescription. Focus offsets move the virtual sensor, not lens elements. RGB and spectral modes trace glass dispersion with an approximate colour response; no calibrated spectrum reconstruction or wave-optics image rendering.</p>
+      <fieldset><legend>Front anamorphic · experimental</legend>
+        <div class="tools">
+          <label>Taking lens <select class="btn" id="simTaking"></select></label>
+          <label>Front adapter <select class="btn" id="simFront"></select></label>
+          <button type="button" class="btn primary" id="simHeliosDemo">Helios 59 mm + Thorlabs 2×</button>
+          <button type="button" class="btn" id="simShowLayout">View in Layout</button>
+        </div>
+        <p id="simAdapterInfo" class="small">Off · uses the lens editor prescription.</p>
+        <p class="small">Layout also shows this assembly in X and Y. The chart and imported images are traced through the front elements. The nominal desqueeze appears above the raw viewer after rendering. Catalog clear apertures are estimated at 90%.</p>
+      </fieldset>
       <h3>Source image &amp; physical object plane</h3>
       <label>Source image (JPEG / PNG / WebP) <input id="simFile" type="file" accept="image/jpeg,image/png,image/webp"></label>
       <p id="simSourceInfo"></p>
@@ -356,6 +376,12 @@ No, R, d, nd, vd
         <p class="note">Chart mode traces the imported planar source through the lens. Uniform-source mode ignores chart texture and measures throughput. Low sample counts can show noise; compare several sample counts before drawing optical conclusions.</p>
         <progress id="diagProgress" max="100" value="0" style="width:100%" aria-label="Diagnostic render progress"></progress>
         <p id="diagStats" aria-live="polite"></p><p id="diagAssumptions" class="note" aria-live="polite">Source radiance is approximated from linear luminance. Missing physical data and inferred apertures will be reported here.</p><p id="diagStatus" role="status">No diagnostic rendered.</p>
+        <fieldset id="simWide" hidden>
+          <legend id="simWideTitle">Desqueezed image</legend>
+          <canvas id="simWideCanvas" style="display:block;width:100%;height:auto;background:black"></canvas>
+          <div class="tools"><button id="simWideSave" class="btn" disabled>Save desqueezed PNG</button>
+          <span class="small">Raw sensor view, comparison and original PNG below</span></div>
+        </fieldset>
         <section id="imageViewer" class="image-viewer">
           <div class="viewer-toolbar">
             <label>Compare <select class="btn" id="viewerCompare"><option value="side">Side by side</option><option value="render">Render only</option><option value="original">Original / reference only</option><option value="ab">A/B toggle</option><option value="split">Split comparison</option></select></label>
@@ -395,9 +421,10 @@ No, R, d, nd, vd
             <option value="long">2.001× · LK1419L1-A + LJ1996L1-A</option>
           </optgroup><optgroup label="Synthetic cylinders"><option value="1.33">1.33×</option><option value="1.5">1.5×</option><option value="1.8">1.8×</option><option value="2">2×</option></optgroup></select></label>
           <button class="btn primary" id="bkHeliosDemo">Helios 59 mm + Thorlabs 2×</button>
+          <button type="button" class="btn" id="bkShowLayout">View in Layout</button>
           <button class="btn" id="bkFrontDemo">Set up 2× bokeh test</button>
         </div>
-        <p class="small">Thorlabs pairs use catalog radii and thicknesses with 90% assumed clear width and height. Synthetic pairs use a 72 mm opening. Taking lens selection applies only to Bokeh. Adapter spacing follows focus distance from the front vertex. The original lens stays unchanged. Render to see both the nominal desqueeze and raw sensor image. Close focus can change squeeze.</p>
+        <p class="small">Thorlabs pairs use catalog radii and thicknesses with 90% assumed clear width and height. Synthetic pairs use a 72 mm opening. Layout also shows this assembly in X and Y. Adapter spacing follows focus distance from the front vertex. The original lens stays unchanged. Render to see both the nominal desqueeze and raw sensor image. Close focus can change squeeze.</p>
       </fieldset>
       <fieldset><legend>Physical scene · millimeters</legend><div class="tools">
         <label>Scene <select id="bkScene" class="btn"><option value="point">Single Point Source</option><option value="grid">Bokeh Grid</option><option value="frame">Bokeh Frame</option><option value="corridor">Depth Corridor</option><option value="foreground">Foreground and Background</option><option value="random">Random Practicals</option></select></label>
@@ -520,29 +547,29 @@ No, R, d, nd, vd
 <script src="data/sample.js?v=20261216-physical13"></script>
 <script src="data/helios44.js?v=20261223-session"></script>
 <script src="js/i18n.js?v=20261216-physical13"></script>
-<script src="js/engine.js?v=20261228-cyl"></script>
+<script src="js/engine.js?v=20261228-imgana1"></script>
 <script src="js/tasks.js?v=20261216-physical13"></script>
 <script src="js/sensor.js?v=20261223-venice65"></script>
 <script src="js/image-geometry.js?v=20261216-physical13"></script>
 <script src="js/render-core.js?v=20261222-colour"></script>
-<script src="js/render-pool.js?v=20261222-colour"></script>
+<script src="js/render-pool.js?v=20261228-imgana1"></script>
 <script src="js/spectral.js?v=20261222-colour"></script>
 <script src="js/image-viewer.js?v=20261216-physical13"></script>
 <script src="js/render-label.js?v=20261222-label"></script>
-<script src="js/diagnostic-output.js?v=20261222-label"></script>
+<script src="js/diagnostic-output.js?v=20261228-imgana1"></script>
 <script src="js/focus-search.js?v=20261222-imagefix"></script>
 <script src="js/default-chart.js?v=20261227-v4"></script>
-<script src="js/image-simulation.js?v=20261228-fit-height"></script>
+<script src="js/image-simulation.js?v=20261228-imgana1"></script>
 <script src="js/apertures.js?v=20261216-physical13"></script>
 <script src="js/aperture-ui.js?v=20261216-physical13"></script>
 <script src="data/front-stock.js?v=1"></script>
-<script src="js/bokeh-core.js?v=20261228-cyl"></script>
+<script src="js/bokeh-core.js?v=20261228-imgana1"></script>
 <script src="js/bokeh-scenes.js?v=20261216-physical13"></script>
 <script src="js/bokeh-pool.js?v=20261228-cyl"></script>
 <script src="js/bokeh-metrics.js?v=20261216-physical13"></script>
 <script src="js/bokeh-export.js?v=20261216-physical13"></script>
 <script src="js/bokeh-quality.js?v=20261223-quality"></script>
-<script src="js/bokeh-ui.js?v=20261228-cyl"></script>
+<script src="js/bokeh-ui.js?v=20261228-imgana1"></script>
 <script src="js/optical-dna-dashboard/charts.js?v=20261216-physical13"></script>
 <script src="js/optical-dna-dashboard/response-view.js?v=20261216-physical13"></script>
 <link rel="stylesheet" href="js/spectral-flare/style.css?v=20261225-flare-paths">
@@ -560,6 +587,7 @@ No, R, d, nd, vd
 <script src="js/optical-dna-comparator/ui.js?v=20261216-physical13"></script>
 <script src="js/optical-dna-dashboard/ui.js?v=20261216-physical13"></script>
 <script src="js/optical-dna-ui.js?v=20261225-flare-paths"></script>
+<script src="js/front-layout.js?v=20261228-imgana1"></script>
 <script src="js/layout-view.js?v=20261223-layout"></script>
 <script src="js/stock-optics/core.js?v=20261223-stock2"></script>
 <script src="js/stock-optics/ui.js?v=20261223-stock2"></script>
