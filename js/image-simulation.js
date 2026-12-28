@@ -6,9 +6,10 @@ function sensorPixel(width,height,nx,ny,x,y){
  if(![width,height,nx,ny].every(positive)||!Number.isInteger(nx)||!Number.isInteger(ny)||x<0||y<0||x>=nx||y>=ny)throw Error('Invalid pixel coordinates');
  return [(x+.5)/nx*width-width/2,height/2-(y+.5)/ny*height];
 }
-function fitChart(sensor,aspect,magnification,overscan=0){
+function fitChart(sensor,aspect,magnification,overscan=0,mode='cover'){
  if(!positive(sensor.width)||!positive(sensor.height)||!positive(aspect)||!positive(Math.abs(magnification))||!Number.isFinite(overscan)||overscan<0)throw Error('A finite object distance and nonzero magnification are required');
- const width=Math.max(sensor.width,sensor.height*aspect)/Math.abs(magnification)*(1+overscan/100);
+ if(!['cover','contain'].includes(mode))throw Error('Explicit chart framing mode required');
+ const width=(mode==='contain'?.94*Math.min(sensor.width,sensor.height*aspect):Math.max(sensor.width,sensor.height*aspect))/Math.abs(magnification)*(1+overscan/100);
  return {width,height:width/aspect};
 }
 // Rotated planar chart, +V down in the source image, normal nominally +Z.
@@ -24,7 +25,7 @@ function planeUV(origin,direction,plane){
  return {u:U,v:V,inside:U>=0&&U<=1&&V>=0&&V<=1,t};
 }
 function init({engine,getLens,getSensor,setAperture}){
- const el=id=>document.getElementById(id);let image=null,summary=null,sequence=0,lastDistanceUnit='m',diagnostics=null,cachedTexture=null,focusToken=0;
+ const el=id=>document.getElementById(id);let image=null,summary=null,sequence=0,lastDistanceUnit='m',diagnostics=null,cachedTexture=null,focusToken=0,sourceChartId=null;
  const number=id=>Number(el(id).value),distance=()=>number('simDistance')*(el('simDistanceUnit').value==='m'?1000:1);
  function rasterGeometry(){return root.AccurateLensGeometry.frame(getSensor(),number('simResX'),number('simResY'),{match:el('simMatchSensor').checked,mode:el('simRasterMode').value});}
  function syncRaster(){
@@ -38,12 +39,12 @@ function init({engine,getLens,getSensor,setAperture}){
  function update(){syncRaster();focusToken++;el('simFocus').dataset.pending='false';el('simSweep').disabled=false;el('simSweepCancel').disabled=true;if(diagnostics)diagnostics.invalidate();refreshParaxial();
   const sensor=getSensor();el('simSensorSummary').textContent=sensor?`${sensor.name}: ${sensor.width} × ${sensor.height} mm`:'Select a valid sensor in Lens data → Sensor mode.';
   el('simOptics').textContent=summary?`Current prescription: EFL ${summary.efl.toFixed(3)} lens units · f/${summary.fno.toFixed(2)}. Object setup below is independent of the loaded focus.`:'Load a valid lens.';
-  el('simFit').disabled=!image||!sensor;el('simSourceInfo').textContent=image?`${image.width} × ${image.height} px · original source preview`:'Loading the default TVL chart, or import your own image.';
+  el('simFit').disabled=!image||!sensor;el('simSourceInfo').textContent=image?`${image.width} × ${image.height} px · original source preview`:'Loading Timo’s Lens Lab chart V4, or import your own image.';
   if(el('simFocus').value==='best'&&getLens())runSweep(true);
  }
- async function installSource(blob,name){
+ async function installSource(blob,name,chartId=null){
   const token=++sequence,bitmap=await createImageBitmap(blob);if(token!==sequence){bitmap.close();return false;}
-  if(image)image.close();image=bitmap;cachedTexture=null;
+  if(image)image.close();image=bitmap;cachedTexture=null;sourceChartId=chartId;
   const cv=el('simSource');cv.width=bitmap.width;cv.height=bitmap.height;cv.getContext('2d').drawImage(bitmap,0,0,cv.width,cv.height);
   if(el('simAspect').checked)el('simHeight').value=(number('simWidth')*image.height/image.width).toFixed(4);
   el('simMessage').textContent=name+' loaded locally.';update();if(diagnostics)diagnostics.sourceChanged();return true;
@@ -63,7 +64,7 @@ function init({engine,getLens,getSensor,setAperture}){
  el('simFile').addEventListener('change',async()=>{const file=el('simFile').files[0];if(!file)return;try{if(!['image/jpeg','image/png','image/webp'].includes(file.type))throw Error('Use JPEG, PNG or WebP');await installSource(file,file.name);}catch(error){el('simMessage').textContent=error.message;}});
  for(const id of ['simWidth','simHeight'])el(id).addEventListener('input',()=>{if(!image||!el('simAspect').checked)return;if(id==='simWidth')el('simHeight').value=(number(id)*image.height/image.width).toFixed(4);else el('simWidth').value=(number(id)*image.width/image.height).toFixed(4);});
  el('simAspect').addEventListener('change',()=>{if(image&&el('simAspect').checked)el('simHeight').value=(number('simWidth')*image.height/image.width).toFixed(4);});
- el('simFit').addEventListener('click',()=>{try{const {sys}=lensAtDistance();const gate=rasterGeometry();const size=fitChart({width:gate.gateWidth,height:gate.gateHeight},el('simAspect').checked?image.width/image.height:number('simWidth')/number('simHeight'),sys.par.mag,number('simOverscan'));el('simWidth').value=size.width.toFixed(4);el('simHeight').value=size.height.toFixed(4);el('simMessage').textContent='Chart fitted using paraxial magnification at the specified distance. Distortion, tilt and offsets can affect edge framing. Lens prescription unchanged.';}catch(e){el('simMessage').textContent=e.message;}});
+ el('simFit').addEventListener('click',()=>{try{const {sys}=lensAtDistance();const gate=rasterGeometry();const size=fitChart({width:gate.gateWidth,height:gate.gateHeight},el('simAspect').checked?image.width/image.height:number('simWidth')/number('simHeight'),sys.par.mag,number('simOverscan'),sourceChartId==='timos-lens-lab/v4'?'contain':'cover');el('simWidth').value=size.width.toFixed(4);el('simHeight').value=size.height.toFixed(4);el('simMessage').textContent='Chart fitted '+(sourceChartId==='timos-lens-lab/v4'?'fully inside the sensor with a 6% nominal width margin':'to cover the sensor')+' using paraxial magnification at the specified distance. Distortion, tilt and offsets can affect edge framing. Lens prescription unchanged.';}catch(e){el('simMessage').textContent=e.message;}});
  el('simFocus').addEventListener('change',()=>{if(el('simFocus').value==='best'){runSweep(true);return;}cancelFocus();try{if(el('simFocus').value==='current')el('simFocusOffset').value=0;else if(el('simFocus').value==='paraxial'){const {sys,scale}=lensAtDistance();el('simFocusOffset').value=((sys.par.imgDist-sys.par.imgZ)*scale).toFixed(6);}el('simMessage').textContent='Focus sets a pending sensor-plane offset in mm; no lens elements were moved and no image was rendered.';}catch(e){el('simMessage').textContent=e.message;}});
  el('simDistanceUnit').addEventListener('change',()=>{const unit=el('simDistanceUnit').value;const mm=number('simDistance')*(lastDistanceUnit==='m'?1000:1);el('simDistance').value=mm/(unit==='m'?1000:1);lastDistanceUnit=unit;refreshParaxial();});
  el('simDistance').addEventListener('input',()=>{focusToken++;el('simFocus').dataset.pending='false';el('simSweep').disabled=false;el('simSweepCancel').disabled=true;refreshParaxial();});
@@ -88,7 +89,7 @@ function init({engine,getLens,getSensor,setAperture}){
  el('simSamples').addEventListener('input',()=>el('simSamplesPreset').value='custom');
  diagnostics=root.AccurateLensDiagnostics.init({getLens,getConfiguration:configuration,getTexture});
  document.addEventListener('accuratelens-sensor-change',update);update();
- fetch('assets/TVL-focus-chart.png').then(response=>{if(!response.ok)throw Error('Default chart could not be loaded');return response.blob();}).then(async blob=>{if(!image&&sequence===0){const installed=await installSource(blob,'TVL focus chart (default)');if(!installed)return;if(getLens()&&getSensor())el('simFit').click();}}).catch(error=>{el('simMessage').textContent=error.message;});
+ fetch(root.AccurateLensDefaultChart.current.source.file).then(response=>{if(!response.ok)throw Error('Default chart could not be loaded');return response.blob();}).then(async blob=>{if(!image&&sequence===0){const installed=await installSource(blob,'Timo’s Lens Lab chart V4 (default)',root.AccurateLensDefaultChart.current.chartId);if(!installed)return;if(getLens()&&getSensor())el('simFit').click();}}).catch(error=>{el('simMessage').textContent=error.message;});
  return {update(value){summary=value;update();},configuration};
 }
 const api={sensorPixel,fitChart,planeUV,init};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.AccurateLensImageSetup=api;

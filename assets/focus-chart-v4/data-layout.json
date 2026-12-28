@@ -1,0 +1,71 @@
+{
+  "canvas": {
+    "width": 6000,
+    "height": 4000,
+    "coordinate_origin": "top-left"
+  },
+  "panel": {
+    "x": 1960,
+    "y": 3100,
+    "width": 2080,
+    "height": 660
+  },
+  "fields": [
+    {
+      "key": "lens",
+      "svg_id": "data-lens",
+      "x": 2020,
+      "baseline_y": 3318,
+      "font_size": 64,
+      "max_width": 1960,
+      "safe_box": {
+        "x": 2020,
+        "y": 3265,
+        "width": 1960,
+        "height": 80
+      }
+    },
+    {
+      "key": "camera",
+      "svg_id": "data-camera",
+      "x": 2020,
+      "baseline_y": 3448,
+      "font_size": 64,
+      "max_width": 1960,
+      "safe_box": {
+        "x": 2020,
+        "y": 3395,
+        "width": 1960,
+        "height": 80
+      }
+    },
+    {
+      "key": "focal_aperture",
+      "svg_id": "data-focal_aperture",
+      "x": 2020,
+      "baseline_y": 3578,
+      "font_size": 64,
+      "max_width": 1960,
+      "safe_box": {
+        "x": 2020,
+        "y": 3525,
+        "width": 1960,
+        "height": 80
+      }
+    },
+    {
+      "key": "distance_date",
+      "svg_id": "data-distance_date",
+      "x": 2020,
+      "baseline_y": 3708,
+      "font_size": 64,
+      "max_width": 1960,
+      "safe_box": {
+        "x": 2020,
+        "y": 3655,
+        "width": 1960,
+        "height": 80
+      }
+    }
+  ]
+}

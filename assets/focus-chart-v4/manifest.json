@@ -1,0 +1,33 @@
+{
+  "version": "lens-dna-visual-texture/1.1.0",
+  "chartId": "timos-lens-lab/v4",
+  "name": "Timo's Lens Lab - chartV4",
+  "source": {
+    "file": "assets/focus-chart-v4/chart-v4.png",
+    "sha256": "138f39c9d1e6fba8941be751735326599716fbb42ef3befad0a09fbad05406af",
+    "width": 6000,
+    "height": 4000
+  },
+  "asset": {
+    "file": "assets/focus-chart-v4/chart-linear.u16.deflate",
+    "bytes": 1174059,
+    "sha256": "f6f41a664dc9af21c774f2acfd5ea0f35bea5ec9988d92a997fffc1419935ed3",
+    "compression": "zlib deflate"
+  },
+  "linear": {
+    "bytes": 48000000,
+    "sha256": "d4f661d38b4a112d662169ee5a6f63e15fd2196ee74285f11869621bdc648fe8",
+    "format": "uint16 little endian",
+    "width": 6000,
+    "height": 4000
+  },
+  "vector": {
+    "file": "assets/focus-chart-v4/chart-v4.svg",
+    "sha256": "2c85db3d7b06d1f65787eea0087c5f20209b175bf617bca8934bfefdf4b07c68"
+  },
+  "dataLayout": {
+    "file": "assets/focus-chart-v4/data-layout.json",
+    "sha256": "e9689bcec234bdb06b60232437efde6ce2d2da08998357c4d2432ebc3fa08d6f"
+  },
+  "conversion": "Exact PNG sRGB-to-linear Rec709 luminance times alpha; round half up to uint16 little endian. Canonical texture, no browser-dependent conversion."
+}
