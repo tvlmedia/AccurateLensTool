@@ -1,0 +1,59 @@
+{
+  "nativeAuthoritative": true,
+  "records": [
+    {
+      "label": "OMIT_28mm_SPHERICAL_D002",
+      "nativeHash": "776af276aa47bdccf90043ad872617ce579e37b9a83158a1aa15cd9488a5cdd7",
+      "roundTripHash": "733bc955f1cfb0d57890d8b71db9780fae29d06fa6c21993f160dfe90b14929b",
+      "maximumSagDifferenceMm": 0,
+      "maximumIndexDifference": 0,
+      "notes": [],
+      "scope": "Sampled sag/index transport check; no claim of external Zemax interoperability or manufacturing readiness."
+    },
+    {
+      "label": "Digital_58mm_R3_REFERENCE",
+      "nativeHash": "0ceee71f8dfb1efd1fd146afbd27c1ee6f9eac9c4dd79ff5ce2e05600463b852",
+      "roundTripHash": "d7314643976df9036aa69968e694b96481a206c372cf4eac1f456acb78cbdc00",
+      "maximumSagDifferenceMm": 0,
+      "maximumIndexDifference": 1.938088126363091e-05,
+      "notes": [
+        {
+          "code": "prv",
+          "s": [
+            1,
+            3,
+            4,
+            7,
+            8,
+            10
+          ],
+          "names": [
+            "H44TK14",
+            "H44LF7",
+            "H44BF16"
+          ],
+          "err": 1.938088126363091e-05
+        }
+      ],
+      "scope": "Sampled sag/index transport check; no claim of external Zemax interoperability or manufacturing readiness."
+    },
+    {
+      "label": "OMIT_28mm_D002_FOCUS_560mm_F2p667",
+      "nativeHash": "930f8b76cc2d98f46690844a4e2bcfc99213d5302761afcebbdc0707af3f2b78",
+      "roundTripHash": "9a2a5a05923232f99e4cd0e1cf58dba6bea7cf1eb889def24eb0fd6b0d675415",
+      "maximumSagDifferenceMm": 0,
+      "maximumIndexDifference": 0,
+      "notes": [],
+      "scope": "Sampled sag/index transport check; no claim of external Zemax interoperability or manufacturing readiness."
+    },
+    {
+      "label": "OMIT_28mm_D002_FOCUS_560mm_F2",
+      "nativeHash": "c810c017d188ea649bf04e33093af83a733ccef0edcd795d8e5051c61121b104",
+      "roundTripHash": "4ff3cf747627399c194a61f361abe4aeedac20de3edfac75849c70faefbc1c0e",
+      "maximumSagDifferenceMm": 0,
+      "maximumIndexDifference": 0,
+      "notes": [],
+      "scope": "Sampled sag/index transport check; no claim of external Zemax interoperability or manufacturing readiness."
+    }
+  ]
+}

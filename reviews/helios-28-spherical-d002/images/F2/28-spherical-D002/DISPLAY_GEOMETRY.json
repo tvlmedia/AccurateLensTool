@@ -1,0 +1,68 @@
+{
+  "crops": [
+    {
+      "id": "center",
+      "normalizedSensorTarget": [
+        0,
+        0
+      ],
+      "detectorCenterPixels": [
+        960,
+        668
+      ],
+      "box": [
+        864,
+        572,
+        1056,
+        764
+      ],
+      "sizePixels": [
+        192,
+        192
+      ]
+    },
+    {
+      "id": "midfield",
+      "normalizedSensorTarget": [
+        0.5,
+        0.5
+      ],
+      "detectorCenterPixels": [
+        1440,
+        334
+      ],
+      "box": [
+        1344,
+        238,
+        1536,
+        430
+      ],
+      "sizePixels": [
+        192,
+        192
+      ]
+    },
+    {
+      "id": "corner",
+      "normalizedSensorTarget": [
+        0.85,
+        0.85
+      ],
+      "detectorCenterPixels": [
+        1776,
+        100
+      ],
+      "box": [
+        1680,
+        4,
+        1872,
+        196
+      ],
+      "sizePixels": [
+        192,
+        192
+      ]
+    }
+  ],
+  "scope": "Same detector windows for all lenses; no registration, field refocus or target tracking. Corner detail window at85%diagonal, not numerical100%corner."
+}

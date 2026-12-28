@@ -1,0 +1,91 @@
+{
+  "checkedUtc": "2026-12-28T16:56:30Z",
+  "policy": "Use only exact SCHOTT N catalogue glasses already in uploaded spherical28. No obsolete anonymous model glasses; no commercial stock confirmation or blanket legal certification. Native prescription retains exact spectral coefficients via frozen catalogue. Supplier must confirm grade, dimensions, batch and dated compliance.",
+  "sources": [
+    {
+      "id": "positive-list",
+      "url": "https://media.schott.com/api/public/content/58913cef366948d6b6ebfed8ca8cfad0?v=9a39e069",
+      "file": "SCHOTT_Positive_List_January_2026.pdf",
+      "scope": "All seven selected grades are listed. Manufacturer program commitment is not local blank stock."
+    },
+    {
+      "id": "rohs",
+      "url": "https://media.schott.com/api/public/content/95727a4de5f94ee08fdaaddce0e5113f?download=true&v=53c37bf9",
+      "file": "SCHOTT_RoHS_Declaration_2025-08-25.pdf",
+      "scope": "Manufacturer statement for glass material, not final camera-lens product release."
+    },
+    {
+      "id": "reach",
+      "url": "https://media.schott.com/api/public/content/07daf857f37d4ed090a863f02964e246?v=ea85e5ad",
+      "file": "SCHOTT_REACH_Declaration_2026-02-20.pdf",
+      "scope": "Manufacturer statement; application and batch confirmation pending."
+    }
+  ],
+  "grades": [
+    {
+      "grade": "N-SK16",
+      "positiveList2026": true,
+      "manufacturer": "SCHOTT",
+      "sourceUrl": "https://media.schott.com/api/public/content/5e904e6952b54f05be70518c4b669395?v=47550206",
+      "file": "N-SK16_manufacturer.pdf",
+      "stock": "not confirmed",
+      "legalScope": "N-glass covered by manufacturer material declarations; final application compliance not certified here"
+    },
+    {
+      "grade": "N-LAF2",
+      "positiveList2026": true,
+      "manufacturer": "SCHOTT",
+      "sourceUrl": "https://media.schott.com/api/public/content/fe209361fc3544ac8daa39a286c5f41e?v=1f93ee20",
+      "file": "N-LAF2_manufacturer.pdf",
+      "stock": "not confirmed",
+      "legalScope": "N-glass covered by manufacturer material declarations; final application compliance not certified here"
+    },
+    {
+      "grade": "N-LAF34",
+      "positiveList2026": true,
+      "manufacturer": "SCHOTT",
+      "sourceUrl": "https://media.schott.com/api/public/content/2a529e90c7ba4250b8f01e141da2217b?v=2e9be083",
+      "file": "N-LAF34_manufacturer.pdf",
+      "stock": "not confirmed",
+      "legalScope": "N-glass covered by manufacturer material declarations; final application compliance not certified here"
+    },
+    {
+      "grade": "N-BK7",
+      "positiveList2026": true,
+      "manufacturer": "SCHOTT",
+      "sourceUrl": "https://media.schott.com/api/public/content/38cbbe876d324e03b1881d33f3d26635?v=723d67d6#page=13",
+      "file": "N-BK7_manufacturer.pdf",
+      "stock": "not confirmed",
+      "legalScope": "N-glass covered by manufacturer material declarations; final application compliance not certified here",
+      "extractedFromCollectionPage": 13,
+      "sourceCollectionSha256": "eb70cd8b1c72051b4baa243faca2162d7d068cc410daa2aaf9f74bed048f1c71"
+    },
+    {
+      "grade": "N-SF11",
+      "positiveList2026": true,
+      "manufacturer": "SCHOTT",
+      "sourceUrl": "https://media.schott.com/api/public/content/78e83df5ca2c4da4ad4490a52c80a146?v=1a468147",
+      "file": "N-SF11_manufacturer.pdf",
+      "stock": "not confirmed",
+      "legalScope": "N-glass covered by manufacturer material declarations; final application compliance not certified here"
+    },
+    {
+      "grade": "N-LAK10",
+      "positiveList2026": true,
+      "manufacturer": "SCHOTT",
+      "sourceUrl": "https://media.schott.com/api/public/content/2cab82d6dae74f8aac3db5dd16a1cc8d?v=2b1022d6",
+      "file": "N-LAK10_manufacturer.pdf",
+      "stock": "not confirmed",
+      "legalScope": "N-glass covered by manufacturer material declarations; final application compliance not certified here"
+    },
+    {
+      "grade": "N-LAK8",
+      "positiveList2026": true,
+      "manufacturer": "SCHOTT",
+      "sourceUrl": "https://media.schott.com/api/public/content/efc13fa680cf4cca84b8ed29b87d8744?v=fb43de21",
+      "file": "N-LAK8_manufacturer.pdf",
+      "stock": "not confirmed",
+      "legalScope": "N-glass covered by manufacturer material declarations; final application compliance not certified here"
+    }
+  ]
+}

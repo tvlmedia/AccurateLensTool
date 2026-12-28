@@ -1,0 +1,30 @@
+{
+  "version": "helios58-vs-omit28-publication-validation/1",
+  "sourceResearchValidationPassed": true,
+  "sourceDataSha256": "6d617931e2129708f1cb9d7b3b3d3b979c401cb06c1131f225e1f2524582efe3",
+  "sourceRecordsUnmodified": true,
+  "designs": [
+    "Helios44-2 digital58R3",
+    "28-spherical-D002"
+  ],
+  "candidateMtfQualified": 96,
+  "candidateBokehMapsQualified": 24,
+  "prescriptionsModified": false,
+  "newRaytracingOrOptimization": false,
+  "physicalTStopsQualified": false,
+  "physicalValidation": false,
+  "humanValidation": false,
+  "presentationVerification": "passed",
+  "allPassed": true,
+  "checks": {
+    "ui": true,
+    "twoLensOnly": true,
+    "noOldCandidateRecords": true,
+    "sourceOpticalSnapshotsUnchanged": true,
+    "pdfPagesVisuallyInspected": {
+      "NL": 7,
+      "EN": 7
+    },
+    "pdfContainsOnlyReferenceAndNewCandidate": true
+  }
+}

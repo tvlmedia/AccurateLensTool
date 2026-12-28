@@ -1,0 +1,74 @@
+[
+  {
+    "condition": "primary-F2p667",
+    "design": "58-reference",
+    "sourceProfileHash": "296d362a6937415fa5867c5d4cd58bc7123d805de7dddee5063884efd0346ebf",
+    "operatingHash": "94a1f683b8cb28bb9cc4c60ec8c0e1829998ece930ad20a6e0fea8fce21a966d",
+    "counts": {
+      "total": 25,
+      "qualified": 25,
+      "pass": 25,
+      "fail": 0,
+      "unresolved": 0,
+      "floorUndecided": 0
+    },
+    "status": "qualified-pass",
+    "minimumObservedLowerRI": 0.5186272865045352,
+    "threshold": 0.15,
+    "scope": "Independent25-position rectangular MiniLF sampling at the exact saved image plane. Domain/shift/refinement tests retained; no continuous-field, coating/T-stop, mechanical or physical coverage guarantee."
+  },
+  {
+    "condition": "primary-F2p667",
+    "design": "28-spherical-D002",
+    "sourceProfileHash": "f2ae1289456c6e3548396bab27d6663aef8529130992d19eb8f60ce7df17b866",
+    "operatingHash": "50ffc2675b5552015c341f817bbd916b372afd4a2315b26821e5bd563a461813",
+    "counts": {
+      "total": 25,
+      "qualified": 25,
+      "pass": 25,
+      "fail": 0,
+      "unresolved": 0,
+      "floorUndecided": 0
+    },
+    "status": "qualified-pass",
+    "minimumObservedLowerRI": 0.3822380561542147,
+    "threshold": 0.15,
+    "scope": "Independent25-position rectangular MiniLF sampling at the exact saved image plane. Domain/shift/refinement tests retained; no continuous-field, coating/T-stop, mechanical or physical coverage guarantee."
+  },
+  {
+    "condition": "wide-F2",
+    "design": "58-reference",
+    "sourceProfileHash": "ffef6d28b14c9da1ee771096074a32e4684f231de47c68bda958177ef41fe937",
+    "operatingHash": "ab26981d967ebe5752bd243a8080fac2ee584fa00a8270aa75635dfc1b072d9e",
+    "counts": {
+      "total": 25,
+      "qualified": 25,
+      "pass": 25,
+      "fail": 0,
+      "unresolved": 0,
+      "floorUndecided": 0
+    },
+    "status": "qualified-pass",
+    "minimumObservedLowerRI": 0.30782416534181234,
+    "threshold": 0.15,
+    "scope": "Independent25-position rectangular MiniLF sampling at the exact saved image plane. Domain/shift/refinement tests retained; no continuous-field, coating/T-stop, mechanical or physical coverage guarantee."
+  },
+  {
+    "condition": "wide-F2",
+    "design": "28-spherical-D002",
+    "sourceProfileHash": "09cf37616128bf90f8296033d998b9a92a5f89bccf07c40380f4d8c79467cc16",
+    "operatingHash": "aeefabe7e3ed231a07156cdf543d2806713fbf6385bacf04bde88f82d100cca9",
+    "counts": {
+      "total": 25,
+      "qualified": 25,
+      "pass": 25,
+      "fail": 0,
+      "unresolved": 0,
+      "floorUndecided": 0
+    },
+    "status": "qualified-pass",
+    "minimumObservedLowerRI": 0.2378153871050746,
+    "threshold": 0.15,
+    "scope": "Independent25-position rectangular MiniLF sampling at the exact saved image plane. Domain/shift/refinement tests retained; no continuous-field, coating/T-stop, mechanical or physical coverage guarantee."
+  }
+]

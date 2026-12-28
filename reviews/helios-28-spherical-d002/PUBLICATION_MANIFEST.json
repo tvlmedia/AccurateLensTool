@@ -1,0 +1,750 @@
+{
+  "version": "helios58-vs-omit28-publication/1",
+  "createdUtc": "2026-12-28T19:16:46.611383+00:00",
+  "publicUrl": "https://tvlmedia.github.io/AccurateLensTool/reviews/helios-28-spherical-d002/",
+  "designs": [
+    "Helios44-2 digital58R3",
+    "OMIT28mm sphericalD002"
+  ],
+  "fileCountExcludingManifest": 147,
+  "totalBytesExcludingManifest": 106333854,
+  "files": [
+    {
+      "path": "BOKEH_HIGH_MAP_CONFIG.json",
+      "bytes": 1734,
+      "sha256": "83fde5bbd5a83134636c3eedb71d75ca75351a2400ec12d77d4f6d95beecbf4f"
+    },
+    {
+      "path": "COVERAGE_GRID.csv",
+      "bytes": 24561,
+      "sha256": "64469321ae04d7c237ff1727ade66083a4008654bb114d234c70871d4cb09c46"
+    },
+    {
+      "path": "COVERAGE_GRID_SUMMARY.json",
+      "bytes": 2912,
+      "sha256": "9fd149be178b19a5bf700232788c43c2021d876263ba385dfc43023e9fdde8bf"
+    },
+    {
+      "path": "DATASHEET.csv",
+      "bytes": 1073389,
+      "sha256": "35c947017d46dc2c680467e173f62fc0fe10918d08d3c44d7d4d69650c95f5f1"
+    },
+    {
+      "path": "DESCRIPTOR_DEFINITIONS.json",
+      "bytes": 115986,
+      "sha256": "f7f8e9a20c1a1cd6a9abc22128625b43e5b732b48600da95f83663dd25af8b58"
+    },
+    {
+      "path": "FINAL_NOMINATION.json",
+      "bytes": 343,
+      "sha256": "e710dea52f328cb408e5da655b1b5bd4b5d5e4ec4c0302fba588a78e36f81a3a"
+    },
+    {
+      "path": "FOCUS_TRANSITION_SUBJECT_SEPARATION.csv",
+      "bytes": 42179,
+      "sha256": "d05a0be67768e360df14031101066d35eddfaacc17560c111a63f6618685b1e0"
+    },
+    {
+      "path": "PUBLICATION_SOURCE.json",
+      "bytes": 610,
+      "sha256": "1403843537ef072e082c3cb166bb888baec9e336f0d9a48ca298fe5d125a2a10"
+    },
+    {
+      "path": "README.md",
+      "bytes": 822,
+      "sha256": "5d53c26d5903348e144f26b4bf7e293c4ccc44170b62a7de96d81302c18396fe"
+    },
+    {
+      "path": "RESEARCH_REPORT_EN.md",
+      "bytes": 2889,
+      "sha256": "3fd5a6737de2e25082236888d4efb673f3f81b9a0efa01d5228def35955f2dfc"
+    },
+    {
+      "path": "RESEARCH_REPORT_NL.md",
+      "bytes": 2913,
+      "sha256": "ce7dfcdd937e16c7d576347c0521332e1b7a7ab5859c9433f3bac90f71a72491"
+    },
+    {
+      "path": "REVIEW_DATA.json",
+      "bytes": 2964537,
+      "sha256": "d5297575e1de592d4ab35ed99a47c2ee7b9d74dece15e7314711bf050fd5e9fe"
+    },
+    {
+      "path": "RUNTIME_IDENTITY.json",
+      "bytes": 525,
+      "sha256": "71decb3062aa5c2cba1f5f40453ff75d7ff901e19fbf35df0b95cbd48bb6497e"
+    },
+    {
+      "path": "VALIDATION.json",
+      "bytes": 865,
+      "sha256": "cbd9cb2fa38aecf101c2494af1162c2c120d1eefb0117c7e0b679e36ee7ae2d1"
+    },
+    {
+      "path": "diagnostics/coverage-5x5/primary-F2p667/28-spherical-D002.json",
+      "bytes": 738017,
+      "sha256": "2585d3c817b8d677883bbf385410c08a09013321e4dbe7631a73e477c427b3a9"
+    },
+    {
+      "path": "diagnostics/coverage-5x5/primary-F2p667/58-reference.json",
+      "bytes": 720240,
+      "sha256": "bc8607d4d9798add2a52343976473e0baac2e59e24e8a02eeebe68684e2753db"
+    },
+    {
+      "path": "diagnostics/coverage-5x5/wide-F2/28-spherical-D002.json",
+      "bytes": 743481,
+      "sha256": "ecaab48d682a76a5060e836d83bbfb847cfd429777316241af51069007b983a3"
+    },
+    {
+      "path": "diagnostics/coverage-5x5/wide-F2/58-reference.json",
+      "bytes": 744750,
+      "sha256": "4840a114a88d465cd472c88a4fbf972821501677dc836d650c2177ccc1913f44"
+    },
+    {
+      "path": "diagnostics/transition-subject-separation/primary-F2p667/28-spherical-D002.json",
+      "bytes": 6332328,
+      "sha256": "68e0abea629d55e661230e0de21e2f9163a19e64be334203ec33d846d1e64257"
+    },
+    {
+      "path": "diagnostics/transition-subject-separation/primary-F2p667/58-reference.json",
+      "bytes": 5668262,
+      "sha256": "1e197c03e87dfa0287f616a06df5f9980aa21c92b3775621f5810fad253274e1"
+    },
+    {
+      "path": "diagnostics/transition-subject-separation/wide-F2/28-spherical-D002.json",
+      "bytes": 6371810,
+      "sha256": "06b6ace6f499765b782c8d27df4d4de48cd42285f6e670ceb941cf86d3d626f7"
+    },
+    {
+      "path": "diagnostics/transition-subject-separation/wide-F2/58-reference.json",
+      "bytes": 5697584,
+      "sha256": "d4019767af22cfd60e48f0eefddcaaafcd3f5a0b14e2eda7b7706b1c218a2f51"
+    },
+    {
+      "path": "images/F2/28-spherical-D002/DISPLAY_GEOMETRY.json",
+      "bytes": 1086,
+      "sha256": "22b9893e6fe0c3be8a95d7b979ff0d8dd3d82cacefc8cffec7f3ce401bc994dd"
+    },
+    {
+      "path": "images/F2/28-spherical-D002/bokeh-optical.png",
+      "bytes": 844640,
+      "sha256": "9d820e8ed5ad86c86eaf1f6361370dbc81dd2c92e7cdf2a13ec0e18933a26653"
+    },
+    {
+      "path": "images/F2/28-spherical-D002/chart-center.png",
+      "bytes": 59346,
+      "sha256": "f6231039a0193e9f08257e66ae5fbe9e11f54dab93ba322eeff4775513decd8b"
+    },
+    {
+      "path": "images/F2/28-spherical-D002/chart-corner.png",
+      "bytes": 29937,
+      "sha256": "30ae927fec778e7ecdd899e5e4cdf418562ad6d0c123cd7354cf47ae45494647"
+    },
+    {
+      "path": "images/F2/28-spherical-D002/chart-feature-midfield.png",
+      "bytes": 37341,
+      "sha256": "cc5a26e13bb779ced31bc6b55fde64c5c10b8806275dfefdf0d8d47fb8d58224"
+    },
+    {
+      "path": "images/F2/28-spherical-D002/chart-feature-outerfield.png",
+      "bytes": 35409,
+      "sha256": "37715a7648294028579e3a27794c92aa09db5bc9dcba983b898b14926ecda63c"
+    },
+    {
+      "path": "images/F2/28-spherical-D002/chart-labeled.png",
+      "bytes": 2174039,
+      "sha256": "e1fa92ce50601efbe0289fe19726ad20367c4da697a426f42e006d0fde5c8929"
+    },
+    {
+      "path": "images/F2/28-spherical-D002/chart-midfield.png",
+      "bytes": 30025,
+      "sha256": "d6bb19717e96909264f6306f4daa5dafb6ea38db9f11b8a6892845753718745d"
+    },
+    {
+      "path": "images/F2/28-spherical-D002/chart-optical.png",
+      "bytes": 2152960,
+      "sha256": "15623cf3a8584a196caf6d9e8e11d0b966f086b9f698bd8e235754f3cb36196f"
+    },
+    {
+      "path": "images/F2/28-spherical-D002/single-center.png",
+      "bytes": 26160,
+      "sha256": "267c57caa1a0c2b329f4b93c7c5ad38142f3c37b1500d0046663a3a153cd3999"
+    },
+    {
+      "path": "images/F2/28-spherical-D002/single-corner.png",
+      "bytes": 24726,
+      "sha256": "c20a5c3b9d1e1a3b2030145f6e9ce40a665d66cdcfc591685e883c6e3cabab81"
+    },
+    {
+      "path": "images/F2/28-spherical-D002/single-midfield.png",
+      "bytes": 24570,
+      "sha256": "7a14becb2901390b2a14a62b59adb1cf2a28eca080991b5beb4759f21b8cbac8"
+    },
+    {
+      "path": "images/F2/reference/DISPLAY_GEOMETRY.json",
+      "bytes": 1086,
+      "sha256": "22b9893e6fe0c3be8a95d7b979ff0d8dd3d82cacefc8cffec7f3ce401bc994dd"
+    },
+    {
+      "path": "images/F2/reference/bokeh-optical.png",
+      "bytes": 1967990,
+      "sha256": "34f01748a15541e69eba3ea9de2ffdddd710608027b5fb1ae18b9da1611f00ea"
+    },
+    {
+      "path": "images/F2/reference/chart-center.png",
+      "bytes": 63881,
+      "sha256": "84cf99c713c2008715594d69d6f487e1a299f71f8162e715c83a38b59c5fbce8"
+    },
+    {
+      "path": "images/F2/reference/chart-corner.png",
+      "bytes": 28041,
+      "sha256": "b57d9d458bc91cd002219296fe5e76f6462af7702cb1332d49df71b8552241ac"
+    },
+    {
+      "path": "images/F2/reference/chart-feature-midfield.png",
+      "bytes": 33760,
+      "sha256": "b0c8a3a848068b0bf0cc2a7a01df907997680e9ce4b3885ea34be98766115e2d"
+    },
+    {
+      "path": "images/F2/reference/chart-feature-outerfield.png",
+      "bytes": 33817,
+      "sha256": "71a9621f9e2e919de45e47bf5b9324b424a3c1561499da3e8d3d34a4b5b886bc"
+    },
+    {
+      "path": "images/F2/reference/chart-labeled.png",
+      "bytes": 1894618,
+      "sha256": "4b5b45b0e1cca145b3ae13f53b3173169016e2efa43658184968f2a3a3a7a990"
+    },
+    {
+      "path": "images/F2/reference/chart-midfield.png",
+      "bytes": 25301,
+      "sha256": "a10b19dee3de05999c35b9b9bef4de242e9701f9816b7ae47a15e5e333c14781"
+    },
+    {
+      "path": "images/F2/reference/chart-optical.png",
+      "bytes": 1874945,
+      "sha256": "30dbb716e584a600e4ebc25794d987bf36b2f9582467d5be0c182cb9b2576a3e"
+    },
+    {
+      "path": "images/F2/reference/single-center.png",
+      "bytes": 26962,
+      "sha256": "425d5ffe04070446cb25ddef1d3ea194f734d30c56905b8e9ff71795f266c68e"
+    },
+    {
+      "path": "images/F2/reference/single-corner.png",
+      "bytes": 26832,
+      "sha256": "dc26a948ae7a569d747215fe723489f62e1d54e7533263bf76fc0328f1241ff7"
+    },
+    {
+      "path": "images/F2/reference/single-midfield.png",
+      "bytes": 27166,
+      "sha256": "eb35ba15ee1df98c37fb17d696d6ae04c168f584d93bc89c2247f682c4e28d7c"
+    },
+    {
+      "path": "images/F2p667/28-spherical-D002/DISPLAY_GEOMETRY.json",
+      "bytes": 1086,
+      "sha256": "22b9893e6fe0c3be8a95d7b979ff0d8dd3d82cacefc8cffec7f3ce401bc994dd"
+    },
+    {
+      "path": "images/F2p667/28-spherical-D002/bokeh-optical.png",
+      "bytes": 714086,
+      "sha256": "0048ae4d662e6bcee518b95686b0c69a0789d0e53c9d2a5b38afb9cd0611c1ef"
+    },
+    {
+      "path": "images/F2p667/28-spherical-D002/chart-center.png",
+      "bytes": 57738,
+      "sha256": "8a5c85384b23ae697691dc6ca4b02dd1682d77ba2fa7f2cf7466554580012bb0"
+    },
+    {
+      "path": "images/F2p667/28-spherical-D002/chart-corner.png",
+      "bytes": 32096,
+      "sha256": "dc53e50292ad3dbcfd7ca8d24f884518aca95fde5421a8bdb5f8d1ec0a5843cc"
+    },
+    {
+      "path": "images/F2p667/28-spherical-D002/chart-feature-midfield.png",
+      "bytes": 42132,
+      "sha256": "94d59990e14d0093a4c637a0fce7967dd708b5ea07fa2f21793bbb5e3a1bb6ec"
+    },
+    {
+      "path": "images/F2p667/28-spherical-D002/chart-feature-outerfield.png",
+      "bytes": 39160,
+      "sha256": "4b200a98def05ccb42c8ec6631a51c0dd4c9772260be4e7201f6f52771e6abbc"
+    },
+    {
+      "path": "images/F2p667/28-spherical-D002/chart-labeled.png",
+      "bytes": 2251341,
+      "sha256": "51a14e77d61234c35f657695b3409234b8442c9ae440647c6193409b862a2d40"
+    },
+    {
+      "path": "images/F2p667/28-spherical-D002/chart-midfield.png",
+      "bytes": 31609,
+      "sha256": "c64607062633d45e08494c02ddadd74de7e9cacaa4a3c0cbb167f30b89c41035"
+    },
+    {
+      "path": "images/F2p667/28-spherical-D002/chart-optical.png",
+      "bytes": 2231163,
+      "sha256": "e756b2ecfc09c472e24485740dc12f2d28d35b7c347257604be5ffd8dfef000e"
+    },
+    {
+      "path": "images/F2p667/28-spherical-D002/single-center.png",
+      "bytes": 26404,
+      "sha256": "69c018c30c900869d2514d297bad7f84d538436f9d0e48ddf109c7106ae42abc"
+    },
+    {
+      "path": "images/F2p667/28-spherical-D002/single-corner.png",
+      "bytes": 22744,
+      "sha256": "902336d4f9453ac7f1bc8703ab6619bd2900ef1a954eb6c577474317cfffd1e8"
+    },
+    {
+      "path": "images/F2p667/28-spherical-D002/single-midfield.png",
+      "bytes": 23301,
+      "sha256": "b2ebe147bdabc82b95b458208e55e2a4d2393fb6bae8e4025154f275e5f9eed0"
+    },
+    {
+      "path": "images/F2p667/reference/DISPLAY_GEOMETRY.json",
+      "bytes": 1086,
+      "sha256": "22b9893e6fe0c3be8a95d7b979ff0d8dd3d82cacefc8cffec7f3ce401bc994dd"
+    },
+    {
+      "path": "images/F2p667/reference/bokeh-optical.png",
+      "bytes": 1699529,
+      "sha256": "0aba6ec6dcbd87adfa52a879f12e276f3df32d5cb27e7fab0560e81f1bab83fe"
+    },
+    {
+      "path": "images/F2p667/reference/chart-center.png",
+      "bytes": 58284,
+      "sha256": "3f42b2c1a0965ad7cff518efbae3a0c64beb9b353602e420425f8f29921b47e2"
+    },
+    {
+      "path": "images/F2p667/reference/chart-corner.png",
+      "bytes": 31195,
+      "sha256": "de3359088fe4a68bf0e2b0dfd483a406dc4224716ba8f609b39147a628e69bfd"
+    },
+    {
+      "path": "images/F2p667/reference/chart-feature-midfield.png",
+      "bytes": 37603,
+      "sha256": "8e345cfd1d2eb4dcaf69737f627faeb8d4193ad1e626e4fb9d7f7df477e6ffc8"
+    },
+    {
+      "path": "images/F2p667/reference/chart-feature-outerfield.png",
+      "bytes": 37965,
+      "sha256": "0f793e7b811b5d8539ff61ac28d4c937776417781e38da5979ab09746daa35be"
+    },
+    {
+      "path": "images/F2p667/reference/chart-labeled.png",
+      "bytes": 1976186,
+      "sha256": "8397598f4a8df358e323631183304137ca4d8110a58b6838adcc98060f4f0809"
+    },
+    {
+      "path": "images/F2p667/reference/chart-midfield.png",
+      "bytes": 26598,
+      "sha256": "b353240255b5c9720f0e6f44b964b3e1549b64a86eb45293805eb6f7944dd570"
+    },
+    {
+      "path": "images/F2p667/reference/chart-optical.png",
+      "bytes": 1956433,
+      "sha256": "61a443e222b9c389c621baa62f74180db551a41aa4ae6d7af0b92c895e3ab296"
+    },
+    {
+      "path": "images/F2p667/reference/single-center.png",
+      "bytes": 26534,
+      "sha256": "b78bdd7646e568301c8773bb645bf3508ffa35f280fd3de67e220642d82844fd"
+    },
+    {
+      "path": "images/F2p667/reference/single-corner.png",
+      "bytes": 25630,
+      "sha256": "bdac4b2d30256d1adb10a8a142505c4ad47b23ec3bffd3548ba6aea2bb3c6abf"
+    },
+    {
+      "path": "images/F2p667/reference/single-midfield.png",
+      "bytes": 25615,
+      "sha256": "9f41564691024cb65d28d7ae2c85acb0931ad6ab600ec9a7d511d0827a0a896e"
+    },
+    {
+      "path": "images/OMIT28-native-optical-section.svg",
+      "bytes": 33070,
+      "sha256": "32bed6ce2ed95fcca9658aa42f983439409f8aeb487eb62a9afb14d5f8bbfc54"
+    },
+    {
+      "path": "images/plots/F2-MTF.png",
+      "bytes": 178584,
+      "sha256": "a4685d154c40887d7f3519eeb36c8145ee58fec4d137b7f5f1aa1ae8e92b361f"
+    },
+    {
+      "path": "images/plots/F2-bokeh-TV.png",
+      "bytes": 90296,
+      "sha256": "a77b8548caa8109944f0801288d927d47c42c0908ab0391712e08892b7f7258d"
+    },
+    {
+      "path": "images/plots/F2-coverage-grid.png",
+      "bytes": 260109,
+      "sha256": "282fdd86b0d56787c3c4b460b5eee11c1291993a233bcacfb57e1687855c3c43"
+    },
+    {
+      "path": "images/plots/F2-focus-transition.png",
+      "bytes": 144579,
+      "sha256": "a4415284fb8b80d39353bc3235afdebde79bfa747e974d7232fd7e6a67a75744"
+    },
+    {
+      "path": "images/plots/F2p667-MTF.png",
+      "bytes": 183474,
+      "sha256": "3c557732399a2231975526bb6e9952e4df613cabe753fc134f0019ff1eda05f8"
+    },
+    {
+      "path": "images/plots/F2p667-bokeh-TV.png",
+      "bytes": 89448,
+      "sha256": "c22e4954beab37928e3e76a5eb611a0a55ba50dec430aabbe4c6cec023fa3f40"
+    },
+    {
+      "path": "images/plots/F2p667-coverage-grid.png",
+      "bytes": 272642,
+      "sha256": "ccf6bef51b079492028cc8a98a03113298fce4b5bc4b9c3dc28361a51ff50097"
+    },
+    {
+      "path": "images/plots/F2p667-focus-transition.png",
+      "bytes": 153619,
+      "sha256": "c6a8f05d50c88276a0f395728b187cb564d0752726dca224c80efebc07c082ca"
+    },
+    {
+      "path": "index.html",
+      "bytes": 4820,
+      "sha256": "ad3bb151e86ac13a737158c2215834faab1b98deb554a4b9fe63fa5df95f9687"
+    },
+    {
+      "path": "materials/CATALOGUE_RECORDS.json",
+      "bytes": 7308,
+      "sha256": "f0f8776dab7e4367e7e187999c25e8adf3e66d84d6826d994f7292e43c98c555"
+    },
+    {
+      "path": "materials/DISPERSION_VERIFICATION.json",
+      "bytes": 13125,
+      "sha256": "10a5962850bfde3d13868b0fb40d1c8abf0317956db429060268b65ff2610fbe"
+    },
+    {
+      "path": "materials/SOURCES.json",
+      "bytes": 4340,
+      "sha256": "5426f418152077480043c7fa7bb06a9774b5d43d08f280f7dd1b24fe04469440"
+    },
+    {
+      "path": "measurements/far-F2p667/28-spherical-D002/COMPARISON.json",
+      "bytes": 192657,
+      "sha256": "a04be1344ea4427aa6c2cf0ca4032b6e5ac6ec8bdf94009436c2b7c63bcb6b81"
+    },
+    {
+      "path": "measurements/far-F2p667/28-spherical-D002/GEOMETRY.json",
+      "bytes": 10379,
+      "sha256": "5226f7fe5f18a7ac22680d1d1141633d3d338ef406d8e3c43c51a9b36171be75"
+    },
+    {
+      "path": "measurements/far-F2p667/28-spherical-D002/OPERATING_REPLAY.json",
+      "bytes": 533,
+      "sha256": "1f10e25b14ea8f5ef82fb21ada1d3466ff1831f4cd50ec74a37d9c82451f613b"
+    },
+    {
+      "path": "measurements/far-F2p667/28-spherical-D002/PROFILE.json.gz",
+      "bytes": 1403667,
+      "sha256": "39b6cf9cb6bfea253cbb44e5a2488d65203e3fc9a952aa9cc648b212edf2c8ed"
+    },
+    {
+      "path": "measurements/far-F2p667/28-spherical-D002/PROTOCOL.json",
+      "bytes": 475114,
+      "sha256": "e16875ee9665e09137db2ec0d5f43f0cb310cd392e09e2862f6438671218e9bf"
+    },
+    {
+      "path": "measurements/far-F2p667/58-reference/GEOMETRY.json",
+      "bytes": 5663,
+      "sha256": "25050c709b7eae6ac87e7888de9ff85e04916eacc1cbfb6461aaff1a6b077d10"
+    },
+    {
+      "path": "measurements/far-F2p667/58-reference/OPERATING_REPLAY.json",
+      "bytes": 534,
+      "sha256": "878407601d28b57489fdf9b1f026be67d2751cf22a2750c536add539ed7eb070"
+    },
+    {
+      "path": "measurements/far-F2p667/58-reference/PROFILE.json.gz",
+      "bytes": 1340094,
+      "sha256": "d488d399d96372fd24c6d26e25ead784ab992e94db5952bdce24954a6a8e6a26"
+    },
+    {
+      "path": "measurements/far-F2p667/58-reference/PROTOCOL.json",
+      "bytes": 194288,
+      "sha256": "ff6294271d79b9bfbf78112ff525e2bec8625895481bdc0949a08160c5bedc12"
+    },
+    {
+      "path": "measurements/near-F2p667/28-spherical-D002/COMPARISON.json",
+      "bytes": 194070,
+      "sha256": "e98e62669bd7e7b90233d771487cb95d88020e62bda3fd2a296ee6972a6a3cc5"
+    },
+    {
+      "path": "measurements/near-F2p667/28-spherical-D002/GEOMETRY.json",
+      "bytes": 10379,
+      "sha256": "5226f7fe5f18a7ac22680d1d1141633d3d338ef406d8e3c43c51a9b36171be75"
+    },
+    {
+      "path": "measurements/near-F2p667/28-spherical-D002/OPERATING_REPLAY.json",
+      "bytes": 534,
+      "sha256": "1d4211f650c2798b3178c8f139f7015690514319eaa642b323e6092102eea236"
+    },
+    {
+      "path": "measurements/near-F2p667/28-spherical-D002/PROFILE.json.gz",
+      "bytes": 1451386,
+      "sha256": "57b5df6e7604321bcffcc6fd8ca1ad09bc23839ea3adb0aeb6e0f16f58abd2f3"
+    },
+    {
+      "path": "measurements/near-F2p667/28-spherical-D002/PROTOCOL.json",
+      "bytes": 474304,
+      "sha256": "83e5829f5c98facfb7ec777675751599885f794c0164e7cf14a91d7c224b62dc"
+    },
+    {
+      "path": "measurements/near-F2p667/58-reference/GEOMETRY.json",
+      "bytes": 5663,
+      "sha256": "25050c709b7eae6ac87e7888de9ff85e04916eacc1cbfb6461aaff1a6b077d10"
+    },
+    {
+      "path": "measurements/near-F2p667/58-reference/OPERATING_REPLAY.json",
+      "bytes": 534,
+      "sha256": "cfc8a450cd808c62326e818bd6712683192f72db94887c6f4d35e356897980f4"
+    },
+    {
+      "path": "measurements/near-F2p667/58-reference/PROFILE.json.gz",
+      "bytes": 1404047,
+      "sha256": "c1e92f2116ec4008f9838c93e6ae36d4e1a1afa81e8669b6f9ace0193ad37fcc"
+    },
+    {
+      "path": "measurements/near-F2p667/58-reference/PROTOCOL.json",
+      "bytes": 194375,
+      "sha256": "5bc79bff1b42410fa22f1815ec193a46f79829e2322ce72b24c650a0e2cabad0"
+    },
+    {
+      "path": "measurements/primary-F2p667/28-spherical-D002/COMPARISON.json",
+      "bytes": 193335,
+      "sha256": "443c5daa1f074f82b6f6d6c163cd7e4baad5e06b43e12ff7b6599f269f61f805"
+    },
+    {
+      "path": "measurements/primary-F2p667/28-spherical-D002/GEOMETRY.json",
+      "bytes": 10379,
+      "sha256": "5226f7fe5f18a7ac22680d1d1141633d3d338ef406d8e3c43c51a9b36171be75"
+    },
+    {
+      "path": "measurements/primary-F2p667/28-spherical-D002/OPERATING_REPLAY.json",
+      "bytes": 533,
+      "sha256": "2402e3f626c0e8dd94330a6d334303111b6db6d9d07786e7b24bc1edc156972d"
+    },
+    {
+      "path": "measurements/primary-F2p667/28-spherical-D002/PROFILE.json.gz",
+      "bytes": 1423881,
+      "sha256": "1cfbed8fd85615a7a893989a1a2bb163ebefcedc61935d01f3a63e6dd010f20b"
+    },
+    {
+      "path": "measurements/primary-F2p667/28-spherical-D002/PROTOCOL.json",
+      "bytes": 474102,
+      "sha256": "b4f5c6cd5fda9b6c0936070f9afe443c180f7831c3312e0d03a6df87c3d4098a"
+    },
+    {
+      "path": "measurements/primary-F2p667/58-reference/GEOMETRY.json",
+      "bytes": 5663,
+      "sha256": "25050c709b7eae6ac87e7888de9ff85e04916eacc1cbfb6461aaff1a6b077d10"
+    },
+    {
+      "path": "measurements/primary-F2p667/58-reference/OPERATING_REPLAY.json",
+      "bytes": 531,
+      "sha256": "8b31370dab67b3a7261017bd6ea60d48ed391114fb2f8435a01c08bce2f86dbb"
+    },
+    {
+      "path": "measurements/primary-F2p667/58-reference/PROFILE.json.gz",
+      "bytes": 1381575,
+      "sha256": "c5aafdaacd0cad0d46603adca4879e0bc89a76384a235cc6fb875127b51fa77e"
+    },
+    {
+      "path": "measurements/primary-F2p667/58-reference/PROTOCOL.json",
+      "bytes": 194295,
+      "sha256": "64e27fc8214206f2250c0fe623b56b259e52d995bc062d6bd4e7af6236642997"
+    },
+    {
+      "path": "measurements/wide-F2/28-spherical-D002/COMPARISON.json",
+      "bytes": 193537,
+      "sha256": "c593e665eec1e1de7520c8b791b97475df6f67ac3be0cc8075343a83f28f75d7"
+    },
+    {
+      "path": "measurements/wide-F2/28-spherical-D002/GEOMETRY.json",
+      "bytes": 10379,
+      "sha256": "5226f7fe5f18a7ac22680d1d1141633d3d338ef406d8e3c43c51a9b36171be75"
+    },
+    {
+      "path": "measurements/wide-F2/28-spherical-D002/OPERATING_REPLAY.json",
+      "bytes": 533,
+      "sha256": "8276599190128d6b356add13ad26f7ece82e13d82933ee7130fb535927239503"
+    },
+    {
+      "path": "measurements/wide-F2/28-spherical-D002/PROFILE.json.gz",
+      "bytes": 1432567,
+      "sha256": "5feface4d20e7335a88767ff535f8db56587574f717ac4ece788a1c96cb692be"
+    },
+    {
+      "path": "measurements/wide-F2/28-spherical-D002/PROTOCOL.json",
+      "bytes": 473821,
+      "sha256": "22f4db7faddc2c59d1a8ea5d74de896eced14c9ddacdf513fdf29818ad3084ca"
+    },
+    {
+      "path": "measurements/wide-F2/58-reference/GEOMETRY.json",
+      "bytes": 5663,
+      "sha256": "25050c709b7eae6ac87e7888de9ff85e04916eacc1cbfb6461aaff1a6b077d10"
+    },
+    {
+      "path": "measurements/wide-F2/58-reference/OPERATING_REPLAY.json",
+      "bytes": 361,
+      "sha256": "4ebe285e49c8814867426218b23592b26125eb24c0a5b8fbd56ad3685bdc5b66"
+    },
+    {
+      "path": "measurements/wide-F2/58-reference/PROFILE.json.gz",
+      "bytes": 1390613,
+      "sha256": "c8b1d17d5af9336c3db380f687c5a4bfab262cbadb505021d6b8c15393538599"
+    },
+    {
+      "path": "measurements/wide-F2/58-reference/PROTOCOL.json",
+      "bytes": 194172,
+      "sha256": "e7ceedd74f3ae23fac2ac8fdf2bbc126668045bec9e23ab6a6b9b3a5804b8acc"
+    },
+    {
+      "path": "output/pdf/Helios_58mm_vs_OMIT_28mm_EN.pdf",
+      "bytes": 16553769,
+      "sha256": "cb56a4fc56ebc51d1655c22bac05a2373b56090a489625acdc4595196462406a"
+    },
+    {
+      "path": "output/pdf/Helios_58mm_vs_OMIT_28mm_NL.pdf",
+      "bytes": 16554028,
+      "sha256": "1c89cfd03272b3ca9322db200cc0b59c5d582706901acd9e218eeffb79e50b8f"
+    },
+    {
+      "path": "prescriptions/DIAGRAM_GEOMETRY.json",
+      "bytes": 175277,
+      "sha256": "e4765454263257ae3ba8c05414b7455a066c1f204cb4de4dad25a64373c0c735"
+    },
+    {
+      "path": "prescriptions/Digital_58mm_R3_REFERENCE.native.json",
+      "bytes": 71606,
+      "sha256": "95ce31c50fad3e8d49c28028697b5fee7cd023e46b94b68673d5ce61aea2a87c"
+    },
+    {
+      "path": "prescriptions/Digital_58mm_R3_REFERENCE.prescription.json",
+      "bytes": 4743,
+      "sha256": "caa7349228bbaa952c108798370e0d3513a7d48cfbc4e3e5c6b9cfef66129d3b"
+    },
+    {
+      "path": "prescriptions/Digital_58mm_R3_REFERENCE.zmx",
+      "bytes": 2649,
+      "sha256": "c2fc8757074aabce4ba20d9cf1c8ff2509a6192b731ac56caa9787e6d9493ecb"
+    },
+    {
+      "path": "prescriptions/Digital_58mm_R3_REFERENCE_surfaces.csv",
+      "bytes": 707,
+      "sha256": "a9a64eb338e585bfb3b2ba5e7879a34b65cb8794871a15812ca7faff82c0182c"
+    },
+    {
+      "path": "prescriptions/MATERIAL_AND_GEOMETRY.json",
+      "bytes": 14343,
+      "sha256": "0a4c1fe742487c04eecffe6a645d982a4683b214cdc4f1498f60fd738a1e75a8"
+    },
+    {
+      "path": "prescriptions/OMIT_28mm_D002_CHART_MATCHED_FRAMING_F2.native.json",
+      "bytes": 93547,
+      "sha256": "753c46bbe616fc41a76829f0b0f3e252deac1dc71faa3ae7cff23384f9ef16bc"
+    },
+    {
+      "path": "prescriptions/OMIT_28mm_D002_CHART_MATCHED_FRAMING_F2.zmx",
+      "bytes": 4650,
+      "sha256": "989ef970212b0280b6f6ae487c3f6735241431df6478781248f8950b7b7e3bfc"
+    },
+    {
+      "path": "prescriptions/OMIT_28mm_D002_CHART_MATCHED_FRAMING_F2p667.native.json",
+      "bytes": 93580,
+      "sha256": "78874636ded9369ec256160b111a6e1a6bd76490c971eadab1e86b928f88a6b1"
+    },
+    {
+      "path": "prescriptions/OMIT_28mm_D002_CHART_MATCHED_FRAMING_F2p667.zmx",
+      "bytes": 4650,
+      "sha256": "bcfe9a6410e7ccb0da6f1cef77d00c100d36343b93fd237fc93f4b1d23278e8b"
+    },
+    {
+      "path": "prescriptions/OMIT_28mm_D002_FOCUS_560mm_F2.native.json",
+      "bytes": 113972,
+      "sha256": "ffed527ebc48c1dfeecfd5b4f05e4b0e85c69e5f49f8b16527662b8e280ec20f"
+    },
+    {
+      "path": "prescriptions/OMIT_28mm_D002_FOCUS_560mm_F2.prescription.json",
+      "bytes": 6541,
+      "sha256": "c1d922cf829f85e376197ad9d8f65f4b5ec8c79e6d374c809aa73a1f364c2014"
+    },
+    {
+      "path": "prescriptions/OMIT_28mm_D002_FOCUS_560mm_F2.zmx",
+      "bytes": 4636,
+      "sha256": "f9493522179640ce4649e8a185cce3eea86b8cca130931c0057b0aad943af79b"
+    },
+    {
+      "path": "prescriptions/OMIT_28mm_D002_FOCUS_560mm_F2_surfaces.csv",
+      "bytes": 1307,
+      "sha256": "b12921bc7f90e1af5420084b65553ade52095b0bb967153c5722fb1ade6b115e"
+    },
+    {
+      "path": "prescriptions/OMIT_28mm_D002_FOCUS_560mm_F2p667.native.json",
+      "bytes": 114084,
+      "sha256": "7235cf3e23650ed6c648145d8a909f9d851e21a8887e67f5ff527203246d78bb"
+    },
+    {
+      "path": "prescriptions/OMIT_28mm_D002_FOCUS_560mm_F2p667.prescription.json",
+      "bytes": 6556,
+      "sha256": "6cacceb8e1f627739bbce18dbe1eabe4693f0eb3567af33aa32ebeae24733d0a"
+    },
+    {
+      "path": "prescriptions/OMIT_28mm_D002_FOCUS_560mm_F2p667.zmx",
+      "bytes": 4635,
+      "sha256": "7aaf714e842c61028f44ff6a4b0b6e5bb74e62c565dc37c512ec93d30a0c0f66"
+    },
+    {
+      "path": "prescriptions/OMIT_28mm_D002_FOCUS_560mm_F2p667_surfaces.csv",
+      "bytes": 1322,
+      "sha256": "3c0f98c27ad32b29c54c2b5c9d4619cb16256131367d9d660c22e89db2aeb95d"
+    },
+    {
+      "path": "prescriptions/OMIT_28mm_SPHERICAL_D002.native.json",
+      "bytes": 97662,
+      "sha256": "0240f2f7484f45f1ed1d4116d9d32b66f08488b2872c3b898dd7b322f43ebb49"
+    },
+    {
+      "path": "prescriptions/OMIT_28mm_SPHERICAL_D002.prescription.json",
+      "bytes": 6910,
+      "sha256": "1e89b1dfd7c880b9908fefb82c0ff8f48edf0b3b9b3cdda807621f29e39f6948"
+    },
+    {
+      "path": "prescriptions/OMIT_28mm_SPHERICAL_D002.zmx",
+      "bytes": 4792,
+      "sha256": "7c6492ee2caa21d895f1fe56ab8af7179a21717b85d2c77f930ac9ea8f744d57"
+    },
+    {
+      "path": "prescriptions/OMIT_28mm_SPHERICAL_D002_surfaces.csv",
+      "bytes": 1432,
+      "sha256": "85523a74f8322c03b7046405f51453b77ef3b855d963f7d62e62982209febf64"
+    },
+    {
+      "path": "prescriptions/ZMX_AUDIT.json",
+      "bytes": 2192,
+      "sha256": "a1334947fb56fd8944a7a3800469851361ea68896fcadb817ae45a6b095138e8"
+    },
+    {
+      "path": "review-data.js",
+      "bytes": 2122163,
+      "sha256": "f68848dfd09e0283641563f4482f368987ad018a43676c1bea9d5fd1c5957d63"
+    },
+    {
+      "path": "review.css",
+      "bytes": 4789,
+      "sha256": "34b0d5947cc18e039105ea8b578374f57d571554687523925110cb8413772947"
+    },
+    {
+      "path": "review.js",
+      "bytes": 16844,
+      "sha256": "d80dae48756da1c1e2e1d27682f9bd07629dcdd01caa7cb5423c1ebbc7e22b24"
+    }
+  ],
+  "newOpticalAcquisition": false,
+  "originalResearchPreserved": true
+}

@@ -1,0 +1,390 @@
+{
+  "scope": "Nominal manufacturer dispersion; not measured melt data. Exact native coefficients preserved; official printed PDF values compared at printed precision.",
+  "checks": [
+    {
+      "grade": "N-SK16",
+      "coefficients": [
+        {
+          "coefficient": "B1",
+          "nativeCatalogue": 1.34317774,
+          "officialPrinted": 1.34317774,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C1",
+          "nativeCatalogue": 0.00704687339,
+          "officialPrinted": 0.007046873,
+          "absoluteDifference": 3.8999999930899865e-10,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "B2",
+          "nativeCatalogue": 0.241144399,
+          "officialPrinted": 0.241144399,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C2",
+          "nativeCatalogue": 0.0229005,
+          "officialPrinted": 0.0229005,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1000000000000005e-11,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "B3",
+          "nativeCatalogue": 0.994317969,
+          "officialPrinted": 0.994317969,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C3",
+          "nativeCatalogue": 92.7508526,
+          "officialPrinted": 92.7508526,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-09,
+          "withinPrintedRounding": true
+        }
+      ],
+      "status": "all six Sellmeier coefficients match within manufacturer printed rounding",
+      "manufacturerPdfSha256": "28baade1259fb5808968ccfddedf259accbc020eccb2ca430adffd1a4ac4d59e"
+    },
+    {
+      "grade": "N-LAF2",
+      "coefficients": [
+        {
+          "coefficient": "B1",
+          "nativeCatalogue": 1.80984227,
+          "officialPrinted": 1.80984227,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C1",
+          "nativeCatalogue": 0.0101711622,
+          "officialPrinted": 0.010171162,
+          "absoluteDifference": 2.0000000093556292e-10,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "B2",
+          "nativeCatalogue": 0.15729555,
+          "officialPrinted": 0.15729555,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C2",
+          "nativeCatalogue": 0.0442431765,
+          "officialPrinted": 0.0442431765,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1000000000000005e-11,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "B3",
+          "nativeCatalogue": 1.0930037,
+          "officialPrinted": 1.0930037,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C3",
+          "nativeCatalogue": 100.687748,
+          "officialPrinted": 100.687748,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-09,
+          "withinPrintedRounding": true
+        }
+      ],
+      "status": "all six Sellmeier coefficients match within manufacturer printed rounding",
+      "manufacturerPdfSha256": "b013e35f9e2c25e64f756829e006e9c1982b60af96b0b30f99c66b6a9efdbb3c"
+    },
+    {
+      "grade": "N-LAF34",
+      "coefficients": [
+        {
+          "coefficient": "B1",
+          "nativeCatalogue": 1.75836958,
+          "officialPrinted": 1.75836958,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C1",
+          "nativeCatalogue": 0.00872810026,
+          "officialPrinted": 0.0087281,
+          "absoluteDifference": 2.5999999896109127e-10,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "B2",
+          "nativeCatalogue": 0.313537785,
+          "officialPrinted": 0.313537785,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C2",
+          "nativeCatalogue": 0.0293020832,
+          "officialPrinted": 0.0293020832,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1000000000000005e-11,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "B3",
+          "nativeCatalogue": 1.18925231,
+          "officialPrinted": 1.18925231,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C3",
+          "nativeCatalogue": 85.1780644,
+          "officialPrinted": 85.1780644,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-09,
+          "withinPrintedRounding": true
+        }
+      ],
+      "status": "all six Sellmeier coefficients match within manufacturer printed rounding",
+      "manufacturerPdfSha256": "bf92618db255446f14a8347492432bbd2cf6ae86046d4f4ac2cad2975d7f7d0d"
+    },
+    {
+      "grade": "N-BK7",
+      "coefficients": [
+        {
+          "coefficient": "B1",
+          "nativeCatalogue": 1.03961212,
+          "officialPrinted": 1.03961212,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C1",
+          "nativeCatalogue": 0.00600069867,
+          "officialPrinted": 0.006000699,
+          "absoluteDifference": 3.299999995487468e-10,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "B2",
+          "nativeCatalogue": 0.231792344,
+          "officialPrinted": 0.231792344,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C2",
+          "nativeCatalogue": 0.0200179144,
+          "officialPrinted": 0.0200179144,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1000000000000005e-11,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "B3",
+          "nativeCatalogue": 1.01046945,
+          "officialPrinted": 1.01046945,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C3",
+          "nativeCatalogue": 103.560653,
+          "officialPrinted": 103.560653,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-09,
+          "withinPrintedRounding": true
+        }
+      ],
+      "status": "all six Sellmeier coefficients match within manufacturer printed rounding",
+      "manufacturerPdfSha256": "e149ff7491c16b746ddd547a86173908cb82f419ca829f9929570012186ca843"
+    },
+    {
+      "grade": "N-SF11",
+      "coefficients": [
+        {
+          "coefficient": "B1",
+          "nativeCatalogue": 1.73759695,
+          "officialPrinted": 1.73759695,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C1",
+          "nativeCatalogue": 0.013188707,
+          "officialPrinted": 0.013188707,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "B2",
+          "nativeCatalogue": 0.313747346,
+          "officialPrinted": 0.313747346,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C2",
+          "nativeCatalogue": 0.0623068142,
+          "officialPrinted": 0.0623068142,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1000000000000005e-11,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "B3",
+          "nativeCatalogue": 1.89878101,
+          "officialPrinted": 1.89878101,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C3",
+          "nativeCatalogue": 155.23629,
+          "officialPrinted": 155.23629,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-09,
+          "withinPrintedRounding": true
+        }
+      ],
+      "status": "all six Sellmeier coefficients match within manufacturer printed rounding",
+      "manufacturerPdfSha256": "04bd842de16c85f1423be995eb1dc00b21bb799885fe4501865044c19ce46a6f"
+    },
+    {
+      "grade": "N-LAK10",
+      "coefficients": [
+        {
+          "coefficient": "B1",
+          "nativeCatalogue": 1.72878017,
+          "officialPrinted": 1.72878017,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C1",
+          "nativeCatalogue": 0.00886014635,
+          "officialPrinted": 0.008860146,
+          "absoluteDifference": 3.5000000120355423e-10,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "B2",
+          "nativeCatalogue": 0.169257825,
+          "officialPrinted": 0.169257825,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C2",
+          "nativeCatalogue": 0.0363416509,
+          "officialPrinted": 0.0363416509,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1000000000000005e-11,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "B3",
+          "nativeCatalogue": 1.19386956,
+          "officialPrinted": 1.19386956,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C3",
+          "nativeCatalogue": 82.9009069,
+          "officialPrinted": 82.9009069,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-09,
+          "withinPrintedRounding": true
+        }
+      ],
+      "status": "all six Sellmeier coefficients match within manufacturer printed rounding",
+      "manufacturerPdfSha256": "d67a0dbe983c1d66a3a71f6d787bedb1529df94a6fb01ccee5e4300ab6465bbd"
+    },
+    {
+      "grade": "N-LAK8",
+      "coefficients": [
+        {
+          "coefficient": "B1",
+          "nativeCatalogue": 1.33183167,
+          "officialPrinted": 1.33183167,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C1",
+          "nativeCatalogue": 0.00620023871,
+          "officialPrinted": 0.006200239,
+          "absoluteDifference": 2.8999999970857893e-10,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "B2",
+          "nativeCatalogue": 0.546623206,
+          "officialPrinted": 0.546623206,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C2",
+          "nativeCatalogue": 0.0216465439,
+          "officialPrinted": 0.0216465439,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1000000000000005e-11,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "B3",
+          "nativeCatalogue": 1.19084015,
+          "officialPrinted": 1.19084015,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-10,
+          "withinPrintedRounding": true
+        },
+        {
+          "coefficient": "C3",
+          "nativeCatalogue": 82.5827736,
+          "officialPrinted": 82.5827736,
+          "absoluteDifference": 0.0,
+          "printedRoundingTolerance": 5.1e-09,
+          "withinPrintedRounding": true
+        }
+      ],
+      "status": "all six Sellmeier coefficients match within manufacturer printed rounding",
+      "manufacturerPdfSha256": "29885e885e57b1974b469d069a00a0ff3145fa111fc870191495992119e8d04d"
+    }
+  ]
+}

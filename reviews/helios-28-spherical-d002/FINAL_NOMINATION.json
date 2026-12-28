@@ -1,0 +1,11 @@
+{
+  "candidate": "28-spherical-D002",
+  "elements": 9,
+  "groups": 8,
+  "aspheres": 0,
+  "role": "Numerical research candidate, not a manufacturing release",
+  "sourceNominationSha256": "ec0f192d7bc9f83bbdb8ea8aae5f8dc59aef28f39211cf9ed7fa21e7d352b3ad",
+  "productionWeights": null,
+  "humanValidation": false,
+  "physicalValidation": false
+}

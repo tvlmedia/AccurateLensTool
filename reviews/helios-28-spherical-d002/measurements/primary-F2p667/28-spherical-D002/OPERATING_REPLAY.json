@@ -1,0 +1,13 @@
+{
+  "selectedHash": "7c02a1176f08467e30f23275fe6df7d6ee614b369f9ca32fcc8f23473cca9357",
+  "measurementOperatingHash": "50ffc2675b5552015c341f817bbd916b372afd4a2315b26821e5bd563a461813",
+  "deltas": [
+    {
+      "path": "/surfaces/18/t",
+      "selected": 40.96789024253194,
+      "replayed": 40.96789024253195,
+      "difference": 1.4210854715202004e-14
+    }
+  ],
+  "scope": "Exact user-plane replay hash retained. Only last-gap floating-point subtraction/readdition within1e-10mm accepted; not an alias or prescription change."
+}

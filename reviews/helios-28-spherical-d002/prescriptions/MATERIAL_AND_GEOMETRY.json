@@ -1,0 +1,433 @@
+{
+  "nativeHash": "776af276aa47bdccf90043ad872617ce579e37b9a83158a1aa15cd9488a5cdd7",
+  "firstOrder": {
+    "rearOpticalExtentMm": 134.92541468219974,
+    "paraxialOnAxisApertureLimitations": [],
+    "eflMm": 28,
+    "referenceWavelengthNm": 589.3,
+    "nominalFNumber": 2,
+    "calculatedParaxialFNumber": 1.9649669283354676,
+    "nominalEntrancePupilDiameterMm": 14,
+    "physicalStopEquivalentEntrancePupilDiameterMm": 14.249603693696223,
+    "stopRadiusMm": 10.811601483022766,
+    "bflMm": 39.66128878018093,
+    "trackMm": 174.58670346238068,
+    "rearSurfaceMm": 134.92541468219974,
+    "imagePlaneMm": 174.58670346238068,
+    "maxOpticalDiameterMm": 93.07286146131364,
+    "definition": "Infinity paraxial, physical-stop equivalent is separate from requested pupil; no real-ray F-number/T-stop certification"
+  },
+  "geometry": {
+    "status": "valid_mechanically_unverified",
+    "issues": [],
+    "surfaces": [
+      {
+        "surface": 1,
+        "type": "spherical/plane",
+        "clearRadiusMm": 46.53643073065682,
+        "edgeRadiusMm": 46.53643073065682,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 2,
+        "type": "spherical/plane",
+        "clearRadiusMm": 46.53643073065682,
+        "edgeRadiusMm": 46.53643073065682,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 3,
+        "type": "spherical/plane",
+        "clearRadiusMm": 32.73597033667106,
+        "edgeRadiusMm": 32.73597033667106,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 4,
+        "type": "spherical/plane",
+        "clearRadiusMm": 32.73597033667106,
+        "edgeRadiusMm": 32.73597033667106,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 5,
+        "type": "spherical/plane",
+        "clearRadiusMm": 17.513088353669154,
+        "edgeRadiusMm": 17.513088353669154,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 6,
+        "type": "spherical/plane",
+        "clearRadiusMm": 17.513088353669154,
+        "edgeRadiusMm": 17.513088353669154,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 7,
+        "type": "spherical/plane",
+        "clearRadiusMm": 16.905426994832993,
+        "edgeRadiusMm": 16.905426994832993,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 8,
+        "type": "spherical/plane",
+        "clearRadiusMm": 16.905426994832993,
+        "edgeRadiusMm": 16.905426994832993,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 9,
+        "type": "spherical/plane",
+        "clearRadiusMm": 16.905426994832993,
+        "edgeRadiusMm": 16.905426994832993,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 10,
+        "type": "spherical/plane",
+        "clearRadiusMm": 16.08926081788751,
+        "edgeRadiusMm": 16.08926081788751,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 11,
+        "type": "spherical/plane",
+        "clearRadiusMm": 16.08926081788751,
+        "edgeRadiusMm": 16.08926081788751,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 12,
+        "type": "spherical/plane",
+        "clearRadiusMm": 10.811601483022766,
+        "edgeRadiusMm": 10.811601483022766,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 13,
+        "type": "spherical/plane",
+        "clearRadiusMm": 11.729861868587005,
+        "edgeRadiusMm": 11.729861868587005,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 14,
+        "type": "spherical/plane",
+        "clearRadiusMm": 11.729861868587005,
+        "edgeRadiusMm": 11.729861868587005,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 15,
+        "type": "spherical/plane",
+        "clearRadiusMm": 11.56873438988536,
+        "edgeRadiusMm": 11.56873438988536,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 16,
+        "type": "spherical/plane",
+        "clearRadiusMm": 11.56873438988536,
+        "edgeRadiusMm": 11.56873438988536,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 17,
+        "type": "spherical/plane",
+        "clearRadiusMm": 16.22407286273755,
+        "edgeRadiusMm": 16.22407286273755,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      },
+      {
+        "surface": 18,
+        "type": "spherical/plane",
+        "clearRadiusMm": 16.22407286273755,
+        "edgeRadiusMm": 16.22407286273755,
+        "sagValid": true,
+        "mechanicalEdgeExplicit": false
+      }
+    ],
+    "gaps": [
+      {
+        "afterSurface": 1,
+        "material": "glass",
+        "centerMm": 6.828920003099155,
+        "minimumMm": 6.828920003099155,
+        "radialPositionMm": 0,
+        "commonDomainRadiusMm": 46.53643073065682,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": false
+      },
+      {
+        "afterSurface": 2,
+        "material": "air",
+        "centerMm": 25.442557689159383,
+        "minimumMm": 15.98831170664413,
+        "radialPositionMm": 32.73597033667106,
+        "commonDomainRadiusMm": 32.73597033667106,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": false
+      },
+      {
+        "afterSurface": 3,
+        "material": "glass",
+        "centerMm": 34.158423696280316,
+        "minimumMm": 29.33510927655189,
+        "radialPositionMm": 32.73597033667106,
+        "commonDomainRadiusMm": 32.73597033667106,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": false
+      },
+      {
+        "afterSurface": 4,
+        "material": "air",
+        "centerMm": 0.12474341075040624,
+        "minimumMm": 0.12474341075040624,
+        "radialPositionMm": 0,
+        "commonDomainRadiusMm": 17.513088353669154,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": false
+      },
+      {
+        "afterSurface": 5,
+        "material": "glass",
+        "centerMm": 1.7166821602410067,
+        "minimumMm": 1.7166821602410067,
+        "radialPositionMm": 0,
+        "commonDomainRadiusMm": 17.513088353669154,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": false
+      },
+      {
+        "afterSurface": 6,
+        "material": "air",
+        "centerMm": 17.652237771314663,
+        "minimumMm": 13.083536277447052,
+        "radialPositionMm": 16.905426994832993,
+        "commonDomainRadiusMm": 16.905426994832993,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": false
+      },
+      {
+        "afterSurface": 7,
+        "material": "glass",
+        "centerMm": 12.19192987205226,
+        "minimumMm": 5.432703382985546,
+        "radialPositionMm": 16.905426994832993,
+        "commonDomainRadiusMm": 16.905426994832993,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": true
+      },
+      {
+        "afterSurface": 8,
+        "material": "glass",
+        "centerMm": 4.609781784767448,
+        "minimumMm": 4.609781784767448,
+        "radialPositionMm": 0,
+        "commonDomainRadiusMm": 16.905426994832993,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": false
+      },
+      {
+        "afterSurface": 9,
+        "material": "air",
+        "centerMm": 0.5223799447234914,
+        "minimumMm": 0.11164037623367262,
+        "radialPositionMm": 16.08926081788751,
+        "commonDomainRadiusMm": 16.08926081788751,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": false
+      },
+      {
+        "afterSurface": 10,
+        "material": "glass",
+        "centerMm": 5.025236088708765,
+        "minimumMm": 1.2219952450417662,
+        "radialPositionMm": 16.08926081788751,
+        "commonDomainRadiusMm": 16.08926081788751,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": false
+      },
+      {
+        "afterSurface": 11,
+        "material": "air",
+        "centerMm": 0.08600000000000003,
+        "minimumMm": 0.08600000000000003,
+        "radialPositionMm": 0,
+        "commonDomainRadiusMm": 10.811601483022766,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": false
+      },
+      {
+        "afterSurface": 12,
+        "material": "air",
+        "centerMm": 6.796438247941796,
+        "minimumMm": 4.567308189617478,
+        "radialPositionMm": 10.811601483022766,
+        "commonDomainRadiusMm": 10.811601483022766,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": false
+      },
+      {
+        "afterSurface": 13,
+        "material": "glass",
+        "centerMm": 10.896083212196228,
+        "minimumMm": 10.896083212196228,
+        "radialPositionMm": 0,
+        "commonDomainRadiusMm": 11.729861868587005,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": false
+      },
+      {
+        "afterSurface": 14,
+        "material": "air",
+        "centerMm": 1.597231257580335,
+        "minimumMm": 0.31575272708070723,
+        "radialPositionMm": 11.56873438988536,
+        "commonDomainRadiusMm": 11.56873438988536,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": false
+      },
+      {
+        "afterSurface": 15,
+        "material": "glass",
+        "centerMm": 2.331290789790086,
+        "minimumMm": 0.39882105029015436,
+        "radialPositionMm": 11.56873438988536,
+        "commonDomainRadiusMm": 11.56873438988536,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": false
+      },
+      {
+        "afterSurface": 16,
+        "material": "air",
+        "centerMm": 0.08716758747059561,
+        "minimumMm": 0.08716758747059561,
+        "radialPositionMm": 0,
+        "commonDomainRadiusMm": 11.56873438988536,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": false
+      },
+      {
+        "afterSurface": 17,
+        "material": "glass",
+        "centerMm": 4.8583111661238405,
+        "minimumMm": 0.5698819072545873,
+        "radialPositionMm": 16.22407286273755,
+        "commonDomainRadiusMm": 16.22407286273755,
+        "method": "analytic spherical gap extrema at axis/edge (monotone sag-derivative difference)",
+        "cementedBoundary": false
+      }
+    ],
+    "trackMm": 174.58670346238068,
+    "limitations": [
+      "Only declared coaxial optical/edge domains checked; unseen mount/housing and radial domains outside their common extent remain unverified.",
+      "Complex polynomial gaps use radial numerical screening, not a proof between samples. No geometry repair."
+    ]
+  },
+  "glassElements": 9,
+  "materials": [
+    {
+      "surface": 1,
+      "catalogName": "NSK16_SCHOTT",
+      "kind": "cat",
+      "index434": 1.6333646526078625,
+      "index589p3": 1.6203178808602003,
+      "index656p3": 1.6172705801002663,
+      "supplierBlankStockConfirmed": false
+    },
+    {
+      "surface": 3,
+      "catalogName": "NLAF2_SCHOTT",
+      "kind": "cat",
+      "index434": 1.7654147407009109,
+      "index589p3": 1.743825517193669,
+      "index656p3": 1.7390282625826876,
+      "supplierBlankStockConfirmed": false
+    },
+    {
+      "surface": 5,
+      "catalogName": "NSK16_SCHOTT",
+      "kind": "cat",
+      "index434": 1.6333646526078625,
+      "index589p3": 1.6203178808602003,
+      "index656p3": 1.6172705801002663,
+      "supplierBlankStockConfirmed": false
+    },
+    {
+      "surface": 7,
+      "catalogName": "NLAF34_SCHOTT",
+      "kind": "cat",
+      "index434": 1.7923372855685942,
+      "index589p3": 1.7723614239401062,
+      "index656p3": 1.7678001191142227,
+      "supplierBlankStockConfirmed": false
+    },
+    {
+      "surface": 8,
+      "catalogName": "NBK7_SCHOTT",
+      "kind": "cat",
+      "index434": 1.5268716322645786,
+      "index589p3": 1.5167276734322366,
+      "index656p3": 1.5143214899520485,
+      "supplierBlankStockConfirmed": false
+    },
+    {
+      "surface": 10,
+      "catalogName": "NBK7_SCHOTT",
+      "kind": "cat",
+      "index434": 1.5268716322645786,
+      "index589p3": 1.5167276734322366,
+      "index656p3": 1.5143214899520485,
+      "supplierBlankStockConfirmed": false
+    },
+    {
+      "surface": 13,
+      "catalogName": "NSF11_SCHOTT",
+      "kind": "cat",
+      "index434": 1.8261850756964972,
+      "index589p3": 1.7844555317151858,
+      "index656p3": 1.7759521866247308,
+      "supplierBlankStockConfirmed": false
+    },
+    {
+      "surface": 15,
+      "catalogName": "NLAK10_SCHOTT",
+      "kind": "cat",
+      "index434": 1.7381363834545993,
+      "index589p3": 1.7199012662707798,
+      "index656p3": 1.7157235189024387,
+      "supplierBlankStockConfirmed": false
+    },
+    {
+      "surface": 17,
+      "catalogName": "NLAK8_SCHOTT",
+      "kind": "cat",
+      "index434": 1.7297521260417776,
+      "index589p3": 1.7128847947547683,
+      "index656p3": 1.7089725012499566,
+      "supplierBlankStockConfirmed": false
+    }
+  ],
+  "asphericSurfaces": [],
+  "scope": "Optical clear domains only. Blank OD/edge, bevel, assembly, iris, coating, PL envelope and tolerances are not released."
+}

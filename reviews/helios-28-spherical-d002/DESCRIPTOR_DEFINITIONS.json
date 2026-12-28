@@ -1,0 +1,1833 @@
+{
+  "version": "lens-dna-catalog/1.0.0",
+  "definitions": {
+    "foreground/center/radialCompression": {
+      "name": "Radiale compressie",
+      "explanation": "Hoeveel de bokeh in de richting van de beeldrand wordt samengedrukt.",
+      "definition": "Radiale momentbreedte gedeeld door de eigen centrale momentdiameter, voor dezelfde lens en branch.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/tangentialCompression": {
+      "name": "Tangentiële compressie",
+      "explanation": "De bokehbreedte langs de richting rondom het beeldcentrum.",
+      "definition": "Tangentiële momentbreedte gedeeld door de eigen centrale momentdiameter, voor dezelfde lens en branch.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/anisotropy": {
+      "name": "Radiale/tangentiële anisotropie",
+      "explanation": "Verschil tussen beide veldgebonden richtingen; dit beschrijft niet het complete karakter.",
+      "definition": "(tangentiële variantie − radiale variantie) / som van beide varianties.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/radialWidth": {
+      "name": "Radiale momentbreedte",
+      "explanation": "Fysieke breedte richting beeldrand.",
+      "definition": "4 × wortel van de radiale gewogen centrale variantie, in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/tangentialWidth": {
+      "name": "Tangentiële momentbreedte",
+      "explanation": "Fysieke breedte langs de beeldrand.",
+      "definition": "4 × wortel van de tangentiële gewogen centrale variantie, in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/centroidRadial": {
+      "name": "foreground/center/centroidRadial",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/tangentialAlignment": {
+      "name": "Tangentiële uitlijning",
+      "explanation": "Veldgebonden oriëntatie die bijdraagt aan swirl; geen volledige scènebeoordeling.",
+      "definition": "sin² van de hoek tussen identificeerbare hoofdas en de radiale veldrichting.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/asymmetry/radial": {
+      "name": "foreground/center/asymmetry/radial",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/asymmetry/tangential": {
+      "name": "foreground/center/asymmetry/tangential",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/energyQuantile/0.05": {
+      "name": "foreground/center/energyQuantile/0.05",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/energyQuantile/0.25": {
+      "name": "foreground/center/energyQuantile/0.25",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/energyQuantile/0.5": {
+      "name": "foreground/center/energyQuantile/0.5",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/energyQuantile/0.75": {
+      "name": "foreground/center/energyQuantile/0.75",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/energyQuantile/0.95": {
+      "name": "foreground/center/energyQuantile/0.95",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/circular/centerDensityPerMm2": {
+      "name": "Lichtdichtheid in het centrum",
+      "explanation": "Hoeveel licht midden in de bokeh terechtkomt.",
+      "definition": "Unit-energy bijdrage in rho 0–0,25 gedeeld door de fysieke regio-oppervlakte (mm²).",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/circular/edgeDensityPerMm2": {
+      "name": "Lichtdichtheid aan de rand",
+      "explanation": "De helderheid van de buitenste bokehring.",
+      "definition": "Unit-energy bijdrage in rho 0,75–1 gedeeld door de fysieke ringoppervlakte (mm²).",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/circular/edgeToCenterRatio": {
+      "name": "Rand/centrum-verhouding",
+      "explanation": "Of de bokeh een relatief heldere rand heeft.",
+      "definition": "Randdichtheid / centrumdichtheid, uitsluitend wanneer de native noemer positief is.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/circular/centerDepressionRelativeToInterior": {
+      "name": "Centrale lichtdepressie",
+      "explanation": "Een relatief donker of helder bokehcentrum.",
+      "definition": "1 − centrumdichtheid / gemiddelde dichtheid binnen rho 1.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/elliptical/centerDensityPerMm2": {
+      "name": "Lichtdichtheid in het centrum",
+      "explanation": "Hoeveel licht midden in de bokeh terechtkomt.",
+      "definition": "Unit-energy bijdrage in rho 0–0,25 gedeeld door de fysieke regio-oppervlakte (mm²).",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/elliptical/edgeDensityPerMm2": {
+      "name": "Lichtdichtheid aan de rand",
+      "explanation": "De helderheid van de buitenste bokehring.",
+      "definition": "Unit-energy bijdrage in rho 0,75–1 gedeeld door de fysieke ringoppervlakte (mm²).",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/elliptical/edgeToCenterRatio": {
+      "name": "Rand/centrum-verhouding",
+      "explanation": "Of de bokeh een relatief heldere rand heeft.",
+      "definition": "Randdichtheid / centrumdichtheid, uitsluitend wanneer de native noemer positief is.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/elliptical/centerDepressionRelativeToInterior": {
+      "name": "Centrale lichtdepressie",
+      "explanation": "Een relatief donker of helder bokehcentrum.",
+      "definition": "1 − centrumdichtheid / gemiddelde dichtheid binnen rho 1.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/circular/radialProfileTV": {
+      "name": "Afstand intensiteitsprofiel",
+      "explanation": "Verschil in lichtverdeling van centrum naar rand. De Helios-zelfafstand is 0.",
+      "definition": "Totale variatie: helft van de som absolute energiefractieverschillen op conservatief gematchte rho²-ringen; native overflow blijft blokkerend.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/elliptical/radialProfileTV": {
+      "name": "Afstand intensiteitsprofiel",
+      "explanation": "Verschil in lichtverdeling van centrum naar rand. De Helios-zelfafstand is 0.",
+      "definition": "Totale variatie: helft van de som absolute energiefractieverschillen op conservatief gematchte rho²-ringen; native overflow blijft blokkerend.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/fullIntensityTV": {
+      "name": "Afstand volledige bokehkaart",
+      "explanation": "Verschil in de volledige lichtverdeling. Kwalificatie op 16×16 bewijst geen 64×64-detailkwaliteit.",
+      "definition": "Totale variatie tussen unit-energy-kaarten op het gedeclareerde vergelijkingsraster. Centroid/isotrope schaal/veldazimut volgens protocol; geen eigen-hoofdasrotatie.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/radialCompression": {
+      "name": "Radiale compressie",
+      "explanation": "Hoeveel de bokeh in de richting van de beeldrand wordt samengedrukt.",
+      "definition": "Radiale momentbreedte gedeeld door de eigen centrale momentdiameter, voor dezelfde lens en branch.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/tangentialCompression": {
+      "name": "Tangentiële compressie",
+      "explanation": "De bokehbreedte langs de richting rondom het beeldcentrum.",
+      "definition": "Tangentiële momentbreedte gedeeld door de eigen centrale momentdiameter, voor dezelfde lens en branch.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/anisotropy": {
+      "name": "Radiale/tangentiële anisotropie",
+      "explanation": "Verschil tussen beide veldgebonden richtingen; dit beschrijft niet het complete karakter.",
+      "definition": "(tangentiële variantie − radiale variantie) / som van beide varianties.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/radialWidth": {
+      "name": "Radiale momentbreedte",
+      "explanation": "Fysieke breedte richting beeldrand.",
+      "definition": "4 × wortel van de radiale gewogen centrale variantie, in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/tangentialWidth": {
+      "name": "Tangentiële momentbreedte",
+      "explanation": "Fysieke breedte langs de beeldrand.",
+      "definition": "4 × wortel van de tangentiële gewogen centrale variantie, in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/centroidRadial": {
+      "name": "foreground/midfield/centroidRadial",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/tangentialAlignment": {
+      "name": "Tangentiële uitlijning",
+      "explanation": "Veldgebonden oriëntatie die bijdraagt aan swirl; geen volledige scènebeoordeling.",
+      "definition": "sin² van de hoek tussen identificeerbare hoofdas en de radiale veldrichting.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/asymmetry/radial": {
+      "name": "foreground/midfield/asymmetry/radial",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/asymmetry/tangential": {
+      "name": "foreground/midfield/asymmetry/tangential",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/energyQuantile/0.05": {
+      "name": "foreground/midfield/energyQuantile/0.05",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/energyQuantile/0.25": {
+      "name": "foreground/midfield/energyQuantile/0.25",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/energyQuantile/0.5": {
+      "name": "foreground/midfield/energyQuantile/0.5",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/energyQuantile/0.75": {
+      "name": "foreground/midfield/energyQuantile/0.75",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/energyQuantile/0.95": {
+      "name": "foreground/midfield/energyQuantile/0.95",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/circular/centerDensityPerMm2": {
+      "name": "Lichtdichtheid in het centrum",
+      "explanation": "Hoeveel licht midden in de bokeh terechtkomt.",
+      "definition": "Unit-energy bijdrage in rho 0–0,25 gedeeld door de fysieke regio-oppervlakte (mm²).",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/circular/edgeDensityPerMm2": {
+      "name": "Lichtdichtheid aan de rand",
+      "explanation": "De helderheid van de buitenste bokehring.",
+      "definition": "Unit-energy bijdrage in rho 0,75–1 gedeeld door de fysieke ringoppervlakte (mm²).",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/circular/edgeToCenterRatio": {
+      "name": "Rand/centrum-verhouding",
+      "explanation": "Of de bokeh een relatief heldere rand heeft.",
+      "definition": "Randdichtheid / centrumdichtheid, uitsluitend wanneer de native noemer positief is.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/circular/centerDepressionRelativeToInterior": {
+      "name": "Centrale lichtdepressie",
+      "explanation": "Een relatief donker of helder bokehcentrum.",
+      "definition": "1 − centrumdichtheid / gemiddelde dichtheid binnen rho 1.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/elliptical/centerDensityPerMm2": {
+      "name": "Lichtdichtheid in het centrum",
+      "explanation": "Hoeveel licht midden in de bokeh terechtkomt.",
+      "definition": "Unit-energy bijdrage in rho 0–0,25 gedeeld door de fysieke regio-oppervlakte (mm²).",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/elliptical/edgeDensityPerMm2": {
+      "name": "Lichtdichtheid aan de rand",
+      "explanation": "De helderheid van de buitenste bokehring.",
+      "definition": "Unit-energy bijdrage in rho 0,75–1 gedeeld door de fysieke ringoppervlakte (mm²).",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/elliptical/edgeToCenterRatio": {
+      "name": "Rand/centrum-verhouding",
+      "explanation": "Of de bokeh een relatief heldere rand heeft.",
+      "definition": "Randdichtheid / centrumdichtheid, uitsluitend wanneer de native noemer positief is.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/elliptical/centerDepressionRelativeToInterior": {
+      "name": "Centrale lichtdepressie",
+      "explanation": "Een relatief donker of helder bokehcentrum.",
+      "definition": "1 − centrumdichtheid / gemiddelde dichtheid binnen rho 1.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/circular/radialProfileTV": {
+      "name": "Afstand intensiteitsprofiel",
+      "explanation": "Verschil in lichtverdeling van centrum naar rand. De Helios-zelfafstand is 0.",
+      "definition": "Totale variatie: helft van de som absolute energiefractieverschillen op conservatief gematchte rho²-ringen; native overflow blijft blokkerend.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/elliptical/radialProfileTV": {
+      "name": "Afstand intensiteitsprofiel",
+      "explanation": "Verschil in lichtverdeling van centrum naar rand. De Helios-zelfafstand is 0.",
+      "definition": "Totale variatie: helft van de som absolute energiefractieverschillen op conservatief gematchte rho²-ringen; native overflow blijft blokkerend.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/fullIntensityTV": {
+      "name": "Afstand volledige bokehkaart",
+      "explanation": "Verschil in de volledige lichtverdeling. Kwalificatie op 16×16 bewijst geen 64×64-detailkwaliteit.",
+      "definition": "Totale variatie tussen unit-energy-kaarten op het gedeclareerde vergelijkingsraster. Centroid/isotrope schaal/veldazimut volgens protocol; geen eigen-hoofdasrotatie.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/radialCompression": {
+      "name": "Radiale compressie",
+      "explanation": "Hoeveel de bokeh in de richting van de beeldrand wordt samengedrukt.",
+      "definition": "Radiale momentbreedte gedeeld door de eigen centrale momentdiameter, voor dezelfde lens en branch.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/tangentialCompression": {
+      "name": "Tangentiële compressie",
+      "explanation": "De bokehbreedte langs de richting rondom het beeldcentrum.",
+      "definition": "Tangentiële momentbreedte gedeeld door de eigen centrale momentdiameter, voor dezelfde lens en branch.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/anisotropy": {
+      "name": "Radiale/tangentiële anisotropie",
+      "explanation": "Verschil tussen beide veldgebonden richtingen; dit beschrijft niet het complete karakter.",
+      "definition": "(tangentiële variantie − radiale variantie) / som van beide varianties.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/radialWidth": {
+      "name": "Radiale momentbreedte",
+      "explanation": "Fysieke breedte richting beeldrand.",
+      "definition": "4 × wortel van de radiale gewogen centrale variantie, in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/tangentialWidth": {
+      "name": "Tangentiële momentbreedte",
+      "explanation": "Fysieke breedte langs de beeldrand.",
+      "definition": "4 × wortel van de tangentiële gewogen centrale variantie, in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/centroidRadial": {
+      "name": "foreground/corner/centroidRadial",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/tangentialAlignment": {
+      "name": "Tangentiële uitlijning",
+      "explanation": "Veldgebonden oriëntatie die bijdraagt aan swirl; geen volledige scènebeoordeling.",
+      "definition": "sin² van de hoek tussen identificeerbare hoofdas en de radiale veldrichting.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/asymmetry/radial": {
+      "name": "foreground/corner/asymmetry/radial",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/asymmetry/tangential": {
+      "name": "foreground/corner/asymmetry/tangential",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/energyQuantile/0.05": {
+      "name": "foreground/corner/energyQuantile/0.05",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/energyQuantile/0.25": {
+      "name": "foreground/corner/energyQuantile/0.25",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/energyQuantile/0.5": {
+      "name": "foreground/corner/energyQuantile/0.5",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/energyQuantile/0.75": {
+      "name": "foreground/corner/energyQuantile/0.75",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/energyQuantile/0.95": {
+      "name": "foreground/corner/energyQuantile/0.95",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/circular/centerDensityPerMm2": {
+      "name": "Lichtdichtheid in het centrum",
+      "explanation": "Hoeveel licht midden in de bokeh terechtkomt.",
+      "definition": "Unit-energy bijdrage in rho 0–0,25 gedeeld door de fysieke regio-oppervlakte (mm²).",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/circular/edgeDensityPerMm2": {
+      "name": "Lichtdichtheid aan de rand",
+      "explanation": "De helderheid van de buitenste bokehring.",
+      "definition": "Unit-energy bijdrage in rho 0,75–1 gedeeld door de fysieke ringoppervlakte (mm²).",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/circular/edgeToCenterRatio": {
+      "name": "Rand/centrum-verhouding",
+      "explanation": "Of de bokeh een relatief heldere rand heeft.",
+      "definition": "Randdichtheid / centrumdichtheid, uitsluitend wanneer de native noemer positief is.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/circular/centerDepressionRelativeToInterior": {
+      "name": "Centrale lichtdepressie",
+      "explanation": "Een relatief donker of helder bokehcentrum.",
+      "definition": "1 − centrumdichtheid / gemiddelde dichtheid binnen rho 1.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/elliptical/centerDensityPerMm2": {
+      "name": "Lichtdichtheid in het centrum",
+      "explanation": "Hoeveel licht midden in de bokeh terechtkomt.",
+      "definition": "Unit-energy bijdrage in rho 0–0,25 gedeeld door de fysieke regio-oppervlakte (mm²).",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/elliptical/edgeDensityPerMm2": {
+      "name": "Lichtdichtheid aan de rand",
+      "explanation": "De helderheid van de buitenste bokehring.",
+      "definition": "Unit-energy bijdrage in rho 0,75–1 gedeeld door de fysieke ringoppervlakte (mm²).",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/elliptical/edgeToCenterRatio": {
+      "name": "Rand/centrum-verhouding",
+      "explanation": "Of de bokeh een relatief heldere rand heeft.",
+      "definition": "Randdichtheid / centrumdichtheid, uitsluitend wanneer de native noemer positief is.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/elliptical/centerDepressionRelativeToInterior": {
+      "name": "Centrale lichtdepressie",
+      "explanation": "Een relatief donker of helder bokehcentrum.",
+      "definition": "1 − centrumdichtheid / gemiddelde dichtheid binnen rho 1.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/circular/radialProfileTV": {
+      "name": "Afstand intensiteitsprofiel",
+      "explanation": "Verschil in lichtverdeling van centrum naar rand. De Helios-zelfafstand is 0.",
+      "definition": "Totale variatie: helft van de som absolute energiefractieverschillen op conservatief gematchte rho²-ringen; native overflow blijft blokkerend.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/elliptical/radialProfileTV": {
+      "name": "Afstand intensiteitsprofiel",
+      "explanation": "Verschil in lichtverdeling van centrum naar rand. De Helios-zelfafstand is 0.",
+      "definition": "Totale variatie: helft van de som absolute energiefractieverschillen op conservatief gematchte rho²-ringen; native overflow blijft blokkerend.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/fullIntensityTV": {
+      "name": "Afstand volledige bokehkaart",
+      "explanation": "Verschil in de volledige lichtverdeling. Kwalificatie op 16×16 bewijst geen 64×64-detailkwaliteit.",
+      "definition": "Totale variatie tussen unit-energy-kaarten op het gedeclareerde vergelijkingsraster. Centroid/isotrope schaal/veldazimut volgens protocol; geen eigen-hoofdasrotatie.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/radialCompression": {
+      "name": "Radiale compressie",
+      "explanation": "Hoeveel de bokeh in de richting van de beeldrand wordt samengedrukt.",
+      "definition": "Radiale momentbreedte gedeeld door de eigen centrale momentdiameter, voor dezelfde lens en branch.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/tangentialCompression": {
+      "name": "Tangentiële compressie",
+      "explanation": "De bokehbreedte langs de richting rondom het beeldcentrum.",
+      "definition": "Tangentiële momentbreedte gedeeld door de eigen centrale momentdiameter, voor dezelfde lens en branch.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/anisotropy": {
+      "name": "Radiale/tangentiële anisotropie",
+      "explanation": "Verschil tussen beide veldgebonden richtingen; dit beschrijft niet het complete karakter.",
+      "definition": "(tangentiële variantie − radiale variantie) / som van beide varianties.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/radialWidth": {
+      "name": "Radiale momentbreedte",
+      "explanation": "Fysieke breedte richting beeldrand.",
+      "definition": "4 × wortel van de radiale gewogen centrale variantie, in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/tangentialWidth": {
+      "name": "Tangentiële momentbreedte",
+      "explanation": "Fysieke breedte langs de beeldrand.",
+      "definition": "4 × wortel van de tangentiële gewogen centrale variantie, in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/centroidRadial": {
+      "name": "background/center/centroidRadial",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/tangentialAlignment": {
+      "name": "Tangentiële uitlijning",
+      "explanation": "Veldgebonden oriëntatie die bijdraagt aan swirl; geen volledige scènebeoordeling.",
+      "definition": "sin² van de hoek tussen identificeerbare hoofdas en de radiale veldrichting.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/asymmetry/radial": {
+      "name": "background/center/asymmetry/radial",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/asymmetry/tangential": {
+      "name": "background/center/asymmetry/tangential",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/energyQuantile/0.05": {
+      "name": "background/center/energyQuantile/0.05",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/energyQuantile/0.25": {
+      "name": "background/center/energyQuantile/0.25",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/energyQuantile/0.5": {
+      "name": "background/center/energyQuantile/0.5",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/energyQuantile/0.75": {
+      "name": "background/center/energyQuantile/0.75",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/energyQuantile/0.95": {
+      "name": "background/center/energyQuantile/0.95",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/circular/centerDensityPerMm2": {
+      "name": "Lichtdichtheid in het centrum",
+      "explanation": "Hoeveel licht midden in de bokeh terechtkomt.",
+      "definition": "Unit-energy bijdrage in rho 0–0,25 gedeeld door de fysieke regio-oppervlakte (mm²).",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/circular/edgeDensityPerMm2": {
+      "name": "Lichtdichtheid aan de rand",
+      "explanation": "De helderheid van de buitenste bokehring.",
+      "definition": "Unit-energy bijdrage in rho 0,75–1 gedeeld door de fysieke ringoppervlakte (mm²).",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/circular/edgeToCenterRatio": {
+      "name": "Rand/centrum-verhouding",
+      "explanation": "Of de bokeh een relatief heldere rand heeft.",
+      "definition": "Randdichtheid / centrumdichtheid, uitsluitend wanneer de native noemer positief is.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/circular/centerDepressionRelativeToInterior": {
+      "name": "Centrale lichtdepressie",
+      "explanation": "Een relatief donker of helder bokehcentrum.",
+      "definition": "1 − centrumdichtheid / gemiddelde dichtheid binnen rho 1.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/elliptical/centerDensityPerMm2": {
+      "name": "Lichtdichtheid in het centrum",
+      "explanation": "Hoeveel licht midden in de bokeh terechtkomt.",
+      "definition": "Unit-energy bijdrage in rho 0–0,25 gedeeld door de fysieke regio-oppervlakte (mm²).",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/elliptical/edgeDensityPerMm2": {
+      "name": "Lichtdichtheid aan de rand",
+      "explanation": "De helderheid van de buitenste bokehring.",
+      "definition": "Unit-energy bijdrage in rho 0,75–1 gedeeld door de fysieke ringoppervlakte (mm²).",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/elliptical/edgeToCenterRatio": {
+      "name": "Rand/centrum-verhouding",
+      "explanation": "Of de bokeh een relatief heldere rand heeft.",
+      "definition": "Randdichtheid / centrumdichtheid, uitsluitend wanneer de native noemer positief is.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/elliptical/centerDepressionRelativeToInterior": {
+      "name": "Centrale lichtdepressie",
+      "explanation": "Een relatief donker of helder bokehcentrum.",
+      "definition": "1 − centrumdichtheid / gemiddelde dichtheid binnen rho 1.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/circular/radialProfileTV": {
+      "name": "Afstand intensiteitsprofiel",
+      "explanation": "Verschil in lichtverdeling van centrum naar rand. De Helios-zelfafstand is 0.",
+      "definition": "Totale variatie: helft van de som absolute energiefractieverschillen op conservatief gematchte rho²-ringen; native overflow blijft blokkerend.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/elliptical/radialProfileTV": {
+      "name": "Afstand intensiteitsprofiel",
+      "explanation": "Verschil in lichtverdeling van centrum naar rand. De Helios-zelfafstand is 0.",
+      "definition": "Totale variatie: helft van de som absolute energiefractieverschillen op conservatief gematchte rho²-ringen; native overflow blijft blokkerend.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/fullIntensityTV": {
+      "name": "Afstand volledige bokehkaart",
+      "explanation": "Verschil in de volledige lichtverdeling. Kwalificatie op 16×16 bewijst geen 64×64-detailkwaliteit.",
+      "definition": "Totale variatie tussen unit-energy-kaarten op het gedeclareerde vergelijkingsraster. Centroid/isotrope schaal/veldazimut volgens protocol; geen eigen-hoofdasrotatie.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/radialCompression": {
+      "name": "Radiale compressie",
+      "explanation": "Hoeveel de bokeh in de richting van de beeldrand wordt samengedrukt.",
+      "definition": "Radiale momentbreedte gedeeld door de eigen centrale momentdiameter, voor dezelfde lens en branch.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/tangentialCompression": {
+      "name": "Tangentiële compressie",
+      "explanation": "De bokehbreedte langs de richting rondom het beeldcentrum.",
+      "definition": "Tangentiële momentbreedte gedeeld door de eigen centrale momentdiameter, voor dezelfde lens en branch.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/anisotropy": {
+      "name": "Radiale/tangentiële anisotropie",
+      "explanation": "Verschil tussen beide veldgebonden richtingen; dit beschrijft niet het complete karakter.",
+      "definition": "(tangentiële variantie − radiale variantie) / som van beide varianties.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/radialWidth": {
+      "name": "Radiale momentbreedte",
+      "explanation": "Fysieke breedte richting beeldrand.",
+      "definition": "4 × wortel van de radiale gewogen centrale variantie, in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/tangentialWidth": {
+      "name": "Tangentiële momentbreedte",
+      "explanation": "Fysieke breedte langs de beeldrand.",
+      "definition": "4 × wortel van de tangentiële gewogen centrale variantie, in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/centroidRadial": {
+      "name": "background/midfield/centroidRadial",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/tangentialAlignment": {
+      "name": "Tangentiële uitlijning",
+      "explanation": "Veldgebonden oriëntatie die bijdraagt aan swirl; geen volledige scènebeoordeling.",
+      "definition": "sin² van de hoek tussen identificeerbare hoofdas en de radiale veldrichting.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/asymmetry/radial": {
+      "name": "background/midfield/asymmetry/radial",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/asymmetry/tangential": {
+      "name": "background/midfield/asymmetry/tangential",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/energyQuantile/0.05": {
+      "name": "background/midfield/energyQuantile/0.05",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/energyQuantile/0.25": {
+      "name": "background/midfield/energyQuantile/0.25",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/energyQuantile/0.5": {
+      "name": "background/midfield/energyQuantile/0.5",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/energyQuantile/0.75": {
+      "name": "background/midfield/energyQuantile/0.75",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/energyQuantile/0.95": {
+      "name": "background/midfield/energyQuantile/0.95",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/circular/centerDensityPerMm2": {
+      "name": "Lichtdichtheid in het centrum",
+      "explanation": "Hoeveel licht midden in de bokeh terechtkomt.",
+      "definition": "Unit-energy bijdrage in rho 0–0,25 gedeeld door de fysieke regio-oppervlakte (mm²).",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/circular/edgeDensityPerMm2": {
+      "name": "Lichtdichtheid aan de rand",
+      "explanation": "De helderheid van de buitenste bokehring.",
+      "definition": "Unit-energy bijdrage in rho 0,75–1 gedeeld door de fysieke ringoppervlakte (mm²).",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/circular/edgeToCenterRatio": {
+      "name": "Rand/centrum-verhouding",
+      "explanation": "Of de bokeh een relatief heldere rand heeft.",
+      "definition": "Randdichtheid / centrumdichtheid, uitsluitend wanneer de native noemer positief is.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/circular/centerDepressionRelativeToInterior": {
+      "name": "Centrale lichtdepressie",
+      "explanation": "Een relatief donker of helder bokehcentrum.",
+      "definition": "1 − centrumdichtheid / gemiddelde dichtheid binnen rho 1.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/elliptical/centerDensityPerMm2": {
+      "name": "Lichtdichtheid in het centrum",
+      "explanation": "Hoeveel licht midden in de bokeh terechtkomt.",
+      "definition": "Unit-energy bijdrage in rho 0–0,25 gedeeld door de fysieke regio-oppervlakte (mm²).",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/elliptical/edgeDensityPerMm2": {
+      "name": "Lichtdichtheid aan de rand",
+      "explanation": "De helderheid van de buitenste bokehring.",
+      "definition": "Unit-energy bijdrage in rho 0,75–1 gedeeld door de fysieke ringoppervlakte (mm²).",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/elliptical/edgeToCenterRatio": {
+      "name": "Rand/centrum-verhouding",
+      "explanation": "Of de bokeh een relatief heldere rand heeft.",
+      "definition": "Randdichtheid / centrumdichtheid, uitsluitend wanneer de native noemer positief is.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/elliptical/centerDepressionRelativeToInterior": {
+      "name": "Centrale lichtdepressie",
+      "explanation": "Een relatief donker of helder bokehcentrum.",
+      "definition": "1 − centrumdichtheid / gemiddelde dichtheid binnen rho 1.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/circular/radialProfileTV": {
+      "name": "Afstand intensiteitsprofiel",
+      "explanation": "Verschil in lichtverdeling van centrum naar rand. De Helios-zelfafstand is 0.",
+      "definition": "Totale variatie: helft van de som absolute energiefractieverschillen op conservatief gematchte rho²-ringen; native overflow blijft blokkerend.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/elliptical/radialProfileTV": {
+      "name": "Afstand intensiteitsprofiel",
+      "explanation": "Verschil in lichtverdeling van centrum naar rand. De Helios-zelfafstand is 0.",
+      "definition": "Totale variatie: helft van de som absolute energiefractieverschillen op conservatief gematchte rho²-ringen; native overflow blijft blokkerend.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/fullIntensityTV": {
+      "name": "Afstand volledige bokehkaart",
+      "explanation": "Verschil in de volledige lichtverdeling. Kwalificatie op 16×16 bewijst geen 64×64-detailkwaliteit.",
+      "definition": "Totale variatie tussen unit-energy-kaarten op het gedeclareerde vergelijkingsraster. Centroid/isotrope schaal/veldazimut volgens protocol; geen eigen-hoofdasrotatie.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/radialCompression": {
+      "name": "Radiale compressie",
+      "explanation": "Hoeveel de bokeh in de richting van de beeldrand wordt samengedrukt.",
+      "definition": "Radiale momentbreedte gedeeld door de eigen centrale momentdiameter, voor dezelfde lens en branch.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/tangentialCompression": {
+      "name": "Tangentiële compressie",
+      "explanation": "De bokehbreedte langs de richting rondom het beeldcentrum.",
+      "definition": "Tangentiële momentbreedte gedeeld door de eigen centrale momentdiameter, voor dezelfde lens en branch.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/anisotropy": {
+      "name": "Radiale/tangentiële anisotropie",
+      "explanation": "Verschil tussen beide veldgebonden richtingen; dit beschrijft niet het complete karakter.",
+      "definition": "(tangentiële variantie − radiale variantie) / som van beide varianties.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/radialWidth": {
+      "name": "Radiale momentbreedte",
+      "explanation": "Fysieke breedte richting beeldrand.",
+      "definition": "4 × wortel van de radiale gewogen centrale variantie, in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/tangentialWidth": {
+      "name": "Tangentiële momentbreedte",
+      "explanation": "Fysieke breedte langs de beeldrand.",
+      "definition": "4 × wortel van de tangentiële gewogen centrale variantie, in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/centroidRadial": {
+      "name": "background/corner/centroidRadial",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/tangentialAlignment": {
+      "name": "Tangentiële uitlijning",
+      "explanation": "Veldgebonden oriëntatie die bijdraagt aan swirl; geen volledige scènebeoordeling.",
+      "definition": "sin² van de hoek tussen identificeerbare hoofdas en de radiale veldrichting.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/asymmetry/radial": {
+      "name": "background/corner/asymmetry/radial",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/asymmetry/tangential": {
+      "name": "background/corner/asymmetry/tangential",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/energyQuantile/0.05": {
+      "name": "background/corner/energyQuantile/0.05",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/energyQuantile/0.25": {
+      "name": "background/corner/energyQuantile/0.25",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/energyQuantile/0.5": {
+      "name": "background/corner/energyQuantile/0.5",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/energyQuantile/0.75": {
+      "name": "background/corner/energyQuantile/0.75",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/energyQuantile/0.95": {
+      "name": "background/corner/energyQuantile/0.95",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/circular/centerDensityPerMm2": {
+      "name": "Lichtdichtheid in het centrum",
+      "explanation": "Hoeveel licht midden in de bokeh terechtkomt.",
+      "definition": "Unit-energy bijdrage in rho 0–0,25 gedeeld door de fysieke regio-oppervlakte (mm²).",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/circular/edgeDensityPerMm2": {
+      "name": "Lichtdichtheid aan de rand",
+      "explanation": "De helderheid van de buitenste bokehring.",
+      "definition": "Unit-energy bijdrage in rho 0,75–1 gedeeld door de fysieke ringoppervlakte (mm²).",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/circular/edgeToCenterRatio": {
+      "name": "Rand/centrum-verhouding",
+      "explanation": "Of de bokeh een relatief heldere rand heeft.",
+      "definition": "Randdichtheid / centrumdichtheid, uitsluitend wanneer de native noemer positief is.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/circular/centerDepressionRelativeToInterior": {
+      "name": "Centrale lichtdepressie",
+      "explanation": "Een relatief donker of helder bokehcentrum.",
+      "definition": "1 − centrumdichtheid / gemiddelde dichtheid binnen rho 1.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/elliptical/centerDensityPerMm2": {
+      "name": "Lichtdichtheid in het centrum",
+      "explanation": "Hoeveel licht midden in de bokeh terechtkomt.",
+      "definition": "Unit-energy bijdrage in rho 0–0,25 gedeeld door de fysieke regio-oppervlakte (mm²).",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/elliptical/edgeDensityPerMm2": {
+      "name": "Lichtdichtheid aan de rand",
+      "explanation": "De helderheid van de buitenste bokehring.",
+      "definition": "Unit-energy bijdrage in rho 0,75–1 gedeeld door de fysieke ringoppervlakte (mm²).",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/elliptical/edgeToCenterRatio": {
+      "name": "Rand/centrum-verhouding",
+      "explanation": "Of de bokeh een relatief heldere rand heeft.",
+      "definition": "Randdichtheid / centrumdichtheid, uitsluitend wanneer de native noemer positief is.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/elliptical/centerDepressionRelativeToInterior": {
+      "name": "Centrale lichtdepressie",
+      "explanation": "Een relatief donker of helder bokehcentrum.",
+      "definition": "1 − centrumdichtheid / gemiddelde dichtheid binnen rho 1.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/circular/radialProfileTV": {
+      "name": "Afstand intensiteitsprofiel",
+      "explanation": "Verschil in lichtverdeling van centrum naar rand. De Helios-zelfafstand is 0.",
+      "definition": "Totale variatie: helft van de som absolute energiefractieverschillen op conservatief gematchte rho²-ringen; native overflow blijft blokkerend.",
+      "coordinate": "circulair",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/elliptical/radialProfileTV": {
+      "name": "Afstand intensiteitsprofiel",
+      "explanation": "Verschil in lichtverdeling van centrum naar rand. De Helios-zelfafstand is 0.",
+      "definition": "Totale variatie: helft van de som absolute energiefractieverschillen op conservatief gematchte rho²-ringen; native overflow blijft blokkerend.",
+      "coordinate": "covariantie-ellips",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/fullIntensityTV": {
+      "name": "Afstand volledige bokehkaart",
+      "explanation": "Verschil in de volledige lichtverdeling. Kwalificatie op 16×16 bewijst geen 64×64-detailkwaliteit.",
+      "definition": "Totale variatie tussen unit-energy-kaarten op het gedeclareerde vergelijkingsraster. Centroid/isotrope schaal/veldazimut volgens protocol; geen eigen-hoofdasrotatie.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/sagittal/5": {
+      "name": "MTF sagittal · 5 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 5 lijnparen/mm, richting sagittal.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/sagittal/10": {
+      "name": "MTF sagittal · 10 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 10 lijnparen/mm, richting sagittal.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/sagittal/20": {
+      "name": "MTF sagittal · 20 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 20 lijnparen/mm, richting sagittal.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/sagittal/40": {
+      "name": "MTF sagittal · 40 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 40 lijnparen/mm, richting sagittal.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/tangential/5": {
+      "name": "MTF tangential · 5 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 5 lijnparen/mm, richting tangential.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/tangential/10": {
+      "name": "MTF tangential · 10 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 10 lijnparen/mm, richting tangential.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/tangential/20": {
+      "name": "MTF tangential · 20 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 20 lijnparen/mm, richting tangential.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/tangential/40": {
+      "name": "MTF tangential · 40 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 40 lijnparen/mm, richting tangential.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/zt": {
+      "name": "optical/center/zt",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/zs": {
+      "name": "optical/center/zs",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/distortion": {
+      "name": "optical/center/distortion",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/astigmatism": {
+      "name": "optical/center/astigmatism",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/psfEE/0.005": {
+      "name": "PSF-energie binnen 0.005 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.005 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/psfEE/0.01": {
+      "name": "PSF-energie binnen 0.01 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.01 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/psfEE/0.025": {
+      "name": "PSF-energie binnen 0.025 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.025 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/psfEE/0.05": {
+      "name": "PSF-energie binnen 0.05 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.05 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/psfEE/0.1": {
+      "name": "PSF-energie binnen 0.1 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.1 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/psfEE/0.2": {
+      "name": "PSF-energie binnen 0.2 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.2 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/chromatic/long/434": {
+      "name": "optical/center/chromatic/long/434",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/chromatic/long/589.3": {
+      "name": "optical/center/chromatic/long/589.3",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/chromatic/long/656.3": {
+      "name": "optical/center/chromatic/long/656.3",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/chromatic/lateral/656.3": {
+      "name": "optical/center/chromatic/lateral/656.3",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/chromatic/lateral/589.3": {
+      "name": "optical/center/chromatic/lateral/589.3",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/chromatic/lateral/434": {
+      "name": "optical/center/chromatic/lateral/434",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/seidel/s1": {
+      "name": "optical/center/seidel/s1",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/seidel/s2": {
+      "name": "optical/center/seidel/s2",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/center/seidel/s3": {
+      "name": "optical/center/seidel/s3",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/sagittal/5": {
+      "name": "MTF sagittal · 5 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 5 lijnparen/mm, richting sagittal.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/sagittal/10": {
+      "name": "MTF sagittal · 10 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 10 lijnparen/mm, richting sagittal.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/sagittal/20": {
+      "name": "MTF sagittal · 20 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 20 lijnparen/mm, richting sagittal.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/sagittal/40": {
+      "name": "MTF sagittal · 40 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 40 lijnparen/mm, richting sagittal.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/tangential/5": {
+      "name": "MTF tangential · 5 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 5 lijnparen/mm, richting tangential.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/tangential/10": {
+      "name": "MTF tangential · 10 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 10 lijnparen/mm, richting tangential.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/tangential/20": {
+      "name": "MTF tangential · 20 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 20 lijnparen/mm, richting tangential.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/tangential/40": {
+      "name": "MTF tangential · 40 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 40 lijnparen/mm, richting tangential.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/zt": {
+      "name": "optical/midfield/zt",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/zs": {
+      "name": "optical/midfield/zs",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/distortion": {
+      "name": "optical/midfield/distortion",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/astigmatism": {
+      "name": "optical/midfield/astigmatism",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/psfEE/0.005": {
+      "name": "PSF-energie binnen 0.005 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.005 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/psfEE/0.01": {
+      "name": "PSF-energie binnen 0.01 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.01 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/psfEE/0.025": {
+      "name": "PSF-energie binnen 0.025 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.025 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/psfEE/0.05": {
+      "name": "PSF-energie binnen 0.05 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.05 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/psfEE/0.1": {
+      "name": "PSF-energie binnen 0.1 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.1 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/psfEE/0.2": {
+      "name": "PSF-energie binnen 0.2 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.2 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/chromatic/long/434": {
+      "name": "optical/midfield/chromatic/long/434",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/chromatic/long/589.3": {
+      "name": "optical/midfield/chromatic/long/589.3",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/chromatic/long/656.3": {
+      "name": "optical/midfield/chromatic/long/656.3",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/chromatic/lateral/656.3": {
+      "name": "optical/midfield/chromatic/lateral/656.3",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/chromatic/lateral/589.3": {
+      "name": "optical/midfield/chromatic/lateral/589.3",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/chromatic/lateral/434": {
+      "name": "optical/midfield/chromatic/lateral/434",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/seidel/s1": {
+      "name": "optical/midfield/seidel/s1",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/seidel/s2": {
+      "name": "optical/midfield/seidel/s2",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/midfield/seidel/s3": {
+      "name": "optical/midfield/seidel/s3",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/sagittal/5": {
+      "name": "MTF sagittal · 5 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 5 lijnparen/mm, richting sagittal.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/sagittal/10": {
+      "name": "MTF sagittal · 10 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 10 lijnparen/mm, richting sagittal.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/sagittal/20": {
+      "name": "MTF sagittal · 20 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 20 lijnparen/mm, richting sagittal.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/sagittal/40": {
+      "name": "MTF sagittal · 40 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 40 lijnparen/mm, richting sagittal.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/tangential/5": {
+      "name": "MTF tangential · 5 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 5 lijnparen/mm, richting tangential.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/tangential/10": {
+      "name": "MTF tangential · 10 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 10 lijnparen/mm, richting tangential.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/tangential/20": {
+      "name": "MTF tangential · 20 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 20 lijnparen/mm, richting tangential.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/tangential/40": {
+      "name": "MTF tangential · 40 lp/mm",
+      "explanation": "Hoeveel contrast van deze fijne structuur behouden blijft.",
+      "definition": "Native complexe-pupilautocorrelatie bij 40 lijnparen/mm, richting tangential.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/zt": {
+      "name": "optical/corner/zt",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/zs": {
+      "name": "optical/corner/zs",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/distortion": {
+      "name": "optical/corner/distortion",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/astigmatism": {
+      "name": "optical/corner/astigmatism",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/psfEE/0.005": {
+      "name": "PSF-energie binnen 0.005 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.005 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/psfEE/0.01": {
+      "name": "PSF-energie binnen 0.01 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.01 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/psfEE/0.025": {
+      "name": "PSF-energie binnen 0.025 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.025 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/psfEE/0.05": {
+      "name": "PSF-energie binnen 0.05 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.05 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/psfEE/0.1": {
+      "name": "PSF-energie binnen 0.1 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.1 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/psfEE/0.2": {
+      "name": "PSF-energie binnen 0.2 mm",
+      "explanation": "Hoe geconcentreerd het puntbeeld is. Dit is geen complete PSF-vormvergelijking.",
+      "definition": "Native ingesloten puntbeeldenergie binnen sensorstraal 0.2 mm; FFT/pupil/padding-kwalificatie blijft vereist.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/chromatic/long/434": {
+      "name": "optical/corner/chromatic/long/434",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/chromatic/long/589.3": {
+      "name": "optical/corner/chromatic/long/589.3",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/chromatic/long/656.3": {
+      "name": "optical/corner/chromatic/long/656.3",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/chromatic/lateral/656.3": {
+      "name": "optical/corner/chromatic/lateral/656.3",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/chromatic/lateral/589.3": {
+      "name": "optical/corner/chromatic/lateral/589.3",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/chromatic/lateral/434": {
+      "name": "optical/corner/chromatic/lateral/434",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/seidel/s1": {
+      "name": "optical/corner/seidel/s1",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/seidel/s2": {
+      "name": "optical/corner/seidel/s2",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "optical/corner/seidel/s3": {
+      "name": "optical/corner/seidel/s3",
+      "explanation": "Afzonderlijke numerieke eigenschap; geen artistieke voorkeur.",
+      "definition": "Exacte native V2-meetdefinitie; zie opgeslagen bewijs.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "coverage/center": {
+      "name": "Relatieve verlichting",
+      "explanation": "Lichtafval op deze sensorpositie; geen coatingtransmissie of T-stop.",
+      "definition": "Gemiddelde van de twee native RI-schattingen, ten opzichte van het eigen geometrische centrumlicht.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "coverage/midfield": {
+      "name": "Relatieve verlichting",
+      "explanation": "Lichtafval op deze sensorpositie; geen coatingtransmissie of T-stop.",
+      "definition": "Gemiddelde van de twee native RI-schattingen, ten opzichte van het eigen geometrische centrumlicht.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "coverage/corner": {
+      "name": "Relatieve verlichting",
+      "explanation": "Lichtafval op deze sensorpositie; geen coatingtransmissie of T-stop.",
+      "definition": "Gemiddelde van de twee native RI-schattingen, ten opzichte van het eigen geometrische centrumlicht.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "transition/0.0008/center": {
+      "name": "Focusovergang · 0.0008 /mm",
+      "explanation": "Hoe onscherpte verandert vóór/achter het scherpgestelde onderwerp. Niet-ondersteunde reële objecttakken blijven expliciet niet gedefinieerd.",
+      "definition": "Momentdiameter bij objectvergence 1/focusafstand + (0.0008) /mm, op het opgeslagen sensorvlak.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "transition/0.0008/midfield": {
+      "name": "Focusovergang · 0.0008 /mm",
+      "explanation": "Hoe onscherpte verandert vóór/achter het scherpgestelde onderwerp. Niet-ondersteunde reële objecttakken blijven expliciet niet gedefinieerd.",
+      "definition": "Momentdiameter bij objectvergence 1/focusafstand + (0.0008) /mm, op het opgeslagen sensorvlak.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "transition/0.0008/corner": {
+      "name": "Focusovergang · 0.0008 /mm",
+      "explanation": "Hoe onscherpte verandert vóór/achter het scherpgestelde onderwerp. Niet-ondersteunde reële objecttakken blijven expliciet niet gedefinieerd.",
+      "definition": "Momentdiameter bij objectvergence 1/focusafstand + (0.0008) /mm, op het opgeslagen sensorvlak.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "transition/0.0002/center": {
+      "name": "Focusovergang · 0.0002 /mm",
+      "explanation": "Hoe onscherpte verandert vóór/achter het scherpgestelde onderwerp. Niet-ondersteunde reële objecttakken blijven expliciet niet gedefinieerd.",
+      "definition": "Momentdiameter bij objectvergence 1/focusafstand + (0.0002) /mm, op het opgeslagen sensorvlak.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "transition/0.0002/midfield": {
+      "name": "Focusovergang · 0.0002 /mm",
+      "explanation": "Hoe onscherpte verandert vóór/achter het scherpgestelde onderwerp. Niet-ondersteunde reële objecttakken blijven expliciet niet gedefinieerd.",
+      "definition": "Momentdiameter bij objectvergence 1/focusafstand + (0.0002) /mm, op het opgeslagen sensorvlak.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "transition/0.0002/corner": {
+      "name": "Focusovergang · 0.0002 /mm",
+      "explanation": "Hoe onscherpte verandert vóór/achter het scherpgestelde onderwerp. Niet-ondersteunde reële objecttakken blijven expliciet niet gedefinieerd.",
+      "definition": "Momentdiameter bij objectvergence 1/focusafstand + (0.0002) /mm, op het opgeslagen sensorvlak.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "transition/0/center": {
+      "name": "Focusovergang · 0 /mm",
+      "explanation": "Hoe onscherpte verandert vóór/achter het scherpgestelde onderwerp. Niet-ondersteunde reële objecttakken blijven expliciet niet gedefinieerd.",
+      "definition": "Momentdiameter bij objectvergence 1/focusafstand + (0) /mm, op het opgeslagen sensorvlak.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "transition/0/midfield": {
+      "name": "Focusovergang · 0 /mm",
+      "explanation": "Hoe onscherpte verandert vóór/achter het scherpgestelde onderwerp. Niet-ondersteunde reële objecttakken blijven expliciet niet gedefinieerd.",
+      "definition": "Momentdiameter bij objectvergence 1/focusafstand + (0) /mm, op het opgeslagen sensorvlak.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "transition/0/corner": {
+      "name": "Focusovergang · 0 /mm",
+      "explanation": "Hoe onscherpte verandert vóór/achter het scherpgestelde onderwerp. Niet-ondersteunde reële objecttakken blijven expliciet niet gedefinieerd.",
+      "definition": "Momentdiameter bij objectvergence 1/focusafstand + (0) /mm, op het opgeslagen sensorvlak.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "transition/-0.0002/center": {
+      "name": "Focusovergang · -0.0002 /mm",
+      "explanation": "Hoe onscherpte verandert vóór/achter het scherpgestelde onderwerp. Niet-ondersteunde reële objecttakken blijven expliciet niet gedefinieerd.",
+      "definition": "Momentdiameter bij objectvergence 1/focusafstand + (-0.0002) /mm, op het opgeslagen sensorvlak.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "transition/-0.0002/midfield": {
+      "name": "Focusovergang · -0.0002 /mm",
+      "explanation": "Hoe onscherpte verandert vóór/achter het scherpgestelde onderwerp. Niet-ondersteunde reële objecttakken blijven expliciet niet gedefinieerd.",
+      "definition": "Momentdiameter bij objectvergence 1/focusafstand + (-0.0002) /mm, op het opgeslagen sensorvlak.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "transition/-0.0002/corner": {
+      "name": "Focusovergang · -0.0002 /mm",
+      "explanation": "Hoe onscherpte verandert vóór/achter het scherpgestelde onderwerp. Niet-ondersteunde reële objecttakken blijven expliciet niet gedefinieerd.",
+      "definition": "Momentdiameter bij objectvergence 1/focusafstand + (-0.0002) /mm, op het opgeslagen sensorvlak.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "transition/-0.0008/center": {
+      "name": "Focusovergang · -0.0008 /mm",
+      "explanation": "Hoe onscherpte verandert vóór/achter het scherpgestelde onderwerp. Niet-ondersteunde reële objecttakken blijven expliciet niet gedefinieerd.",
+      "definition": "Momentdiameter bij objectvergence 1/focusafstand + (-0.0008) /mm, op het opgeslagen sensorvlak.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "transition/-0.0008/midfield": {
+      "name": "Focusovergang · -0.0008 /mm",
+      "explanation": "Hoe onscherpte verandert vóór/achter het scherpgestelde onderwerp. Niet-ondersteunde reële objecttakken blijven expliciet niet gedefinieerd.",
+      "definition": "Momentdiameter bij objectvergence 1/focusafstand + (-0.0008) /mm, op het opgeslagen sensorvlak.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "transition/-0.0008/corner": {
+      "name": "Focusovergang · -0.0008 /mm",
+      "explanation": "Hoe onscherpte verandert vóór/achter het scherpgestelde onderwerp. Niet-ondersteunde reële objecttakken blijven expliciet niet gedefinieerd.",
+      "definition": "Momentdiameter bij objectvergence 1/focusafstand + (-0.0008) /mm, op het opgeslagen sensorvlak.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/aspectRatio": {
+      "name": "Aspectverhouding",
+      "explanation": "Langwerpigheid van de bokeh.",
+      "definition": "Wortel van de verhouding grootste/kleinste covariantie-eigenwaarde.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/center/equivalentMomentDiameterMm": {
+      "name": "Momentdiameter",
+      "explanation": "Een uit lichtmomenten afgeleide maat voor de bokehdiameter.",
+      "definition": "4 × (product van beide covariantie-eigenwaarden)^(1/4), in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/aspectRatio": {
+      "name": "Aspectverhouding",
+      "explanation": "Langwerpigheid van de bokeh.",
+      "definition": "Wortel van de verhouding grootste/kleinste covariantie-eigenwaarde.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/midfield/equivalentMomentDiameterMm": {
+      "name": "Momentdiameter",
+      "explanation": "Een uit lichtmomenten afgeleide maat voor de bokehdiameter.",
+      "definition": "4 × (product van beide covariantie-eigenwaarden)^(1/4), in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/aspectRatio": {
+      "name": "Aspectverhouding",
+      "explanation": "Langwerpigheid van de bokeh.",
+      "definition": "Wortel van de verhouding grootste/kleinste covariantie-eigenwaarde.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "foreground/corner/equivalentMomentDiameterMm": {
+      "name": "Momentdiameter",
+      "explanation": "Een uit lichtmomenten afgeleide maat voor de bokehdiameter.",
+      "definition": "4 × (product van beide covariantie-eigenwaarden)^(1/4), in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/aspectRatio": {
+      "name": "Aspectverhouding",
+      "explanation": "Langwerpigheid van de bokeh.",
+      "definition": "Wortel van de verhouding grootste/kleinste covariantie-eigenwaarde.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/center/equivalentMomentDiameterMm": {
+      "name": "Momentdiameter",
+      "explanation": "Een uit lichtmomenten afgeleide maat voor de bokehdiameter.",
+      "definition": "4 × (product van beide covariantie-eigenwaarden)^(1/4), in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/aspectRatio": {
+      "name": "Aspectverhouding",
+      "explanation": "Langwerpigheid van de bokeh.",
+      "definition": "Wortel van de verhouding grootste/kleinste covariantie-eigenwaarde.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/midfield/equivalentMomentDiameterMm": {
+      "name": "Momentdiameter",
+      "explanation": "Een uit lichtmomenten afgeleide maat voor de bokehdiameter.",
+      "definition": "4 × (product van beide covariantie-eigenwaarden)^(1/4), in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/aspectRatio": {
+      "name": "Aspectverhouding",
+      "explanation": "Langwerpigheid van de bokeh.",
+      "definition": "Wortel van de verhouding grootste/kleinste covariantie-eigenwaarde.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    },
+    "background/corner/equivalentMomentDiameterMm": {
+      "name": "Momentdiameter",
+      "explanation": "Een uit lichtmomenten afgeleide maat voor de bokehdiameter.",
+      "definition": "4 × (product van beide covariantie-eigenwaarden)^(1/4), in mm.",
+      "coordinate": "native",
+      "definitionSource": "js/character-engine-v2/compare.js; js/optical-dna/character-math.js; js/optical-dna/moments.js"
+    }
+  },
+  "scope": "Definitions copied from the frozen native catalogue; no perceptual weights inferred."
+}

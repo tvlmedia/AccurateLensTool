@@ -1,0 +1,16 @@
+{
+  "sourceStudy": "28mm-spherical-character-002",
+  "sourceDataSha256": "6d617931e2129708f1cb9d7b3b3d3b979c401cb06c1131f225e1f2524582efe3",
+  "candidate": "28-spherical-D002",
+  "roles": [
+    "reference",
+    "28-spherical-D002"
+  ],
+  "originalSourceRecordsUnchanged": true,
+  "sourceOpticalSnapshotsModified": false,
+  "newRaytracingOrOptimization": false,
+  "sourceInputHashes": {
+    "inputs/58-reference.native.json": "0a2a04e9a925151a16d88e649cc16fcad589c77aa49d51e95f8ab2e930d311a8",
+    "inputs/28-spherical-D002.native.json": "e2d68e98cfaea3ceee3c851ac9de5b008c19d013dd8e39862cd5e1d3d9804cf0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "identity": {
+    "engineVersion": "LLE/1.0.0",
+    "engineHash": "68fdebc4f4cfd3af3698d8bb93a4263b1233c654c84269c95fcdddbb1dec695e",
+    "coreVersion": "optical-dna-core/1.0.0",
+    "coreHash": "05c1767aa2c0315581e9c205ad16b1adef7d00f6a46f444423ed5959d71acce5",
+    "applicationBuild": "20261213-dna3c"
+  },
+  "source": "Frozen numerics from completed38mm study; exact engine, catalog and native front-plane MIS. Copied rather than modifying application or source studies.",
+  "createdUtc": "2026-12-28T16:51:16.903Z"
+}

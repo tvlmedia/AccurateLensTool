@@ -1,0 +1,59 @@
+{
+  "version": "28-spherical-joint-full-bokeh-objective/2-high-map",
+  "productionWeights": null,
+  "humanValidated": false,
+  "groupWeights": {
+    "primaryMTF": 0.32,
+    "quarticWaveGuide": 0,
+    "F2CenterMTF": 0.1,
+    "distortion": 0.04,
+    "chromatic": 0.14,
+    "illumination": 0.06,
+    "farCenterTechnical": 0.04,
+    "backgroundBokeh": 0.23,
+    "foregroundBokeh": 0.07
+  },
+  "bokehSubgroups": {
+    "normalizedCovariance": 0.25,
+    "normalizedIntensityMapHellinger": 0.65,
+    "radialProfile": 0.1
+  },
+  "scales": {
+    "MTF": 0.15,
+    "quarticCoefficientWaves": 0.75,
+    "distortionPercent": 2,
+    "longitudinalChromaticMm": 0.05,
+    "lateralChromaticMm": 0.01,
+    "relativeIllumination": 0.15,
+    "farCenterRmsMm": 0.005,
+    "normalizedCovariance": 0.15,
+    "HellingerResidual": 0.2,
+    "radialBin": 0.1
+  },
+  "map": {
+    "width": 28,
+    "boundInRms": 2.5,
+    "centroid": "removed",
+    "isotropicScale": "sqrt(covariance trace)",
+    "rotation": "none; same physical sensor coordinates",
+    "deposition": "bilinear conservative",
+    "hellingerRegularizationPerCell": 0.00001,
+    "outsideMass": "retained separately"
+  },
+  "sampling": {
+    "pathsPerSource": 65536,
+    "seed": 113
+  },
+  "bokehFieldWeights": [
+    0.08,
+    0.12,
+    0.2,
+    0.25,
+    0.35
+  ],
+  "additionalExperimentalGuards": {
+    "primaryMtfMeanAbsoluteErrorMaximum": 0.075,
+    "cornerIlluminationMinimum": 0.33
+  },
+  "guardPolicy": "All-spherical exact documented N glass; native geometry; F2 axial cone and actual center power retained. Primary centerMTF20 floor0.76 is an experimental usability guard, not a human/production tolerance. Final full V2 mapTV at16x16, MTF, spectral and held-out qualification separate."
+}

@@ -1,0 +1,4437 @@
+{
+  "version": "28-spherical-native-export/2",
+  "snapshot": {
+    "encoding": "dna-tree/1",
+    "tree": [
+      "object",
+      "plain",
+      [
+        [
+          "apMode",
+          [
+            "string",
+            "zmx"
+          ]
+        ],
+        [
+          "ca",
+          [
+            "string",
+            "YES"
+          ]
+        ],
+        [
+          "cra",
+          [
+            "array",
+            0,
+            []
+          ]
+        ],
+        [
+          "dim",
+          [
+            "string",
+            "M"
+          ]
+        ],
+        [
+          "fieldType",
+          [
+            "string",
+            "RI"
+          ]
+        ],
+        [
+          "fields",
+          [
+            "array",
+            1,
+            [
+              [
+                "0",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "vlx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "vly",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "vux",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "vuy",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "wt",
+                      [
+                        "number",
+                        1
+                      ]
+                    ],
+                    [
+                      "x",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "y",
+                      [
+                        "number",
+                        0
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "fileName",
+          [
+            "string",
+            "OMIT_28mm_SPHERICAL_D002.native.json"
+          ]
+        ],
+        [
+          "focus",
+          [
+            "null"
+          ]
+        ],
+        [
+          "gcat",
+          [
+            "array",
+            1,
+            [
+              [
+                "0",
+                [
+                  "string",
+                  "SCHOTT"
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "glassSubs",
+          [
+            "object",
+            "plain",
+            []
+          ]
+        ],
+        [
+          "hasImage",
+          [
+            "boolean",
+            true
+          ]
+        ],
+        [
+          "indexTable",
+          [
+            "null"
+          ]
+        ],
+        [
+          "info",
+          [
+            "array",
+            1,
+            [
+              [
+                "0",
+                [
+                  "string",
+                  "Imported from an OpticStudio .zmx file: rays are aimed at the real stop (as with ray aiming on), and only surface apertures defined in the file clip rays."
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "prv",
+          [
+            "object",
+            "plain",
+            []
+          ]
+        ],
+        [
+          "pupil",
+          [
+            "object",
+            "plain",
+            [
+              [
+                "type",
+                [
+                  "string",
+                  "FNO"
+                ]
+              ],
+              [
+                "value",
+                [
+                  "number",
+                  2
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "ref",
+          [
+            "number",
+            0
+          ]
+        ],
+        [
+          "surfaces",
+          [
+            "array",
+            20,
+            [
+              [
+                "0",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "air"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              ""
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        ""
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        560
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        0
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "1",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        46.53643073065682
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "cat"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              "NSK16_SCHOTT"
+                            ]
+                          ],
+                          [
+                            "zname",
+                            [
+                              "string",
+                              "N-SK16"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 1"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        119.65760620697557
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        6.828920003099155
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        47.85280284979021
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "10",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        16.08926081788751
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "cat"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              "NBK7_SCHOTT"
+                            ]
+                          ],
+                          [
+                            "zname",
+                            [
+                              "string",
+                              "N-BK7"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 10"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        122.00251526130998
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        5.025236088708765
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        16.566169278787644
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "11",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        16.08926081788751
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "air"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              ""
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 11"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        -48.64671305991644
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        0.08600000000000003
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        16.566169278787644
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "12",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        10.811601483022766
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "air"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              ""
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "assumed stop location"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        true
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        6.796438247941796
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        11.124469778003949
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "13",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        11.729861868587005
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "cat"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              "NSF11_SCHOTT"
+                            ]
+                          ],
+                          [
+                            "zname",
+                            [
+                              "string",
+                              "N-SF11"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 12"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        -27.3334763464249
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        10.896083212196228
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        11.404490455875404
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "14",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        11.729861868587005
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "air"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              ""
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 13"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        64.12935102869379
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        1.597231257580335
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        11.404490455875404
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "15",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        11.56873438988536
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "cat"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              "NLAK10_SCHOTT"
+                            ]
+                          ],
+                          [
+                            "zname",
+                            [
+                              "string",
+                              "N-LAK10"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 14"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        -291.86557484030214
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        2.331290789790086
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        11.960267242326102
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "16",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        11.56873438988536
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "air"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              ""
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 15"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        -32.035073649967
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        0.08716758747059561
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        11.960267242326102
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "17",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        16.22407286273755
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "cat"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              "NLAK8_SCHOTT"
+                            ]
+                          ],
+                          [
+                            "zname",
+                            [
+                              "string",
+                              "N-LAK8"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 16"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        72.86609093708633
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        4.8583111661238405
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        16.303757510569984
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "18",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        16.22407286273755
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "air"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              ""
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 17"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        -54.745475033908995
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        40.771827175197984
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        16.303757510569984
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "19",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "air"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              ""
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        ""
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        0
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "2",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        46.53643073065682
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "air"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              ""
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 2"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        50.9146774566891
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        25.442557689159383
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        47.85280284979021
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "3",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        32.73597033667106
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "cat"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              "NLAF2_SCHOTT"
+                            ]
+                          ],
+                          [
+                            "zname",
+                            [
+                              "string",
+                              "N-LAF2"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 3"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        218.6235172020984
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        34.158423696280316
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        32.96212770002959
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "4",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        32.73597033667106
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "air"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              ""
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 4"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        -228.36377342824704
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        0.12474341075040624
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        32.96212770002959
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "5",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        17.513088353669154
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "cat"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              "NSK16_SCHOTT"
+                            ]
+                          ],
+                          [
+                            "zname",
+                            [
+                              "string",
+                              "N-SK16"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 5"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        95.06399836190026
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        1.7166821602410067
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        19.631864787976443
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "6",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        17.513088353669154
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "air"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              ""
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 6"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        21.191465163551715
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        17.652237771314663
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        19.631864787976443
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "7",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        16.905426994832993
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "cat"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              "NLAF34_SCHOTT"
+                            ]
+                          ],
+                          [
+                            "zname",
+                            [
+                              "string",
+                              "N-LAF34"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 7"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        39.09163801174569
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        12.19192987205226
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        16.905426994833114
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "8",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        16.905426994832993
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "cat"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              "NBK7_SCHOTT"
+                            ]
+                          ],
+                          [
+                            "zname",
+                            [
+                              "string",
+                              "N-BK7"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 8"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        -50.48268592730002
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        4.609781784767448
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        16.905426994833114
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "9",
+                [
+                  "object",
+                  "plain",
+                  [
+                    [
+                      "adx",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "ady",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "asp",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "cir",
+                      [
+                        "number",
+                        16.905426994832993
+                      ]
+                    ],
+                    [
+                      "dec",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "edg",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "glass",
+                      [
+                        "object",
+                        "plain",
+                        [
+                          [
+                            "kind",
+                            [
+                              "string",
+                              "air"
+                            ]
+                          ],
+                          [
+                            "name",
+                            [
+                              "string",
+                              ""
+                            ]
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "k",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "label",
+                      [
+                        "string",
+                        "retrofocus face 9"
+                      ]
+                    ],
+                    [
+                      "obs",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "pim",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "number",
+                        88.41207110032097
+                      ]
+                    ],
+                    [
+                      "rex",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "rey",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sps",
+                      [
+                        "null"
+                      ]
+                    ],
+                    [
+                      "sto",
+                      [
+                        "boolean",
+                        false
+                      ]
+                    ],
+                    [
+                      "t",
+                      [
+                        "number",
+                        0.5223799447234914
+                      ]
+                    ],
+                    [
+                      "zfix",
+                      [
+                        "number",
+                        0
+                      ]
+                    ],
+                    [
+                      "zsd",
+                      [
+                        "number",
+                        16.905426994833114
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "tel",
+          [
+            "boolean",
+            false
+          ]
+        ],
+        [
+          "title",
+          [
+            "string",
+            "OMIT 28mm spherical character development 002"
+          ]
+        ],
+        [
+          "warnings",
+          [
+            "array",
+            0,
+            []
+          ]
+        ],
+        [
+          "wid",
+          [
+            "boolean",
+            false
+          ]
+        ],
+        [
+          "wl",
+          [
+            "array",
+            1,
+            [
+              [
+                "0",
+                [
+                  "number",
+                  589.3
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "wtw",
+          [
+            "array",
+            1,
+            [
+              [
+                "0",
+                [
+                  "number",
+                  1
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "zenvd",
+          [
+            "array",
+            3,
+            [
+              [
+                "0",
+                [
+                  "string",
+                  "20"
+                ]
+              ],
+              [
+                "1",
+                [
+                  "string",
+                  "1"
+                ]
+              ],
+              [
+                "2",
+                [
+                  "string",
+                  "0"
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "zoom",
+          [
+            "object",
+            "plain",
+            [
+              [
+                "entries",
+                [
+                  "array",
+                  0,
+                  []
+                ]
+              ],
+              [
+                "n",
+                [
+                  "number",
+                  1
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    "hash": "c810c017d188ea649bf04e33093af83a733ccef0edcd795d8e5051c61121b104"
+  },
+  "baseHash": "776af276aa47bdccf90043ad872617ce579e37b9a83158a1aa15cd9488a5cdd7",
+  "focus": {
+    "prescriptionHash": "776af276aa47bdccf90043ad872617ce579e37b9a83158a1aa15cd9488a5cdd7",
+    "protocol": "minimum-spot-rms",
+    "conditions": {
+      "protocol": "minimum-spot-rms",
+      "distanceMm": 560,
+      "wavelengthNm": 589.3,
+      "spanMm": [
+        -0.21999999999999972,
+        -0.1399999999999997
+      ],
+      "steps": 161,
+      "mtfFrequencyLpMm": 20,
+      "pupilGrids": [
+        96,
+        192
+      ],
+      "refinementTolerance": 0.001,
+      "spotGrids": [
+        48,
+        96
+      ]
+    },
+    "paraxialImageDistanceMm": 40.954827175197984,
+    "imageDistanceMm": 40.771827175197984,
+    "sensorPlaneMm": 175.69724185739773,
+    "offsetFromParaxialMm": -0.18299999999999983,
+    "status": "qualified-numerical",
+    "scan": [
+      {
+        "offsetMm": -0.21999999999999972,
+        "ok": true,
+        "value": 0.008949986837467266,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21949999999999972,
+        "ok": true,
+        "value": 0.008886532802073136,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21899999999999972,
+        "ok": true,
+        "value": 0.008823499976177993,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21849999999999972,
+        "ok": true,
+        "value": 0.008760897451327493,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21799999999999972,
+        "ok": true,
+        "value": 0.008698734517820965,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21749999999999972,
+        "ok": true,
+        "value": 0.008637020667231725,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21699999999999972,
+        "ok": true,
+        "value": 0.008575765594780354,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21649999999999972,
+        "ok": true,
+        "value": 0.008514979201550607,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21599999999999972,
+        "ok": true,
+        "value": 0.008454671596511781,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21549999999999972,
+        "ok": true,
+        "value": 0.008394853098337202,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21499999999999972,
+        "ok": true,
+        "value": 0.008335534237003074,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21449999999999972,
+        "ok": true,
+        "value": 0.00827672575513051,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21399999999999972,
+        "ok": true,
+        "value": 0.008218438609055074,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21349999999999972,
+        "ok": true,
+        "value": 0.008160683969604694,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21299999999999972,
+        "ok": true,
+        "value": 0.008103473222546035,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21249999999999972,
+        "ok": true,
+        "value": 0.008046817968678916,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21199999999999972,
+        "ok": true,
+        "value": 0.007990730023557121,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21149999999999972,
+        "ok": true,
+        "value": 0.007935221416791175,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21099999999999972,
+        "ok": true,
+        "value": 0.007880304390910428,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.21049999999999972,
+        "ok": true,
+        "value": 0.007825991399759155,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.20999999999999971,
+        "ok": true,
+        "value": 0.0077722951063751745,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.20949999999999971,
+        "ok": true,
+        "value": 0.007719228380340399,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.2089999999999997,
+        "ok": true,
+        "value": 0.007666804294549423,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.2084999999999997,
+        "ok": true,
+        "value": 0.007615036121369883,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.2079999999999997,
+        "ok": true,
+        "value": 0.007563937328164784,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.2074999999999997,
+        "ok": true,
+        "value": 0.0075135215721284935,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.2069999999999997,
+        "ok": true,
+        "value": 0.00746380269440812,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.2064999999999997,
+        "ok": true,
+        "value": 0.007414794713480421,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.2059999999999997,
+        "ok": true,
+        "value": 0.007366511817737087,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.2054999999999997,
+        "ok": true,
+        "value": 0.00731896835725099,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.2049999999999997,
+        "ok": true,
+        "value": 0.007272178834696773,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.2044999999999997,
+        "ok": true,
+        "value": 0.007226157895381315,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.2039999999999997,
+        "ok": true,
+        "value": 0.007180920316361276,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.2034999999999997,
+        "ok": true,
+        "value": 0.007136480994626739,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.2029999999999997,
+        "ok": true,
+        "value": 0.007092854934312762,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.2024999999999997,
+        "ok": true,
+        "value": 0.00705005723292524,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.2019999999999997,
+        "ok": true,
+        "value": 0.007008103066567058,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.20149999999999973,
+        "ok": true,
+        "value": 0.006967007674140252,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.20099999999999973,
+        "ok": true,
+        "value": 0.006926786340519935,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.20049999999999973,
+        "ok": true,
+        "value": 0.006887454378700919,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19999999999999973,
+        "ok": true,
+        "value": 0.006849027110908237,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19949999999999973,
+        "ok": true,
+        "value": 0.006811519848683382,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19899999999999973,
+        "ok": true,
+        "value": 0.006774947871965354,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19849999999999973,
+        "ok": true,
+        "value": 0.0067393264071777545,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19799999999999973,
+        "ok": true,
+        "value": 0.0067046706043550315,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19749999999999973,
+        "ok": true,
+        "value": 0.0066709955133480445,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19699999999999973,
+        "ok": true,
+        "value": 0.006638316059145787,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19649999999999973,
+        "ok": true,
+        "value": 0.006606647016369135,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19599999999999973,
+        "ok": true,
+        "value": 0.006576002983003791,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19549999999999973,
+        "ok": true,
+        "value": 0.006546398353434113,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19499999999999973,
+        "ok": true,
+        "value": 0.006517847290862036,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19449999999999973,
+        "ok": true,
+        "value": 0.0064903636992036445,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19399999999999973,
+        "ok": true,
+        "value": 0.006463961194552279,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19349999999999973,
+        "ok": true,
+        "value": 0.00643865307631946,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19299999999999973,
+        "ok": true,
+        "value": 0.006414452298170776,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19249999999999973,
+        "ok": true,
+        "value": 0.00639137143887068,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19199999999999973,
+        "ok": true,
+        "value": 0.0063694226731706586,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19149999999999973,
+        "ok": true,
+        "value": 0.006348617742877349,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19099999999999973,
+        "ok": true,
+        "value": 0.00632896792823664,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.19049999999999973,
+        "ok": true,
+        "value": 0.006310484019780383,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18999999999999972,
+        "ok": true,
+        "value": 0.0062931762907889955,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18949999999999972,
+        "ok": true,
+        "value": 0.006277054470512884,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18899999999999972,
+        "ok": true,
+        "value": 0.00626212771830857,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18849999999999972,
+        "ok": true,
+        "value": 0.0062484045988412925,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18799999999999972,
+        "ok": true,
+        "value": 0.006235893058498114,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18749999999999972,
+        "ok": true,
+        "value": 0.006224600403159689,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18699999999999972,
+        "ok": true,
+        "value": 0.006214533277471117,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18649999999999972,
+        "ok": true,
+        "value": 0.006205697645741796,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18599999999999972,
+        "ok": true,
+        "value": 0.006198098774602042,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18549999999999972,
+        "ok": true,
+        "value": 0.006191741217530885,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18499999999999972,
+        "ok": true,
+        "value": 0.00618662880135933,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18449999999999972,
+        "ok": true,
+        "value": 0.00618276461484132,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18399999999999972,
+        "ok": true,
+        "value": 0.006180150999372769,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18349999999999972,
+        "ok": true,
+        "value": 0.006178789541920997,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18299999999999972,
+        "ok": true,
+        "value": 0.006178681070215973,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18249999999999972,
+        "ok": true,
+        "value": 0.006179825650237097,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18199999999999972,
+        "ok": true,
+        "value": 0.006182222586012088,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18149999999999972,
+        "ok": true,
+        "value": 0.006185870421731974,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18099999999999972,
+        "ok": true,
+        "value": 0.0061907669461633095,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.18049999999999972,
+        "ok": true,
+        "value": 0.006196909199330439,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.17999999999999972,
+        "ok": true,
+        "value": 0.0062042934814186,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.17949999999999972,
+        "ok": true,
+        "value": 0.006212915363836058,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.17899999999999971,
+        "ok": true,
+        "value": 0.00622276970235878,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.17849999999999971,
+        "ok": true,
+        "value": 0.006233850652268522,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.17799999999999971,
+        "ok": true,
+        "value": 0.006246151685379822,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1774999999999997,
+        "ok": true,
+        "value": 0.0062596656088440205,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1769999999999997,
+        "ok": true,
+        "value": 0.006274384585607447,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1764999999999997,
+        "ok": true,
+        "value": 0.0062903001563883775,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1759999999999997,
+        "ok": true,
+        "value": 0.006307403263039219,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1754999999999997,
+        "ok": true,
+        "value": 0.006325684273146039,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1749999999999997,
+        "ok": true,
+        "value": 0.006345133005717568,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1744999999999997,
+        "ok": true,
+        "value": 0.006365738757815235,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1739999999999997,
+        "ok": true,
+        "value": 0.00638749033197298,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1734999999999997,
+        "ok": true,
+        "value": 0.0064103760642519984,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1729999999999997,
+        "ok": true,
+        "value": 0.006434383852786953,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1724999999999997,
+        "ok": true,
+        "value": 0.006459501186676214,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1719999999999997,
+        "ok": true,
+        "value": 0.006485715175069414,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1714999999999997,
+        "ok": true,
+        "value": 0.0065130125763246385,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1709999999999997,
+        "ok": true,
+        "value": 0.00654137982710031,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1704999999999997,
+        "ok": true,
+        "value": 0.006570803071255149,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1699999999999997,
+        "ok": true,
+        "value": 0.006601268188448489,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1694999999999997,
+        "ok": true,
+        "value": 0.00663276082232891,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1689999999999997,
+        "ok": true,
+        "value": 0.006665266408209794,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1684999999999997,
+        "ok": true,
+        "value": 0.006698770200147324,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1679999999999997,
+        "ok": true,
+        "value": 0.006733257297337576,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1674999999999997,
+        "ok": true,
+        "value": 0.00676871266975532,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1669999999999997,
+        "ok": true,
+        "value": 0.0068051211829799636,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1664999999999997,
+        "ok": true,
+        "value": 0.0068424676221505235,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1659999999999997,
+        "ok": true,
+        "value": 0.006880736714996575,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1654999999999997,
+        "ok": true,
+        "value": 0.00691991315392084,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1649999999999997,
+        "ok": true,
+        "value": 0.00695998161709556,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1644999999999997,
+        "ok": true,
+        "value": 0.0070009267885473596,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1639999999999997,
+        "ok": true,
+        "value": 0.00704273337722448,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1634999999999997,
+        "ok": true,
+        "value": 0.007085386135034587,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1629999999999997,
+        "ok": true,
+        "value": 0.0071288698738439385,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1624999999999997,
+        "ok": true,
+        "value": 0.007173169481452298,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1619999999999997,
+        "ok": true,
+        "value": 0.007218269936548132,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1614999999999997,
+        "ok": true,
+        "value": 0.007264156322650364,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1609999999999997,
+        "ok": true,
+        "value": 0.0073108138410649375,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1604999999999997,
+        "ok": true,
+        "value": 0.007358227822873677,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1599999999999997,
+        "ok": true,
+        "value": 0.007406383739970872,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1594999999999997,
+        "ok": true,
+        "value": 0.007455267215189332,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1589999999999997,
+        "ok": true,
+        "value": 0.007504864031536354,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1584999999999997,
+        "ok": true,
+        "value": 0.007555160140566793,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1579999999999997,
+        "ok": true,
+        "value": 0.007606141669936696,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1574999999999997,
+        "ok": true,
+        "value": 0.007657794930166735,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1569999999999997,
+        "ok": true,
+        "value": 0.007710106420641419,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1564999999999997,
+        "ok": true,
+        "value": 0.007763062834894558,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1559999999999997,
+        "ok": true,
+        "value": 0.007816651065208728,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1554999999999997,
+        "ok": true,
+        "value": 0.007870858206556827,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1549999999999997,
+        "ok": true,
+        "value": 0.007925671559937196,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1544999999999997,
+        "ok": true,
+        "value": 0.007981078635126343,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1539999999999997,
+        "ok": true,
+        "value": 0.008037067152881898,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1534999999999997,
+        "ok": true,
+        "value": 0.008093625046638395,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1529999999999997,
+        "ok": true,
+        "value": 0.008150740463725598,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1524999999999997,
+        "ok": true,
+        "value": 0.008208401766132292,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1519999999999997,
+        "ok": true,
+        "value": 0.008266597530861753,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1514999999999997,
+        "ok": true,
+        "value": 0.008325316549901146,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1509999999999997,
+        "ok": true,
+        "value": 0.008384547829827057,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1504999999999997,
+        "ok": true,
+        "value": 0.008444280591088248,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1499999999999997,
+        "ok": true,
+        "value": 0.008504504266987309,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1494999999999997,
+        "ok": true,
+        "value": 0.008565208502375798,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1489999999999997,
+        "ok": true,
+        "value": 0.008626383152104419,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1484999999999997,
+        "ok": true,
+        "value": 0.008688018279242635,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1479999999999997,
+        "ok": true,
+        "value": 0.008750104153081372,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.14749999999999971,
+        "ok": true,
+        "value": 0.00881263124695984,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.14699999999999971,
+        "ok": true,
+        "value": 0.008875590235911389,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1464999999999997,
+        "ok": true,
+        "value": 0.008938971994166274,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1459999999999997,
+        "ok": true,
+        "value": 0.009002767592522729,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1454999999999997,
+        "ok": true,
+        "value": 0.00906696829559119,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1449999999999997,
+        "ok": true,
+        "value": 0.00913156555894476,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1444999999999997,
+        "ok": true,
+        "value": 0.009196551026181676,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1439999999999997,
+        "ok": true,
+        "value": 0.00926191652590377,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1434999999999997,
+        "ok": true,
+        "value": 0.009327654068640584,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1429999999999997,
+        "ok": true,
+        "value": 0.009393755843721492,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1424999999999997,
+        "ok": true,
+        "value": 0.009460214216098082,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1419999999999997,
+        "ok": true,
+        "value": 0.009527021723143458,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1414999999999997,
+        "ok": true,
+        "value": 0.009594171071428721,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1409999999999997,
+        "ok": true,
+        "value": 0.009661655133475902,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1404999999999997,
+        "ok": true,
+        "value": 0.009729466944513012,
+        "phaseStep": null
+      },
+      {
+        "offsetMm": -0.1399999999999997,
+        "ok": true,
+        "value": 0.009797599699228965,
+        "phaseStep": null
+      }
+    ],
+    "refinement": {
+      "grid": 96,
+      "delta": 0.0000017830842520679888,
+      "highValue": 0.006180464154468041
+    },
+    "positionResolution": {
+      "stepMm": 0.0005000000000000001,
+      "halfStepMm": 0.00025000000000000006,
+      "convergence": "not-established",
+      "scope": "Sampling resolution only, not a physical uncertainty bound. Use an identity-bound finer scan to assess position stability."
+    },
+    "scope": "Sensor-plane scan at fixed object conjugate; sampled bounded center objective. No real internal/group focus mechanism. User plane is absolute S1 coordinate; a boundary optimum is unresolved."
+  },
+  "scope": "One fixed native center-RMS image plane at560mm fromS1; not a new base prescription or measured T-stop.",
+  "nativeAuthoritative": true
+}
