@@ -384,6 +384,21 @@ No, R, d, nd, vd
       <h3>Physical Bokeh Test Bench · monochrome</h3>
       <p class="note">Direct 3D source-to-sensor tracing of the loaded prescription. No artificial bokeh masks, swirl or blur. Experimental: independent LensSim comparison remains pending. Mechanical effects require defined apertures.</p>
       <p id="bkLens" class="small"></p>
+      <fieldset><legend>Front anamorphic · experimental</legend>
+        <div class="tools">
+          <label>Taking lens <select class="btn" id="bkTaking"><option value="loaded">Loaded lens</option><option value="helios">Helios 44-2 · 59 mm F2 · GOI model</option></select></label>
+          <label>Front adapter <select class="btn" id="bkFront"><option value="1">Off · original lens</option><optgroup label="Thorlabs catalog">
+            <option value="wide">2× · LK1431L1-A + LJ1629L2-A</option>
+            <option value="medium">1.5× · LK1743L1-A + LJ1629L2-A</option>
+            <option value="mild">1.33× · LK1431L1-A + LJ1567L2-A</option>
+            <option value="compact">2× · LK1743L1-A + LJ1653L2-A</option>
+            <option value="long">2.001× · LK1419L1-A + LJ1996L1-A</option>
+          </optgroup><optgroup label="Synthetic cylinders"><option value="1.33">1.33×</option><option value="1.5">1.5×</option><option value="1.8">1.8×</option><option value="2">2×</option></optgroup></select></label>
+          <button class="btn primary" id="bkHeliosDemo">Helios 59 mm + Thorlabs 2×</button>
+          <button class="btn" id="bkFrontDemo">Set up 2× bokeh test</button>
+        </div>
+        <p class="small">Thorlabs pairs use catalog radii and thicknesses with 90% assumed clear width and height. Synthetic pairs use a 72 mm opening. Taking lens selection applies only to Bokeh. Adapter spacing follows focus distance from the front vertex. The original lens stays unchanged. Render to see both the nominal desqueeze and raw sensor image. Close focus can change squeeze.</p>
+      </fieldset>
       <fieldset><legend>Physical scene · millimeters</legend><div class="tools">
         <label>Scene <select id="bkScene" class="btn"><option value="point">Single Point Source</option><option value="grid">Bokeh Grid</option><option value="frame">Bokeh Frame</option><option value="corridor">Depth Corridor</option><option value="foreground">Foreground and Background</option><option value="random">Random Practicals</option></select></label>
         <button id="bkFit" class="btn">Fit scene to sensor explicitly</button>
@@ -417,6 +432,10 @@ No, R, d, nd, vd
       <details><summary>A/B comparison locks</summary><div class="tools"><label><input id="bkLockExposure" type="checkbox" checked> Lock exposure to A</label><label><input id="bkLockScene" type="checkbox" checked> Lock scene to A</label><label><input id="bkLockSeed" type="checkbox" checked> Lock seed to A</label><label><input id="bkLockCamera" type="checkbox"> Lock focus/camera position to A</label></div>
       <p class="small">A stores the complete prescription, source geometry, camera, sensor, sampling, wavelength, transmission, raw image and display gain. Locks apply when starting B and are reported. Exposure is global; sources are never normalized individually.</p></details></fieldset>
       <progress id="bkProgress" max="100" value="0" style="width:100%" aria-label="Bokeh render progress"></progress><p id="bkStats" class="small"></p><p id="bkStatus" role="status">No bokeh render yet.</p><p id="bkWarnings" class="note"></p>
+      <fieldset id="bkWide" hidden><legend id="bkWideTitle">Desqueezed</legend>
+        <canvas id="bkWideCanvas" style="display:block;width:100%;height:auto;background:black"></canvas>
+        <div class="tools"><button id="bkWideSave" class="btn" disabled>Save desqueezed PNG</button><span class="small">Viewer, comparisons and measurements below use raw sensor coordinates.</span></div>
+      </fieldset>
       <div id="bkViewerMount"></div>
       <fieldset><legend>Source diagnostics</legend><div class="tools"><label>Source index (zero-based) <input id="bkSelected" type="number" value="0" min="0"></label><label><input id="bkOverlay" type="checkbox"> Selected-source centroid / covariance ellipse overlay</label></div><p class="small">Selected-source isolation and pupil samples are accumulated during rendering. Change the source index and render again. Overlay is separate from the linear buffer and PNG.</p><pre id="bkMetrics" style="white-space:pre-wrap"></pre><canvas id="bkPupil" width="420" height="300" aria-label="Selected source pupil visibility"></canvas><p class="small">Object-side directional pupil visibility: ray intersections with the first-surface vertex plane, in mm. Green = transmitted, red = rejected. This is a sampled visibility map, not a physical stop silhouette or exact pupil conjugate; out-of-plot samples are counted.</p><canvas id="bkProfile" width="420" height="180" aria-label="Selected source radial intensity profile"></canvas></fieldset>
       <p class="small">Metric definitions, validation and unsupported phenomena: docs/BOKEH-TEST-BENCH.md. No diffraction, scattering, ghost paths, unknown housing or measured coating stacks are simulated.</p>
@@ -501,7 +520,7 @@ No, R, d, nd, vd
 <script src="data/sample.js?v=20261216-physical13"></script>
 <script src="data/helios44.js?v=20261223-session"></script>
 <script src="js/i18n.js?v=20261216-physical13"></script>
-<script src="js/engine.js?v=20261216-physical13"></script>
+<script src="js/engine.js?v=20261228-cyl"></script>
 <script src="js/tasks.js?v=20261216-physical13"></script>
 <script src="js/sensor.js?v=20261223-venice65"></script>
 <script src="js/image-geometry.js?v=20261216-physical13"></script>
@@ -516,13 +535,14 @@ No, R, d, nd, vd
 <script src="js/image-simulation.js?v=20261228-fit-height"></script>
 <script src="js/apertures.js?v=20261216-physical13"></script>
 <script src="js/aperture-ui.js?v=20261216-physical13"></script>
-<script src="js/bokeh-core.js?v=20261223-quality"></script>
+<script src="data/front-stock.js?v=1"></script>
+<script src="js/bokeh-core.js?v=20261228-cyl"></script>
 <script src="js/bokeh-scenes.js?v=20261216-physical13"></script>
-<script src="js/bokeh-pool.js?v=20261223-quality"></script>
+<script src="js/bokeh-pool.js?v=20261228-cyl"></script>
 <script src="js/bokeh-metrics.js?v=20261216-physical13"></script>
 <script src="js/bokeh-export.js?v=20261216-physical13"></script>
 <script src="js/bokeh-quality.js?v=20261223-quality"></script>
-<script src="js/bokeh-ui.js?v=20261223-quality"></script>
+<script src="js/bokeh-ui.js?v=20261228-cyl"></script>
 <script src="js/optical-dna-dashboard/charts.js?v=20261216-physical13"></script>
 <script src="js/optical-dna-dashboard/response-view.js?v=20261216-physical13"></script>
 <link rel="stylesheet" href="js/spectral-flare/style.css?v=20261225-flare-paths">
