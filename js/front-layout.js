@@ -49,6 +49,8 @@ function draw(E,{sys:S,scale:u,front:f},offset,sensor,source='Image Simulation')
     const r=E.traceRay(S,S.ref,axis?0:obj,axis?obj:0,-D,axis?0:v,axis?v:0,w,0,{clip:true,rec:true,defocus:offset/u});
     if(!r.ok)continue;
     const pts=r.path.slice(1).map(p=>[X(p[2]),Y(p[axis])]);
+    // The engine records nominal vertex Z even when it evaluates a defocused sensor.
+    pts[pts.length-1]=[X(z[S.N]),Y(axis?r.y:r.x)];
     pts.unshift([X(left),Y(obj+slope*(D+left))]);rays.push(pts);
    }
    const count=Math.min(7,rays.length);
