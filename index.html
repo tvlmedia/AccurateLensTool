@@ -176,13 +176,25 @@ No, R, d, nd, vd
       <section id="layoutViewer" style="background:var(--panel)">
       <div class="tools" aria-label="Lens diagram navigation">
         <label><input id="layoutFlange" type="checkbox" checked> PL flange · 52 mm</label>
+        <label><input id="layoutMount" type="checkbox" checked> PL mount outline</label>
         <button id="layoutZoomOut" class="btn" type="button" aria-label="Zoom out">−</button>
         <label>Zoom % <input id="layoutZoom" type="number" value="100" min="10" max="3200" step="10" style="width:90px"></label>
         <button id="layoutZoomIn" class="btn" type="button" aria-label="Zoom in">+</button>
         <button id="layoutFit" class="btn" type="button">Fit viewport</button><button id="layoutReset" class="btn" type="button">Reset view</button><button id="layoutFullscreen" class="btn" type="button">Fullscreen</button>
       </div>
+      <details class="small" style="margin:8px 0">
+        <summary>PL mount dimensions · schematic</summary>
+        <div class="tools" style="margin-top:8px">
+          <label>Bore Ø mm <input id="layoutMountBore" type="number" min="0.1" max="53.9" step="0.1" value="50" style="width:80px"></label>
+          <label>Flange Ø mm <input id="layoutMountDiameter" type="number" min="54" step="0.1" value="70" style="width:80px"></label>
+          <label>Flange thickness mm <input id="layoutMountThickness" type="number" min="0.1" step="0.1" value="3" style="width:80px"></label>
+          <label>Rear sleeve depth mm <input id="layoutMountDepth" type="number" min="0.1" step="0.1" value="20" style="width:80px"></label>
+        </div>
+        <p class="muted">Orange: lens-side ring section, centred on the prescribed image plane axis. PL reference: 52 mm to image plane, nominal pilot Ø54 mm (<a href="https://www.arri.com/en/cine-systems/cine-camera-components/lens-mounts-and-adapters/lpl-mount" target="_blank" rel="noopener">ARRI</a>). Bore, flange Ø, thickness and sleeve depth above are assumptions; replace with your mount drawing. View settings only; not stored in lens exports.</p>
+      </details>
       <canvas class="plot" id="cvLayout" height="380"></canvas>
-      <p class="muted small">Scroll to zoom around the pointer; drag to move. Double-click to fit. Dashed PL flange reference: 52 mm in front of the prescribed image plane; a drawing reference, not a measured mount or a change to the lens.</p>
+      <p id="layoutMountStatus" class="small" role="status"></p>
+      <p class="muted small">Scroll to zoom around the pointer; drag to move. Double-click to fit. Dashed PL flange: 52 mm before the prescribed image plane. The mount outline compares the displayed glass with an assumed ring; mechanical glass diameters, retaining cells, bayonet lugs, locking hardware and the camera interior require their own drawing.</p>
       </section>
       <div class="legend" id="layoutLegend"></div>
       <div style="margin-top:14px" class="tbl-wrap"><table class="data" id="fieldTable"></table></div>
@@ -588,7 +600,7 @@ No, R, d, nd, vd
 <script src="js/optical-dna-dashboard/ui.js?v=20261216-physical13"></script>
 <script src="js/optical-dna-ui.js?v=20261225-flare-paths"></script>
 <script src="js/front-layout.js?v=20261228-imgana2"></script>
-<script src="js/layout-view.js?v=20261223-layout"></script>
+<script src="js/layout-view.js?v=20261231-pl-outline1"></script>
 <script src="js/stock-optics/core.js?v=20261223-stock2"></script>
 <script src="js/stock-optics/ui.js?v=20261223-stock2"></script>
 <script src="js/lens-session.js?v=20261223-session"></script>
